@@ -11,8 +11,10 @@
 //
 // Triển khai trên Supabase Dashboard (dùng chung dự án với vstep-viet-thu):
 // 1. Vào Edge Functions -> Secrets (nếu đã cài cho grade-writing thì dùng lại được ngay):
-//    - GEMINI_API_KEY = <API key từ https://aistudio.google.com/apikey>
-//    - CRON_SECRET    = <chuỗi bí mật dùng cho pg_cron>
+//    - GEMINI_API_KEYS = <nhiều API key cách nhau bằng dấu phẩy hoặc xuống dòng để tự xoay vòng khi hết quota>
+//    - GEMINI_API_KEY  = <API key mặc định (vẫn hỗ trợ 1 key hoặc nhiều key cách nhau bằng dấu phẩy)>
+//    - (Tùy chọn) GEMINI_API_KEY_1 .. GEMINI_API_KEY_20
+//    - CRON_SECRET     = <chuỗi bí mật dùng cho pg_cron>
 // 2. Vào Edge Functions -> Create a new function -> đặt tên: grade-speaking
 //    -> Dán toàn bộ nội dung file này vào index.ts -> Deploy.
 // 3. Tắt "Verify JWT with legacy secret" trong tab Settings / Details của grade-speaking.
@@ -727,6 +729,46 @@ function extractGeminiCandidateText(geminiJson: Record<string, unknown>): string
   return rawCandidate;
 }
 
+const DEFAULT_GEMINI_MODEL = "gemini-3-flash-preview";
+const KEY_DISABLED_COOLDOWN_MS = 30 * 60 * 1000;
+const KEY_MODEL_404_COOLDOWN_MS = 30 * 60 * 1000;
+const KEY_MODEL_429_RPM_COOLDOWN_MS = 65 * 1000;
+const KEY_MODEL_429_RPD_COOLDOWN_MS = 5 * 60 * 1000;
+const MODEL_503_COOLDOWN_MS = 15 * 1000;
+
+// In-memory health & round-robin state (persisted across requests within the same Deno isolate)
+const keyDisabledUntil = new Map<string, number>();
+const keyModelCooldownUntil = new Map<string, number>();
+const modelOverloadUntil = new Map<string, number>();
+let rrKeyCursor = 0;
+
+function parseApiKeyList(raw: string): string[] {
+  return String(raw || "")
+    .split(/[\s,;|\r\n]+/)
+    .map(k => k.trim())
+    .filter(k => k.length >= 20);
+}
+
+function loadGeminiApiKeys(): string[] {
+  const keys: string[] = [];
+  const append = (raw?: string) => {
+    for (const k of parseApiKeyList(raw || "")) {
+      if (!keys.includes(k)) keys.push(k);
+    }
+  };
+  // Prioritize GEMINI_API_KEYS pool, then GEMINI_API_KEY, then numbered GEMINI_API_KEY_1..20
+  append(Deno.env.get("GEMINI_API_KEYS"));
+  append(Deno.env.get("GEMINI_API_KEY"));
+  for (let i = 1; i <= 20; i++) {
+    append(Deno.env.get(`GEMINI_API_KEY_${i}`));
+  }
+  return keys;
+}
+
+function getKeyModelCooldownKey(apiKey: string, modelName: string): string {
+  return `${apiKey}::${modelName}`;
+}
+
 function buildGeminiGenerationConfig(
   modelName: string,
   opts: { temperature: number; maxOutputTokens: number; thinkingBudget: number; includeThinkingConfig?: boolean }
@@ -738,12 +780,19 @@ function buildGeminiGenerationConfig(
   };
   if (opts.includeThinkingConfig !== false) {
     const lower = String(modelName || "").toLowerCase();
-    const supportsThinking =
-      lower.includes("2.5") ||
+    const isGemini3OrLatest =
+      lower.includes("gemini-3") ||
+      lower.includes("gemini-4") ||
       lower.includes("flash-latest") ||
-      lower.includes("flash-lite-latest") ||
-      lower.includes("gemini-3");
-    if (supportsThinking) {
+      lower.includes("flash-lite-latest");
+    const isGemini25 = lower.includes("2.5");
+    if (isGemini3OrLatest) {
+      const supportsMinimalLevel =
+        lower.includes("flash-lite") || lower === "gemini-3-flash-preview";
+      cfg.thinkingConfig = {
+        thinkingLevel: opts.thinkingBudget <= 0 && supportsMinimalLevel ? "minimal" : "low"
+      };
+    } else if (isGemini25) {
       const isPro = lower.includes("-pro");
       cfg.thinkingConfig = {
         thinkingBudget: isPro ? Math.max(128, opts.thinkingBudget) : Math.max(0, opts.thinkingBudget)
@@ -905,7 +954,7 @@ function isGradingLockActive(att: AttemptRow, rev: ReviewRow | null, nowMs: numb
 
 async function gradeSingleAttempt(
   admin: SupabaseClient,
-  geminiApiKey: string,
+  geminiApiKeys: string[],
   geminiModel: string,
   att: AttemptRow,
   existingReview: ReviewRow | null,
@@ -1199,20 +1248,47 @@ async function gradeSingleAttempt(
     }
 
     const RETIRED_MODELS = new Set(["gemini-2.0-flash", "gemini-2.0-flash-lite", "gemini-2.0-flash-exp"]);
-    const buildModelChain = (primaryOverride?: string): string[] =>
-      Array.from(
-        new Set([
-          primaryOverride || "",
-          geminiModel,
-          "gemini-2.5-flash",
-          "gemini-flash-latest",
-          "gemini-2.5-flash-lite",
-          "gemini-flash-lite-latest"
-        ])
-      ).filter(m => Boolean(m) && !RETIRED_MODELS.has(m));
+    const HIGH_TIER_TIMEOUT_CAP_MS = 25 * 1000;
+    const isHighTierSlowCapModel = (modelName: string): boolean => {
+      const low = String(modelName || "").toLowerCase();
+      return (
+        low.startsWith("gemini-4-") ||
+        low === "gemini-3.5-flash" ||
+        low === "gemini-3.6-flash" ||
+        low === "gemini-3.7-flash" ||
+        low === "gemini-3.8-flash"
+      );
+    };
 
-    const transcribeModels = buildModelChain(options.transcribeModel);
-    const gradeModels = buildModelChain(options.gradeModel);
+    const normalizeModelList = (list: string[]): string[] =>
+      Array.from(new Set(list)).filter(m => Boolean(m) && !RETIRED_MODELS.has(m));
+
+    // Bước 1 (nghe audio): ưu tiên các model nhanh, ổn định, hỗ trợ audio mượt
+    const transcribeModels = normalizeModelList([
+      options.transcribeModel || "",
+      geminiModel,
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-flash-lite-latest",
+      "gemini-2.5-flash",
+      "gemini-2.5-flash-lite"
+    ]);
+
+    // Bước 2 (chấm điểm & sửa lỗi VSTEP): ưu tiên model cao hơn (gemini-4-hydrogen -> gemini-3.5-flash),
+    // tự động rơi ngay xuống gemini-3-flash-preview / flash-lite nếu gặp 503 quá tải hoặc 429
+    const gradeModels = normalizeModelList([
+      options.gradeModel || "",
+      "gemini-4-hydrogen",
+      "gemini-3.5-flash",
+      geminiModel,
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-flash-lite-latest",
+      "gemini-2.5-flash",
+      "gemini-2.5-flash-lite"
+    ]);
 
     const extractGeminiErrorMessage = (rawText: string): string => {
       const trimmed = String(rawText || "").trim();
@@ -1239,94 +1315,209 @@ async function gradeSingleAttempt(
     }) => {
       let okRes: Response | null = null;
       let usedModel = "";
-      const errors: Array<{ model: string; status: number; detail: string }> = [];
+      const errors: Array<{ model: string; keyIdx: number; status: number; detail: string }> = [];
+      const keyCount = geminiApiKeys.length;
+      const startKeyOffset = keyCount > 0 ? rrKeyCursor++ % keyCount : 0;
 
-      for (const modelName of cfg.models) {
-        const remainingBeforeModel = attemptDeadlineMs - Date.now();
-        if (remainingBeforeModel < 8000) break;
+      const buildRotatedKeyIndices = (modelName: string, allowCooledFallback: boolean): number[] => {
+        const now = Date.now();
+        const ready: number[] = [];
+        const cooled: Array<{ idx: number; until: number }> = [];
+        const disabled: Array<{ idx: number; until: number }> = [];
+        for (let step = 0; step < keyCount; step++) {
+          const idx = (startKeyOffset + step) % keyCount;
+          const apiKey = geminiApiKeys[idx];
+          const disUntil = keyDisabledUntil.get(apiKey) || 0;
+          if (disUntil > now) {
+            if (allowCooledFallback) disabled.push({ idx, until: disUntil });
+            continue;
+          }
+          const kmUntil = keyModelCooldownUntil.get(getKeyModelCooldownKey(apiKey, modelName)) || 0;
+          if (kmUntil > now) {
+            // Never retry cached 404 model-unavailable pairs during fallback
+            if (allowCooledFallback && kmUntil - now <= KEY_MODEL_429_RPD_COOLDOWN_MS) {
+              cooled.push({ idx, until: kmUntil });
+            }
+            continue;
+          }
+          ready.push(idx);
+        }
+        if (ready.length > 0) return ready;
+        if (allowCooledFallback && cooled.length > 0) {
+          cooled.sort((a, b) => a.until - b.until);
+          return [cooled[0].idx];
+        }
+        if (allowCooledFallback && disabled.length > 0) {
+          disabled.sort((a, b) => a.until - b.until);
+          return [disabled[0].idx];
+        }
+        return [];
+      };
 
-        const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent?key=${encodeURIComponent(geminiApiKey)}`;
-        let modelStatus = 500;
-        let modelErrText = "";
-        let includeThinkingConfig = true;
+      const runPass = async (allowCooledFallback: boolean) => {
+        let stopAllModels = false;
+        for (let mIdx = 0; mIdx < cfg.models.length; mIdx++) {
+          const modelName = cfg.models[mIdx];
+          if (stopAllModels || okRes) break;
+          const remainingBeforeModel = attemptDeadlineMs - Date.now();
+          if (remainingBeforeModel < 8000) break;
 
-        for (let attempt = 0; attempt < 2; attempt++) {
-          const remainingMs = attemptDeadlineMs - Date.now();
-          if (remainingMs < 8000) break;
-          const reqTimeoutMs = Math.min(cfg.perReqTimeoutMs, remainingMs);
-          try {
-            const res = await fetchWithTimeout(
-              endpoint,
-              {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({
-                  contents: [{ role: "user", parts: cfg.parts }],
-                  generationConfig: buildGeminiGenerationConfig(modelName, {
-                    temperature: cfg.temperature,
-                    maxOutputTokens: cfg.maxOutputTokens,
-                    thinkingBudget: cfg.thinkingBudget,
-                    includeThinkingConfig
-                  })
-                })
-              },
-              reqTimeoutMs
-            );
-            if (res.ok) {
-              okRes = res;
-              usedModel = modelName;
-              break;
+          if (!allowCooledFallback) {
+            const ovUntil = modelOverloadUntil.get(modelName) || 0;
+            if (ovUntil > Date.now()) continue;
+          }
+
+          const keyIndices = buildRotatedKeyIndices(modelName, allowCooledFallback);
+          if (keyIndices.length === 0) continue;
+          const hasFallbackModels = mIdx < cfg.models.length - 1;
+          const modelTimeoutCap =
+            hasFallbackModels && isHighTierSlowCapModel(modelName)
+              ? Math.min(cfg.perReqTimeoutMs, HIGH_TIER_TIMEOUT_CAP_MS)
+              : cfg.perReqTimeoutMs;
+
+          for (const keyIdx of keyIndices) {
+            if (stopAllModels || okRes) break;
+            const remainingBeforeKey = attemptDeadlineMs - Date.now();
+            if (remainingBeforeKey < 8000) break;
+
+            const apiKey = geminiApiKeys[keyIdx];
+            const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+            let reqStatus = 500;
+            let reqErrText = "";
+            let includeThinkingConfig = true;
+            let moveToNextModel = false;
+
+            for (let attempt = 0; attempt < 2; attempt++) {
+              const remainingMs = attemptDeadlineMs - Date.now();
+              if (remainingMs < 8000) break;
+              const reqTimeoutMs = Math.min(modelTimeoutCap, remainingMs);
+              try {
+                const res = await fetchWithTimeout(
+                  endpoint,
+                  {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                      contents: [{ role: "user", parts: cfg.parts }],
+                      generationConfig: buildGeminiGenerationConfig(modelName, {
+                        temperature: cfg.temperature,
+                        maxOutputTokens: cfg.maxOutputTokens,
+                        thinkingBudget: cfg.thinkingBudget,
+                        includeThinkingConfig
+                      })
+                    })
+                  },
+                  reqTimeoutMs
+                );
+                if (res.ok) {
+                  okRes = res;
+                  usedModel = modelName;
+                  break;
+                }
+                reqStatus = res.status;
+                reqErrText = await res.text().catch(() => "");
+                const cleanErrMsg = extractGeminiErrorMessage(reqErrText);
+
+                // Nếu model từ chối thinkingConfig (HTTP 400 kể cả message chung "invalid argument"), thử lại ngay không kèm thinkingConfig
+                if (res.status === 400 && includeThinkingConfig && !/api[_\s-]?key/i.test(cleanErrMsg)) {
+                  includeThinkingConfig = false;
+                  continue;
+                }
+
+                // 401/403 hoặc API key lỗi -> vô hiệu hóa tạm key này và chuyển ngay sang key kế tiếp
+                if (
+                  res.status === 401 ||
+                  res.status === 403 ||
+                  (res.status === 400 && /api[_\s-]?key/i.test(cleanErrMsg))
+                ) {
+                  keyDisabledUntil.set(apiKey, Date.now() + KEY_DISABLED_COOLDOWN_MS);
+                  break;
+                }
+
+                // 404 -> model không mở cho project/key này -> cache 30 phút và thử key/model khác
+                if (res.status === 404) {
+                  keyModelCooldownUntil.set(
+                    getKeyModelCooldownKey(apiKey, modelName),
+                    Date.now() + KEY_MODEL_404_COOLDOWN_MS
+                  );
+                  break;
+                }
+
+                // 429 -> key+model này chạm quota -> đặt cooldown và xoay ngay sang key kế tiếp!
+                if (res.status === 429) {
+                  const isDailyQuota = /perday|daily|limit:\s*0|plan and billing|exceeded your current quota/i.test(
+                    cleanErrMsg
+                  );
+                  keyModelCooldownUntil.set(
+                    getKeyModelCooldownKey(apiKey, modelName),
+                    Date.now() + (isDailyQuota ? KEY_MODEL_429_RPD_COOLDOWN_MS : KEY_MODEL_429_RPM_COOLDOWN_MS)
+                  );
+                  break;
+                }
+
+                // 503 (high demand) thường quá tải toàn model -> chuyển thẳng sang model dự phòng nhanh hơn
+                if (res.status === 503) {
+                  modelOverloadUntil.set(modelName, Date.now() + MODEL_503_COOLDOWN_MS);
+                  moveToNextModel = true;
+                  break;
+                }
+
+                // 400 thật (file audio hỏng / payload không hợp lệ) sẽ giống nhau ở mọi key/model
+                if (res.status === 400) {
+                  stopAllModels = true;
+                  break;
+                }
+
+                // 500/502/504 -> nếu chỉ có 1 key thì thử lại 1 lần, nếu có nhiều key thì chuyển nhanh sang key khác
+                if (
+                  (res.status === 500 || res.status === 502 || res.status === 504) &&
+                  keyCount === 1 &&
+                  attempt === 0 &&
+                  attemptDeadlineMs - Date.now() >= 18000
+                ) {
+                  await new Promise(r => setTimeout(r, 700 + Math.floor(Math.random() * 600)));
+                  continue;
+                }
+                break;
+              } catch (fetchErr) {
+                const isAbort = fetchErr instanceof Error && fetchErr.name === "AbortError";
+                reqStatus = isAbort ? 504 : 503;
+                reqErrText = isAbort
+                  ? `Gemini timeout (${Math.round(reqTimeoutMs / 1000)}s)`
+                  : fetchErr instanceof Error
+                    ? fetchErr.message
+                    : "Network error";
+                if (isAbort) {
+                  // Model phản hồi quá chậm -> chuyển sang model nhanh hơn
+                  moveToNextModel = true;
+                  break;
+                }
+                if (keyCount === 1 && attempt === 0 && attemptDeadlineMs - Date.now() >= 20000) {
+                  await new Promise(r => setTimeout(r, 700 + Math.floor(Math.random() * 600)));
+                  continue;
+                }
+                break;
+              }
             }
-            modelStatus = res.status;
-            modelErrText = await res.text().catch(() => "");
-            // Nếu model không hỗ trợ thinkingConfig (HTTP 400), tự thử lại ngay không kèm thinkingConfig
-            if (
-              res.status === 400 &&
-              includeThinkingConfig &&
-              /thinking/i.test(modelErrText)
-            ) {
-              includeThinkingConfig = false;
-              continue;
-            }
-            // 429: chuyển ngay sang model dự phòng có quota riêng
-            if (res.status === 429) {
-              break;
-            }
-            if (
-              (res.status === 503 || res.status === 500 || res.status === 502 || res.status === 504) &&
-              attempt === 0 &&
-              attemptDeadlineMs - Date.now() >= 18000
-            ) {
-              await new Promise(r => setTimeout(r, 800 + Math.floor(Math.random() * 900)));
-              continue;
-            }
-            break;
-          } catch (fetchErr) {
-            const isAbort = fetchErr instanceof Error && fetchErr.name === "AbortError";
-            modelStatus = isAbort ? 504 : 503;
-            modelErrText = isAbort
-              ? `Gemini timeout (${Math.round(reqTimeoutMs / 1000)}s)`
-              : fetchErr instanceof Error
-                ? fetchErr.message
-                : "Network error";
-            if (attempt === 0 && attemptDeadlineMs - Date.now() >= 20000) {
-              await new Promise(r => setTimeout(r, 800 + Math.floor(Math.random() * 900)));
-              continue;
-            }
-            break;
+
+            if (okRes) break;
+            errors.push({
+              model: modelName,
+              keyIdx: keyIdx + 1,
+              status: reqStatus,
+              detail: extractGeminiErrorMessage(reqErrText)
+            });
+            if (moveToNextModel) break;
           }
         }
-        if (okRes) break;
-        errors.push({
-          model: modelName,
-          status: modelStatus,
-          detail: extractGeminiErrorMessage(modelErrText)
-        });
-        // Lỗi xác thực / payload sai (400/401/403) sẽ giống nhau trên mọi model, dừng sớm khỏi thử thêm
-        if (modelStatus === 400 || modelStatus === 401 || modelStatus === 403) {
-          break;
-        }
+      };
+
+      await runPass(false);
+      // Nếu toàn bộ các cặp (key, model) đều đang nằm trong cooldown 429/503 từ request trước, thử thêm 1 lượt nhẹ
+      if (!okRes && errors.length === 0 && attemptDeadlineMs - Date.now() >= 10000) {
+        await runPass(true);
       }
+
       return { okRes, usedModel, errors };
     };
 
@@ -1428,15 +1619,21 @@ async function gradeSingleAttempt(
       });
 
       if (!s1Call.okRes) {
-        const hitAudioBadRequest = wordCount >= 3 && s1Call.errors.some(e => e.status === 400);
+        const hitAudioBadRequest =
+          wordCount >= 3 && s1Call.errors.some(e => e.status === 400 && !/api[_\s-]?key/i.test(e.detail));
         if (hitAudioBadRequest) {
           usedAudio = false;
           audioFallbackReason = "File ghi âm bị lỗi cấu trúc/định dạng nên AI chấm tạm theo transcript trình duyệt.";
         } else {
           const pErr =
-            s1Call.errors.find(e => e.status !== 404) || s1Call.errors[0] || { model: geminiModel, status: 500, detail: "" };
-          const tried = s1Call.errors.map(e => `${e.model}:${e.status}`).join(", ");
-          const detail = pErr.detail ? `${pErr.detail.slice(0, 150)} [${tried}]` : tried;
+            s1Call.errors.find(e => e.status !== 404 && e.status !== 403) ||
+            s1Call.errors.find(e => e.status !== 404) ||
+            s1Call.errors[0] || { model: geminiModel, keyIdx: 1, status: 500, detail: "" };
+          const tried = s1Call.errors
+            .slice(-6)
+            .map(e => `${e.model}#k${e.keyIdx}:${e.status}`)
+            .join(", ");
+          const detail = pErr.detail ? `${pErr.detail.slice(0, 120)} [${geminiApiKeys.length} keys: ${tried}]` : tried;
           return await failWithRetryOrPreserve("Bước 1 (nghe audio)", pErr.status, detail, pErr.status === 400 && wordCount < 3);
         }
       } else {
@@ -1516,9 +1713,14 @@ async function gradeSingleAttempt(
 
     if (!s2Call.okRes) {
       const pErr =
-        s2Call.errors.find(e => e.status !== 404) || s2Call.errors[0] || { model: geminiModel, status: 500, detail: "" };
-      const tried = s2Call.errors.map(e => `${e.model}:${e.status}`).join(", ");
-      const detail = pErr.detail ? `${pErr.detail.slice(0, 150)} [${tried}]` : tried;
+        s2Call.errors.find(e => e.status !== 404 && e.status !== 403) ||
+        s2Call.errors.find(e => e.status !== 404) ||
+        s2Call.errors[0] || { model: geminiModel, keyIdx: 1, status: 500, detail: "" };
+      const tried = s2Call.errors
+        .slice(-6)
+        .map(e => `${e.model}#k${e.keyIdx}:${e.status}`)
+        .join(", ");
+      const detail = pErr.detail ? `${pErr.detail.slice(0, 120)} [${geminiApiKeys.length} keys: ${tried}]` : tried;
       return await failWithRetryOrPreserve("Bước 2 (chấm điểm)", pErr.status, detail);
     }
 
@@ -1811,8 +2013,8 @@ Deno.serve(async (req: Request) => {
   try {
     const supabaseUrl = Deno.env.get("SUPABASE_URL") || "";
     const supabaseServiceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "";
-    const geminiApiKey = Deno.env.get("GEMINI_API_KEY") || "";
-    const geminiModel = Deno.env.get("GEMINI_MODEL") || "gemini-2.5-flash";
+    const geminiApiKeys = loadGeminiApiKeys();
+    const geminiModel = Deno.env.get("GEMINI_MODEL") || DEFAULT_GEMINI_MODEL;
     const geminiTranscribeModel = Deno.env.get("GEMINI_TRANSCRIBE_MODEL") || "";
     const geminiGradeModel = Deno.env.get("GEMINI_GRADE_MODEL") || "";
     const cronSecretEnv = Deno.env.get("CRON_SECRET") || "";
@@ -1820,8 +2022,11 @@ Deno.serve(async (req: Request) => {
     if (!supabaseUrl || !supabaseServiceRoleKey) {
       return jsonResponse({ ok: false, error: "Thiếu cấu hình Supabase trên Edge Function." }, 500);
     }
-    if (!geminiApiKey) {
-      return jsonResponse({ ok: false, error: "Chưa cấu hình GEMINI_API_KEY trong Supabase Edge Functions Secrets." }, 500);
+    if (geminiApiKeys.length === 0) {
+      return jsonResponse(
+        { ok: false, error: "Chưa cấu hình GEMINI_API_KEYS / GEMINI_API_KEY trong Supabase Edge Functions Secrets." },
+        500
+      );
     }
 
     const admin = createClient(supabaseUrl, supabaseServiceRoleKey, {
@@ -2043,7 +2248,7 @@ Deno.serve(async (req: Request) => {
       const results: Array<{ id: string; ok: boolean; error?: string }> = [];
       let nextIdx = 0;
       let sharedRateLimited = false;
-      const workerCount = Math.min(3, slice.length);
+      const workerCount = Math.min(Math.max(3, Math.min(5, geminiApiKeys.length)), slice.length);
 
       const runWorker = async (workerIdx: number) => {
         while (nextIdx < slice.length) {
@@ -2054,7 +2259,7 @@ Deno.serve(async (req: Request) => {
           const key = `${att.user_id}__${att.question_id}`;
           const res = await gradeSingleAttempt(
             admin,
-            geminiApiKey,
+            geminiApiKeys,
             geminiModel,
             att,
             reviewByKey[key] || null,
@@ -2127,7 +2332,7 @@ Deno.serve(async (req: Request) => {
       .eq("question_id", att.question_id)
       .maybeSingle();
 
-    const gradeRes = await gradeSingleAttempt(admin, geminiApiKey, geminiModel, att, existingReview || null, {
+    const gradeRes = await gradeSingleAttempt(admin, geminiApiKeys, geminiModel, att, existingReview || null, {
       isTeacherOrCron: isTeacher,
       forceTeacher,
       releaseNow,
