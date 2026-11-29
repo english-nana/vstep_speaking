@@ -2166,7 +2166,7 @@
             </span>
             <div class="ej-sb-logo-text">
               <span class="ej-sb-logo-main">VSTEP Speaking</span>
-              <span class="ej-sb-logo-sub">Part 1–3 · B1–B2</span>
+              <span class="ej-sb-logo-sub">VSTEP with Mr. Tung</span>
             </div>
           </button>
         </div>

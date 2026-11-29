@@ -1923,7 +1923,7 @@ button, input, select, textarea {
 .ej-sb-logo-btn {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 12px;
   background: transparent;
   border: none;
   padding: 0;
@@ -1956,25 +1956,29 @@ button, input, select, textarea {
 .ej-sb-logo-text {
   display: flex;
   flex-direction: column;
-  line-height: 1.15;
+  justify-content: center;
+  gap: 4px;
+  line-height: 1;
   overflow: hidden;
 }
 
 .ej-sb-logo-main {
-  font-size: 15px;
+  font-size: 15.5px;
   font-weight: 900;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
   color: #18181B;
   white-space: nowrap;
 }
 
 .ej-sb-logo-sub {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
   color: #71717A;
-  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 /* Sidebar Navigation Scroll Area */
