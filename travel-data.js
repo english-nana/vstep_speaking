@@ -23,165 +23,165 @@ window.SPEAKING_TOPICS = [
         num: 1,
         prompt: "Do you prefer traveling with friends or traveling alone?",
         analysis: {
-          questionType: "Câu hỏi lựa chọn ('Do you prefer... or...'). Áp dụng công thức A-R-E (Answer + Reason → Example → Feeling).",
-          tense: "Hiện tại đơn. Mở đầu thẳng bằng 'I prefer + V-ing... because...' hoặc 'Honestly, I tend to...'.",
-          length: "3 câu ngắn gọn (~30–38 từ), dễ đọc một mạch trong 15–20 giây."
+          questionType: "Câu hỏi lựa chọn ('Do you prefer... or...'). Chọn rõ một phương án, nêu lý do, ví dụ hoạt động cùng nhau rồi chốt lại lựa chọn.",
+          tense: "Hiện tại đơn ('I prefer travelling...' hoặc 'I definitely prefer travelling...').",
+          length: "4 câu mạch lạc (B1 ~49 từ | B2 ~64 từ), nêu hoạt động trải nghiệm, hỗ trợ lẫn nhau và chia sẻ chi phí."
         },
         pitfalls: [
-          "Trả lời cộc lốc ('With friends.') mà thiếu lý do 'because...' và ví dụ.",
-          "Quên thêm V-ing sau 'prefer' (phải nói 'prefer traveling', không nói 'prefer travel').",
-          "Nói thiếu âm cuối của 'like', 'friends', 'food', 'photos' làm câu bị cụt."
+          "Quên dùng V-ing sau 'prefer' và 'enjoy' (đúng: 'prefer travelling', 'enjoy sharing', không nói 'prefer travel').",
+          "Chia nhầm to be số nhiều sau cụm danh động từ (đúng: 'travelling with friends is a better choice', không dùng 'are').",
+          "Quên thêm '-s' vào danh từ số nhiều ('new places', 'new experiences', 'travel costs', 'hotel rooms')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Trả lời + Lý do)",
-                text: "Chọn đi cùng bạn bè vì rất vui: I prefer traveling with friends because it is very fun."
+                label: "A + R (Chọn đi cùng bạn bè + Lý do)",
+                text: "I prefer travelling with friends because it's more fun and enjoyable."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Ví dụ hoạt động cùng nhau: For example, we can talk, eat good food, and take nice photos together."
+                label: "E (Hoạt động cùng nhau + Hỗ trợ nhau khi gặp sự cố)",
+                text: "Kể 3 hoạt động (visit new places, try local food, take photos together) và bổ sung ý giúp đỡ nhau (help each other) nếu gặp vấn đề trong chuyến đi."
               },
               {
-                label: "Cảm xúc (Chốt câu)",
-                text: "Chốt cảm xúc ngắn gọn: It makes me feel very happy."
+                label: "Chốt lựa chọn (So, I think...)",
+                text: "So, I think travelling with friends is a better choice for me."
               }
             ],
             modelAnswer:
-              "I prefer <strong>traveling with friends</strong> because it is very fun. For example, we can talk, eat good food, and <strong>take nice photos</strong> together. It makes me <strong>feel very happy</strong>.",
+              "I prefer <strong>travelling with friends</strong> because it's more fun and <strong>enjoyable</strong>. We can <strong>visit new places</strong>, <strong>try local food</strong>, and <strong>take photos together</strong>. Also, if we have any problems <strong>during the trip</strong>, we can <strong>help each other</strong>. So, I think travelling with friends is a <strong>better choice</strong> for me.",
             vocab: [
               {
-                word: "prefer",
-                ipa: "/prɪˈfɜːr/",
-                pos: "v.",
-                meaning: "thích hơn (+ V-ing)",
-                example: "I <strong>prefer</strong> traveling with friends because it is very fun."
+                word: "travelling with friends",
+                ipa: "/ˈtrævəlɪŋ wɪð frendz/",
+                pos: "n. phr.",
+                meaning: "việc đi du lịch cùng bạn bè",
+                example: "I prefer <strong>travelling with friends</strong> because it's more fun."
               },
               {
-                word: "take nice photos",
-                ipa: "/teɪk naɪs ˈfoʊtoʊz/",
-                pos: "v. phr.",
-                meaning: "chụp những bức ảnh đẹp",
-                example: "For example, we can talk, eat good food, and <strong>take nice photos</strong> together."
+                word: "enjoyable",
+                ipa: "/ɪnˈdʒɔɪəbl/",
+                pos: "adj.",
+                meaning: "thú vị, vui vẻ",
+                example: "Going on a group trip is always more <strong>enjoyable</strong>."
               },
               {
-                word: "feel very happy",
-                ipa: "/fiːl ˈveri ˈhæpi/",
+                word: "visit new places",
+                ipa: "/ˈvɪzɪt nuː ˈpleɪsɪz/",
                 pos: "v. phr.",
-                meaning: "cảm thấy rất vui",
-                example: "It makes me <strong>feel very happy</strong>."
+                meaning: "tham quan những địa điểm mới",
+                example: "We can <strong>visit new places</strong> and learn about local culture."
               },
               {
-                word: "travel alone",
-                ipa: "/ˈtrævl əˈloʊn/",
+                word: "try local food",
+                ipa: "/traɪ ˈloʊkl fuːd/",
                 pos: "v. phr.",
-                meaning: "đi du lịch một mình",
-                example: "Some people like to <strong>travel alone</strong> to be free."
+                meaning: "thử các món ăn địa phương",
+                example: "Whenever we travel, we love to <strong>try local food</strong>."
               },
               {
-                word: "travel with family",
-                ipa: "/ˈtrævl wɪð ˈfæməli/",
+                word: "take photos together",
+                ipa: "/teɪk ˈfoʊtoʊz təˈɡeðər/",
                 pos: "v. phr.",
-                meaning: "đi du lịch cùng gia đình",
-                example: "I also enjoy <strong>traveling with family</strong> on holidays."
+                meaning: "chụp ảnh cùng nhau",
+                example: "Friends can visit sights and <strong>take photos together</strong>."
               },
               {
-                word: "save money",
-                ipa: "/seɪv ˈmʌni/",
-                pos: "v. phr.",
-                meaning: "tiết kiệm tiền",
-                example: "Going in a group helps us <strong>save money</strong> on hotels."
+                word: "during the trip",
+                ipa: "/ˈdʊrɪŋ ðə trɪp/",
+                pos: "adv. phr.",
+                meaning: "trong suốt chuyến đi",
+                example: "If any problem happens <strong>during the trip</strong>, we solve it together."
               },
               {
-                word: "share good memories",
-                ipa: "/ʃer ɡʊd ˈmeməriz/",
+                word: "help each other",
+                ipa: "/help iːtʃ ˈʌðər/",
                 pos: "v. phr.",
-                meaning: "chia sẻ những kỷ niệm đẹp",
-                example: "Traveling together helps us <strong>share good memories</strong>."
+                meaning: "giúp đỡ lẫn nhau",
+                example: "Good friends always <strong>help each other</strong> when they travel."
               },
               {
-                word: "talk together",
-                ipa: "/tɔːk təˈɡeðər/",
-                pos: "v. phr.",
-                meaning: "trò chuyện cùng nhau",
-                example: "During a trip, we can <strong>talk together</strong> all night."
+                word: "better choice",
+                ipa: "/ˈbetər tʃɔɪs/",
+                pos: "n. phr.",
+                meaning: "lựa chọn tốt hơn",
+                example: "I think travelling with friends is a <strong>better choice</strong> for me."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - Honestly)",
-                text: "Dùng 'Honestly, I tend to...' để mở đầu tự nhiên và nêu lý do vui vẻ, thoải mái hơn."
+                label: "A + R (Khẳng định mạnh - I definitely prefer + sharing new experiences)",
+                text: "I definitely prefer travelling with friends because I enjoy sharing new experiences with people I know."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Chia tiền khách sạn và cùng thưởng thức món ăn đường phố với bạn thân."
+                label: "E (Ví dụ trải nghiệm cụ thể - For example)",
+                text: "Khám phá nơi mới (explore new places), thử nhiều món ăn địa phương (different kinds of local food) và chụp nhiều ảnh cùng nhau."
               },
               {
-                label: "Cảm xúc (Chốt bằng cụm B2 + , which)",
-                text: "Cảm thấy thoải mái (feel at ease) và thực sự xả hơi (unwind)."
+                label: "Lý do 2 & Kết luận (Another reason is that... + That's why...)",
+                text: "Chia sẻ chi phí chuyến đi (share the travel costs) như phòng khách sạn, đi lại (transportation), rồi chốt lại lựa chọn."
               }
             ],
             modelAnswer:
-              "<strong>Honestly, I tend to</strong> travel with <strong>close friends</strong> because it is much more <strong>enjoyable</strong>. For example, we share hotel costs and try street food together. This makes me <strong>feel at ease</strong>, which helps me really <strong>unwind</strong>.",
+              "I <strong>definitely prefer</strong> travelling with friends because I enjoy <strong>sharing new experiences</strong> with people I know. For example, we can <strong>explore new places</strong>, try <strong>different kinds of local food</strong>, and take lots of photos together. <strong>Another reason is that</strong> we can <strong>share the travel costs</strong>, such as <strong>hotel rooms</strong> and <strong>transportation</strong>. <strong>That's why</strong> I think travelling with friends is a better choice for me.",
             vocab: [
               {
-                word: "tend to",
-                ipa: "/tend tuː/",
+                word: "sharing new experiences",
+                ipa: "/ˈʃerɪŋ nuː ɪkˈspɪriənsɪz/",
                 pos: "v. phr.",
-                meaning: "có xu hướng, thường hay",
-                example: "Honestly, I <strong>tend to</strong> travel with close friends."
+                meaning: "chia sẻ những trải nghiệm mới",
+                example: "I enjoy <strong>sharing new experiences</strong> with people I know."
               },
               {
-                word: "enjoyable",
-                ipa: "/ɪnˈdʒɔɪəbl/",
-                pos: "adj.",
-                meaning: "thú vị, đáng nhớ",
-                example: "It is much more <strong>enjoyable</strong> when we go together."
-              },
-              {
-                word: "feel at ease",
-                ipa: "/fiːl æt iːz/",
+                word: "explore new places",
+                ipa: "/ɪkˈsplɔːr nuː ˈpleɪsɪz/",
                 pos: "v. phr.",
-                meaning: "cảm thấy thoải mái, nhẹ nhõm",
-                example: "This makes me <strong>feel at ease</strong> during the whole trip."
+                meaning: "khám phá những vùng đất mới",
+                example: "We can <strong>explore new places</strong> and take lots of photos."
               },
               {
-                word: "unwind",
-                ipa: "/ˌʌnˈwaɪnd/",
-                pos: "v.",
-                meaning: "thư giãn, xả hơi",
-                example: "Going with friends helps me really <strong>unwind</strong>."
-              },
-              {
-                word: "close friends",
-                ipa: "/kloʊs frendz/",
+                word: "different kinds of local food",
+                ipa: "/ˈdɪfrənt kaɪndz əv ˈloʊkl fuːd/",
                 pos: "n. phr.",
-                meaning: "những người bạn thân",
-                example: "I love traveling with <strong>close friends</strong> who share my hobbies."
+                meaning: "nhiều loại món ăn địa phương khác nhau",
+                example: "Group trips let us order and try <strong>different kinds of local food</strong>."
               },
               {
-                word: "traveling solo",
-                ipa: "/ˈtrævəlɪŋ ˈsoʊloʊ/",
+                word: "another reason is that",
+                ipa: "/əˈnʌðər ˈriːzn ɪz ðæt/",
+                pos: "phr.",
+                meaning: "một lý do khác là...",
+                example: "<strong>Another reason is that</strong> we feel much safer together."
+              },
+              {
+                word: "share the travel costs",
+                ipa: "/ʃer ðə ˈtrævl kɔːsts/",
+                pos: "v. phr.",
+                meaning: "chia sẻ chi phí du lịch",
+                example: "Travelling in a group helps us <strong>share the travel costs</strong>."
+              },
+              {
+                word: "hotel rooms",
+                ipa: "/hoʊˈtel ruːmz/",
                 pos: "n. phr.",
-                meaning: "việc đi du lịch một mình",
-                example: "<strong>Traveling solo</strong> gives me freedom, but it can feel lonely."
+                meaning: "phòng khách sạn",
+                example: "We can split the price of <strong>hotel rooms</strong> and taxis."
               },
               {
-                word: "companionship",
-                ipa: "/kəmˈpænjənʃɪp/",
+                word: "transportation",
+                ipa: "/ˌtrænspɔːrˈteɪʃn/",
                 pos: "n.",
-                meaning: "sự đồng hành, bầu bạn",
-                example: "Good <strong>companionship</strong> makes a long trip much nicer."
+                meaning: "phương tiện đi lại, giao thông",
+                example: "Sharing <strong>transportation</strong> saves everyone a lot of money."
               },
               {
-                word: "share expenses",
-                ipa: "/ʃer ɪkˈspensɪz/",
-                pos: "v. phr.",
-                meaning: "chia sẻ chi phí chuyến đi",
-                example: "Friends can <strong>share expenses</strong> for rooms and taxis."
+                word: "that's why",
+                ipa: "/ðæts waɪ/",
+                pos: "phr.",
+                meaning: "đó là lý do tại sao",
+                example: "<strong>That's why</strong> I think travelling with friends is a better choice."
               }
             ]
           }
@@ -192,165 +192,165 @@ window.SPEAKING_TOPICS = [
         num: 2,
         prompt: "What do you usually prepare before going on a trip?",
         analysis: {
-          questionType: "Câu hỏi thói quen ('What do you usually...'). Áp dụng công thức Dạng 2 + A-R-E (Habit + Reason → Example → Feeling).",
-          tense: "Hiện tại đơn ('I usually...' hoặc 'Actually, I tend to...').",
-          length: "3 câu ngắn gọn (~30–38 từ), dùng các vật dụng quen thuộc hằng ngày."
+          questionType: "Câu hỏi thói quen chuẩn bị ('What do you usually prepare...'). Liệt kê đồ dùng cá nhân thiết yếu, các bước đặt trước và thói quen sạc pin điện thoại.",
+          tense: "Hiện tại đơn ('Before going on a trip, I usually prepare...' hoặc 'Well, I usually make a checklist...').",
+          length: "2–4 câu rõ ràng (B1 ~35 từ | B2 ~55 từ), đi từ đồ cá nhân, giấy tờ, đặt phòng đến chuẩn bị điện thoại."
         },
         pitfalls: [
-          "Lặp lại mỗi câu 'I prepare...' thay vì nói cụ thể 'check the weather', 'pack clothes'.",
-          "Quên mạo từ 'a' trước danh từ số ít ('a power bank', 'a short checklist').",
-          "Đọc nhầm từ 'clothes' (/kloʊðz/ — 1 âm tiết) thành 'close'."
+          "Quên dạng V-ing sau giới từ 'Before' (đúng: 'Before going on a trip', không nói 'Before go on a trip').",
+          "Đọc nhầm từ 'clothes' (/kloʊðz/ — 1 âm tiết) thành 'close' và quên '-s' trong 'personal items', 'toiletries', 'personal documents'.",
+          "Dùng nhầm 'phone is full charge' thay vì cụm chuẩn 'my phone is fully charged'."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Thói quen + Lý do)",
-                text: "Xem thời tiết trước để mang đúng quần áo: I usually check the weather first because I want to bring the right clothes."
+                label: "A (Liệt kê đồ dùng cơ bản)",
+                text: "Before going on a trip, I usually prepare my clothes, personal items, and some basic medicines."
               },
               {
-                label: "E (Ví dụ đồ dùng - For example)",
-                text: "Kể 2 món quen thuộc: For example, I always pack light clothes and a power bank."
+                label: "Mở rộng (Besides + make sure)",
+                text: "Besides, I make sure my phone is fully charged"
               },
               {
-                label: "Cảm xúc / Kết quả",
-                text: "Chốt cảm giác yên tâm: This helps me feel ready."
+                label: "R (Lý do cần điện thoại đầy pin)",
+                text: "because I need it to take photos and find directions."
               }
             ],
             modelAnswer:
-              "I usually <strong>check the weather</strong> first because I want to bring the right clothes. For example, I always <strong>pack light clothes</strong> and a <strong>power bank</strong>. This helps me <strong>feel ready</strong>.",
+              "Before <strong>going on a trip</strong>, I usually prepare my clothes, <strong>personal items</strong>, and some <strong>basic medicines</strong>. <strong>Besides</strong>, I <strong>make sure</strong> my phone is <strong>fully charged</strong> because I need it to take photos and <strong>find directions</strong>.",
             vocab: [
               {
-                word: "check the weather",
-                ipa: "/tʃek ðə ˈweðər/",
+                word: "going on a trip",
+                ipa: "/ˈɡoʊɪŋ ɑːn ə trɪp/",
                 pos: "v. phr.",
-                meaning: "xem dự báo thời tiết",
-                example: "I usually <strong>check the weather</strong> first before a trip."
+                meaning: "đi du lịch, thực hiện một chuyến đi",
+                example: "Before <strong>going on a trip</strong>, I always pack my bag early."
               },
               {
-                word: "pack light clothes",
-                ipa: "/pæk laɪt kloʊðz/",
-                pos: "v. phr.",
-                meaning: "xếp quần áo gọn nhẹ",
-                example: "For example, I always <strong>pack light clothes</strong> and a power bank."
-              },
-              {
-                word: "power bank",
-                ipa: "/ˈpaʊər bæŋk/",
-                pos: "n.",
-                meaning: "sạc dự phòng",
-                example: "I bring a <strong>power bank</strong> so my phone stays full."
-              },
-              {
-                word: "book a room",
-                ipa: "/bʊk ə ruːm/",
-                pos: "v. phr.",
-                meaning: "đặt phòng trước",
-                example: "I always <strong>book a room</strong> before I leave."
-              },
-              {
-                word: "bring money",
-                ipa: "/brɪŋ ˈmʌni/",
-                pos: "v. phr.",
-                meaning: "mang theo tiền",
-                example: "I always <strong>bring money</strong> for food and tickets."
-              },
-              {
-                word: "walking shoes",
-                ipa: "/ˈwɔːkɪŋ ʃuːz/",
+                word: "personal items",
+                ipa: "/ˈpɜːrsənl ˈaɪtəmz/",
                 pos: "n. phr.",
-                meaning: "giày đi bộ thoải mái",
-                example: "I pack a pair of <strong>walking shoes</strong> for long walks."
+                meaning: "các vật dụng cá nhân",
+                example: "I put my clothes and <strong>personal items</strong> in a backpack."
               },
               {
-                word: "bottle of water",
-                ipa: "/ˈbɒtl əv ˈwɔːtər/",
+                word: "basic medicines",
+                ipa: "/ˈbeɪsɪk ˈmedɪsnz/",
                 pos: "n. phr.",
-                meaning: "chai nước uống",
-                example: "I put a <strong>bottle of water</strong> in my small bag."
+                meaning: "thuốc men cơ bản",
+                example: "I always carry some <strong>basic medicines</strong> for headaches or colds."
               },
               {
-                word: "feel ready",
-                ipa: "/fiːl ˈredi/",
+                word: "besides",
+                ipa: "/bɪˈsaɪdz/",
+                pos: "adv.",
+                meaning: "bên cạnh đó, ngoài ra",
+                example: "<strong>Besides</strong>, I bring some cash and a bottle of water."
+              },
+              {
+                word: "make sure",
+                ipa: "/meɪk ʃʊr/",
                 pos: "v. phr.",
-                meaning: "cảm thấy sẵn sàng",
-                example: "Packing early helps me <strong>feel ready</strong>."
+                meaning: "đảm bảo chắc chắn",
+                example: "I always <strong>make sure</strong> I lock the door before leaving."
+              },
+              {
+                word: "fully charged",
+                ipa: "/ˈfʊli tʃɑːrdʒd/",
+                pos: "adj. phr.",
+                meaning: "được sạc đầy pin",
+                example: "I make sure my phone is <strong>fully charged</strong> before we leave."
+              },
+              {
+                word: "find directions",
+                ipa: "/faɪnd dəˈrekʃnz/",
+                pos: "v. phr.",
+                meaning: "tìm đường đi",
+                example: "I need Google Maps on my phone to <strong>find directions</strong>."
+              },
+              {
+                word: "take photos",
+                ipa: "/teɪk ˈfoʊtoʊz/",
+                pos: "v. phr.",
+                meaning: "chụp ảnh",
+                example: "My smartphone helps me <strong>take photos</strong> of beautiful places."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - Actually)",
-                text: "Dùng 'Actually, I tend to make a short checklist...' vì giúp mình gọn gàng, không bỏ sót."
+                label: "A (Mở đầu tự nhiên - Well + make a checklist)",
+                text: "Well, I usually make a checklist to make sure I don't forget anything important."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Xếp quần áo phù hợp, kem chống nắng và sạc dự phòng cho điện thoại."
+                label: "E (Chuẩn bị đồ dùng & đặt trước - First... + in advance)",
+                text: "Xếp quần áo, đồ vệ sinh cá nhân (toiletries), giấy tờ cá nhân (personal documents); đồng thời đặt khách sạn và lên kế hoạch điểm đến trước (in advance)."
               },
               {
-                label: "Cảm xúc (Chốt cụm hay)",
-                text: "Chốt bằng cụm 'peace of mind' (sự an tâm)."
+                label: "Bổ sung (Besides + fully charged)",
+                text: "Đảm bảo điện thoại được sạc đầy pin (fully charged) để chụp ảnh và tìm đường (find directions)."
               }
             ],
             modelAnswer:
-              "<strong>Actually, I tend to</strong> make a short checklist because it keeps me organized. For example, I pack <strong>suitable clothes</strong>, <strong>sunscreen</strong>, and a power bank for my phone. Having everything ready gives me real <strong>peace of mind</strong>.",
+              "<strong>Well</strong>, I usually <strong>make a checklist</strong> to make sure I don't forget <strong>anything important</strong>. First, I pack my clothes, <strong>toiletries</strong>, and <strong>personal documents</strong>. I also <strong>book a hotel</strong> and plan some places to visit <strong>in advance</strong>. <strong>Besides</strong>, I make sure my phone is <strong>fully charged</strong> because I need it to take photos and <strong>find directions</strong>.",
             vocab: [
               {
-                word: "stay organized",
-                ipa: "/steɪ ˈɔːrɡənaɪzd/",
+                word: "make a checklist",
+                ipa: "/meɪk ə ˈtʃeklɪst/",
                 pos: "v. phr.",
-                meaning: "giữ mọi thứ ngăn nắp, gọn gàng",
-                example: "Making a checklist keeps me <strong>organized</strong> before traveling."
+                meaning: "lập một danh sách kiểm tra đồ",
+                example: "I usually <strong>make a checklist</strong> so I don't leave anything behind."
               },
               {
-                word: "suitable clothes",
-                ipa: "/ˈsuːtəbl kloʊðz/",
+                word: "anything important",
+                ipa: "/ˈeniθɪŋ ɪmˈpɔːrtnt/",
                 pos: "n. phr.",
-                meaning: "quần áo phù hợp",
-                example: "For example, I pack <strong>suitable clothes</strong> and a power bank."
+                meaning: "bất cứ thứ gì quan trọng",
+                example: "Checking my bag twice ensures I don't forget <strong>anything important</strong>."
               },
               {
-                word: "sunscreen",
-                ipa: "/ˈsʌnskriːn/",
+                word: "toiletries",
+                ipa: "/ˈtɔɪlətriz/",
                 pos: "n.",
-                meaning: "kem chống nắng",
-                example: "I never forget <strong>sunscreen</strong> on sunny days."
+                meaning: "đồ vệ sinh cá nhân (bàn chải, sữa rửa mặt...)",
+                example: "I pack my clothes, <strong>toiletries</strong>, and a small towel."
               },
               {
-                word: "peace of mind",
-                ipa: "/piːs əv maɪnd/",
+                word: "personal documents",
+                ipa: "/ˈpɜːrsənl ˈdɑːkjumənts/",
                 pos: "n. phr.",
-                meaning: "cảm giác yên tâm",
-                example: "Having everything ready gives me real <strong>peace of mind</strong>."
+                meaning: "giấy tờ tùy thân / cá nhân",
+                example: "Never forget your ID card and other <strong>personal documents</strong>."
               },
               {
-                word: "short checklist",
-                ipa: "/ʃɔːrt ˈtʃeklɪst/",
-                pos: "n. phr.",
-                meaning: "danh sách kiểm tra đồ ngắn gọn",
-                example: "I always make a <strong>short checklist</strong> before packing."
+                word: "book a hotel",
+                ipa: "/bʊk ə hoʊˈtel/",
+                pos: "v. phr.",
+                meaning: "đặt phòng khách sạn",
+                example: "I always <strong>book a hotel</strong> online before peak holidays."
               },
               {
-                word: "essential items",
-                ipa: "/ɪˈsenʃl ˈaɪtəmz/",
-                pos: "n. phr.",
-                meaning: "các vật dụng thiết yếu",
-                example: "I put my <strong>essential items</strong> inside a small pouch."
+                word: "in advance",
+                ipa: "/ɪn ədˈvæns/",
+                pos: "adv. phr.",
+                meaning: "trước (về mặt thời gian)",
+                example: "Planning places to visit <strong>in advance</strong> saves a lot of time."
               },
               {
-                word: "basic medicine",
-                ipa: "/ˈbeɪsɪk ˈmedɪsn/",
-                pos: "n. phr.",
-                meaning: "thuốc men cơ bản",
-                example: "I carry <strong>basic medicine</strong> for headaches or colds."
+                word: "fully charged",
+                ipa: "/ˈfʊli tʃɑːrdʒd/",
+                pos: "adj. phr.",
+                meaning: "sạc đầy pin",
+                example: "I check that my phone and power bank are <strong>fully charged</strong>."
               },
               {
-                word: "portable charger",
-                ipa: "/ˈpɔːrtəbl ˈtʃɑːrdʒər/",
-                pos: "n. phr.",
-                meaning: "sạc dự phòng cầm tay",
-                example: "A <strong>portable charger</strong> is useful for taking lots of photos."
+                word: "find directions",
+                ipa: "/faɪnd dəˈrekʃnz/",
+                pos: "v. phr.",
+                meaning: "tìm đường đi",
+                example: "A smartphone makes it easy to <strong>find directions</strong> in a new city."
               }
             ]
           }
@@ -361,33 +361,33 @@ window.SPEAKING_TOPICS = [
         num: 3,
         prompt: "Which season is the best for traveling in your hometown?",
         analysis: {
-          questionType: "Câu hỏi lựa chọn mùa đẹp nhất ('Which season is the best...'). Áp dụng A-R-E (Answer + Reason → Example → Result/Feeling).",
-          tense: "Hiện tại đơn ('I think the dry season is...' hoặc 'I'd say...').",
-          length: "3 câu ngắn gọn (~32–38 từ), nêu tên mùa, thời tiết, ví dụ hoạt động và cảm nhận."
+          questionType: "Câu hỏi lựa chọn mùa đẹp nhất ('Which season is the best...'). Nêu tên mùa, mô tả thời tiết thuận lợi rồi đưa ví dụ hoạt động nổi bật ở quê hương.",
+          tense: "Hiện tại đơn ('I think the dry season is...' hoặc 'I would say the dry season is...').",
+          length: "2–3 câu súc tích (B1 ~30 từ | B2 ~56 từ), gắn với mùa khô, hoạt động ngoài trời và chợ nổi."
         },
         pitfalls: [
-          "Quên mạo từ 'the' trước 'dry season' hoặc 'rainy season'.",
-          "Dùng cả 'Because... so...' trong cùng một câu.",
-          "Chỉ nói mỗi 'sunny' mà không đưa ra ví dụ du khách làm gì."
+          "Quên mạo từ 'the' trước tên mùa cụ thể ('the dry season', không nói 'dry season is...').",
+          "Quên dùng V-ing sau giới từ 'without' (đúng: 'without worrying too much about heavy rain', không nói 'without worry').",
+          "Dùng nhầm 'there aren't much rain' (đúng: 'there isn't much rain' vì 'rain' là danh từ không đếm được)."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Chọn mùa + Lý do)",
-                text: "Chọn mùa khô vì trời nắng trong xanh: I think the dry season is the best because the sky is sunny and clear."
+                label: "A (Chọn mùa khô)",
+                text: "I think the dry season is the best time to travel in my hometown."
               },
               {
-                label: "E (Ví dụ hoạt động - For example)",
-                text: "Du khách dễ đi chợ đêm và ăn đồ ăn đường phố: For example, tourists can easily visit night markets and eat street food."
+                label: "R (Mô tả thời tiết nắng ráo)",
+                text: "The weather is usually sunny,"
               },
               {
-                label: "Cảm xúc / Kết quả",
-                text: "Chốt cảm giác vui vẻ: It makes the trip fun."
+                label: "Kết quả (so it's easier to...)",
+                text: "so it's easier to visit different places and enjoy outdoor activities."
               }
             ],
             modelAnswer:
-              "I think <strong>the dry season</strong> is the best because the sky is sunny and clear. For example, tourists can easily visit <strong>night markets</strong> and eat <strong>street food</strong>. It makes the trip fun.",
+              "I think <strong>the dry season</strong> is the <strong>best time to travel</strong> in my hometown. The weather is usually <strong>sunny</strong>, so it's easier to <strong>visit different places</strong> and enjoy <strong>outdoor activities</strong>.",
             vocab: [
               {
                 word: "the dry season",
@@ -397,129 +397,129 @@ window.SPEAKING_TOPICS = [
                 example: "I think <strong>the dry season</strong> is the best time to visit."
               },
               {
-                word: "night markets",
-                ipa: "/naɪt ˈmɑːrkɪts/",
+                word: "best time to travel",
+                ipa: "/best taɪm tuː ˈtrævl/",
                 pos: "n. phr.",
-                meaning: "chợ đêm",
-                example: "Tourists can easily visit <strong>night markets</strong> at night."
+                meaning: "thời điểm tốt nhất để đi du lịch",
+                example: "Spring is also the <strong>best time to travel</strong> in many cities."
               },
               {
-                word: "street food",
-                ipa: "/striːt fuːd/",
+                word: "sunny",
+                ipa: "/ˈsʌni/",
+                pos: "adj.",
+                meaning: "có nắng, nắng đẹp",
+                example: "The weather is usually <strong>sunny</strong> and bright in March."
+              },
+              {
+                word: "visit different places",
+                ipa: "/ˈvɪzɪt ˈdɪfrənt ˈpleɪsɪz/",
+                pos: "v. phr.",
+                meaning: "tham quan nhiều địa điểm khác nhau",
+                example: "Good weather makes it easy to <strong>visit different places</strong>."
+              },
+              {
+                word: "outdoor activities",
+                ipa: "/ˈaʊtdɔːr ækˈtɪvətiz/",
                 pos: "n. phr.",
-                meaning: "đồ ăn đường phố",
-                example: "Visitors love trying local <strong>street food</strong>."
+                meaning: "các hoạt động ngoài trời",
+                example: "Tourists can enjoy many <strong>outdoor activities</strong> on sunny days."
+              },
+              {
+                word: "my hometown",
+                ipa: "/maɪ ˈhoʊmtaʊn/",
+                pos: "n. phr.",
+                meaning: "quê hương của tôi",
+                example: "Many visitors come to <strong>my hometown</strong> during the dry season."
               },
               {
                 word: "the rainy season",
                 ipa: "/ðə ˈreɪni ˈsiːzn/",
                 pos: "n. phr.",
                 meaning: "mùa mưa",
-                example: "It is hard to travel outside in <strong>the rainy season</strong>."
+                example: "It is harder to go sightseeing in <strong>the rainy season</strong>."
               },
               {
-                word: "clear sky",
-                ipa: "/klɪər skaɪ/",
+                word: "local food",
+                ipa: "/ˈloʊkl fuːd/",
                 pos: "n. phr.",
-                meaning: "bầu trời quang đãng",
-                example: "There is a <strong>clear sky</strong> almost every morning."
-              },
-              {
-                word: "go sightseeing",
-                ipa: "/ɡoʊ ˈsaɪtsiːɪŋ/",
-                pos: "v. phr.",
-                meaning: "đi ngắm cảnh",
-                example: "Tourists can <strong>go sightseeing</strong> around the town."
-              },
-              {
-                word: "friendly people",
-                ipa: "/ˈfrendli ˈpiːpl/",
-                pos: "n. phr.",
-                meaning: "người dân thân thiện",
-                example: "Visitors also meet many <strong>friendly people</strong> here."
-              },
-              {
-                word: "take a boat trip",
-                ipa: "/teɪk ə boʊt trɪp/",
-                pos: "v. phr.",
-                meaning: "đi thuyền tham quan",
-                example: "Guests can <strong>take a boat trip</strong> on the river."
+                meaning: "đồ ăn đặc sản địa phương",
+                example: "Travelers love trying fresh <strong>local food</strong> at the market."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - I'd say)",
-                text: "Dùng 'I'd say...' chọn mùa khô vì thời tiết mát mẻ, dễ chịu (cool and pleasant)."
+                label: "A (Mở đầu tự nhiên - I would say)",
+                text: "I would say the dry season is the best time to visit my hometown."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Du khách dạo chợ đêm và thử đồ ăn giá phải chăng (affordable)."
+                label: "R (Thời tiết thuận lợi - During this time...)",
+                text: "Thời tiết thường nắng và không có nhiều mưa (there isn't much rain), nên dễ tham quan nhiều nơi và tham gia hoạt động ngoài trời."
               },
               {
-                label: "Kết quả (, which makes...)",
-                text: "Không có mưa lớn nên đi lại rất thuận tiện (convenient)."
+                label: "E (Ví dụ đặc trưng địa phương - For example + without worrying)",
+                text: "Du khách có thể đi chợ nổi (floating markets) và thử đồ ăn địa phương mà không phải lo lắng quá nhiều về mưa lớn (heavy rain)."
               }
             ],
             modelAnswer:
-              "<strong>I'd say</strong> the dry season is ideal because the weather is <strong>cool and pleasant</strong>. For example, tourists can explore local markets and try <strong>affordable</strong> street food. There is no heavy rain, <strong>which makes traveling very convenient</strong>.",
+              "<strong>I would say</strong> <strong>the dry season</strong> is the best time to visit my hometown. <strong>During this time</strong>, the weather is usually sunny and <strong>there isn't much rain</strong>, so it's easier to visit different places and enjoy <strong>outdoor activities</strong>. For example, tourists can visit <strong>floating markets</strong> and <strong>try local food</strong> <strong>without worrying too much about</strong> <strong>heavy rain</strong>.",
             vocab: [
               {
-                word: "cool and pleasant",
-                ipa: "/kuːl ænd ˈpleznt/",
-                pos: "adj. phr.",
-                meaning: "mát mẻ và dễ chịu",
-                example: "The weather is <strong>cool and pleasant</strong> in the dry season."
+                word: "during this time",
+                ipa: "/ˈdʊrɪŋ ðɪs taɪm/",
+                pos: "adv. phr.",
+                meaning: "trong khoảng thời gian này",
+                example: "<strong>During this time</strong>, the skies are clear almost every day."
               },
               {
-                word: "affordable",
-                ipa: "/əˈfɔːrdəbl/",
-                pos: "adj.",
-                meaning: "hợp túi tiền, giá phải chăng",
-                example: "Tourists can try <strong>affordable</strong> street food at local markets."
+                word: "there isn't much rain",
+                ipa: "/ðer ˈɪznt mʌtʃ reɪn/",
+                pos: "phr.",
+                meaning: "không có nhiều mưa",
+                example: "It is easy to walk around because <strong>there isn't much rain</strong>."
               },
               {
-                word: "convenient",
-                ipa: "/kənˈviːniənt/",
-                pos: "adj.",
-                meaning: "thuận tiện, dễ dàng",
-                example: "No heavy rain makes traveling very <strong>convenient</strong>."
-              },
-              {
-                word: "ideal time",
-                ipa: "/aɪˈdiːəl taɪm/",
+                word: "floating markets",
+                ipa: "/ˈfloʊtɪŋ ˈmɑːrkɪts/",
                 pos: "n. phr.",
-                meaning: "thời điểm lý tưởng",
-                example: "Spring is an <strong>ideal time</strong> to visit my hometown."
+                meaning: "các khu chợ nổi",
+                example: "Tourists love taking a boat early to visit <strong>floating markets</strong>."
               },
               {
-                word: "local dishes",
-                ipa: "/ˈloʊkl ˈdɪʃɪz/",
-                pos: "n. phr.",
-                meaning: "các món ăn đặc sản địa phương",
-                example: "Visitors always enjoy fresh <strong>local dishes</strong> here."
-              },
-              {
-                word: "sudden showers",
-                ipa: "/ˈsʌdn ˈʃaʊərz/",
-                pos: "n. phr.",
-                meaning: "những cơn mưa rào bất chợt",
-                example: "There are very few <strong>sudden showers</strong> in winter."
-              },
-              {
-                word: "explore the city",
-                ipa: "/ɪkˈsplɔːr ðə ˈsɪti/",
+                word: "try local food",
+                ipa: "/traɪ ˈloʊkl fuːd/",
                 pos: "v. phr.",
-                meaning: "khám phá thành phố",
-                example: "Tourists can easily <strong>explore the city</strong> on foot."
+                meaning: "thưởng thức món ăn địa phương",
+                example: "Visitors can sit by the river and <strong>try local food</strong>."
               },
               {
-                word: "outdoor markets",
-                ipa: "/ˈaʊtdɔːr ˈmɑːrkɪts/",
+                word: "without worrying too much about",
+                ipa: "/wɪˈðaʊt ˈwɜːriɪŋ tuː mʌtʃ əˈbaʊt/",
+                pos: "phr.",
+                meaning: "mà không phải lo lắng quá nhiều về...",
+                example: "We can explore all day <strong>without worrying too much about</strong> storms."
+              },
+              {
+                word: "heavy rain",
+                ipa: "/ˈhevi reɪn/",
                 pos: "n. phr.",
-                meaning: "các khu chợ ngoài trời",
-                example: "Many <strong>outdoor markets</strong> stay lively at night."
+                meaning: "mưa lớn, mưa rào nặng hạt",
+                example: "Sudden <strong>heavy rain</strong> often ruins outdoor sightseeing plans."
+              },
+              {
+                word: "tourists",
+                ipa: "/ˈtʊrɪsts/",
+                pos: "n.",
+                meaning: "khách du lịch",
+                example: "Many <strong>tourists</strong> take pictures of the colorful fruit boats."
+              },
+              {
+                word: "best time to visit",
+                ipa: "/best taɪm tuː ˈvɪzɪt/",
+                pos: "n. phr.",
+                meaning: "thời điểm đẹp nhất để ghé thăm",
+                example: "I would say the dry season is the <strong>best time to visit</strong>."
               }
             ]
           }
@@ -2625,7 +2625,7 @@ window.SPEAKING_TOPICS = [
     title: "AI tools",
     titleVi: "Công cụ AI & Ứng dụng trí tuệ nhân tạo",
     description:
-      "Luyện 3 câu hỏi về việc sử dụng các ứng dụng AI trong học tập và công việc, lý do bạn dùng chúng và mức độ phổ biến của AI ở Việt Nam.",
+      "Luyện 3 câu hỏi về việc sử dụng các ứng dụng AI như ChatGPT và Gemini, lý do bạn dùng chúng và mức độ phổ biến của AI ở Việt Nam.",
     questionsCount: 3,
     questions: [
       {
@@ -2633,75 +2633,54 @@ window.SPEAKING_TOPICS = [
         num: 1,
         prompt: "Do you use any AI applications?",
         analysis: {
-          questionType: "Câu hỏi Yes/No về thói quen sử dụng ('Do you use any...'). Áp dụng công thức A-R-E (Yes → Specific app + Reason → Example → Feeling).",
-          tense: "Hiện tại đơn ('Yes, I do. I use...' hoặc 'Yes, I really do. Actually,...').",
-          length: "3 câu ngắn gọn (~33–39 từ), dùng tình huống học tiếng Anh thực tế."
+          questionType: "Câu hỏi Yes/No về thói quen sử dụng ('Do you use any...'). Khẳng định rõ ràng rồi nêu ứng dụng cụ thể, lý do và ví dụ cách dùng.",
+          tense: "Hiện tại đơn ('Yes, of course. I use...' hoặc 'Yes, definitely. I mainly use...').",
+          length: "3–4 câu ngắn gọn (B1 ~36 từ | B2 ~50 từ), gắn với tình huống học tiếng Anh và công việc hằng ngày."
         },
         pitfalls: [
-          "Chỉ nói 'Yes, I do.' rồi dừng lại mà không nêu tên ứng dụng cụ thể (như ChatGPT) và ví dụ cách dùng.",
-          "Quên chia '-s' ở động từ khi chủ ngữ là 'it' ('it helps me', 'which really boosts...').",
-          "Quên 'to' trong cấu trúc 'ask + somebody/it + to V' (đúng: 'ask it to check')."
+          "Chỉ nói 'Yes, of course.' rồi dừng lại mà không nêu tên ứng dụng (ChatGPT) và mục đích sử dụng cụ thể.",
+          "Quên dạng V-ing trong cấu trúc 'have difficulty + V-ing' (đúng: 'have difficulty understanding', không nói 'have difficulty to understand').",
+          "Quên 'to' trong cấu trúc 'ask + somebody/something + to V' (đúng: 'ask ChatGPT to explain it')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Trả lời + Lý do)",
-                text: "Khẳng định có dùng ChatGPT mỗi ngày để học tốt hơn: Yes, I do. I use ChatGPT almost every day because it helps me study better."
+                label: "A (Khẳng định + Ứng dụng quen thuộc)",
+                text: "Mở đầu tự nhiên và nêu tần suất dùng ChatGPT: Yes, of course. I use AI applications like ChatGPT almost every day."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Nhờ kiểm tra bài viết tiếng Anh và giải thích bài khó: For example, I ask it to check my English writing and explain hard lessons."
+                label: "R (Đánh giá chung)",
+                text: "Nêu 2 ưu điểm ngắn gọn: I think it is very useful and easy to use."
               },
               {
-                label: "Cảm xúc (Tái sử dụng 'feel ready')",
-                text: "Chốt cảm giác tự tin vào lớp: It makes me feel ready for class."
+                label: "E (Mục đích sử dụng thực tế)",
+                text: "Nêu việc thường làm với AI: I use it to ask anything I want and help me with my study."
               }
             ],
             modelAnswer:
-              "Yes, I do. I use ChatGPT almost every day because it helps me <strong>study better</strong>. For example, I ask it to check my English writing and explain hard lessons. It makes me <strong>feel ready</strong> for class.",
+              "Yes, of course. I use <strong>AI applications</strong> like ChatGPT <strong>almost every day</strong>. I think it is very <strong>useful</strong> and <strong>easy to use</strong>. I use it to ask anything I want and <strong>help me with my study</strong>.",
             vocab: [
-              {
-                word: "study better",
-                ipa: "/ˈstʌdi ˈbetər/",
-                pos: "v. phr.",
-                meaning: "học tập hiệu quả hơn",
-                example: "I use ChatGPT every day because it helps me <strong>study better</strong>."
-              },
-              {
-                word: "feel ready",
-                ipa: "/fiːl ˈredi/",
-                pos: "v. phr.",
-                meaning: "cảm thấy sẵn sàng",
-                example: "Reviewing lessons with AI makes me <strong>feel ready</strong> for class."
-              },
               {
                 word: "AI applications",
                 ipa: "/ˌeɪˈaɪ ˌæplɪˈkeɪʃnz/",
                 pos: "n. phr.",
                 meaning: "các ứng dụng trí tuệ nhân tạo",
-                example: "Many students use <strong>AI applications</strong> on their phones."
+                example: "I use <strong>AI applications</strong> like ChatGPT almost every day."
               },
               {
-                word: "check grammar",
-                ipa: "/tʃek ˈɡræmər/",
-                pos: "v. phr.",
-                meaning: "kiểm tra lỗi ngữ pháp",
-                example: "I ask it to <strong>check grammar</strong> in my homework."
+                word: "almost every day",
+                ipa: "/ˈɔːlmoʊst ˈevri deɪ/",
+                pos: "adv. phr.",
+                meaning: "hầu như mỗi ngày",
+                example: "I open ChatGPT on my phone <strong>almost every day</strong>."
               },
               {
-                word: "explain hard lessons",
-                ipa: "/ɪkˈspleɪn hɑːrd ˈlesnz/",
-                pos: "v. phr.",
-                meaning: "giải thích những bài học khó",
-                example: "This app can <strong>explain hard lessons</strong> in simple words."
-              },
-              {
-                word: "translate new words",
-                ipa: "/trænzˈleɪt nuː wɜːrdz/",
-                pos: "v. phr.",
-                meaning: "dịch từ vựng mới",
-                example: "I often use AI tools to <strong>translate new words</strong>."
+                word: "useful",
+                ipa: "/ˈjuːsfl/",
+                pos: "adj.",
+                meaning: "hữu ích",
+                example: "I think this app is very <strong>useful</strong> for students."
               },
               {
                 word: "easy to use",
@@ -2709,6 +2688,27 @@ window.SPEAKING_TOPICS = [
                 pos: "adj. phr.",
                 meaning: "dễ sử dụng",
                 example: "ChatGPT is free and very <strong>easy to use</strong>."
+              },
+              {
+                word: "help me with my study",
+                ipa: "/help miː wɪð maɪ ˈstʌdi/",
+                pos: "v. phr.",
+                meaning: "giúp tôi trong việc học",
+                example: "I use AI tools to <strong>help me with my study</strong>."
+              },
+              {
+                word: "ask anything",
+                ipa: "/æsk ˈeniθɪŋ/",
+                pos: "v. phr.",
+                meaning: "hỏi bất cứ điều gì",
+                example: "You can <strong>ask anything</strong> you want and get a quick reply."
+              },
+              {
+                word: "check grammar",
+                ipa: "/tʃek ˈɡræmər/",
+                pos: "v. phr.",
+                meaning: "kiểm tra lỗi ngữ pháp",
+                example: "I also use ChatGPT to <strong>check grammar</strong> in my writing."
               },
               {
                 word: "save time",
@@ -2722,76 +2722,76 @@ window.SPEAKING_TOPICS = [
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - Yes, I really do + go-to)",
-                text: "Dùng 'Actually, ChatGPT is my go-to AI app' và nêu tính tiện lợi cho lịch sinh hoạt hằng ngày (daily routine)."
+                label: "A + R (Khẳng định mạnh + Lý do chính)",
+                text: "Mở đầu bằng 'Yes, definitely. I mainly use ChatGPT...' để nêu lợi ích cho cả việc học và các công việc hằng ngày (everyday tasks)."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Lên ý tưởng (brainstorm ideas) và kiểm tra ngữ pháp trước khi nộp bài."
+                label: "E (Ví dụ cụ thể với 'have difficulty + V-ing')",
+                text: "Đưa tình huống gặp khó khi hiểu một cách diễn đạt tiếng Anh (English expression) và nhờ ChatGPT giải thích kèm ví dụ."
               },
               {
-                label: "Kết quả (, which really boosts...)",
-                text: "Chốt bằng mệnh đề quan hệ ', which really boosts my productivity' (nâng cao hiệu suất)."
+                label: "Kết quả (Tiết kiệm thời gian + tiện lợi hơn)",
+                text: "Chốt bằng 2 lợi ích thiết thực: It saves me a lot of time and makes learning more convenient."
               }
             ],
             modelAnswer:
-              "<strong>Yes, I really do.</strong> <strong>Actually,</strong> ChatGPT is my <strong>go-to</strong> AI app because it is super <strong>convenient</strong> for my <strong>daily routine</strong>. For example, I use it to <strong>brainstorm ideas</strong> and check my grammar, <strong>which really boosts my productivity</strong>.",
+              "<strong>Yes, definitely.</strong> I <strong>mainly use</strong> ChatGPT because it helps me with both studying and <strong>everyday tasks</strong>. For example, when I <strong>have difficulty understanding</strong> an <strong>English expression</strong>, I can ask ChatGPT to explain it and give me some examples. It <strong>saves me a lot of time</strong> and makes learning more <strong>convenient</strong>.",
             vocab: [
               {
-                word: "go-to",
-                ipa: "/ˈɡoʊ tuː/",
-                pos: "adj.",
-                meaning: "lựa chọn quen thuộc, ưu tiên hàng đầu",
-                example: "ChatGPT is my <strong>go-to</strong> AI app for studying."
+                word: "mainly use",
+                ipa: "/ˈmeɪnli juːz/",
+                pos: "v. phr.",
+                meaning: "chủ yếu sử dụng",
+                example: "I <strong>mainly use</strong> ChatGPT for studying and daily work."
+              },
+              {
+                word: "everyday tasks",
+                ipa: "/ˈevrideɪ tæsks/",
+                pos: "n. phr.",
+                meaning: "các công việc hằng ngày",
+                example: "AI tools help me finish <strong>everyday tasks</strong> much faster."
+              },
+              {
+                word: "have difficulty understanding",
+                ipa: "/hæv ˈdɪfɪkəlti ˌʌndərˈstændɪŋ/",
+                pos: "v. phr.",
+                meaning: "gặp khó khăn trong việc hiểu",
+                example: "When I <strong>have difficulty understanding</strong> a lesson, I ask ChatGPT."
+              },
+              {
+                word: "English expression",
+                ipa: "/ˈɪŋɡlɪʃ ɪkˈspreʃn/",
+                pos: "n. phr.",
+                meaning: "cách diễn đạt trong tiếng Anh",
+                example: "It can explain a new <strong>English expression</strong> very clearly."
+              },
+              {
+                word: "saves me a lot of time",
+                ipa: "/seɪvz miː ə lɑːt əv taɪm/",
+                pos: "v. phr.",
+                meaning: "giúp tôi tiết kiệm rất nhiều thời gian",
+                example: "Using AI <strong>saves me a lot of time</strong> when I review lessons."
               },
               {
                 word: "convenient",
                 ipa: "/kənˈviːniənt/",
                 pos: "adj.",
                 meaning: "thuận tiện, tiện lợi",
-                example: "AI tools are super <strong>convenient</strong> for my daily routine."
+                example: "Online AI apps make learning much more <strong>convenient</strong>."
               },
               {
-                word: "daily routine",
-                ipa: "/ˈdeɪli ruːˈtiːn/",
-                pos: "n. phr.",
-                meaning: "thói quen sinh hoạt hằng ngày",
-                example: "Checking my tasks with AI is part of my <strong>daily routine</strong>."
-              },
-              {
-                word: "brainstorm ideas",
-                ipa: "/ˈbreɪnstɔːrm aɪˈdiːəz/",
+                word: "give me some examples",
+                ipa: "/ɡɪv miː sʌm ɪɡˈzæmplz/",
                 pos: "v. phr.",
-                meaning: "tìm và phát triển ý tưởng",
-                example: "I use ChatGPT to <strong>brainstorm ideas</strong> for speaking topics."
-              },
-              {
-                word: "boosts my productivity",
-                ipa: "/buːsts maɪ ˌprɒdʌkˈtɪvəti/",
-                pos: "v. phr.",
-                meaning: "tăng năng suất học tập / làm việc",
-                example: "Using AI smartly really <strong>boosts my productivity</strong>."
-              },
-              {
-                word: "voice assistant",
-                ipa: "/vɔɪs əˈsɪstənt/",
-                pos: "n. phr.",
-                meaning: "trợ lý giọng nói",
-                example: "Sometimes I ask a <strong>voice assistant</strong> on my phone."
+                meaning: "cho tôi một vài ví dụ",
+                example: "I ask ChatGPT to <strong>give me some examples</strong> for each new phrase."
               },
               {
                 word: "user-friendly",
                 ipa: "/ˌjuːzər ˈfrendli/",
                 pos: "adj.",
                 meaning: "thân thiện với người dùng",
-                example: "Modern AI apps have a very <strong>user-friendly</strong> design."
-              },
-              {
-                word: "save hours of work",
-                ipa: "/seɪv ˈaʊərz əv wɜːrk/",
-                pos: "v. phr.",
-                meaning: "tiết kiệm hàng giờ làm việc",
-                example: "Smart tools can <strong>save hours of work</strong> on reports."
+                example: "Modern AI apps have a very <strong>user-friendly</strong> interface."
               }
             ]
           }
@@ -2802,82 +2802,75 @@ window.SPEAKING_TOPICS = [
         num: 2,
         prompt: "Why do you use them?",
         analysis: {
-          questionType: "Câu hỏi lý do ('Why do you use them?'). Áp dụng A-R-E (Direct Reason → Example → Feeling/Result).",
-          tense: "Hiện tại đơn ('I use AI tools because...' hoặc 'Honestly, I tend to...').",
-          length: "3 câu ngắn gọn (~34–38 từ), gắn với việc học, thi cử và hạn chót bài tập."
+          questionType: "Câu hỏi lý do ('Why do you use them?'). Nêu 1–2 lý do rõ ràng kèm thao tác hoặc ví dụ thực tế.",
+          tense: "Hiện tại đơn ('I use them because...' hoặc 'Well, the main reason is that...').",
+          length: "2–4 câu tự nhiên (B1 ~31 từ | B2 ~56 từ), tập trung vào tính tiện lợi, tiết kiệm thời gian và hỗ trợ tự học."
         },
         pitfalls: [
-          "Chỉ nói mỗi 'Because it is good' hoặc 'Because it helps me' mà thiếu ví dụ cụ thể.",
-          "Dùng nhầm 'busy for school' thay vì 'busy with school'.",
-          "Nói 'explain me' thiếu giới từ 'to' (đúng: 'explain new words to me' hoặc 'explain new words in a simple way')."
+          "Quên giới từ trong cụm động từ 'type in' (nhập vào) và 'search for' (tìm kiếm — không nói 'search information').",
+          "Quên dùng V-ing sau 'Instead of' (đúng: 'Instead of spending hours searching...', không nói 'Instead of spend').",
+          "Dùng nhầm 'it' thay vì 'them / they' khi câu hỏi đang hỏi về số nhiều ('Why do you use them?')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Lý do chính - tiết kiệm thời gian)",
-                text: "I use AI tools because they save a lot of time when I am busy with school."
+                label: "A + R (Nêu 2 lý do đơn giản)",
+                text: "Trả lời thẳng vì hữu ích và dễ dùng: I use them because they are helpful and easy to use."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Giải thích từ mới dễ hiểu: For example, they explain new words in a simple way."
+                label: "E (Thao tác cài đặt đơn giản)",
+                text: "Chỉ cần cài ứng dụng trên điện thoại: I just need to install the ChatGPT application on my phone,"
               },
               {
-                label: "Cảm xúc / Kết quả (Tái sử dụng 'reduce stress', 'final exams')",
-                text: "Giúp giảm căng thẳng trước kỳ thi cuối kỳ: This helps me reduce stress before my final exams."
+                label: "Chi tiết cách dùng (type in)",
+                text: "Và gõ bất cứ điều gì muốn hỏi: and type in anything that I'd like to ask."
               }
             ],
             modelAnswer:
-              "I use AI tools because they <strong>save a lot of time</strong> when I am <strong>busy with school</strong>. For example, they explain new words in a simple way. This helps me <strong>reduce stress</strong> before my <strong>final exams</strong>.",
+              "I use them because they are <strong>helpful</strong> and <strong>easy to use</strong>. I just need to <strong>install</strong> the ChatGPT application on my phone, and <strong>type in</strong> anything that <strong>I'd like to ask</strong>.",
             vocab: [
               {
-                word: "save a lot of time",
-                ipa: "/seɪv ə lɒt əv taɪm/",
-                pos: "v. phr.",
-                meaning: "tiết kiệm rất nhiều thời gian",
-                example: "AI tools <strong>save a lot of time</strong> when I review lessons."
+                word: "helpful",
+                ipa: "/ˈhelpfl/",
+                pos: "adj.",
+                meaning: "hữu ích, có ích",
+                example: "I use AI tools because they are very <strong>helpful</strong>."
               },
               {
-                word: "busy with school",
-                ipa: "/ˈbɪzi wɪð skuːl/",
+                word: "easy to use",
+                ipa: "/ˈiːzi tuː juːz/",
                 pos: "adj. phr.",
-                meaning: "bận rộn với việc học",
-                example: "They are helpful when I am <strong>busy with school</strong>."
+                meaning: "dễ sử dụng",
+                example: "The app has a clean screen and is <strong>easy to use</strong>."
               },
               {
-                word: "reduce stress",
-                ipa: "/rɪˈduːs stres/",
-                pos: "v. phr.",
-                meaning: "giảm căng thẳng",
-                example: "Preparing early helps me <strong>reduce stress</strong>."
+                word: "install",
+                ipa: "/ɪnˈstɔːl/",
+                pos: "v.",
+                meaning: "cài đặt (ứng dụng, phần mềm)",
+                example: "I just need to <strong>install</strong> the ChatGPT application on my phone."
               },
               {
-                word: "final exams",
-                ipa: "/ˈfaɪnl ɪɡˈzæmz/",
-                pos: "n. phr.",
-                meaning: "các kỳ thi cuối kỳ",
-                example: "AI apps help me review before my <strong>final exams</strong>."
+                word: "type in",
+                ipa: "/taɪp ɪn/",
+                pos: "phr. v.",
+                meaning: "gõ vào, nhập vào",
+                example: "You can <strong>type in</strong> any question you want to ask."
               },
               {
-                word: "in a simple way",
-                ipa: "/ɪn ə ˈsɪmpl weɪ/",
+                word: "application",
+                ipa: "/ˌæplɪˈkeɪʃn/",
+                pos: "n.",
+                meaning: "ứng dụng",
+                example: "Many students download this <strong>application</strong> for free."
+              },
+              {
+                word: "on my phone",
+                ipa: "/ɑːn maɪ foʊn/",
                 pos: "adv. phr.",
-                meaning: "theo cách đơn giản, dễ hiểu",
-                example: "They explain grammar rules <strong>in a simple way</strong>."
-              },
-              {
-                word: "learn faster",
-                ipa: "/lɜːrn ˈfæstər/",
-                pos: "v. phr.",
-                meaning: "học nhanh hơn",
-                example: "Good examples help me <strong>learn faster</strong>."
-              },
-              {
-                word: "do homework",
-                ipa: "/duː ˈhoʊmwɜːrk/",
-                pos: "v. phr.",
-                meaning: "làm bài tập về nhà",
-                example: "I use AI to check ideas when I <strong>do homework</strong>."
+                meaning: "trên điện thoại của tôi",
+                example: "I keep several study apps <strong>on my phone</strong>."
               },
               {
                 word: "get quick answers",
@@ -2885,82 +2878,89 @@ window.SPEAKING_TOPICS = [
                 pos: "v. phr.",
                 meaning: "nhận được câu trả lời nhanh",
                 example: "Students like AI because they can <strong>get quick answers</strong>."
+              },
+              {
+                word: "learn faster",
+                ipa: "/lɜːrn ˈfæstər/",
+                pos: "v. phr.",
+                meaning: "học nhanh hơn",
+                example: "Clear explanations help me <strong>learn faster</strong>."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - Honestly, I tend to rely on...)",
-                text: "Nêu lý do giúp làm việc ngăn nắp (stay organized) khi có hạn chót gấp (tight deadlines)."
+                label: "Lý do 1 (Well, the main reason is that...)",
+                text: "Nêu lý do chính là tiết kiệm thời gian, kèm tương phản 'Instead of spending hours searching for information' → hỏi AI Chatbot và có câu trả lời gần như ngay lập tức (almost immediately)."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Tóm tắt bài viết dài (summarize long articles) chỉ trong vài giây."
+                label: "Lý do 2 (Another reason is that...)",
+                text: "Bổ sung lý do thứ hai: rất hữu ích khi học những điều mới (learning new things)."
               },
               {
-                label: "Kết quả (, which... + peace of mind)",
-                text: "Tiết kiệm hàng giờ đồng hồ và mang lại sự an tâm (peace of mind)."
+                label: "E (Ví dụ tự luyện tiếng Anh)",
+                text: "Ví dụ thực tế: For example, I can practise English when my teacher is unavailable."
               }
             ],
             modelAnswer:
-              "<strong>Honestly, I tend to</strong> <strong>rely on</strong> AI apps because they help me <strong>stay organized</strong> when I have <strong>tight deadlines</strong>. For example, they can <strong>summarize long articles</strong> in seconds, <strong>which</strong> saves me hours and gives me real <strong>peace of mind</strong>.",
+              "<strong>Well, the main reason is that</strong> they <strong>save me a lot of time</strong>. <strong>Instead of</strong> spending hours <strong>searching for information</strong>, I can simply ask an <strong>AI Chatbot</strong> and get an answer <strong>almost immediately</strong>. <strong>Another reason is that</strong> they are quite helpful for learning new things. For example, I can <strong>practise English</strong> when my teacher is <strong>unavailable</strong>.",
             vocab: [
               {
-                word: "rely on",
-                ipa: "/rɪˈlaɪ ɒn/",
-                pos: "phr. v.",
-                meaning: "dựa vào, tin dùng",
-                example: "I often <strong>rely on</strong> AI apps during busy weeks."
+                word: "the main reason is that",
+                ipa: "/ðə meɪn ˈriːzn ɪz ðæt/",
+                pos: "phr.",
+                meaning: "lý do chính là...",
+                example: "<strong>The main reason is that</strong> AI tools save me a lot of time."
               },
               {
-                word: "stay organized",
-                ipa: "/steɪ ˈɔːrɡənaɪzd/",
+                word: "instead of",
+                ipa: "/ɪnˈsted əv/",
+                pos: "prep.",
+                meaning: "thay vì (+ V-ing / N)",
+                example: "<strong>Instead of</strong> reading ten websites, I ask one clear question."
+              },
+              {
+                word: "searching for information",
+                ipa: "/ˈsɜːrtʃɪŋ fɔːr ˌɪnfərˈmeɪʃn/",
                 pos: "v. phr.",
-                meaning: "duy trì sự gọn gàng, ngăn nắp",
-                example: "Smart checklists help me <strong>stay organized</strong>."
+                meaning: "tìm kiếm thông tin",
+                example: "People used to spend hours <strong>searching for information</strong> online."
               },
               {
-                word: "tight deadlines",
-                ipa: "/taɪt ˈdedlaɪnz/",
+                word: "AI Chatbot",
+                ipa: "/ˌeɪˈaɪ ˈtʃætbɑːt/",
                 pos: "n. phr.",
-                meaning: "hạn chót gấp gáp",
-                example: "AI is a lifesaver when I have <strong>tight deadlines</strong>."
+                meaning: "trợ lý trò chuyện AI",
+                example: "I can simply ask an <strong>AI Chatbot</strong> when I get stuck."
               },
               {
-                word: "summarize long articles",
-                ipa: "/ˈsʌməraɪz lɔːŋ ˈɑːrtɪklz/",
+                word: "almost immediately",
+                ipa: "/ˈɔːlmoʊst ɪˈmiːdiətli/",
+                pos: "adv. phr.",
+                meaning: "gần như ngay lập tức",
+                example: "The app gives me a detailed answer <strong>almost immediately</strong>."
+              },
+              {
+                word: "practise English",
+                ipa: "/ˈpræktɪs ˈɪŋɡlɪʃ/",
                 pos: "v. phr.",
-                meaning: "tóm tắt các bài viết dài",
-                example: "ChatGPT can <strong>summarize long articles</strong> in seconds."
+                meaning: "luyện tập tiếng Anh",
+                example: "I can <strong>practise English</strong> speaking at home every night."
               },
               {
-                word: "peace of mind",
-                ipa: "/piːs əv maɪnd/",
-                pos: "n. phr.",
-                meaning: "cảm giác yên tâm",
-                example: "Checking my work twice gives me real <strong>peace of mind</strong>."
-              },
-              {
-                word: "double-check",
-                ipa: "/ˌdʌbl ˈtʃek/",
-                pos: "v.",
-                meaning: "kiểm tra lại lần nữa cho chắc",
-                example: "I always <strong>double-check</strong> important emails with AI."
-              },
-              {
-                word: "workload",
-                ipa: "/ˈwɜːrkloʊd/",
-                pos: "n.",
-                meaning: "khối lượng công việc / bài vở",
-                example: "AI tools make my heavy <strong>workload</strong> easier to manage."
+                word: "unavailable",
+                ipa: "/ˌʌnəˈveɪləbl/",
+                pos: "adj.",
+                meaning: "không có mặt, đang bận",
+                example: "AI is a great backup when my teacher is <strong>unavailable</strong>."
               },
               {
                 word: "instant feedback",
                 ipa: "/ˈɪnstənt ˈfiːdbæk/",
                 pos: "n. phr.",
                 meaning: "phản hồi tức thì",
-                example: "Learners enjoy getting <strong>instant feedback</strong> on writing."
+                example: "Learners enjoy getting <strong>instant feedback</strong> on their sentences."
               }
             ]
           }
@@ -2971,165 +2971,165 @@ window.SPEAKING_TOPICS = [
         num: 3,
         prompt: "Is AI popular in your country?",
         analysis: {
-          questionType: "Câu hỏi Yes/No về mức độ phổ biến ('Is AI popular...'). Áp dụng A-R-E (Yes + Extent → Example across groups → Result).",
-          tense: "Hiện tại đơn ('Yes, it is very popular...' hoặc 'Definitely, AI has become...').",
-          length: "3 câu ngắn gọn (~35–40 từ), nêu ví dụ thực tế của sinh viên và nhân viên văn phòng."
+          questionType: "Câu hỏi Yes/No về mức độ phổ biến ('Is AI popular...'). Khẳng định mức độ phổ biến rồi nêu ví dụ các nhóm người dùng ở Việt Nam.",
+          tense: "Hiện tại đơn (B1) kết hợp Hiện tại hoàn thành & Hiện tại tiếp diễn (B2: 'has become', 'are starting to realise').",
+          length: "3–5 câu rõ ý (B1 ~43 từ | B2 ~56 từ), đề cập sinh viên, giáo viên và nhân viên văn phòng."
         },
         pitfalls: [
-          "Quên thêm '-s' vào danh từ số nhiều ('many students', 'office workers', 'businesses').",
-          "Dùng 'busy for work' thay vì đúng là 'busy with work'.",
-          "Trả lời 'Yes, very popular' nhưng thiếu chủ ngữ và động từ 'it is'."
+          "Quên chia động từ theo chủ ngữ số ít 'AI' ('AI is very popular', 'AI has become...').",
+          "Dùng sai 'help me doing homework' (đúng: 'help me do homework' hoặc 'help me with my homework').",
+          "Quên '-s' ở các danh từ số nhiều chỉ nhóm người ('many students', 'teachers', 'office workers')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A (Khẳng định mức độ phổ biến)",
-                text: "Yes, it is very popular in Vietnam now."
+                label: "A + R (Khẳng định + Lý do tiện lợi)",
+                text: "Yes, of course. AI is very popular in my country because it is so convenient."
               },
               {
-                label: "E (Ví dụ sinh viên và người đi làm - For example)",
-                text: "Sinh viên dùng để luyện tiếng Anh, nhân viên dùng khi bận việc: For example, many students use AI apps to practice English, and office workers use them when they are busy with work."
+                label: "Mở rộng phạm vi sử dụng",
+                text: "Nêu các lĩnh vực quen thuộc: People use AI for their work, study and even daily problems."
               },
               {
-                label: "Kết quả / Cảm nhận",
-                text: "Everyone likes how fast it is."
+                label: "E (Ví dụ bản thân với ChatGPT / Gemini)",
+                text: "For example, I often use ChatGPT or Gemini to explain difficult lessons or help me do homework."
               }
             ],
             modelAnswer:
-              "Yes, it is very popular in Vietnam now. For example, many <strong>students</strong> use AI apps to <strong>practice English</strong>, and office workers use them when they are <strong>busy with work</strong>. Everyone likes how fast it is.",
+              "Yes, of course. AI is <strong>very popular</strong> in my country because it is <strong>so convenient</strong>. People use AI for their work, study and even <strong>daily problems</strong>. For example, I often use ChatGPT or Gemini to <strong>explain difficult lessons</strong> or help me <strong>do homework</strong>.",
             vocab: [
               {
-                word: "students",
-                ipa: "/ˈstuːdnts/",
-                pos: "n.",
-                meaning: "học sinh, sinh viên",
-                example: "Many <strong>students</strong> use AI tools for schoolwork."
-              },
-              {
-                word: "practice English",
-                ipa: "/ˈpræktɪs ˈɪŋɡlɪʃ/",
-                pos: "v. phr.",
-                meaning: "luyện tập tiếng Anh",
-                example: "Young people use AI apps to <strong>practice English</strong>."
-              },
-              {
-                word: "busy with work",
-                ipa: "/ˈbɪzi wɪð wɜːrk/",
+                word: "very popular",
+                ipa: "/ˈveri ˈpɑːpjələr/",
                 pos: "adj. phr.",
-                meaning: "bận rộn với công việc",
-                example: "Office staff use AI when they are <strong>busy with work</strong>."
+                meaning: "rất phổ biến",
+                example: "AI is <strong>very popular</strong> in my country nowadays."
               },
               {
-                word: "office workers",
-                ipa: "/ˈɔːfɪs ˈwɜːrkərz/",
+                word: "convenient",
+                ipa: "/kənˈviːniənt/",
+                pos: "adj.",
+                meaning: "thuận tiện, tiện lợi",
+                example: "People like AI because it is so <strong>convenient</strong>."
+              },
+              {
+                word: "daily problems",
+                ipa: "/ˈdeɪli ˈprɑːbləmz/",
                 pos: "n. phr.",
-                meaning: "nhân viên văn phòng",
-                example: "Many <strong>office workers</strong> write emails faster with AI."
+                meaning: "các vấn đề hằng ngày",
+                example: "Many people use AI to solve <strong>daily problems</strong>."
               },
               {
-                word: "young people",
-                ipa: "/jʌŋ ˈpiːpl/",
-                pos: "n. phr.",
-                meaning: "giới trẻ",
-                example: "<strong>Young people</strong> learn new apps very quickly."
-              },
-              {
-                word: "everywhere",
-                ipa: "/ˈevriwer/",
-                pos: "adv.",
-                meaning: "khắp mọi nơi",
-                example: "Smart technology is almost <strong>everywhere</strong> today."
-              },
-              {
-                word: "write emails",
-                ipa: "/raɪt ˈiːmeɪlz/",
+                word: "explain difficult lessons",
+                ipa: "/ɪkˈspleɪn ˈdɪfɪkəlt ˈlesnz/",
                 pos: "v. phr.",
-                meaning: "viết thư điện tử",
-                example: "Some people use AI to <strong>write emails</strong> at the office."
+                meaning: "giải thích những bài học khó",
+                example: "ChatGPT and Gemini can <strong>explain difficult lessons</strong> clearly."
+              },
+              {
+                word: "do homework",
+                ipa: "/duː ˈhoʊmwɜːrk/",
+                pos: "v. phr.",
+                meaning: "làm bài tập về nhà",
+                example: "Students often use AI apps to help them <strong>do homework</strong>."
+              },
+              {
+                word: "in my country",
+                ipa: "/ɪn maɪ ˈkʌntri/",
+                pos: "adv. phr.",
+                meaning: "ở đất nước tôi",
+                example: "Smart technology is growing fast <strong>in my country</strong>."
+              },
+              {
+                word: "work and study",
+                ipa: "/wɜːrk ænd ˈstʌdi/",
+                pos: "n. phr.",
+                meaning: "công việc và học tập",
+                example: "AI supports people in both <strong>work and study</strong>."
               },
               {
                 word: "helpful tool",
                 ipa: "/ˈhelpfl tuːl/",
                 pos: "n. phr.",
                 meaning: "công cụ hữu ích",
-                example: "AI has become a <strong>helpful tool</strong> for everyone."
+                example: "Gemini has become a <strong>helpful tool</strong> for learners."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu khẳng định - Definitely)",
-                text: "AI đã trở nên phổ biến rộng rãi (widely used) ở Việt Nam vì nhiều công cụ miễn phí hoặc giá phải chăng (affordable)."
+                label: "A (Khẳng định tự nhiên - Yes, I would say so)",
+                text: "Dùng hiện tại hoàn thành 'AI has become quite popular in Vietnam, especially among young people.'"
               },
               {
-                label: "E (Ví dụ đối lập với 'while')",
-                text: "Sinh viên dùng cho các dự án quan trọng (important projects), còn doanh nghiệp dùng để trả lời khách hàng nhanh hơn."
+                label: "E (Ví dụ theo từng nhóm người dùng)",
+                text: "Sinh viên dùng ChatGPT để hỗ trợ việc học (support their studies); giáo viên và nhân viên văn phòng (office workers) dùng để tiết kiệm thời gian và cải thiện công việc."
               },
               {
-                label: "Kết quả (Overall + daily routine + convenient)",
-                text: "Nhìn chung, nó làm nhịp sinh hoạt hằng ngày thuận tiện hơn nhiều."
+                label: "Nhận xét xu hướng (more and more people)",
+                text: "Chốt bằng xu hướng nhận thức: I think more and more people are starting to realise how useful this technology can be."
               }
             ],
             modelAnswer:
-              "<strong>Definitely</strong>, AI has become <strong>widely used</strong> in Vietnam because many tools are free or <strong>affordable</strong>. For example, students use AI for <strong>important projects</strong>, while businesses use it to answer customers faster. Overall, it makes our <strong>daily routine</strong> much more <strong>convenient</strong>.",
+              "<strong>Yes, I would say so.</strong> AI <strong>has become quite popular</strong> in Vietnam, <strong>especially among young people</strong>. Many students use tools like ChatGPT to <strong>support their studies</strong>. Teachers and <strong>office workers</strong> also use AI to save time and <strong>improve their work</strong>. I think <strong>more and more people</strong> are starting to <strong>realise</strong> how useful this technology can be.",
             vocab: [
               {
-                word: "widely used",
-                ipa: "/ˈwaɪdli juːzd/",
-                pos: "adj. phr.",
-                meaning: "được sử dụng rộng rãi",
-                example: "AI tools are now <strong>widely used</strong> in big cities."
+                word: "I would say so",
+                ipa: "/aɪ wʊd seɪ soʊ/",
+                pos: "phr.",
+                meaning: "tôi nghĩ là vậy / có thể nói như vậy",
+                example: "Yes, <strong>I would say so</strong>, because almost everyone knows ChatGPT."
               },
               {
-                word: "affordable",
-                ipa: "/əˈfɔːrdəbl/",
-                pos: "adj.",
-                meaning: "giá cả phải chăng",
-                example: "Many AI apps are free or very <strong>affordable</strong>."
+                word: "especially among",
+                ipa: "/ɪˈspeʃəli əˈmʌŋ/",
+                pos: "phr.",
+                meaning: "đặc biệt là trong nhóm...",
+                example: "AI is very popular, <strong>especially among</strong> young people."
               },
               {
-                word: "important projects",
-                ipa: "/ɪmˈpɔːrtnt ˈprɒdʒekts/",
-                pos: "n. phr.",
-                meaning: "các dự án quan trọng",
-                example: "Students often use AI for <strong>important projects</strong>."
-              },
-              {
-                word: "daily routine",
-                ipa: "/ˈdeɪli ruːˈtiːn/",
-                pos: "n. phr.",
-                meaning: "sinh hoạt hằng ngày",
-                example: "Technology makes our <strong>daily routine</strong> much smoother."
-              },
-              {
-                word: "convenient",
-                ipa: "/kənˈviːniənt/",
-                pos: "adj.",
-                meaning: "thuận tiện, tiện ích",
-                example: "Online services feel much more <strong>convenient</strong> now."
-              },
-              {
-                word: "customer service",
-                ipa: "/ˈkʌstəmər ˈsɜːrvɪs/",
-                pos: "n. phr.",
-                meaning: "dịch vụ chăm sóc khách hàng",
-                example: "Local shops use AI chatbots for <strong>customer service</strong>."
-              },
-              {
-                word: "tech-savvy",
-                ipa: "/tek ˈsævi/",
-                pos: "adj.",
-                meaning: "am hiểu công nghệ",
-                example: "Vietnamese youth are very <strong>tech-savvy</strong>."
-              },
-              {
-                word: "catch on quickly",
-                ipa: "/kætʃ ɒn ˈkwɪkli/",
+                word: "support their studies",
+                ipa: "/səˈpɔːrt ðer ˈstʌdiz/",
                 pos: "v. phr.",
-                meaning: "trở nên thịnh hành nhanh chóng",
-                example: "New AI apps <strong>catch on quickly</strong> in Vietnam."
+                meaning: "hỗ trợ việc học của họ",
+                example: "Many university students use AI tools to <strong>support their studies</strong>."
+              },
+              {
+                word: "office workers",
+                ipa: "/ˈɔːfɪs ˈwɜːrkərz/",
+                pos: "n. phr.",
+                meaning: "nhân viên văn phòng",
+                example: "Teachers and <strong>office workers</strong> use AI to draft reports faster."
+              },
+              {
+                word: "improve their work",
+                ipa: "/ɪmˈpruːv ðer wɜːrk/",
+                pos: "v. phr.",
+                meaning: "cải thiện công việc của họ",
+                example: "Smart software helps staff save time and <strong>improve their work</strong>."
+              },
+              {
+                word: "more and more people",
+                ipa: "/mɔːr ænd mɔːr ˈpiːpl/",
+                pos: "n. phr.",
+                meaning: "ngày càng nhiều người",
+                example: "<strong>More and more people</strong> are learning how to use AI effectively."
+              },
+              {
+                word: "realise",
+                ipa: "/ˈriːəlaɪz/",
+                pos: "v.",
+                meaning: "nhận ra",
+                example: "People are starting to <strong>realise</strong> how useful this technology can be."
+              },
+              {
+                word: "technology",
+                ipa: "/tekˈnɑːlədʒi/",
+                pos: "n.",
+                meaning: "công nghệ",
+                example: "Modern <strong>technology</strong> makes studying and working much easier."
               }
             ]
           }
@@ -3155,61 +3155,82 @@ window.SPEAKING_TOPICS = [
         num: 1,
         prompt: "Do you use a mobile phone? Why?",
         analysis: {
-          questionType: "Câu hỏi Yes/No kèm lý do ('Do you use... Why?'). Áp dụng A-R-E (Yes + Reason → Practical example → Feeling).",
-          tense: "Hiện tại đơn ('Yes, I do. I use my phone...' hoặc 'Yes, I really do. To be honest,...').",
-          length: "3 câu ngắn gọn (~33–38 từ), dùng tình huống liên lạc gia đình, xem thời tiết hoặc đặt vé."
+          questionType: "Câu hỏi Yes/No kèm lý do ('Do you use... Why?'). Khẳng định tần suất sử dụng mỗi ngày rồi nêu các công dụng chính.",
+          tense: "Hiện tại đơn ('Yes, of course. I use...' hoặc 'Yes, definitely. I use... on a daily basis').",
+          length: "2–4 câu mạch lạc (B1 ~39 từ | B2 ~58 từ), nêu đủ lợi ích liên lạc, học tập và giải trí."
         },
         pitfalls: [
-          "Trả lời 'Yes, I do' mà quên trả lời phần 'Why?' bằng 'because...'.",
-          "Quên giới từ 'with' trong cụm 'keep in touch with my family'.",
-          "Quên thêm '-s' trong 'helps me' hoặc 'makes me'."
+          "Quên giới từ 'with' trong cụm 'stay in touch with somebody' (không nói 'stay in touch my family').",
+          "Quên giới từ 'for' trong 'search for information' hoặc dùng sai 'informations' (danh từ không đếm được).",
+          "Nhầm cấu trúc 'use it to + V' với 'use it for + V-ing/N' (đúng: 'use it to study' / 'use it for studying')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Trả lời + Lý do giữ liên lạc)",
-                text: "Yes, I do. I use my phone every day because it helps me keep in touch with my family."
+                label: "A + R (Khẳng định + Giữ liên lạc)",
+                text: "Yes, of course. I use my mobile phone every day because it helps me stay in touch with my family and friends."
               },
               {
-                label: "E (Ví dụ quen thuộc - tái sử dụng 'check the weather')",
-                text: "For example, I can text my friends and check the weather quickly."
+                label: "Mở rộng công dụng (tìm thông tin, học tiếng Anh)",
+                text: "I can also use it to search for information, study English,"
               },
               {
-                label: "Cảm xúc (Tái sử dụng 'feel safe')",
-                text: "It makes me feel safe."
+                label: "Chốt lợi ích thư giãn",
+                text: "and relax after a long day."
               }
             ],
             modelAnswer:
-              "Yes, I do. I use my phone every day because it helps me <strong>keep in touch</strong> with my family. For example, I can text my friends and <strong>check the weather</strong> quickly. It makes me <strong>feel safe</strong>.",
+              "Yes, of course. I use my mobile phone <strong>every day</strong> because it helps me <strong>stay in touch</strong> with my family and friends. I can also use it to <strong>search for information</strong>, <strong>study English</strong>, and <strong>relax after a long day</strong>.",
             vocab: [
               {
-                word: "keep in touch",
-                ipa: "/kiːp ɪn tʌtʃ/",
+                word: "stay in touch",
+                ipa: "/steɪ ɪn tʌtʃ/",
                 pos: "v. phr.",
                 meaning: "giữ liên lạc",
-                example: "My phone helps me <strong>keep in touch</strong> with my family."
+                example: "My phone helps me <strong>stay in touch</strong> with my family and friends."
               },
               {
-                word: "check the weather",
-                ipa: "/tʃek ðə ˈweðər/",
+                word: "search for information",
+                ipa: "/sɜːrtʃ fɔːr ˌɪnfərˈmeɪʃn/",
                 pos: "v. phr.",
-                meaning: "xem dự báo thời tiết",
-                example: "I use my phone to <strong>check the weather</strong> before going out."
+                meaning: "tìm kiếm thông tin",
+                example: "I can use my phone to <strong>search for information</strong> quickly."
               },
               {
-                word: "feel safe",
-                ipa: "/fiːl seɪf/",
+                word: "study English",
+                ipa: "/ˈstʌdi ˈɪŋɡlɪʃ/",
                 pos: "v. phr.",
-                meaning: "cảm thấy an toàn",
-                example: "Carrying a phone at night makes me <strong>feel safe</strong>."
+                meaning: "học tiếng Anh",
+                example: "I watch short videos on my phone to <strong>study English</strong>."
               },
               {
-                word: "text my friends",
-                ipa: "/tekst maɪ frendz/",
+                word: "relax after a long day",
+                ipa: "/rɪˈlæks ˈæftər ə lɔːŋ deɪ/",
                 pos: "v. phr.",
-                meaning: "nhắn tin cho bạn bè",
-                example: "I can <strong>text my friends</strong> in just a second."
+                meaning: "thư giãn sau một ngày dài",
+                example: "Listening to music helps me <strong>relax after a long day</strong>."
+              },
+              {
+                word: "every day",
+                ipa: "/ˈevri deɪ/",
+                pos: "adv. phr.",
+                meaning: "mỗi ngày",
+                example: "I use my mobile phone <strong>every day</strong>."
+              },
+              {
+                word: "family and friends",
+                ipa: "/ˈfæməli ænd frendz/",
+                pos: "n. phr.",
+                meaning: "gia đình và bạn bè",
+                example: "I often send messages to my <strong>family and friends</strong>."
+              },
+              {
+                word: "mobile phone",
+                ipa: "/ˈmoʊbl foʊn/",
+                pos: "n. phr.",
+                meaning: "điện thoại di động",
+                example: "A <strong>mobile phone</strong> is very useful for students today."
               },
               {
                 word: "make a phone call",
@@ -3217,75 +3238,68 @@ window.SPEAKING_TOPICS = [
                 pos: "v. phr.",
                 meaning: "gọi điện thoại",
                 example: "It is easy to <strong>make a phone call</strong> anytime."
-              },
-              {
-                word: "find directions",
-                ipa: "/faɪnd dəˈrekʃnz/",
-                pos: "v. phr.",
-                meaning: "tìm đường đi",
-                example: "I use maps on my phone to <strong>find directions</strong>."
-              },
-              {
-                word: "every day",
-                ipa: "/ˈevri deɪ/",
-                pos: "adv. phr.",
-                meaning: "mỗi ngày",
-                example: "I carry my smartphone with me <strong>every day</strong>."
-              },
-              {
-                word: "important tool",
-                ipa: "/ɪmˈpɔːrtnt tuːl/",
-                pos: "n. phr.",
-                meaning: "công cụ quan trọng",
-                example: "A mobile phone is an <strong>important tool</strong> nowadays."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - Yes, I really do + To be honest)",
-                text: "Gọi điện thoại là món đồ thiết yếu (essential item) giúp giữ kết nối mọi lúc mọi nơi."
+                label: "A + R (Mở đầu mạnh - Yes, definitely + on a daily basis)",
+                text: "Nêu điện thoại đóng vai trò quan trọng trong cuộc sống (plays an important role in my life)."
               },
               {
-                label: "E (Ví dụ tái sử dụng 'check my schedule', 'in advance')",
-                text: "Kiểm tra lịch trình và đặt vé trước (book tickets in advance)."
+                label: "Chi tiết giữ liên lạc (even when...)",
+                text: "Giúp giữ liên lạc với gia đình và bạn bè ngay cả khi ở xa nhau (far away from each other)."
               },
               {
-                label: "Kết quả (, which... + convenient)",
-                text: "Chốt bằng mệnh đề quan hệ ', which makes my life super convenient'."
+                label: "Mở rộng công dụng (Not only that...)",
+                text: "Dùng 'Not only that' liệt kê học tập, làm việc, giải trí rồi chốt 'so I find it really convenient'."
               }
             ],
             modelAnswer:
-              "<strong>Yes, I really do.</strong> <strong>To be honest,</strong> my phone is an <strong>essential item</strong> because it keeps me connected wherever I go. For example, I use it to <strong>check my schedule</strong> and book tickets <strong>in advance</strong>, <strong>which</strong> makes my life super <strong>convenient</strong>.",
+              "<strong>Yes, definitely.</strong> I use my mobile phone <strong>on a daily basis</strong> because it <strong>plays an important role</strong> in my life. It helps me <strong>stay in touch</strong> with my family and friends, <strong>even when</strong> we are <strong>far away from each other</strong>. <strong>Not only that</strong>, I can use it for studying, working, and <strong>entertainment</strong>, so I find it really <strong>convenient</strong>.",
             vocab: [
               {
-                word: "essential item",
-                ipa: "/ɪˈsenʃl ˈaɪtəm/",
-                pos: "n. phr.",
-                meaning: "vật dụng thiết yếu",
-                example: "My phone is an <strong>essential item</strong> when I leave home."
-              },
-              {
-                word: "check my schedule",
-                ipa: "/tʃek maɪ ˈskedʒuːl/",
-                pos: "v. phr.",
-                meaning: "kiểm tra lịch trình cá nhân",
-                example: "I use my phone to <strong>check my schedule</strong> every morning."
-              },
-              {
-                word: "in advance",
-                ipa: "/ɪn ədˈvæns/",
+                word: "on a daily basis",
+                ipa: "/ɑːn ə ˈdeɪli ˈbeɪsɪs/",
                 pos: "adv. phr.",
-                meaning: "trước (về thời gian)",
-                example: "I can book movie or bus tickets <strong>in advance</strong>."
+                meaning: "hằng ngày, mỗi ngày",
+                example: "I use my mobile phone <strong>on a daily basis</strong> for work and study."
+              },
+              {
+                word: "plays an important role",
+                ipa: "/pleɪz ən ɪmˈpɔːrtnt roʊl/",
+                pos: "v. phr.",
+                meaning: "đóng một vai trò quan trọng",
+                example: "My smartphone <strong>plays an important role</strong> in my daily life."
+              },
+              {
+                word: "far away from each other",
+                ipa: "/fɑːr əˈweɪ frʌm iːtʃ ˈʌðər/",
+                pos: "phr.",
+                meaning: "ở xa nhau",
+                example: "We can still talk easily even when we are <strong>far away from each other</strong>."
+              },
+              {
+                word: "not only that",
+                ipa: "/nɑːt ˈoʊnli ðæt/",
+                pos: "phr.",
+                meaning: "không chỉ vậy, hơn thế nữa",
+                example: "<strong>Not only that</strong>, I can also use it to pay bills online."
+              },
+              {
+                word: "entertainment",
+                ipa: "/ˌentərˈteɪnmənt/",
+                pos: "n.",
+                meaning: "sự giải trí",
+                example: "I use my phone for studying, working, and <strong>entertainment</strong>."
               },
               {
                 word: "convenient",
                 ipa: "/kənˈviːniənt/",
                 pos: "adj.",
-                meaning: "thuận tiện",
-                example: "Mobile apps make daily life super <strong>convenient</strong>."
+                meaning: "thuận tiện, tiện lợi",
+                example: "Having everything in one device makes life really <strong>convenient</strong>."
               },
               {
                 word: "stay connected",
@@ -3295,25 +3309,11 @@ window.SPEAKING_TOPICS = [
                 example: "Smartphones help us <strong>stay connected</strong> with loved ones."
               },
               {
-                word: "online payment",
-                ipa: "/ˈɒnlaɪn ˈpeɪmənt/",
+                word: "essential item",
+                ipa: "/ɪˈsenʃl ˈaɪtəm/",
                 pos: "n. phr.",
-                meaning: "thanh toán trực tuyến",
-                example: "I use my phone for quick <strong>online payment</strong> at cafes."
-              },
-              {
-                word: "cannot live without",
-                ipa: "/ˈkænɒt lɪv wɪˈðaʊt/",
-                pos: "v. phr.",
-                meaning: "không thể thiếu",
-                example: "Most people feel they <strong>cannot live without</strong> their phones."
-              },
-              {
-                word: "portable charger",
-                ipa: "/ˈpɔːrtəbl ˈtʃɑːrdʒər/",
-                pos: "n. phr.",
-                meaning: "sạc dự phòng cầm tay",
-                example: "I bring a <strong>portable charger</strong> so my phone never dies."
+                meaning: "vật dụng thiết yếu",
+                example: "A mobile phone has become an <strong>essential item</strong> for everyone."
               }
             ]
           }
@@ -3324,165 +3324,165 @@ window.SPEAKING_TOPICS = [
         num: 2,
         prompt: "What do you use your mobile phone for most?",
         analysis: {
-          questionType: "Câu hỏi thói quen chính ('What do you use... for most?'). Áp dụng 'I mostly use... to...' (B1) / 'Honestly, I tend to...' (B2) + A-R-E.",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~34–38 từ), nêu hoạt động giải trí và liên lạc gần gũi."
+          questionType: "Câu hỏi mục đích sử dụng nhiều nhất ('What do you use... for most?'). Nêu 1–2 mục đích chính rồi lấy ví dụ ứng dụng cụ thể (YouTube, TikTok).",
+          tense: "Hiện tại đơn ('I mostly use my phone for...' hoặc 'I would say I use it mostly for...').",
+          length: "3–4 câu tự nhiên (B1 ~37 từ | B2 ~56 từ), kết hợp nhu cầu giải trí và học tiếng Anh."
         },
         pitfalls: [
-          "Dùng sai dạng động từ trong 'use something for + V-ing' vs 'use something to + V' (không nói 'use my phone to chatting').",
-          "Quên âm cuối '-s' trong 'friends', 'videos', 'photos'.",
-          "Chỉ kể 1 từ ('for games') mà không nêu ngữ cảnh và cảm xúc."
+          "Dùng sai giới từ sau 'use my phone' (đúng: 'use it for + N/V-ing', ví dụ 'for entertainment / for learning').",
+          "Dùng sai giới từ trước tên nền tảng (đúng: 'on YouTube', 'on TikTok', không dùng 'in YouTube').",
+          "Đọc nhầm từ 'vocabulary' (/voʊˈkæbjəleri/) hoặc quên '-s' trong 'listening skills', 'funny videos'."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Mục đích chính + Thời điểm)",
-                text: "I mostly use my phone to chat with friends and watch short videos when I have free time."
+                label: "A (Mục đích chính + Nền tảng quen thuộc)",
+                text: "I mostly use my phone for entertainment, especially watching videos on YouTube and TikTok."
               },
               {
-                label: "E (Ví dụ thêm - tái sử dụng 'take nice photos')",
-                text: "For example, I often listen to music and take nice photos with it."
+                label: "E (Thời điểm thường dùng)",
+                text: "I usually do this when I have some free time or feel tired after studying."
               },
               {
-                label: "Cảm xúc (Tái sử dụng 'feel relaxed')",
-                text: "It helps me feel relaxed."
+                label: "Cảm xúc / Kết quả",
+                text: "It's a good way for me to relax."
               }
             ],
             modelAnswer:
-              "I mostly use my phone to <strong>chat with friends</strong> and watch short videos when I <strong>have free time</strong>. For example, I often listen to music and <strong>take nice photos</strong> with it. It helps me <strong>feel relaxed</strong>.",
+              "I mostly use my phone for <strong>entertainment</strong>, especially <strong>watching videos</strong> on YouTube and TikTok. I usually do this when I have some <strong>free time</strong> or <strong>feel tired</strong> after studying. It's a <strong>good way for me to relax</strong>.",
             vocab: [
+              {
+                word: "entertainment",
+                ipa: "/ˌentərˈteɪnmənt/",
+                pos: "n.",
+                meaning: "sự giải trí",
+                example: "I mostly use my phone for <strong>entertainment</strong> in the evening."
+              },
+              {
+                word: "watching videos",
+                ipa: "/ˈwɑːtʃɪŋ ˈvɪdioʊz/",
+                pos: "v. phr.",
+                meaning: "xem video",
+                example: "I enjoy <strong>watching videos</strong> on YouTube and TikTok."
+              },
+              {
+                word: "free time",
+                ipa: "/friː taɪm/",
+                pos: "n. phr.",
+                meaning: "thời gian rảnh",
+                example: "I check funny clips whenever I have some <strong>free time</strong>."
+              },
+              {
+                word: "feel tired",
+                ipa: "/fiːl ˈtaɪərd/",
+                pos: "v. phr.",
+                meaning: "cảm thấy mệt mỏi",
+                example: "I take a short break when I <strong>feel tired</strong> after studying."
+              },
+              {
+                word: "good way to relax",
+                ipa: "/ɡʊd weɪ tuː rɪˈlæks/",
+                pos: "n. phr.",
+                meaning: "cách tốt để thư giãn",
+                example: "Watching short videos is a <strong>good way to relax</strong>."
+              },
+              {
+                word: "after studying",
+                ipa: "/ˈæftər ˈstʌdiɪŋ/",
+                pos: "adv. phr.",
+                meaning: "sau khi học xong",
+                example: "I like listening to music <strong>after studying</strong>."
+              },
+              {
+                word: "funny videos",
+                ipa: "/ˈfʌni ˈvɪdioʊz/",
+                pos: "n. phr.",
+                meaning: "những video hài hước",
+                example: "Many students watch <strong>funny videos</strong> on TikTok."
+              },
               {
                 word: "chat with friends",
                 ipa: "/tʃæt wɪð frendz/",
                 pos: "v. phr.",
                 meaning: "trò chuyện với bạn bè",
-                example: "I mostly use my phone to <strong>chat with friends</strong>."
-              },
-              {
-                word: "have free time",
-                ipa: "/hæv friː taɪm/",
-                pos: "v. phr.",
-                meaning: "có thời gian rảnh",
-                example: "I watch funny clips when I <strong>have free time</strong>."
-              },
-              {
-                word: "take nice photos",
-                ipa: "/teɪk naɪs ˈfoʊtoʊz/",
-                pos: "v. phr.",
-                meaning: "chụp những bức ảnh đẹp",
-                example: "I use my phone camera to <strong>take nice photos</strong>."
-              },
-              {
-                word: "feel relaxed",
-                ipa: "/fiːl rɪˈlækst/",
-                pos: "v. phr.",
-                meaning: "cảm thấy thư giãn",
-                example: "Listening to music helps me <strong>feel relaxed</strong>."
-              },
-              {
-                word: "watch short videos",
-                ipa: "/wɒtʃ ʃɔːrt ˈvɪdioʊz/",
-                pos: "v. phr.",
-                meaning: "xem video ngắn",
-                example: "Many students <strong>watch short videos</strong> after dinner."
-              },
-              {
-                word: "listen to music",
-                ipa: "/ˈlɪsn tuː ˈmjuːzɪk/",
-                pos: "v. phr.",
-                meaning: "nghe nhạc",
-                example: "I always <strong>listen to music</strong> on the bus."
-              },
-              {
-                word: "surf the internet",
-                ipa: "/sɜːrf ði ˈɪntərnet/",
-                pos: "v. phr.",
-                meaning: "lướt mạng",
-                example: "People use smartphones to <strong>surf the internet</strong>."
-              },
-              {
-                word: "order food",
-                ipa: "/ˈɔːrdər fuːd/",
-                pos: "v. phr.",
-                meaning: "đặt đồ ăn qua mạng",
-                example: "I also use food apps to <strong>order food</strong> on rainy days."
+                example: "I also use my phone to <strong>chat with friends</strong>."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - Honestly, I tend to + unwind)",
-                text: "Dùng nhiều nhất cho ứng dụng nhắn tin (messaging apps) và xem video để xả hơi (unwind) sau ngày dài."
+                label: "A (Mở đầu tự nhiên - I would say + 2 mục đích)",
+                text: "Nêu cân bằng cả học tập và giải trí: I would say I use it mostly for learning and entertainment."
               },
               {
-                label: "E (Ví dụ + tái sử dụng 'take a break')",
-                text: "Lướt mạng xã hội (social media) để nghỉ xả hơi một chút sau giờ học."
+                label: "E (Ví dụ học trên YouTube & giải trí trên TikTok)",
+                text: "Xem video học tiếng Anh trên YouTube để cải thiện kỹ năng nghe (listening skills) và học từ vựng mới; khi mệt thì xem video hài trên TikTok để thư giãn."
               },
               {
-                label: "Cảm xúc (, which... + cheers me up)",
-                text: "Điều này giúp mình nhanh chóng vui vẻ trở lại (cheers me up)."
+                label: "Kết luận (both ... and ...)",
+                text: "Chốt câu gọn gàng: So, my phone is both a learning tool and a source of entertainment."
               }
             ],
             modelAnswer:
-              "<strong>Honestly, I tend to</strong> use my phone most for <strong>messaging apps</strong> and watching videos to <strong>unwind</strong> after a long day. For example, I scroll through <strong>social media</strong> to <strong>take a break</strong> from studying, <strong>which</strong> quickly <strong>cheers me up</strong>.",
+              "<strong>I would say</strong> I use it mostly for learning and entertainment. For example, I often watch <strong>English-learning videos</strong> on YouTube to <strong>improve my listening skills</strong> and <strong>learn new vocabulary</strong>. And when I feel tired, I sometimes watch <strong>funny videos</strong> on TikTok to relax. So, my phone is both a <strong>learning tool</strong> and a <strong>source of entertainment</strong>.",
             vocab: [
               {
-                word: "messaging apps",
-                ipa: "/ˈmesɪdʒɪŋ æps/",
+                word: "I would say",
+                ipa: "/aɪ wʊd seɪ/",
+                pos: "phr.",
+                meaning: "tôi có thể nói là / theo tôi thì",
+                example: "<strong>I would say</strong> I use my phone mostly for learning and entertainment."
+              },
+              {
+                word: "English-learning videos",
+                ipa: "/ˈɪŋɡlɪʃ ˈlɜːrnɪŋ ˈvɪdioʊz/",
                 pos: "n. phr.",
-                meaning: "các ứng dụng nhắn tin (Zalo, Messenger)",
-                example: "I use <strong>messaging apps</strong> to talk with classmates."
+                meaning: "các video học tiếng Anh",
+                example: "I often watch <strong>English-learning videos</strong> on YouTube."
               },
               {
-                word: "unwind",
-                ipa: "/ˌʌnˈwaɪnd/",
-                pos: "v.",
-                meaning: "thư giãn, xả hơi",
-                example: "Watching videos at night helps me <strong>unwind</strong>."
-              },
-              {
-                word: "social media",
-                ipa: "/ˈsoʊʃl ˈmiːdiə/",
-                pos: "n. phr.",
-                meaning: "mạng xã hội",
-                example: "I scroll through <strong>social media</strong> for funny clips."
-              },
-              {
-                word: "take a break",
-                ipa: "/teɪk ə breɪk/",
+                word: "improve my listening skills",
+                ipa: "/ɪmˈpruːv maɪ ˈlɪsnɪŋ skɪlz/",
                 pos: "v. phr.",
-                meaning: "nghỉ giải lao, xả hơi",
-                example: "I listen to music to <strong>take a break</strong> from studying."
+                meaning: "cải thiện kỹ năng nghe của tôi",
+                example: "Watching podcasts helps me <strong>improve my listening skills</strong>."
               },
               {
-                word: "cheers me up",
-                ipa: "/tʃɪrz miː ʌp/",
-                pos: "phr. v.",
-                meaning: "làm tôi vui lên, phấn chấn lên",
-                example: "Chatting with close friends always <strong>cheers me up</strong>."
+                word: "learn new vocabulary",
+                ipa: "/lɜːrn nuː voʊˈkæbjəleri/",
+                pos: "v. phr.",
+                meaning: "học từ vựng mới",
+                example: "Short YouTube lessons make it easy to <strong>learn new vocabulary</strong>."
+              },
+              {
+                word: "learning tool",
+                ipa: "/ˈlɜːrnɪŋ tuːl/",
+                pos: "n. phr.",
+                meaning: "công cụ học tập",
+                example: "A smartphone can be a very effective <strong>learning tool</strong>."
+              },
+              {
+                word: "source of entertainment",
+                ipa: "/sɔːrs əv ˌentərˈteɪnmənt/",
+                pos: "n. phr.",
+                meaning: "nguồn giải trí",
+                example: "My phone is both a study aid and a <strong>source of entertainment</strong>."
+              },
+              {
+                word: "funny videos",
+                ipa: "/ˈfʌni ˈvɪdioʊz/",
+                pos: "n. phr.",
+                meaning: "các video hài hước",
+                example: "When I feel tired, I watch <strong>funny videos</strong> on TikTok to relax."
               },
               {
                 word: "scroll through",
                 ipa: "/skroʊl θruː/",
                 pos: "phr. v.",
                 meaning: "lướt xem (trên màn hình)",
-                example: "Many people <strong>scroll through</strong> news feeds every morning."
-              },
-              {
-                word: "video calls",
-                ipa: "/ˈvɪdioʊ kɔːlz/",
-                pos: "n. phr.",
-                meaning: "cuộc gọi video",
-                example: "I make <strong>video calls</strong> to my parents on weekends."
-              },
-              {
-                word: "entertaining",
-                ipa: "/ˌentərˈteɪnɪŋ/",
-                pos: "adj.",
-                meaning: "mang tính giải trí, thú vị",
-                example: "Short travel vlogs are very <strong>entertaining</strong>."
+                example: "I sometimes <strong>scroll through</strong> TikTok for ten minutes after class."
               }
             ]
           }
@@ -3493,165 +3493,165 @@ window.SPEAKING_TOPICS = [
         num: 3,
         prompt: "Do you think people spend too much time on their mobile phones?",
         analysis: {
-          questionType: "Câu hỏi quan điểm Yes/No ('Do you think...'). Áp dụng A-R-E (Opinion + Reason → Everyday example → Effect/Advice).",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~34–38 từ), nêu cảnh quen thuộc ngoài quán cà phê hoặc thức khuya lướt điện thoại."
+          questionType: "Câu hỏi quan điểm Yes/No ('Do you think...'). Nêu quan điểm rõ ràng (B1: đồng tình; B2: đồng tình ở một mức độ) kèm thực trạng, hậu quả và lời khuyên.",
+          tense: "Hiện tại đơn kết hợp động từ khuyết thiếu ('should', 'may', 'can').",
+          length: "4–5 câu chặt chẽ (B1 ~45 từ | B2 ~71 từ), nêu thực trạng lướt mạng xã hội và cách quản lý thời gian màn hình."
         },
         pitfalls: [
-          "Dùng nhầm 'too many time' (đúng: 'too much time' vì 'time' nghĩa là thời gian không đếm được).",
-          "Quên động từ 'to be' trước tính từ ('is bad', 'are glued to') hoặc quên '-s' ở 'affects'.",
-          "Dùng 'spend time to look at' thay vì 'spend time looking at' hoặc 'look at... all day'."
+          "Dùng sai 'spend time to V' thay vì đúng là 'spend + thời gian + V-ing' ('spend hours using / scrolling').",
+          "Dùng nhầm 'too many time' hoặc 'fewer time' (đúng: 'too much time', 'less time' vì 'time' không đếm được).",
+          "Quên giới từ 'to' trong cụm 'pay attention to' (đúng: 'pay less attention to the people around them')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Quan điểm + Lý do)",
-                text: "Yes, I think so, because many people look at their screens all day."
+                label: "A + Thực trạng (spend hours + V-ing)",
+                text: "Yes, I think so. Many people spend hours using their phones, especially on social media."
               },
               {
-                label: "E (Ví dụ thực tế ở quán cà phê - tái sử dụng 'talk together')",
-                text: "For example, friends meet at a cafe, but they still check their phones and rarely talk together."
+                label: "Hậu quả (As a result...)",
+                text: "As a result, they have less time for outdoor activities or talking with their family."
               },
               {
-                label: "Hậu quả (Tái sử dụng 'feel lazy')",
-                text: "It also makes them feel lazy."
+                label: "Lời khuyên kết câu (should)",
+                text: "I think people should use their phones less and spend more time doing other things."
               }
             ],
             modelAnswer:
-              "Yes, I think so, because many people look at their <strong>screens</strong> all day. For example, friends meet at a cafe, but they still check their phones and rarely <strong>talk together</strong>. It also makes them <strong>feel lazy</strong>.",
+              "Yes, I think so. Many people <strong>spend hours</strong> using their phones, especially on <strong>social media</strong>. <strong>As a result</strong>, they have less time for <strong>outdoor activities</strong> or talking with their family. I think people should <strong>use their phones less</strong> and spend more time doing other things.",
             vocab: [
               {
-                word: "screens",
-                ipa: "/skriːnz/",
-                pos: "n.",
-                meaning: "màn hình (điện thoại, máy tính)",
-                example: "Many people look at their phone <strong>screens</strong> all day."
-              },
-              {
-                word: "talk together",
-                ipa: "/tɔːk təˈɡeðər/",
+                word: "spend hours",
+                ipa: "/spend ˈaʊərz/",
                 pos: "v. phr.",
-                meaning: "nói chuyện cùng nhau",
-                example: "Friends meet at a cafe, but they rarely <strong>talk together</strong>."
+                meaning: "dành hàng giờ đồng hồ (+ V-ing)",
+                example: "Many people <strong>spend hours</strong> using their phones every day."
               },
               {
-                word: "feel lazy",
-                ipa: "/fiːl ˈleɪzi/",
-                pos: "v. phr.",
-                meaning: "cảm thấy lười biếng, uể oải",
-                example: "Using a phone in bed makes me <strong>feel lazy</strong>."
-              },
-              {
-                word: "too much time",
-                ipa: "/tuː mʌtʃ taɪm/",
+                word: "social media",
+                ipa: "/ˈsoʊʃl ˈmiːdiə/",
                 pos: "n. phr.",
-                meaning: "quá nhiều thời gian",
-                example: "Young people spend <strong>too much time</strong> online."
+                meaning: "mạng xã hội",
+                example: "Young people spend a lot of time on <strong>social media</strong>."
               },
               {
-                word: "bad for our eyes",
-                ipa: "/bæd fɔːr ˈaʊər aɪz/",
-                pos: "adj. phr.",
-                meaning: "có hại cho mắt",
-                example: "Looking at a bright screen at night is <strong>bad for our eyes</strong>."
+                word: "as a result",
+                ipa: "/æz ə rɪˈzʌlt/",
+                pos: "phr.",
+                meaning: "kết quả là, do đó",
+                example: "<strong>As a result</strong>, they have less time for their family."
               },
               {
-                word: "face to face",
-                ipa: "/feɪs tuː feɪs/",
-                pos: "adv. phr.",
-                meaning: "trực tiếp, mặt đối mặt",
-                example: "People should talk <strong>face to face</strong> more often."
+                word: "outdoor activities",
+                ipa: "/ˈaʊtdɔːr ækˈtɪvətiz/",
+                pos: "n. phr.",
+                meaning: "các hoạt động ngoài trời",
+                example: "Children need more time for <strong>outdoor activities</strong>."
               },
               {
-                word: "stay up late",
-                ipa: "/steɪ ʌp leɪt/",
+                word: "less time",
+                ipa: "/les taɪm/",
+                pos: "n. phr.",
+                meaning: "ít thời gian hơn",
+                example: "They have <strong>less time</strong> for talking with their family."
+              },
+              {
+                word: "use their phones less",
+                ipa: "/juːz ðer foʊnz les/",
                 pos: "v. phr.",
-                meaning: "thức khuya",
-                example: "Many students <strong>stay up late</strong> watching videos."
+                meaning: "sử dụng điện thoại ít hơn",
+                example: "I think people should <strong>use their phones less</strong> at home."
               },
               {
-                word: "waste time",
-                ipa: "/weɪst taɪm/",
+                word: "talking with their family",
+                ipa: "/ˈtɔːkɪŋ wɪð ðer ˈfæməli/",
                 pos: "v. phr.",
-                meaning: "lãng phí thời gian",
-                example: "Checking apps every five minutes can <strong>waste time</strong>."
+                meaning: "trò chuyện cùng gia đình",
+                example: "People should spend more time <strong>talking with their family</strong>."
+              },
+              {
+                word: "doing other things",
+                ipa: "/ˈduːɪŋ ˈʌðər θɪŋz/",
+                pos: "v. phr.",
+                meaning: "làm những việc khác",
+                example: "Put your phone away and enjoy <strong>doing other things</strong>."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu khẳng định - Definitely + glued to their screens)",
-                text: "Nhiều người dán mắt vào màn hình (glued to their screens), điều này ảnh hưởng xấu đến nhịp sinh hoạt (daily routine)."
+                label: "A + Thực trạng (Yes, to some extent + scrolling through)",
+                text: "Mở đầu cân bằng bằng 'Yes, to some extent.' rồi nêu cảnh nhiều người lướt mạng xã hội (scrolling through social media) hoặc xem video ngắn nhiều giờ mỗi ngày."
               },
               {
-                label: "E (Ví dụ + tái sử dụng 'feel sluggish')",
-                text: "Lướt video khuya làm hỏng giấc ngủ (ruin their sleep) và khiến họ uể oải (feel sluggish) sáng hôm sau."
+                label: "Phân tích hậu quả (waste time + pay less attention to)",
+                text: "Nêu vấn đề: họ có thể lãng phí nhiều thời gian và ít chú ý đến những người xung quanh (pay less attention to the people around them)."
               },
               {
-                label: "Lời khuyên kết câu (Tái sử dụng 'take a break')",
-                text: "Mọi người nên tạm nghỉ dùng điện thoại một chút."
+                label: "Góc nhìn đa chiều & Giải pháp (However + manage our screen time)",
+                text: "Dùng 'However' khẳng định bản thân điện thoại không xấu, quan trọng là cách dùng và học cách quản lý thời gian màn hình (manage our screen time)."
               }
             ],
             modelAnswer:
-              "<strong>Definitely</strong>, many people are <strong>glued to their screens</strong>, <strong>which</strong> badly affects their <strong>daily routine</strong>. For example, scrolling through videos late at night can <strong>ruin their sleep</strong> and make them <strong>feel sluggish</strong> the next morning. Everyone should <strong>take a break</strong> from phones.",
+              "<strong>Yes, to some extent.</strong> Nowadays, many people spend several hours a day <strong>scrolling through social media</strong> or watching short videos. I think this can be a problem because they may <strong>waste a lot of time</strong> and <strong>pay less attention to</strong> the people around them. <strong>However</strong>, I don't think mobile phones are bad themselves. It's more about how people use them, so I think we should learn to <strong>manage our screen time</strong>.",
             vocab: [
               {
-                word: "glued to their screens",
-                ipa: "/ɡluːd tuː ðer skriːnz/",
-                pos: "adj. phr.",
-                meaning: "dán mắt vào màn hình",
-                example: "Many people sit on the bus <strong>glued to their screens</strong>."
+                word: "to some extent",
+                ipa: "/tuː sʌm ɪkˈstent/",
+                pos: "phr.",
+                meaning: "ở một mức độ nào đó",
+                example: "Yes, <strong>to some extent</strong>, people do spend too much time online."
               },
               {
-                word: "daily routine",
-                ipa: "/ˈdeɪli ruːˈtiːn/",
+                word: "scrolling through social media",
+                ipa: "/ˈskroʊlɪŋ θruː ˈsoʊʃl ˈmiːdiə/",
+                pos: "v. phr.",
+                meaning: "lướt xem mạng xã hội",
+                example: "Many people spend hours <strong>scrolling through social media</strong>."
+              },
+              {
+                word: "waste a lot of time",
+                ipa: "/weɪst ə lɑːt əv taɪm/",
+                pos: "v. phr.",
+                meaning: "lãng phí rất nhiều thời gian",
+                example: "Watching endless short clips can make us <strong>waste a lot of time</strong>."
+              },
+              {
+                word: "pay less attention to",
+                ipa: "/peɪ les əˈtenʃn tuː/",
+                pos: "v. phr.",
+                meaning: "ít chú ý đến...",
+                example: "Phone users often <strong>pay less attention to</strong> the people around them."
+              },
+              {
+                word: "themselves",
+                ipa: "/ðəmˈselvz/",
+                pos: "pron.",
+                meaning: "bản thân chúng (dùng để nhấn mạnh)",
+                example: "I don't think mobile phones are bad <strong>themselves</strong>."
+              },
+              {
+                word: "manage our screen time",
+                ipa: "/ˈmænɪdʒ ˈaʊər skriːn taɪm/",
+                pos: "v. phr.",
+                meaning: "quản lý thời gian sử dụng màn hình",
+                example: "We should learn to <strong>manage our screen time</strong> better."
+              },
+              {
+                word: "short videos",
+                ipa: "/ʃɔːrt ˈvɪdioʊz/",
                 pos: "n. phr.",
-                meaning: "thói quen sinh hoạt hằng ngày",
-                example: "Too much screen time badly affects our <strong>daily routine</strong>."
+                meaning: "các video ngắn",
+                example: "Watching <strong>short videos</strong> late at night affects our sleep."
               },
               {
-                word: "ruin their sleep",
-                ipa: "/ˈruːɪn ðer sliːp/",
-                pos: "v. phr.",
-                meaning: "làm hỏng giấc ngủ của họ",
-                example: "Checking phones in bed can <strong>ruin their sleep</strong>."
-              },
-              {
-                word: "feel sluggish",
-                ipa: "/fiːl ˈslʌɡɪʃ/",
-                pos: "v. phr.",
-                meaning: "cảm thấy uể oải, chậm chạp",
-                example: "Sleeping late makes me <strong>feel sluggish</strong> the next morning."
-              },
-              {
-                word: "take a break",
-                ipa: "/teɪk ə breɪk/",
-                pos: "v. phr.",
-                meaning: "tạm nghỉ, ngưng một lát",
-                example: "Everyone should <strong>take a break</strong> from screens at dinner."
-              },
-              {
-                word: "screen addiction",
-                ipa: "/skriːn əˈdɪkʃn/",
-                pos: "n. phr.",
-                meaning: "chứng nghiện màn hình / điện thoại",
-                example: "<strong>Screen addiction</strong> is becoming common among teenagers."
-              },
-              {
-                word: "real-life interaction",
-                ipa: "/ˈriːəl laɪf ˌɪntərˈækʃn/",
-                pos: "n. phr.",
-                meaning: "sự tương tác ngoài đời thực",
-                example: "Phones reduce <strong>real-life interaction</strong> at family meals."
-              },
-              {
-                word: "limit screen time",
-                ipa: "/ˈlɪmɪt skriːn taɪm/",
-                pos: "v. phr.",
-                meaning: "hạn chế thời gian dùng màn hình",
-                example: "I try to <strong>limit screen time</strong> before going to bed."
+                word: "nowadays",
+                ipa: "/ˈnaʊədeɪz/",
+                pos: "adv.",
+                meaning: "ngày nay, hiện nay",
+                example: "<strong>Nowadays</strong>, almost everyone carries a smartphone everywhere."
               }
             ]
           }
@@ -3677,165 +3677,165 @@ window.SPEAKING_TOPICS = [
         num: 1,
         prompt: "How often do you check your email?",
         analysis: {
-          questionType: "Câu hỏi tần suất ('How often...'). Áp dụng công thức A-R-E (Frequency + Reason → Example → Feeling/Result).",
-          tense: "Hiện tại đơn ('I usually check...' hoặc 'Actually, I tend to...').",
-          length: "3 câu ngắn gọn (~34–38 từ), dùng tình huống nhận bài tập và thông báo thi từ giáo viên."
+          questionType: "Câu hỏi tần suất ('How often...'). Nêu rõ tần suất, khung giờ kiểm tra và lý do không muốn bỏ lỡ thông tin quan trọng.",
+          tense: "Hiện tại đơn ('I usually check...' hoặc 'I would say I check...').",
+          length: "2–4 câu tự nhiên (B1 ~31 từ | B2 ~68 từ), có thể so sánh thêm với ứng dụng nhắn tin ở mức B2."
         },
         pitfalls: [
-          "Quên cụm tần suất rõ ràng như 'once a day', 'twice a day', 'every evening'.",
-          "Dùng 'see my email' thay vì cụm tự nhiên 'check my email' / 'check my inbox'.",
-          "Quên 'to' trong 'want to miss' hoặc quên '-s' trong 'gives me'."
+          "Dùng 'see my email' thay vì cụm chuẩn 'check my email'.",
+          "Quên thêm '-s' trong danh từ số nhiều ('important messages', 'deadlines', 'announcements').",
+          "Dùng sai 'prefer to using' (đúng: 'prefer using' hoặc 'prefer to use')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Tần suất + Lý do)",
-                text: "I usually check my email once a day because I do not want to miss important news."
+                label: "A (Tần suất + Khung giờ)",
+                text: "I usually check my email once or twice a day, especially in the morning."
               },
               {
-                label: "E (Ví dụ thực tế ở trường - For example)",
-                text: "For example, my teachers send homework and exam dates by email."
+                label: "R (Mục đích - make sure)",
+                text: "I want to make sure I don't miss any important messages"
               },
               {
-                label: "Cảm xúc (Tái sử dụng 'feel ready')",
-                text: "Checking it every evening helps me feel ready."
+                label: "Đối tượng gửi thư",
+                text: "from my teachers or other people."
               }
             ],
             modelAnswer:
-              "I usually <strong>check my email</strong> once a day because I do not want to <strong>miss important news</strong>. For example, my teachers send homework and <strong>exam dates</strong> by email. Checking it every evening helps me <strong>feel ready</strong>.",
+              "I usually <strong>check my email</strong> <strong>once or twice a day</strong>, especially in the morning. I want to <strong>make sure</strong> I don't <strong>miss any important messages</strong> from my teachers or other people.",
             vocab: [
               {
                 word: "check my email",
                 ipa: "/tʃek maɪ ˈiːmeɪl/",
                 pos: "v. phr.",
                 meaning: "kiểm tra thư điện tử",
-                example: "I usually <strong>check my email</strong> once a day after dinner."
+                example: "I usually <strong>check my email</strong> before going to school."
               },
               {
-                word: "miss important news",
-                ipa: "/mɪs ɪmˈpɔːrtnt nuːz/",
-                pos: "v. phr.",
-                meaning: "bỏ lỡ tin tức quan trọng",
-                example: "I check my phone so I do not <strong>miss important news</strong>."
-              },
-              {
-                word: "exam dates",
-                ipa: "/ɪɡˈzæm deɪts/",
-                pos: "n. phr.",
-                meaning: "ngày thi, lịch thi",
-                example: "My teachers send homework and <strong>exam dates</strong> by email."
-              },
-              {
-                word: "feel ready",
-                ipa: "/fiːl ˈredi/",
-                pos: "v. phr.",
-                meaning: "cảm thấy sẵn sàng",
-                example: "Reading class updates helps me <strong>feel ready</strong>."
-              },
-              {
-                word: "once a day",
-                ipa: "/wʌns ə deɪ/",
+                word: "once or twice a day",
+                ipa: "/wʌns ɔːr twaɪs ə deɪ/",
                 pos: "adv. phr.",
-                meaning: "một lần một ngày",
-                example: "I open my email app <strong>once a day</strong>."
+                meaning: "một hoặc hai lần một ngày",
+                example: "I open my inbox <strong>once or twice a day</strong>."
               },
               {
-                word: "twice a day",
-                ipa: "/twaɪs ə deɪ/",
+                word: "make sure",
+                ipa: "/meɪk ʃʊr/",
+                pos: "v. phr.",
+                meaning: "đảm bảo chắc chắn",
+                example: "I check my phone to <strong>make sure</strong> I don't miss any news."
+              },
+              {
+                word: "miss any important messages",
+                ipa: "/mɪs ˈeni ɪmˈpɔːrtnt ˈmesɪdʒɪz/",
+                pos: "v. phr.",
+                meaning: "bỏ lỡ bất kỳ tin nhắn quan trọng nào",
+                example: "I don't want to <strong>miss any important messages</strong> from my teachers."
+              },
+              {
+                word: "in the morning",
+                ipa: "/ɪn ðə ˈmɔːrnɪŋ/",
                 pos: "adv. phr.",
-                meaning: "hai lần một ngày",
-                example: "During exam week, I check my mail <strong>twice a day</strong>."
+                meaning: "vào buổi sáng",
+                example: "I usually read my emails <strong>in the morning</strong>."
+              },
+              {
+                word: "teachers",
+                ipa: "/ˈtiːtʃərz/",
+                pos: "n.",
+                meaning: "các thầy cô giáo",
+                example: "My <strong>teachers</strong> often send class notices by email."
               },
               {
                 word: "reply quickly",
                 ipa: "/rɪˈplaɪ ˈkwɪkli/",
                 pos: "v. phr.",
                 meaning: "trả lời nhanh chóng",
-                example: "I try to <strong>reply quickly</strong> when my teacher emails me."
+                example: "I try to <strong>reply quickly</strong> when someone emails me."
               },
               {
-                word: "school updates",
-                ipa: "/skuːl ˈʌpdeɪts/",
+                word: "new messages",
+                ipa: "/nuː ˈmesɪdʒɪz/",
                 pos: "n. phr.",
-                meaning: "các thông báo mới của trường",
-                example: "Checking email keeps me up to date with <strong>school updates</strong>."
+                meaning: "các tin nhắn / thư mới",
+                example: "I check my app every day to see if there are <strong>new messages</strong>."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - Actually, I tend to... + stay organized)",
-                text: "Kiểm tra hộp thư đến (inbox) hai lần mỗi ngày để làm việc gọn gàng, ngăn nắp (stay organized)."
+                label: "A (Mở đầu tự nhiên - I would say + tần suất)",
+                text: "I would say I check my email a few times a day, mainly in the morning and evening."
               },
               {
-                label: "E (Ví dụ tái sử dụng 'tight deadlines')",
-                text: "Xem qua vào buổi sáng để không bỏ lỡ hạn chót gấp (tight deadlines) hoặc thông báo lớp học."
+                label: "R (Mục đích kiểm tra bài học, hạn chót, thông báo)",
+                text: "Xem tin mới về việc học/công việc để không bỏ lỡ thông tin quan trọng, nhất là hạn chót (deadlines) hay thông báo (announcements) từ giáo viên."
               },
               {
-                label: "Cảm xúc (Tái sử dụng 'peace of mind')",
-                text: "Cập nhật kịp thời mang lại sự yên tâm thực sự (peace of mind)."
+                label: "Mở rộng đối lập (However + messaging apps)",
+                text: "Dùng 'However' giải thích không kiểm tra quá thường xuyên vì thích dùng ứng dụng nhắn tin để liên lạc (communicate with) với bạn bè."
               }
             ],
             modelAnswer:
-              "<strong>Actually, I tend to</strong> check my <strong>inbox</strong> twice a day to <strong>stay organized</strong>. For example, I always look through it in the morning so I never miss <strong>tight deadlines</strong> or class notices. Staying updated gives me real <strong>peace of mind</strong>.",
+              "<strong>I would say</strong> I check my email <strong>a few times a day</strong>, mainly in the morning and evening. I usually check it to see if there are any new messages about my studies or work. I don't want to miss any <strong>important information</strong>, especially <strong>deadlines</strong> or <strong>announcements</strong> from my teachers. <strong>However</strong>, I don't check it too often because I prefer using <strong>messaging apps</strong> to <strong>communicate with</strong> my friends.",
             vocab: [
               {
-                word: "inbox",
-                ipa: "/ˈɪnbɒks/",
+                word: "a few times a day",
+                ipa: "/ə fjuː taɪmz ə deɪ/",
+                pos: "adv. phr.",
+                meaning: "vài lần mỗi ngày",
+                example: "I check my email <strong>a few times a day</strong> during exam weeks."
+              },
+              {
+                word: "important information",
+                ipa: "/ɪmˈpɔːrtnt ˌɪnfərˈmeɪʃn/",
+                pos: "n. phr.",
+                meaning: "thông tin quan trọng",
+                example: "I never want to miss any <strong>important information</strong> about class."
+              },
+              {
+                word: "deadlines",
+                ipa: "/ˈdedlaɪnz/",
                 pos: "n.",
-                meaning: "hộp thư đến",
-                example: "I check my <strong>inbox</strong> every morning and evening."
+                meaning: "hạn chót nộp bài / công việc",
+                example: "Teachers always send assignment <strong>deadlines</strong> by email."
               },
               {
-                word: "stay organized",
-                ipa: "/steɪ ˈɔːrɡənaɪzd/",
-                pos: "v. phr.",
-                meaning: "giữ mọi thứ ngăn nắp, có kế hoạch",
-                example: "Checking mail twice a day helps me <strong>stay organized</strong>."
+                word: "announcements",
+                ipa: "/əˈnaʊnsmənts/",
+                pos: "n.",
+                meaning: "các thông báo chính thức",
+                example: "I read email <strong>announcements</strong> from my university every week."
               },
               {
-                word: "tight deadlines",
-                ipa: "/taɪt ˈdedlaɪnz/",
+                word: "messaging apps",
+                ipa: "/ˈmesɪdʒɪŋ æps/",
                 pos: "n. phr.",
-                meaning: "những hạn chót công việc gấp",
-                example: "I check email early so I never miss <strong>tight deadlines</strong>."
+                meaning: "các ứng dụng nhắn tin",
+                example: "I prefer using <strong>messaging apps</strong> for quick chats."
               },
               {
-                word: "peace of mind",
-                ipa: "/piːs əv maɪnd/",
-                pos: "n. phr.",
-                meaning: "cảm giác an tâm",
-                example: "Clearing unread messages gives me real <strong>peace of mind</strong>."
-              },
-              {
-                word: "class notices",
-                ipa: "/klæs ˈnoʊtɪsɪz/",
-                pos: "n. phr.",
-                meaning: "thông báo của lớp học",
-                example: "Important <strong>class notices</strong> always arrive by email."
-              },
-              {
-                word: "stay updated",
-                ipa: "/steɪ ˌʌpˈdeɪtɪd/",
+                word: "communicate with",
+                ipa: "/kəˈmjuːnɪkeɪt wɪð/",
                 pos: "v. phr.",
-                meaning: "luôn cập nhật thông tin mới",
-                example: "Checking messages daily helps me <strong>stay updated</strong>."
+                meaning: "giao tiếp, liên lạc với",
+                example: "I use Zalo to <strong>communicate with</strong> my friends every day."
               },
               {
-                word: "turn on notifications",
-                ipa: "/tɜːrn ɒn ˌnoʊtɪfɪˈkeɪʃnz/",
+                word: "mainly",
+                ipa: "/ˈmeɪnli/",
+                pos: "adv.",
+                meaning: "chủ yếu là",
+                example: "I check my inbox <strong>mainly</strong> in the morning and evening."
+              },
+              {
+                word: "check it too often",
+                ipa: "/tʃek ɪt tuː ˈɔːfn/",
                 pos: "v. phr.",
-                meaning: "bật thông báo",
-                example: "I <strong>turn on notifications</strong> for my school email."
-              },
-              {
-                word: "look through",
-                ipa: "/lʊk θruː/",
-                pos: "phr. v.",
-                meaning: "xem lướt qua, kiểm tra qua",
-                example: "I <strong>look through</strong> new emails during breakfast."
+                meaning: "kiểm tra nó quá thường xuyên",
+                example: "I don't <strong>check it too often</strong> on weekends."
               }
             ]
           }
@@ -3846,151 +3846,137 @@ window.SPEAKING_TOPICS = [
         num: 2,
         prompt: "Do you prefer email or messaging apps? Why?",
         analysis: {
-          questionType: "Câu hỏi lựa chọn ('Do you prefer... or... Why?'). Áp dụng A-R-E (Choice + Reason → Example → Feeling/Contrast).",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~33–39 từ), so sánh Zalo/Messenger với email."
+          questionType: "Câu hỏi lựa chọn kèm lý do ('Do you prefer... or... Why?'). Nêu rõ lựa chọn, so sánh tốc độ/độ tiện lợi và ngữ cảnh sử dụng.",
+          tense: "Hiện tại đơn ('I prefer...' hoặc 'I definitely prefer...').",
+          length: "3–4 câu mạch lạc (B1 ~43 từ | B2 ~56 từ), nhắc Messenger/Zalo và phân biệt giao tiếp hằng ngày vs trang trọng."
         },
         pitfalls: [
-          "Quên dùng so sánh hơn đúng dạng ('faster than', 'more convenient', không nói 'more fast').",
-          "Lặp lại câu 'I prefer messaging apps' mà thiếu giải thích 'Why?' và ví dụ cụ thể.",
-          "Quên '-s' trong 'messaging apps', 'friends', 'photos'."
+          "Quên so sánh hơn đúng dạng ('faster and easier to use', không nói 'more fast' hoặc 'more easy').",
+          "Dùng sai giới từ sau 'suitable' (đúng: 'suitable for formal communication') và 'apply' (đúng: 'applying for a job').",
+          "Nhầm giới từ 'depend of' thay vì đúng là 'depending on the situation'."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Chọn ứng dụng nhắn tin + Lý do nhanh hơn)",
-                text: "I prefer messaging apps like Zalo because they are much faster than email."
+                label: "A + R (Chọn messaging apps + So sánh hơn)",
+                text: "I prefer messaging apps because they are faster and easier to use."
               },
               {
-                label: "E (Ví dụ quen thuộc - For example)",
-                text: "Nhắn tin và gửi ảnh trong vài giây: For example, I can quickly text my friends and send photos in seconds."
+                label: "E (Ví dụ nhận phản hồi ngay - right away)",
+                text: "For example, I can send a message to my friends and get a reply right away."
               },
               {
-                label: "Cảm xúc (Tái sử dụng 'easy and fun')",
-                text: "They make chatting with people easy and fun."
+                label: "Bổ sung ứng dụng quen thuộc (Messenger, Zalo)",
+                text: "I also use apps like Messenger and Zalo to stay in touch with my friends."
               }
             ],
             modelAnswer:
-              "I <strong>prefer</strong> <strong>messaging apps</strong> like Zalo because they are much faster than email. For example, I can quickly text my friends and send photos in seconds. They make chatting with people <strong>easy and fun</strong>.",
+              "I prefer <strong>messaging apps</strong> because they are <strong>faster and easier to use</strong>. For example, I can send a message to my friends and <strong>get a reply right away</strong>. I also use apps like Messenger and Zalo to <strong>stay in touch</strong> with my friends.",
             vocab: [
-              {
-                word: "prefer",
-                ipa: "/prɪˈfɜːr/",
-                pos: "v.",
-                meaning: "thích hơn",
-                example: "I <strong>prefer</strong> messaging apps like Zalo for daily chats."
-              },
               {
                 word: "messaging apps",
                 ipa: "/ˈmesɪdʒɪŋ æps/",
                 pos: "n. phr.",
                 meaning: "các ứng dụng nhắn tin",
-                example: "<strong>Messaging apps</strong> are much faster than email."
+                example: "I prefer <strong>messaging apps</strong> for talking with friends."
               },
               {
-                word: "easy and fun",
-                ipa: "/ˈiːzi ænd fʌn/",
+                word: "faster and easier to use",
+                ipa: "/ˈfæstər ænd ˈiːziər tuː juːz/",
                 pos: "adj. phr.",
-                meaning: "dễ dàng và vui vẻ",
-                example: "Stickers make chatting with friends <strong>easy and fun</strong>."
+                meaning: "nhanh hơn và dễ sử dụng hơn",
+                example: "Chat apps are <strong>faster and easier to use</strong> than email."
               },
               {
-                word: "faster than",
-                ipa: "/ˈfæstər ðæn/",
-                pos: "phr.",
-                meaning: "nhanh hơn",
-                example: "Sending a quick message is <strong>faster than</strong> writing an email."
-              },
-              {
-                word: "send photos",
-                ipa: "/send ˈfoʊtoʊz/",
+                word: "get a reply",
+                ipa: "/ɡet ə rɪˈplaɪ/",
                 pos: "v. phr.",
-                meaning: "gửi hình ảnh",
-                example: "We can <strong>send photos</strong> and videos in seconds."
+                meaning: "nhận được phản hồi",
+                example: "When I text my friends, I usually <strong>get a reply</strong> in seconds."
               },
               {
-                word: "in seconds",
-                ipa: "/ɪn ˈsekəndz/",
+                word: "right away",
+                ipa: "/raɪt əˈweɪ/",
                 pos: "adv. phr.",
-                meaning: "chỉ trong vài giây",
-                example: "Friends usually reply to my texts <strong>in seconds</strong>."
+                meaning: "ngay lập tức",
+                example: "I can send a message and get an answer <strong>right away</strong>."
+              },
+              {
+                word: "stay in touch",
+                ipa: "/steɪ ɪn tʌtʃ/",
+                pos: "v. phr.",
+                meaning: "giữ liên lạc",
+                example: "I use Zalo to <strong>stay in touch</strong> with my classmates."
+              },
+              {
+                word: "send a message",
+                ipa: "/send ə ˈmesɪdʒ/",
+                pos: "v. phr.",
+                meaning: "gửi tin nhắn",
+                example: "It takes just a few seconds to <strong>send a message</strong>."
+              },
+              {
+                word: "Messenger and Zalo",
+                ipa: "/ˈmesɪndʒər ænd ˈzɑːloʊ/",
+                pos: "n. phr.",
+                meaning: "ứng dụng Messenger và Zalo",
+                example: "Most people in Vietnam use <strong>Messenger and Zalo</strong> every day."
               },
               {
                 word: "group chat",
                 ipa: "/ɡruːp tʃæt/",
                 pos: "n. phr.",
-                meaning: "nhóm chat",
-                example: "Our class has a <strong>group chat</strong> on Zalo."
-              },
-              {
-                word: "voice message",
-                ipa: "/vɔɪs ˈmesɪdʒ/",
-                pos: "n. phr.",
-                meaning: "tin nhắn thoại",
-                example: "When I am busy, I send a short <strong>voice message</strong>."
+                meaning: "nhóm trò chuyện",
+                example: "Our class shares homework reminders in a <strong>group chat</strong>."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu Dạng 3 - Honestly, I usually go for... + convenient)",
-                text: "Chọn ứng dụng nhắn tin vì thuận tiện hơn nhiều cho các cuộc trò chuyện nhanh."
+                label: "A + R (Khẳng định cho giao tiếp hằng ngày - daily communication)",
+                text: "I definitely prefer messaging apps for daily communication because they are faster and easier to use."
               },
               {
-                label: "E (Ví dụ tái sử dụng 'close friends', 'hang out')",
-                text: "Dùng Zalo nhắn bạn thân hẹn đi chơi, trong khi ('whereas') email hợp hơn cho các dự án quan trọng (important projects)."
+                label: "E (Ví dụ nhiều tính năng - without much effort)",
+                text: "Gửi tin nhắn, chia sẻ ảnh hoặc gọi video (make video calls) rất dễ dàng, không tốn nhiều công sức (without much effort)."
               },
               {
-                label: "Lưu ý cấu trúc tương phản",
-                text: "Dùng mệnh đề tương phản ', whereas email feels better...' để ghi điểm ngữ pháp B2."
+                label: "Tương phản & Kết luận (However + formal communication + depending on the situation)",
+                text: "Email phù hợp hơn cho giao tiếp trang trọng (liên hệ giáo viên, xin việc), nên dùng cả hai tùy vào tình huống."
               }
             ],
             modelAnswer:
-              "<strong>Honestly, I usually go for</strong> <strong>messaging apps</strong> because they are much more <strong>convenient</strong> for quick chats. For example, I use Zalo to reach <strong>close friends</strong> and arrange plans to <strong>hang out</strong>, <strong>whereas</strong> email feels better for <strong>important projects</strong> at school.",
+              "I <strong>definitely prefer</strong> messaging apps for <strong>daily communication</strong> because they are faster and easier to use. I can send messages, <strong>share photos</strong>, or <strong>make video calls</strong> <strong>without much effort</strong>. <strong>However</strong>, I think email is more <strong>suitable for</strong> <strong>formal communication</strong>, such as contacting teachers or <strong>applying for a job</strong>. So, I use both, <strong>depending on the situation</strong>.",
             vocab: [
               {
-                word: "usually go for",
-                ipa: "/ˈjuːʒuəli ɡoʊ fɔːr/",
+                word: "daily communication",
+                ipa: "/ˈdeɪli kəˌmjuːnɪˈkeɪʃn/",
+                pos: "n. phr.",
+                meaning: "giao tiếp hằng ngày",
+                example: "Messaging apps are ideal for <strong>daily communication</strong>."
+              },
+              {
+                word: "make video calls",
+                ipa: "/meɪk ˈvɪdioʊ kɔːlz/",
                 pos: "v. phr.",
-                meaning: "thường chọn",
-                example: "<strong>I usually go for</strong> messaging apps for everyday chats."
+                meaning: "gọi video",
+                example: "I often <strong>make video calls</strong> to my parents on weekends."
               },
               {
-                word: "convenient",
-                ipa: "/kənˈviːniənt/",
-                pos: "adj.",
-                meaning: "tiện lợi, thuận tiện",
-                example: "Chat apps are much more <strong>convenient</strong> on the go."
+                word: "without much effort",
+                ipa: "/wɪˈðaʊt mʌtʃ ˈefərt/",
+                pos: "adv. phr.",
+                meaning: "không tốn nhiều công sức, rất dễ dàng",
+                example: "I can share photos and files <strong>without much effort</strong>."
               },
               {
-                word: "close friends",
-                ipa: "/kloʊs frendz/",
-                pos: "n. phr.",
-                meaning: "những người bạn thân",
-                example: "I message my <strong>close friends</strong> on Zalo every evening."
-              },
-              {
-                word: "hang out",
-                ipa: "/hæŋ aʊt/",
-                pos: "phr. v.",
-                meaning: "đi chơi, tụ tập",
-                example: "We quickly arrange plans to <strong>hang out</strong> on weekends."
-              },
-              {
-                word: "whereas",
-                ipa: "/ˌwerˈæz/",
-                pos: "conj.",
-                meaning: "trong khi đó (dùng để so sánh đối lập)",
-                example: "Zalo is casual, <strong>whereas</strong> email is more formal."
-              },
-              {
-                word: "important projects",
-                ipa: "/ɪmˈpɔːrtnt ˈprɒdʒekts/",
-                pos: "n. phr.",
-                meaning: "các dự án quan trọng",
-                example: "Email feels better for <strong>important projects</strong> at school."
+                word: "suitable for",
+                ipa: "/ˈsuːtəbl fɔːr/",
+                pos: "adj. phr.",
+                meaning: "phù hợp cho",
+                example: "Email is more <strong>suitable for</strong> official school notices."
               },
               {
                 word: "formal communication",
@@ -4000,11 +3986,25 @@ window.SPEAKING_TOPICS = [
                 example: "Email is still the best choice for <strong>formal communication</strong>."
               },
               {
-                word: "instant reply",
-                ipa: "/ˈɪnstənt rɪˈplaɪ/",
-                pos: "n. phr.",
-                meaning: "câu trả lời ngay lập tức",
-                example: "Messaging apps are great when you need an <strong>instant reply</strong>."
+                word: "applying for a job",
+                ipa: "/əˈplaɪɪŋ fɔːr ə dʒɑːb/",
+                pos: "v. phr.",
+                meaning: "nộp đơn xin việc",
+                example: "You should always use email when <strong>applying for a job</strong>."
+              },
+              {
+                word: "depending on the situation",
+                ipa: "/dɪˈpendɪŋ ɑːn ðə ˌsɪtʃuˈeɪʃn/",
+                pos: "phr.",
+                meaning: "tùy thuộc vào tình huống",
+                example: "I use both tools, <strong>depending on the situation</strong>."
+              },
+              {
+                word: "contacting teachers",
+                ipa: "/ˈkɑːntæktɪŋ ˈtiːtʃərz/",
+                pos: "v. phr.",
+                meaning: "liên hệ với giáo viên",
+                example: "Email feels more polite when <strong>contacting teachers</strong>."
               }
             ]
           }
@@ -4015,165 +4015,165 @@ window.SPEAKING_TOPICS = [
         num: 3,
         prompt: "What kind of emails do you receive most?",
         analysis: {
-          questionType: "Câu hỏi liệt kê loại hình ('What kind of emails...'). Áp dụng A-R-E (Main types → Specific examples → Reaction/Result).",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~33–38 từ), gắn với email trường học và thư quảng cáo giảm giá."
+          questionType: "Câu hỏi liệt kê loại hình ('What kind of emails...'). Nêu nhóm email nhận nhiều nhất rồi cho ví dụ cụ thể về nội dung.",
+          tense: "Hiện tại đơn ('I mostly receive...' hoặc 'Most of the emails I receive are related to...').",
+          length: "2–3 câu rõ ràng (B1 ~25 từ | B2 ~47 từ), gắn với thông báo đại học, lịch học và email xác nhận tài khoản/mua sắm."
         },
         pitfalls: [
-          "Dùng sai dạng 'emails' đếm được số nhiều (quên '-s' trong 'school emails', 'promotional emails').",
-          "Dùng nhầm 'receives' khi chủ ngữ là 'I' (đúng: 'I mostly receive...').",
-          "Chỉ nêu tên 1 loại email mà không có ví dụ nội dung bên trong."
+          "Quên giới từ 'to' trong cụm 'be related to' (đúng: 'are related to my studies').",
+          "Quên giới từ 'for' trong 'register for an online account' hoặc quên '-s' trong 'emails', 'announcements', 'activities'.",
+          "Đọc nhầm từ 'schedule' (/ˈskedʒuːl/) và 'confirmation' (/ˌkɑːnfərˈmeɪʃn/)."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A (2 loại email nhận nhiều nhất)",
-                text: "I mostly receive school emails and store ads every week."
+                label: "A (2 nhóm email nhận nhiều nhất)",
+                text: "I mostly receive emails about my studies and online services."
               },
               {
-                label: "E (Ví dụ thực tế - tái sử dụng 'save money')",
-                text: "Giáo viên gửi tài liệu học và các shop gửi mã giảm giá: For example, my teachers send study files, and online shops send discount codes to help me save money."
+                label: "E (Ví dụ từ trường đại học - For example)",
+                text: "For example, I sometimes get emails from my university"
               },
               {
-                label: "Kết quả / Thói quen chốt câu",
-                text: "I only read the useful ones."
+                label: "Chi tiết nội dung email",
+                text: "about important announcements or school activities."
               }
             ],
             modelAnswer:
-              "I mostly receive <strong>school emails</strong> and <strong>store ads</strong> every week. For example, my teachers send study files, and online shops send <strong>discount codes</strong> to help me <strong>save money</strong>. I only read the useful ones.",
+              "I mostly <strong>receive emails</strong> about my studies and <strong>online services</strong>. For example, I sometimes get emails from my <strong>university</strong> about <strong>important announcements</strong> or <strong>school activities</strong>.",
             vocab: [
               {
-                word: "school emails",
-                ipa: "/skuːl ˈiːmeɪlz/",
-                pos: "n. phr.",
-                meaning: "email từ trường học",
-                example: "I mostly receive <strong>school emails</strong> on weekdays."
-              },
-              {
-                word: "store ads",
-                ipa: "/stɔːr ædz/",
-                pos: "n. phr.",
-                meaning: "thư quảng cáo từ cửa hàng",
-                example: "My inbox gets a lot of <strong>store ads</strong> every week."
-              },
-              {
-                word: "discount codes",
-                ipa: "/ˈdɪskaʊnt koʊdz/",
-                pos: "n. phr.",
-                meaning: "mã giảm giá",
-                example: "Online shops send <strong>discount codes</strong> by email."
-              },
-              {
-                word: "save money",
-                ipa: "/seɪv ˈmʌni/",
+                word: "receive emails",
+                ipa: "/rɪˈsiːv ˈiːmeɪlz/",
                 pos: "v. phr.",
-                meaning: "tiết kiệm tiền",
-                example: "Using a voucher helps me <strong>save money</strong> on clothes."
+                meaning: "nhận được thư điện tử",
+                example: "I mostly <strong>receive emails</strong> about my studies every week."
               },
               {
-                word: "study files",
-                ipa: "/ˈstʌdi faɪlz/",
+                word: "online services",
+                ipa: "/ˈɑːnlaɪn ˈsɜːrvɪsɪz/",
                 pos: "n. phr.",
-                meaning: "tài liệu học tập",
-                example: "Teachers often send <strong>study files</strong> before class."
+                meaning: "các dịch vụ trực tuyến",
+                example: "Many <strong>online services</strong> send updates to my inbox."
               },
               {
-                word: "online shops",
-                ipa: "/ˈɒnlaɪn ʃɒps/",
+                word: "university",
+                ipa: "/ˌjuːnɪˈvɜːrsəti/",
+                pos: "n.",
+                meaning: "trường đại học",
+                example: "I often get notices from my <strong>university</strong>."
+              },
+              {
+                word: "important announcements",
+                ipa: "/ɪmˈpɔːrtnt əˈnaʊnsmənts/",
                 pos: "n. phr.",
-                meaning: "các cửa hàng trực tuyến",
-                example: "Many <strong>online shops</strong> send sales news every weekend."
+                meaning: "các thông báo quan trọng",
+                example: "Teachers send <strong>important announcements</strong> before exams."
               },
               {
-                word: "delete spam",
-                ipa: "/dɪˈliːt spæm/",
-                pos: "v. phr.",
-                meaning: "xóa thư rác",
-                example: "I always <strong>delete spam</strong> so my inbox stays clean."
+                word: "school activities",
+                ipa: "/skuːl ækˈtɪvətiz/",
+                pos: "n. phr.",
+                meaning: "các hoạt động của trường",
+                example: "Our club sends emails about upcoming <strong>school activities</strong>."
+              },
+              {
+                word: "my studies",
+                ipa: "/maɪ ˈstʌdiz/",
+                pos: "n. phr.",
+                meaning: "việc học của tôi",
+                example: "Most of my emails are about <strong>my studies</strong>."
+              },
+              {
+                word: "study schedule",
+                ipa: "/ˈstʌdi ˈskedʒuːl/",
+                pos: "n. phr.",
+                meaning: "lịch học",
+                example: "The school emails us when our <strong>study schedule</strong> changes."
               },
               {
                 word: "useful messages",
                 ipa: "/ˈjuːsfl ˈmesɪdʒɪz/",
                 pos: "n. phr.",
                 meaning: "những tin nhắn hữu ích",
-                example: "I keep all <strong>useful messages</strong> in a special folder."
+                example: "I always keep <strong>useful messages</strong> in a separate folder."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A (Mở đầu tự nhiên - To be honest + inbox + promotional emails)",
-                text: "Thú thật là hộp thư đến (inbox) chủ yếu toàn email khuyến mãi (promotional emails) và thông báo của trường."
+                label: "A (Mở đầu bằng mệnh đề quan hệ rút gọn + be related to)",
+                text: "Most of the emails I receive are related to my studies and online services."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Các ứng dụng mua sắm liên tục gửi thông báo giảm giá (discount alerts)."
+                label: "E (Ví dụ thông báo trường học & thay đổi lịch học)",
+                text: "For example, I often get announcements about school activities, important dates, or changes in my study schedule."
               },
               {
-                label: "Kết quả (, which... + inconvenient)",
-                text: "Điều này khá bất tiện (inconvenient) khi cần tìm tin quan trọng từ giáo viên."
+                label: "Mở rộng (confirmation emails + register for an online account)",
+                text: "Bổ sung email xác nhận khi đăng ký tài khoản trực tuyến hoặc mua hàng online."
               }
             ],
             modelAnswer:
-              "<strong>To be honest,</strong> my <strong>inbox</strong> is mostly full of <strong>promotional emails</strong> and school notices. For example, shopping apps send constant <strong>discount alerts</strong>, <strong>which</strong> is quite <strong>inconvenient</strong> when I need to find an important message from my teacher.",
+              "Most of the emails I receive <strong>are related to</strong> my studies and <strong>online services</strong>. For example, I often get <strong>announcements</strong> about school activities, <strong>important dates</strong>, or changes in my <strong>study schedule</strong>. I also receive <strong>confirmation emails</strong> when I <strong>register for an online account</strong> or <strong>buy something online</strong>.",
             vocab: [
               {
-                word: "inbox",
-                ipa: "/ˈɪnbɒks/",
+                word: "are related to",
+                ipa: "/ɑːr rɪˈleɪtɪd tuː/",
+                pos: "phr.",
+                meaning: "liên quan đến",
+                example: "Most emails in my inbox <strong>are related to</strong> my studies."
+              },
+              {
+                word: "announcements",
+                ipa: "/əˈnaʊnsmənts/",
                 pos: "n.",
-                meaning: "hộp thư đến",
-                example: "My <strong>inbox</strong> gets crowded with ads every weekend."
+                meaning: "các thông báo",
+                example: "I often get <strong>announcements</strong> about school activities."
               },
               {
-                word: "promotional emails",
-                ipa: "/prəˈmoʊʃənl ˈiːmeɪlz/",
+                word: "important dates",
+                ipa: "/ɪmˈpɔːrtnt deɪts/",
                 pos: "n. phr.",
-                meaning: "email quảng cáo, tiếp thị",
-                example: "I delete dozens of <strong>promotional emails</strong> every week."
+                meaning: "các ngày quan trọng (lịch thi, hạn nộp)",
+                example: "I write down all <strong>important dates</strong> from school emails."
               },
               {
-                word: "discount alerts",
-                ipa: "/ˈdɪskaʊnt əˈlɜːrts/",
+                word: "study schedule",
+                ipa: "/ˈstʌdi ˈskedʒuːl/",
                 pos: "n. phr.",
-                meaning: "thông báo giảm giá",
-                example: "Shopping apps send constant <strong>discount alerts</strong>."
+                meaning: "lịch học, thời khóa biểu",
+                example: "The department emails us about changes in our <strong>study schedule</strong>."
               },
               {
-                word: "inconvenient",
-                ipa: "/ˌɪnkənˈviːniənt/",
-                pos: "adj.",
-                meaning: "bất tiện, gây phiền",
-                example: "Too much junk mail is really <strong>inconvenient</strong>."
-              },
-              {
-                word: "junk mail",
-                ipa: "/dʒʌŋk meɪl/",
+                word: "confirmation emails",
+                ipa: "/ˌkɑːnfərˈmeɪʃn ˈiːmeɪlz/",
                 pos: "n. phr.",
-                meaning: "thư rác",
-                example: "I move annoying ads to the <strong>junk mail</strong> folder."
+                meaning: "email xác nhận (đơn hàng, tài khoản)",
+                example: "I always receive <strong>confirmation emails</strong> after shopping online."
               },
               {
-                word: "unsubscribe from",
-                ipa: "/ˌʌnsəbˈskraɪb frɒm/",
+                word: "register for an online account",
+                ipa: "/ˈredʒɪstər fɔːr ən ˈɑːnlaɪn əˈkaʊnt/",
                 pos: "v. phr.",
-                meaning: "hủy đăng ký nhận tin từ...",
-                example: "Sometimes I <strong>unsubscribe from</strong> stores I never visit."
+                meaning: "đăng ký một tài khoản trực tuyến",
+                example: "You get a code by email when you <strong>register for an online account</strong>."
               },
               {
-                word: "newsletters",
-                ipa: "/ˈnuːzletərz/",
-                pos: "n.",
-                meaning: "bản tin định kỳ qua email",
-                example: "I only keep English learning <strong>newsletters</strong>."
+                word: "buy something online",
+                ipa: "/baɪ ˈsʌmθɪŋ ˈɑːnlaɪn/",
+                pos: "v. phr.",
+                meaning: "mua thứ gì đó trên mạng",
+                example: "Stores send receipts whenever I <strong>buy something online</strong>."
               },
               {
-                word: "attachments",
-                ipa: "/əˈtætʃmənts/",
-                pos: "n.",
-                meaning: "tệp đính kèm",
-                example: "Class emails usually include PDF <strong>attachments</strong>."
+                word: "online services",
+                ipa: "/ˈɑːnlaɪn ˈsɜːrvɪsɪz/",
+                pos: "n. phr.",
+                meaning: "các dịch vụ trực tuyến",
+                example: "Banking apps and <strong>online services</strong> often notify me via email."
               }
             ]
           }
@@ -4199,165 +4199,165 @@ window.SPEAKING_TOPICS = [
         num: 1,
         prompt: "Do you often notice advertisements around you?",
         analysis: {
-          questionType: "Câu hỏi Yes/No về nhận thức hằng ngày ('Do you often notice...'). Áp dụng A-R-E (Yes + Reason → Street/Phone example → Reaction).",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~33–38 từ), gắn với cảnh chạy xe máy đi học hoặc lướt mạng xã hội."
+          questionType: "Câu hỏi Yes/No về tần suất chú ý ('Do you often notice...'). Khẳng định mức độ thường gặp, nêu nơi thấy và cảm nhận hai mặt (thú vị vs phiền toái).",
+          tense: "Hiện tại đơn ('Yes, quite often. I see...' hoặc 'Yes, definitely. I come across...').",
+          length: "3–4 câu cân bằng (B1 ~38 từ | B2 ~45 từ), phản ánh thực tế quảng cáo trên Facebook, TikTok, YouTube."
         },
         pitfalls: [
-          "Dùng nhầm 'advertisement' số ít không mạo từ khi nói chung (đúng: 'advertisements are everywhere').",
-          "Quên 'a' trong cụm 'ride a motorbike'.",
-          "Đọc nhầm từ 'advertisements' (trọng âm 2: /ədˈvɜːrtɪsmənts/ hoặc ngắn gọn 'ads' /ædz/)."
+          "Nhầm tính từ đuôi '-ing' và '-ed' ('annoying' dùng để mô tả quảng cáo gây phiền, không nói 'ads are annoyed').",
+          "Phát âm sai từ 'advertisements' (/ˌædvərˈtaɪzmənts/ hoặc /ədˈvɜːrtɪsmənts/) và 'interrupt' (/ˌɪntəˈrʌpt/).",
+          "Quên số nhiều khi nói chung ('advertisements', 'interesting products', 'special discounts')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Trả lời + Lý do)",
-                text: "Yes, I do, because advertisements are everywhere in my city."
+                label: "A (Khẳng định + Thời điểm thường thấy)",
+                text: "Yes, quite often. I see advertisements almost every day, especially when I use social media or watch videos online."
               },
               {
-                label: "E (Ví dụ thực tế - tái sử dụng 'ride a motorbike')",
-                text: "For example, I see big signs on the street when I ride a motorbike to school."
+                label: "Cảm nhận hai mặt (interesting vs annoying)",
+                text: "Some advertisements are interesting, but others can be annoying because they appear too frequently."
               },
               {
-                label: "Kết quả / Cảm nhận",
-                text: "Some funny ads always catch my eye."
+                label: "Phản ứng thực tế (skip them)",
+                text: "Sometimes, I just skip them."
               }
             ],
             modelAnswer:
-              "Yes, I do, because <strong>advertisements</strong> are everywhere in my city. For example, I see big signs on the street when I <strong>ride a motorbike</strong> to school. Some funny ads always <strong>catch my eye</strong>.",
+              "Yes, <strong>quite often</strong>. I see <strong>advertisements</strong> almost every day, especially when I use <strong>social media</strong> or watch videos online. Some advertisements are interesting, but others can be <strong>annoying</strong> because they <strong>appear too frequently</strong>. Sometimes, I just <strong>skip them</strong>.",
             vocab: [
+              {
+                word: "quite often",
+                ipa: "/kwaɪt ˈɔːfn/",
+                pos: "adv. phr.",
+                meaning: "khá thường xuyên",
+                example: "Yes, <strong>quite often</strong>, because I see ads every time I go online."
+              },
               {
                 word: "advertisements",
                 ipa: "/ədˈvɜːrtɪsmənts/",
                 pos: "n.",
                 meaning: "các mẩu quảng cáo",
-                example: "Colorful <strong>advertisements</strong> are everywhere in my city."
-              },
-              {
-                word: "ride a motorbike",
-                ipa: "/raɪd ə ˈmoʊtərbaɪk/",
-                pos: "v. phr.",
-                meaning: "chạy xe máy",
-                example: "I see huge signs when I <strong>ride a motorbike</strong> to school."
-              },
-              {
-                word: "catch my eye",
-                ipa: "/kætʃ maɪ aɪ/",
-                pos: "v. phr.",
-                meaning: "thu hút ánh nhìn của tôi",
-                example: "Funny posters always <strong>catch my eye</strong> at traffic lights."
-              },
-              {
-                word: "big signs",
-                ipa: "/bɪɡ saɪnz/",
-                pos: "n. phr.",
-                meaning: "những tấm biển lớn",
-                example: "There are <strong>big signs</strong> above many shops downtown."
-              },
-              {
-                word: "on the street",
-                ipa: "/ɒn ðə striːt/",
-                pos: "adv. phr.",
-                meaning: "trên đường phố",
-                example: "You can see coffee ads <strong>on the street</strong> every morning."
-              },
-              {
-                word: "funny ads",
-                ipa: "/ˈfʌni ædz/",
-                pos: "n. phr.",
-                meaning: "những quảng cáo hài hước",
-                example: "People love sharing <strong>funny ads</strong> with their friends."
-              },
-              {
-                word: "bright colors",
-                ipa: "/braɪt ˈkʌlərz/",
-                pos: "n. phr.",
-                meaning: "màu sắc tươi sáng, nổi bật",
-                example: "Good posters use <strong>bright colors</strong> to get attention."
-              },
-              {
-                word: "new products",
-                ipa: "/nuː ˈprɒdʌkts/",
-                pos: "n. phr.",
-                meaning: "các sản phẩm mới",
-                example: "Ads help us learn about <strong>new products</strong>."
-              }
-            ]
-          },
-          b2: {
-            strategy: [
-              {
-                label: "A + R (Mở đầu khẳng định - Definitely + daily routine)",
-                text: "Chắc chắn rồi, gần như không thể phớt lờ quảng cáo trong nhịp sinh hoạt hằng ngày (daily routine)."
-              },
-              {
-                label: "E (Ví dụ kết hợp social media & đường phố)",
-                text: "Khi lướt mạng xã hội (social media) hoặc đi dạo trung tâm, áp phích bắt mắt (eye-catching) hiện ra khắp nơi (pop up)."
-              },
-              {
-                label: "Cảm nhận (Honestly + enjoyable)",
-                text: "Thú thật một số quảng cáo sáng tạo xem cũng khá thú vị (enjoyable)."
-              }
-            ],
-            modelAnswer:
-              "<strong>Definitely</strong>, it is almost impossible to ignore ads in our <strong>daily routine</strong>. For example, whenever I scroll through <strong>social media</strong> or walk downtown, <strong>eye-catching</strong> posters <strong>pop up</strong> everywhere. Honestly, some creative ones are quite <strong>enjoyable</strong> to watch.",
-            vocab: [
-              {
-                word: "daily routine",
-                ipa: "/ˈdeɪli ruːˈtiːn/",
-                pos: "n. phr.",
-                meaning: "nhịp sinh hoạt hằng ngày",
-                example: "We bump into ads everywhere in our <strong>daily routine</strong>."
+                example: "I see <strong>advertisements</strong> almost every day on my phone."
               },
               {
                 word: "social media",
                 ipa: "/ˈsoʊʃl ˈmiːdiə/",
                 pos: "n. phr.",
                 meaning: "mạng xã hội",
-                example: "Brands put short ads all over <strong>social media</strong>."
+                example: "Many ads show up when I use <strong>social media</strong>."
               },
               {
-                word: "eye-catching",
-                ipa: "/ˈaɪ kætʃɪŋ/",
+                word: "annoying",
+                ipa: "/əˈnɔɪɪŋ/",
                 pos: "adj.",
-                meaning: "bắt mắt, thu hút ánh nhìn",
-                example: "Companies design <strong>eye-catching</strong> posters near malls."
+                meaning: "gây khó chịu, phiền toái",
+                example: "Long ads before a short video can be really <strong>annoying</strong>."
               },
               {
-                word: "pop up",
-                ipa: "/pɒp ʌp/",
-                pos: "phr. v.",
-                meaning: "bất ngờ hiện ra, xuất hiện",
-                example: "Banner ads <strong>pop up</strong> whenever I open an app."
-              },
-              {
-                word: "enjoyable",
-                ipa: "/ɪnˈdʒɔɪəbl/",
-                pos: "adj.",
-                meaning: "thú vị, dễ chịu",
-                example: "Creative holiday commercials are actually quite <strong>enjoyable</strong>."
-              },
-              {
-                word: "impossible to ignore",
-                ipa: "/ɪmˈpɒsəbl tuː ɪɡˈnɔːr/",
-                pos: "adj. phr.",
-                meaning: "không thể ngó lơ / bỏ qua",
-                example: "Bright screens at traffic stops are <strong>impossible to ignore</strong>."
-              },
-              {
-                word: "catchy music",
-                ipa: "/ˈkætʃi ˈmjuːzɪk/",
-                pos: "n. phr.",
-                meaning: "nhạc quảng cáo bắt tai",
-                example: "Many drink ads use <strong>catchy music</strong>."
-              },
-              {
-                word: "target young people",
-                ipa: "/ˈtɑːrɡɪt jʌŋ ˈpiːpl/",
+                word: "appear too frequently",
+                ipa: "/əˈpɪr tuː ˈfriːkwəntli/",
                 pos: "v. phr.",
-                meaning: "nhắm tới giới trẻ",
-                example: "Most snack commercials <strong>target young people</strong>."
+                meaning: "xuất hiện quá thường xuyên",
+                example: "Some commercials are boring because they <strong>appear too frequently</strong>."
+              },
+              {
+                word: "skip them",
+                ipa: "/skɪp ðem/",
+                pos: "v. phr.",
+                meaning: "bỏ qua chúng",
+                example: "When ads pop up on YouTube, I usually wait and <strong>skip them</strong>."
+              },
+              {
+                word: "watch videos online",
+                ipa: "/wɑːtʃ ˈvɪdioʊz ˈɑːnlaɪn/",
+                pos: "v. phr.",
+                meaning: "xem video trực tuyến",
+                example: "I notice a lot of ads when I <strong>watch videos online</strong>."
+              },
+              {
+                word: "interesting",
+                ipa: "/ˈɪntrəstɪŋ/",
+                pos: "adj.",
+                meaning: "thú vị, hấp dẫn",
+                example: "Some funny ads are quite <strong>interesting</strong> to watch."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Mở đầu mạnh + cụm động từ 'come across')",
+                text: "Yes, definitely. I come across advertisements almost everywhere, especially on social media platforms like Facebook, TikTok, and YouTube."
+              },
+              {
+                label: "Mặt tích cực (catch my attention + special discounts)",
+                text: "Một số thu hút sự chú ý (catch my attention) vì giới thiệu sản phẩm thú vị hoặc giảm giá đặc biệt (special discounts)."
+              },
+              {
+                label: "Mặt hạn chế (However + find them annoying + interrupt)",
+                text: "Tuy nhiên đôi lúc thấy phiền (find them annoying) vì chúng làm gián đoạn (interrupt) video đang xem."
+              }
+            ],
+            modelAnswer:
+              "<strong>Yes, definitely.</strong> I <strong>come across</strong> advertisements almost everywhere, especially on <strong>social media platforms</strong> like Facebook, TikTok, and YouTube. Some of them <strong>catch my attention</strong> because they introduce interesting products or <strong>special discounts</strong>. <strong>However</strong>, I sometimes <strong>find them annoying</strong> because they <strong>interrupt</strong> the videos I'm watching.",
+            vocab: [
+              {
+                word: "come across",
+                ipa: "/kʌm əˈkrɔːs/",
+                pos: "phr. v.",
+                meaning: "tình cờ bắt gặp",
+                example: "I <strong>come across</strong> advertisements almost everywhere I go."
+              },
+              {
+                word: "social media platforms",
+                ipa: "/ˈsoʊʃl ˈmiːdiə ˈplætfɔːrmz/",
+                pos: "n. phr.",
+                meaning: "các nền tảng mạng xã hội",
+                example: "Brands advertise heavily on <strong>social media platforms</strong>."
+              },
+              {
+                word: "catch my attention",
+                ipa: "/kætʃ maɪ əˈtenʃn/",
+                pos: "v. phr.",
+                meaning: "thu hút sự chú ý của tôi",
+                example: "Creative product videos easily <strong>catch my attention</strong>."
+              },
+              {
+                word: "special discounts",
+                ipa: "/ˈspeʃl ˈdɪskaʊnts/",
+                pos: "n. phr.",
+                meaning: "các ưu đãi giảm giá đặc biệt",
+                example: "Students often click on ads offering <strong>special discounts</strong>."
+              },
+              {
+                word: "find them annoying",
+                ipa: "/faɪnd ðem əˈnɔɪɪŋ/",
+                pos: "v. phr.",
+                meaning: "cảm thấy chúng gây khó chịu",
+                example: "I sometimes <strong>find them annoying</strong> when I am in a hurry."
+              },
+              {
+                word: "interrupt",
+                ipa: "/ˌɪntəˈrʌpt/",
+                pos: "v.",
+                meaning: "làm gián đoạn, chen ngang",
+                example: "Mid-video ads often <strong>interrupt</strong> the clips I'm watching."
+              },
+              {
+                word: "introduce",
+                ipa: "/ˌɪntrəˈduːs/",
+                pos: "v.",
+                meaning: "giới thiệu",
+                example: "Good commercials <strong>introduce</strong> useful new products clearly."
+              },
+              {
+                word: "almost everywhere",
+                ipa: "/ˈɔːlmoʊst ˈevriwer/",
+                pos: "adv. phr.",
+                meaning: "gần như ở khắp mọi nơi",
+                example: "Digital ads appear <strong>almost everywhere</strong> nowadays."
               }
             ]
           }
@@ -4368,165 +4368,165 @@ window.SPEAKING_TOPICS = [
         num: 2,
         prompt: "Where do you usually see or hear advertisements?",
         analysis: {
-          questionType: "Câu hỏi nơi chốn & thói quen ('Where do you usually...'). Áp dụng A-R-E (Main places + Reason → Specific example → Extra place/Feeling).",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~35–39 từ), nhắc cả kênh online (TikTok/YouTube) lẫn ngoài đời (biển quảng cáo, radio trên taxi)."
+          questionType: "Câu hỏi nơi chốn & thói quen ('Where do you usually...'). Kể các kênh online (mạng xã hội, YouTube, TikTok) rồi mở rộng sang ngoài đời (biển quảng cáo, trung tâm thương mại).",
+          tense: "Hiện tại đơn ('I usually see...' hoặc 'I mostly see...').",
+          length: "2–3 câu rõ ràng (B1 ~24 từ | B2 ~47 từ), liệt kê cụ thể địa điểm trực tuyến và ngoài trời."
         },
         pitfalls: [
-          "Dùng sai giới từ với nền tảng mạng xã hội (đúng: 'on TikTok and YouTube', 'on online platforms', không dùng 'in YouTube').",
-          "Quên trả lời cả vế 'or hear' (có thể nhắc nhạc/giọng nói video hoặc radio trên taxi).",
-          "Quên '-s' trong 'billboards', 'platforms', 'ads'."
+          "Dùng sai giới từ địa điểm: 'on social media / websites', 'along the streets', 'in shopping malls'.",
+          "Dùng sai 'advertisements of clothes' thay vì tự nhiên là 'advertisements for clothes, food, and electronic products'.",
+          "Quên '-s' trong danh từ số nhiều ('platforms', 'websites', 'billboards', 'shopping malls')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Nơi thấy nhiều nhất + Lý do)",
-                text: "I usually see ads on TikTok and YouTube because I use my phone every day."
+                label: "A (Nơi thấy nhiều nhất - social media)",
+                text: "I usually see advertisements on social media, especially Facebook and TikTok."
               },
               {
-                label: "E (Ví dụ quen thuộc - For example)",
-                text: "Quảng cáo ngắn chạy trước video nhạc: For example, short ads often play before my music videos."
+                label: "E (Kênh xem video trực tuyến)",
+                text: "I also see them when watching YouTube videos"
               },
               {
-                label: "Mở rộng ngoài trời (Tái sử dụng 'go outside')",
-                text: "Thấy thêm biển quảng cáo lớn khi ra ngoài: I also see big billboards when I go outside."
+                label: "Mở rộng ngoài đời thực (shopping malls)",
+                text: "or walking around shopping malls."
               }
             ],
             modelAnswer:
-              "I usually see ads on <strong>TikTok and YouTube</strong> because I use my phone every day. For example, short ads often play before my music videos. I also see big <strong>billboards</strong> when I <strong>go outside</strong>.",
+              "I usually see advertisements on <strong>social media</strong>, especially Facebook and TikTok. I also see them when <strong>watching YouTube videos</strong> or <strong>walking around</strong> <strong>shopping malls</strong>.",
             vocab: [
               {
-                word: "TikTok and YouTube",
-                ipa: "/ˈtɪktɒk ænd ˈjuːtuːb/",
+                word: "social media",
+                ipa: "/ˈsoʊʃl ˈmiːdiə/",
                 pos: "n. phr.",
-                meaning: "nền tảng TikTok và YouTube",
-                example: "I usually see video ads on <strong>TikTok and YouTube</strong>."
+                meaning: "mạng xã hội",
+                example: "I usually see advertisements on <strong>social media</strong> every day."
+              },
+              {
+                word: "watching YouTube videos",
+                ipa: "/ˈwɑːtʃɪŋ ˈjuːtuːb ˈvɪdioʊz/",
+                pos: "v. phr.",
+                meaning: "xem video trên YouTube",
+                example: "Short ads often play when I am <strong>watching YouTube videos</strong>."
+              },
+              {
+                word: "walking around",
+                ipa: "/ˈwɔːkɪŋ əˈraʊnd/",
+                pos: "v. phr.",
+                meaning: "đi dạo quanh",
+                example: "I see colorful posters when <strong>walking around</strong> the mall."
+              },
+              {
+                word: "shopping malls",
+                ipa: "/ˈʃɑːpɪŋ mɔːlz/",
+                pos: "n. phr.",
+                meaning: "các trung tâm thương mại",
+                example: "Big <strong>shopping malls</strong> display ads on bright screens."
+              },
+              {
+                word: "advertisements",
+                ipa: "/ədˈvɜːrtɪsmənts/",
+                pos: "n.",
+                meaning: "quảng cáo",
+                example: "There are <strong>advertisements</strong> on almost every app I use."
+              },
+              {
+                word: "Facebook and TikTok",
+                ipa: "/ˈfeɪsbʊk ænd ˈtɪktɑːk/",
+                pos: "n. phr.",
+                meaning: "nền tảng Facebook và TikTok",
+                example: "Young people see lots of ads on <strong>Facebook and TikTok</strong>."
+              },
+              {
+                word: "on TV",
+                ipa: "/ɑːn ˌtiːˈviː/",
+                pos: "adv. phr.",
+                meaning: "trên truyền hình",
+                example: "My parents still watch many commercials <strong>on TV</strong>."
               },
               {
                 word: "billboards",
                 ipa: "/ˈbɪlbɔːrdz/",
                 pos: "n.",
-                meaning: "biển quảng cáo cỡ lớn ngoài trời",
-                example: "There are tall <strong>billboards</strong> along main streets."
-              },
-              {
-                word: "go outside",
-                ipa: "/ɡoʊ ˈaʊtsaɪd/",
-                pos: "v. phr.",
-                meaning: "đi ra ngoài",
-                example: "I see posters at bus stops when I <strong>go outside</strong>."
-              },
-              {
-                word: "music videos",
-                ipa: "/ˈmjuːzɪk ˈvɪdioʊz/",
-                pos: "n. phr.",
-                meaning: "các video ca nhạc",
-                example: "Short ads always play before my <strong>music videos</strong>."
-              },
-              {
-                word: "on TV",
-                ipa: "/ɒn ˌtiːˈviː/",
-                pos: "adv. phr.",
-                meaning: "trên truyền hình",
-                example: "My parents still see many commercials <strong>on TV</strong>."
-              },
-              {
-                word: "on the radio",
-                ipa: "/ɒn ðə ˈreɪdioʊ/",
-                pos: "adv. phr.",
-                meaning: "trên đài phát thanh",
-                example: "Drivers often hear local ads <strong>on the radio</strong>."
-              },
-              {
-                word: "shopping malls",
-                ipa: "/ˈʃɒpɪŋ mɔːlz/",
-                pos: "n. phr.",
-                meaning: "các trung tâm thương mại",
-                example: "Big <strong>shopping malls</strong> play video ads on huge screens."
-              },
-              {
-                word: "skip the ad",
-                ipa: "/skɪp ði æd/",
-                pos: "v. phr.",
-                meaning: "bỏ qua quảng cáo",
-                example: "I usually wait five seconds to <strong>skip the ad</strong>."
+                meaning: "biển quảng cáo cỡ lớn",
+                example: "There are huge <strong>billboards</strong> near busy crossroads."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - Well, I tend to...)",
-                text: "Thường thấy nhất trên các nền tảng trực tuyến (online platforms) như YouTube, TikTok vì hay dành thời gian rảnh ở đó."
+                label: "A (Kênh trực tuyến chính)",
+                text: "I mostly see advertisements on social media platforms and websites."
               },
               {
-                label: "E (Ví dụ + tái sử dụng 'inconvenient')",
-                text: "Quảng cáo video bất ngờ chen giữa video (pop up mid-video), điều đó khá bất tiện (inconvenient)."
+                label: "E (Ví dụ sản phẩm hay thấy khi lướt TikTok/YouTube)",
+                text: "For example, when I watch YouTube videos or scroll through TikTok, I often see advertisements for clothes, food, and electronic products."
               },
               {
-                label: "Bổ sung vế 'hear'",
-                text: "Thỉnh thoảng còn nghe quảng cáo radio khi đi taxi."
+                label: "Mở rộng ngoài trời (Apart from that + large billboards)",
+                text: "Dùng 'Apart from that' để kể thêm biển quảng cáo lớn dọc đường phố (large billboards along the streets) và trong trung tâm thương mại."
               }
             ],
             modelAnswer:
-              "<strong>Well, I tend to</strong> see ads most on <strong>online platforms</strong> like YouTube and TikTok because I spend my free time there. For example, video ads often <strong>pop up</strong> mid-video, <strong>which</strong> feels quite <strong>inconvenient</strong>. Sometimes I also hear radio ads in taxis.",
+              "I mostly see advertisements on <strong>social media platforms</strong> and websites. For example, when I watch YouTube videos or <strong>scroll through</strong> TikTok, I often see <strong>advertisements for</strong> clothes, food, and <strong>electronic products</strong>. <strong>Apart from that</strong>, I sometimes see <strong>large billboards</strong> <strong>along the streets</strong> or advertisements in <strong>shopping malls</strong>.",
             vocab: [
               {
-                word: "online platforms",
-                ipa: "/ˈɒnlaɪn ˈplætfɔːrmz/",
+                word: "social media platforms",
+                ipa: "/ˈsoʊʃl ˈmiːdiə ˈplætfɔːrmz/",
                 pos: "n. phr.",
-                meaning: "các nền tảng trực tuyến",
-                example: "Brands spend a lot on <strong>online platforms</strong> like TikTok."
+                meaning: "các nền tảng mạng xã hội",
+                example: "I mostly see ads on <strong>social media platforms</strong> and websites."
               },
               {
-                word: "pop up",
-                ipa: "/pɒp ʌp/",
+                word: "scroll through",
+                ipa: "/skroʊl θruː/",
                 pos: "phr. v.",
-                meaning: "bật lên, chen ngang bất ngờ",
-                example: "Video ads often <strong>pop up</strong> right in the middle of a song."
+                meaning: "lướt xem (trên màn hình)",
+                example: "Whenever I <strong>scroll through</strong> TikTok, I see new fashion ads."
               },
               {
-                word: "inconvenient",
-                ipa: "/ˌɪnkənˈviːniənt/",
-                pos: "adj.",
-                meaning: "bất tiện, gây gián đoạn",
-                example: "Long ads before a short clip feel really <strong>inconvenient</strong>."
-              },
-              {
-                word: "radio ads",
-                ipa: "/ˈreɪdioʊ ædz/",
+                word: "advertisements for",
+                ipa: "/ədˈvɜːrtɪsmənts fɔːr/",
                 pos: "n. phr.",
-                meaning: "quảng cáo trên đài phát thanh",
-                example: "Passengers often hear <strong>radio ads</strong> inside taxis."
+                meaning: "quảng cáo cho (sản phẩm gì)",
+                example: "I often see <strong>advertisements for</strong> clothes and street food."
               },
               {
-                word: "sponsored posts",
-                ipa: "/ˈspɒnsərd poʊsts/",
+                word: "electronic products",
+                ipa: "/ɪˌlekˈtrɑːnɪk ˈprɑːdʌkts/",
                 pos: "n. phr.",
-                meaning: "bài đăng được tài trợ (quảng cáo)",
-                example: "My feed shows many <strong>sponsored posts</strong> every day."
+                meaning: "các sản phẩm điện tử",
+                example: "Tech brands promote <strong>electronic products</strong> on YouTube."
               },
               {
-                word: "livestream sales",
-                ipa: "/ˈlaɪvstriːm seɪlz/",
+                word: "apart from that",
+                ipa: "/əˈpɑːrt frʌm ðæt/",
+                pos: "phr.",
+                meaning: "ngoài ra, bên cạnh đó",
+                example: "<strong>Apart from that</strong>, I also notice posters at bus stops."
+              },
+              {
+                word: "large billboards",
+                ipa: "/lɑːrdʒ ˈbɪlbɔːrdz/",
                 pos: "n. phr.",
-                meaning: "buổi phát trực tiếp bán hàng",
-                example: "<strong>Livestream sales</strong> are a huge trend in Vietnam."
+                meaning: "các biển quảng cáo cỡ lớn",
+                example: "There are <strong>large billboards</strong> lighting up the main streets."
               },
               {
-                word: "interrupt",
-                ipa: "/ˌɪntəˈrʌpt/",
-                pos: "v.",
-                meaning: "làm gián đoạn",
-                example: "Too many commercials <strong>interrupt</strong> my favorite shows."
+                word: "along the streets",
+                ipa: "/əˈlɔːŋ ðə striːts/",
+                pos: "adv. phr.",
+                meaning: "dọc theo các con đường",
+                example: "I see colorful banners <strong>along the streets</strong> on my way home."
               },
               {
-                word: "outdoor billboards",
-                ipa: "/ˈaʊtdɔːr ˈbɪlbɔːrdz/",
-                pos: "n. phr.",
-                meaning: "biển quảng cáo ngoài trời",
-                example: "Huge <strong>outdoor billboards</strong> light up city streets at night."
+                word: "websites",
+                ipa: "/ˈwebsaɪts/",
+                pos: "n.",
+                meaning: "các trang web",
+                example: "Banner ads appear on almost all news <strong>websites</strong>."
               }
             ]
           }
@@ -4537,165 +4537,165 @@ window.SPEAKING_TOPICS = [
         num: 3,
         prompt: "Have you ever bought something because of an advertisement?",
         analysis: {
-          questionType: "Câu hỏi trải nghiệm quá khứ ('Have you ever bought...'). Áp dụng A-R-E kể lại 1 lần mua đồ gần đây.",
-          tense: "Hiện tại hoàn thành mở đầu ('Yes, I have.') + Quá khứ đơn kể chuyện ('bought', 'had', 'arrived', 'felt', 'turned out').",
-          length: "3 câu ngắn gọn (~33–38 từ), dùng món đồ quen thuộc như ốp điện thoại hoặc sạc dự phòng."
+          questionType: "Câu hỏi trải nghiệm quá khứ ('Have you ever bought...'). Xác nhận bằng Hiện tại hoàn thành rồi kể lại câu chuyện mua hàng bằng Quá khứ đơn.",
+          tense: "Hiện tại hoàn thành mở đầu ('Yes, I have.') + Quá khứ đơn kể trải nghiệm ('bought', 'looked', 'were', 'showed', 'offered', 'decided', 'worked').",
+          length: "4–5 câu có cốt truyện rõ ràng (B1 ~42 từ | B2 ~61 từ), gồm món đồ đã mua, lý do bị thu hút và kết quả hài lòng."
         },
         pitfalls: [
-          "Quên chuyển sang Quá khứ đơn khi kể thời điểm cụ thể ('Last month, I buy...' → sai; đúng: 'Last month, I bought...').",
-          "Quên mạo từ 'a' trước danh từ đếm được số ít ('a phone case', 'a big discount', 'a portable charger').",
-          "Chia sai quá khứ của 'feel' thành 'feeled' (đúng: 'felt')."
+          "Quên dùng V-ing sau 'remember' khi nhớ lại việc đã làm trong quá khứ ('I remember buying...', không dùng 'I remember to buy').",
+          "Quên chuyển động từ sang Quá khứ đơn khi kể chuyện ('bought', 'showed', 'offered', 'became', 'decided', 'didn't regret').",
+          "Quên '-s' trong cụm 'a pair of shoes' và 'a pair of headphones'."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + E (Trả lời thẳng + Món đồ đã mua tháng trước)",
-                text: "Yes, I have. Last month, I bought a phone case after seeing a fun ad on TikTok."
+                label: "A + E (Xác nhận + Kể món đồ đã mua)",
+                text: "Yes, I have. I remember buying a pair of shoes after seeing an advertisement on Facebook."
               },
               {
-                label: "R (Lý do mua - tái sử dụng 'save money')",
-                text: "Có giảm giá lớn nên tiết kiệm được tiền: It had a big discount, so I could save money."
+                label: "R (Lý do thu hút - looked nice & on sale)",
+                text: "The shoes looked really nice, and they were on sale at that time."
               },
               {
-                label: "Cảm xúc (Tái sử dụng 'feel very happy' ở quá khứ)",
-                text: "When it arrived, I felt very happy."
+                label: "Kết quả & Cảm xúc (Luckily + happy with my purchase)",
+                text: "Luckily, the quality was quite good, so I was happy with my purchase."
               }
             ],
             modelAnswer:
-              "Yes, I have. Last month, I bought a <strong>phone case</strong> after seeing a fun ad on TikTok. It had a <strong>big discount</strong>, so I could <strong>save money</strong>. When it arrived, I <strong>felt very happy</strong>.",
+              "Yes, I have. I <strong>remember buying</strong> a <strong>pair of shoes</strong> after seeing an advertisement on Facebook. The shoes looked really nice, and they were <strong>on sale</strong> at that time. <strong>Luckily</strong>, the <strong>quality</strong> was quite good, so I was <strong>happy with my purchase</strong>.",
             vocab: [
               {
-                word: "phone case",
-                ipa: "/foʊn keɪs/",
-                pos: "n. phr.",
-                meaning: "ốp lưng điện thoại",
-                example: "Last month, I bought a cute <strong>phone case</strong> online."
-              },
-              {
-                word: "big discount",
-                ipa: "/bɪɡ ˈdɪskaʊnt/",
-                pos: "n. phr.",
-                meaning: "mức giảm giá lớn",
-                example: "The shop offered a <strong>big discount</strong> on weekends."
-              },
-              {
-                word: "save money",
-                ipa: "/seɪv ˈmʌni/",
+                word: "remember buying",
+                ipa: "/rɪˈmembər ˈbaɪɪŋ/",
                 pos: "v. phr.",
-                meaning: "tiết kiệm tiền",
-                example: "Buying during a sale helped me <strong>save money</strong>."
+                meaning: "nhớ đã từng mua",
+                example: "I <strong>remember buying</strong> a nice jacket after seeing a Facebook ad."
               },
               {
-                word: "felt very happy",
-                ipa: "/felt ˈveri ˈhæpi/",
-                pos: "v. phr.",
-                meaning: "đã cảm thấy rất vui",
-                example: "When the box arrived, I <strong>felt very happy</strong>."
-              },
-              {
-                word: "buy online",
-                ipa: "/baɪ ˈɒnlaɪn/",
-                pos: "v. phr.",
-                meaning: "mua hàng trực tuyến",
-                example: "Young people often <strong>buy online</strong> after seeing videos."
-              },
-              {
-                word: "free shipping",
-                ipa: "/friː ˈʃɪpɪŋ/",
+                word: "pair of shoes",
+                ipa: "/per əv ʃuːz/",
                 pos: "n. phr.",
-                meaning: "miễn phí vận chuyển",
-                example: "The store gave me a <strong>free shipping</strong> ticket."
+                meaning: "một đôi giày",
+                example: "I bought a <strong>pair of shoes</strong> online last month."
               },
               {
-                word: "good quality",
-                ipa: "/ɡʊd ˈkwɒləti/",
-                pos: "n. phr.",
-                meaning: "chất lượng tốt",
-                example: "The product looked nice and had <strong>good quality</strong>."
+                word: "on sale",
+                ipa: "/ɑːn seɪl/",
+                pos: "adj. phr.",
+                meaning: "đang giảm giá",
+                example: "The shoes were <strong>on sale</strong> at that time, so I ordered them."
               },
               {
-                word: "special sale",
-                ipa: "/ˈspeʃl seɪl/",
-                pos: "n. phr.",
-                meaning: "đợt giảm giá đặc biệt",
-                example: "I ordered new shoes during a <strong>special sale</strong>."
+                word: "at that time",
+                ipa: "/æt ðæt taɪm/",
+                pos: "adv. phr.",
+                meaning: "vào thời điểm đó",
+                example: "I needed new sneakers <strong>at that time</strong>."
+              },
+              {
+                word: "luckily",
+                ipa: "/ˈlʌkɪli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Luckily</strong>, the shoes fit me well and looked great."
+              },
+              {
+                word: "quality",
+                ipa: "/ˈkwɑːləti/",
+                pos: "n.",
+                meaning: "chất lượng",
+                example: "The <strong>quality</strong> was quite good for the price."
+              },
+              {
+                word: "happy with my purchase",
+                ipa: "/ˈhæpi wɪð maɪ ˈpɜːrtʃəs/",
+                pos: "adj. phr.",
+                meaning: "hài lòng với món đồ mình đã mua",
+                example: "The bag arrived quickly, and I was very <strong>happy with my purchase</strong>."
+              },
+              {
+                word: "advertisement",
+                ipa: "/ˌædvərˈtaɪzmənt/",
+                pos: "n.",
+                meaning: "mẩu quảng cáo",
+                example: "I clicked on the link after seeing an <strong>advertisement</strong> on Facebook."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + E (Mở đầu tự nhiên - Yes, I have, actually + tái sử dụng 'portable charger')",
-                text: "Tháng trước mình chốt mua (ended up buying) một cục sạc dự phòng sau khi xem quảng cáo TikTok rất thuyết phục (convincing)."
+                label: "A + E (Mở đầu kể chuyện - There was a time when...)",
+                text: "Yes, I have. There was a time when I bought a pair of headphones after seeing an advertisement on Facebook."
               },
               {
-                label: "R (Lý do - tái sử dụng 'affordable')",
-                text: "Giá rất phải chăng (affordable) khi dùng voucher."
+                label: "R (Điểm thuyết phục + Kiểm tra đánh giá khách hàng)",
+                text: "Quảng cáo giới thiệu tính năng (features) và ưu đãi giảm giá (special discount) khiến mình hứng thú; sau khi xem đánh giá khách hàng (customer reviews) thì quyết định mua."
               },
               {
-                label: "Kết quả (, which... + a little reward)",
-                text: "Cảm giác như một phần thưởng nhỏ (a little reward) và hóa ra (turned out) cực kỳ hữu ích."
+                label: "Kết quả (Fortunately + didn't regret my decision)",
+                text: "May mắn là tai nghe hoạt động khá tốt nên không hối hận với quyết định của mình."
               }
             ],
             modelAnswer:
-              "<strong>Yes, I have, actually.</strong> Last month, I <strong>ended up buying</strong> a <strong>portable charger</strong> after seeing a <strong>convincing</strong> TikTok ad. It was really <strong>affordable</strong> with a voucher, <strong>which</strong> felt like <strong>a little reward</strong> and <strong>turned out</strong> super useful.",
+              "Yes, I have. <strong>There was a time when</strong> I bought a <strong>pair of headphones</strong> after seeing an advertisement on Facebook. The advertisement showed some of their <strong>features</strong> and <strong>offered a special discount</strong>, so I <strong>became interested in</strong> the product. After checking a few <strong>customer reviews</strong>, I decided to buy them. <strong>Fortunately</strong>, they worked quite well, so I <strong>didn't regret my decision</strong>.",
             vocab: [
               {
-                word: "ended up buying",
-                ipa: "/ˈendɪd ʌp ˈbaɪɪŋ/",
+                word: "there was a time when",
+                ipa: "/ðer wʌz ə taɪm wen/",
+                pos: "phr.",
+                meaning: "đã có một lần khi mà...",
+                example: "<strong>There was a time when</strong> I bought a gadget from a Facebook ad."
+              },
+              {
+                word: "pair of headphones",
+                ipa: "/per əv ˈhedfoʊnz/",
+                pos: "n. phr.",
+                meaning: "một chiếc tai nghe chụp tai",
+                example: "I ordered a wireless <strong>pair of headphones</strong> for studying."
+              },
+              {
+                word: "features",
+                ipa: "/ˈfiːtʃərz/",
+                pos: "n.",
+                meaning: "các tính năng",
+                example: "The short video showed all the useful <strong>features</strong> of the product."
+              },
+              {
+                word: "offered a special discount",
+                ipa: "/ˈɔːfərd ə ˈspeʃl ˈdɪskaʊnt/",
                 pos: "v. phr.",
-                meaning: "cuối cùng đã quyết định mua",
-                example: "I <strong>ended up buying</strong> a backpack after watching a review."
+                meaning: "đưa ra ưu đãi giảm giá đặc biệt",
+                example: "The shop <strong>offered a special discount</strong> for first-time buyers."
               },
               {
-                word: "portable charger",
-                ipa: "/ˈpɔːrtəbl ˈtʃɑːrdʒər/",
+                word: "became interested in",
+                ipa: "/bɪˈkeɪm ˈɪntrəstɪd ɪn/",
+                pos: "v. phr.",
+                meaning: "trở nên hứng thú với",
+                example: "I <strong>became interested in</strong> the product after watching the demo."
+              },
+              {
+                word: "customer reviews",
+                ipa: "/ˈkʌstəmər rɪˈvjuːz/",
                 pos: "n. phr.",
-                meaning: "sạc dự phòng cầm tay",
-                example: "I ordered a slim <strong>portable charger</strong> for my trips."
+                meaning: "đánh giá của khách hàng",
+                example: "I always read <strong>customer reviews</strong> before buying anything online."
               },
               {
-                word: "convincing",
-                ipa: "/kənˈvɪnsɪŋ/",
-                pos: "adj.",
-                meaning: "có sức thuyết phục",
-                example: "The short demo video looked very <strong>convincing</strong>."
+                word: "fortunately",
+                ipa: "/ˈfɔːrtʃənətli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Fortunately</strong>, the headphones worked even better than expected."
               },
               {
-                word: "affordable",
-                ipa: "/əˈfɔːrdəbl/",
-                pos: "adj.",
-                meaning: "hợp túi tiền, giá phải chăng",
-                example: "It was very <strong>affordable</strong> for students with a voucher."
-              },
-              {
-                word: "a little reward",
-                ipa: "/ə ˈlɪtl rɪˈwɔːrd/",
-                pos: "n. phr.",
-                meaning: "một phần thưởng nhỏ cho bản thân",
-                example: "Buying something nice after exams feels like <strong>a little reward</strong>."
-              },
-              {
-                word: "turned out",
-                ipa: "/tɜːrnd aʊt/",
-                pos: "phr. v.",
-                meaning: "hóa ra, kết quả là",
-                example: "The product <strong>turned out</strong> to be really durable."
-              },
-              {
-                word: "impulse buy",
-                ipa: "/ˈɪmpʌls baɪ/",
-                pos: "n. phr.",
-                meaning: "món đồ mua ngẫu hứng nhất thời",
-                example: "Flash sales often lead to an <strong>impulse buy</strong>."
-              },
-              {
-                word: "worth every penny",
-                ipa: "/wɜːrθ ˈevri ˈpeni/",
-                pos: "adj. phr.",
-                meaning: "đáng đồng tiền bát gạo",
-                example: "Luckily, the headphones were <strong>worth every penny</strong>."
+                word: "regret my decision",
+                ipa: "/rɪˈɡret maɪ dɪˈsɪʒn/",
+                pos: "v. phr.",
+                meaning: "hối hận về quyết định của mình",
+                example: "The quality was great, so I didn't <strong>regret my decision</strong>."
               }
             ]
           }

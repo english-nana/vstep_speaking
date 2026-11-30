@@ -31,21 +31,23 @@
     "food", "photos", "pictures", "memories", "relax", "relaxing", "experience", "budget",
     "affordable", "itinerary", "luggage", "suitcase", "camera", "charger", "flight", "bus",
     "train", "festival", "scenery", "sightseeing", "memorable", "unforgettable", "north",
-    "south", "region", "countryside", "nature", "air", "fresh", "sunscreen", "medicine",
+    "south", "region", "countryside", "nature", "air", "fresh", "sunscreen", "medicine", "medicines",
+    "toiletries", "documents", "checklist", "charged", "directions", "floating", "markets", "tourists", "costs",
     "mood", "affect", "affects", "daily", "activity", "activities", "rain", "rains", "noon", "evening", "outdoors",
-    "ai", "app", "apps", "application", "applications", "tool", "tools", "chatgpt", "technology",
-    "smart", "grammar", "writing", "homework", "translate", "translation", "brainstorm", "summarize",
-    "student", "students", "popular", "office", "tasks", "digital",
+    "ai", "app", "apps", "application", "applications", "tool", "tools", "chatgpt", "gemini", "chatbot", "technology",
+    "smart", "grammar", "writing", "homework", "translate", "translation", "brainstorm", "summarize", "expression", "unavailable",
+    "student", "students", "popular", "office", "tasks", "digital", "practise", "realise",
     "phone", "phones", "mobile", "smartphone", "screen", "screens", "text", "call", "chat",
     "message", "messages", "messaging", "video", "videos", "social", "media", "internet", "online",
-    "battery", "scroll", "scrolling", "sleep", "contact", "connected",
+    "battery", "scroll", "scrolling", "sleep", "contact", "connected", "entertainment", "vocabulary", "basis", "manage",
     "email", "emails", "inbox", "mail", "reply", "send", "receive", "received", "zalo", "messenger",
     "spam", "promotion", "promotions", "promotional", "discount", "discounts", "voucher",
     "newsletter", "update", "updates", "notice", "notices", "teacher", "teachers", "formal", "attachment",
+    "deadline", "deadlines", "announcement", "announcements", "communicate", "suitable", "confirmation", "register", "account",
     "ad", "ads", "advertisement", "advertisements", "advertising", "commercial", "commercials",
     "billboard", "billboards", "poster", "posters", "sign", "signs", "brand", "product", "products",
     "shop", "shopping", "buy", "bought", "sale", "deal", "deals", "review", "reviews",
-    "tiktok", "youtube", "facebook", "creative", "funny", "catchy",
+    "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
     "scholarship", "certificate", "result", "results", "score", "proud", "excited", "happy",
@@ -87,7 +89,8 @@
     "on top of that", "that said", "i'm planning to",
     "i usually go for", "my go-to", "i tend to", "yes, i really do",
     "from my perspective", "in my opinion", "to be fair", "in contrast",
-    "all in all", "to sum up", "ultimately", "generally speaking"
+    "all in all", "to sum up", "ultimately", "generally speaking",
+    "apart from that", "to some extent", "not only that", "another reason is that"
   ];
   const GENERAL_HIGHER_LEXIS = [
     "in the long run", "from my perspective", "as far as i'm concerned",
@@ -144,6 +147,17 @@
     "ruin their sleep", "ruin my sleep", "stay organized", "check my schedule", "inbox",
     "promotional emails", "discount alerts", "eye-catching", "pop up", "online platforms",
     "ended up buying", "convincing", "turned out", "portable charger",
+    "everyday tasks", "have difficulty understanding", "english expression", "almost immediately",
+    "unavailable", "support their studies", "realise", "on a daily basis", "plays an important role",
+    "far away from each other", "source of entertainment", "improve my listening skills",
+    "scrolling through social media", "pay less attention to", "manage our screen time",
+    "daily communication", "without much effort", "suitable for", "formal communication",
+    "depending on the situation", "are related to", "confirmation emails", "register for an online account",
+    "study schedule", "come across", "social media platforms", "catch my attention",
+    "special discounts", "find them annoying", "interrupt", "electronic products", "large billboards",
+    "there was a time when", "customer reviews", "regret my decision", "fortunately",
+    "sharing new experiences", "share the travel costs", "make a checklist", "toiletries",
+    "personal documents", "floating markets", "without worrying too much about",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "considering the situation", "go for", "out of the three options",
@@ -496,6 +510,14 @@
       if (/^an?\s+(?:long|short|good|great|hard|nice|wonderful|fun|busy|tough|difficult|free)\s+time$/i.test(m[1])) {
         continue;
       }
+      const beforeMatch = raw.slice(Math.max(0, m.index - 20), m.index);
+      const afterMatch = raw.slice(m.index + m[0].length);
+      if (
+        /^a\s+time$/i.test(m[1]) &&
+        (/\b(?:there\s+(?:was|is)|at|for|once\s+upon)\s+$/i.test(beforeMatch) || /^\s+when\b/i.test(afterMatch))
+      ) {
+        continue;
+      }
       if (!seenKeys.has("take_photos_a") || !/photos?/i.test(m[1])) {
         const noun = m[2].toLowerCase();
         const phraseNoArticle = m[1].replace(/^an?\s+/i, "");
@@ -739,9 +761,12 @@
       raw.match(/\b(he|she|it|the\s+weather|my\s+hometown|my\s+city|my\s+country)\s+(are|am)\b/i) ||
       raw.match(/\b(we|they|you|tourists|visitors|friends)\s+(is|am)\b/i);
     if (wrongBeAgreement) {
-      const beforeBe = raw.slice(Math.max(0, wrongBeAgreement.index - 8), wrongBeAgreement.index).toLowerCase();
-      if (!/\band\s+$/.test(beforeBe)) {
-        const subjLow = wrongBeAgreement[1].toLowerCase();
+      const beforeBe = raw.slice(Math.max(0, wrongBeAgreement.index - 20), wrongBeAgreement.index).toLowerCase();
+      const subjLow = wrongBeAgreement[1].toLowerCase();
+      const isPrepObject =
+        /^(tourists|visitors|friends)$/.test(subjLow) &&
+        /\b(?:with|of|for|to|about|around|between|among|like)\s+(?:my\s+|our\s+|your\s+|their\s+|the\s+|some\s+|many\s+|close\s+)?$/.test(beforeBe);
+      if (!/\band\s+$/.test(beforeBe) && !isPrepObject) {
         const rightBe = subjLow === "i" ? "am" : /^(we|they|you|tourists|visitors|friends)$/.test(subjLow) ? "are" : "is";
         const subjDisplay = subjLow === "i" ? "I" : wrongBeAgreement[1];
         const fixedBeAgr = `${subjDisplay} ${rightBe}`;
@@ -1182,6 +1207,7 @@
     const hasAdvancedGrammar =
       /\b(would|could|might)\s+(?:be|have|help|allow|enable|make|prefer|choose|rather|say|love|enjoy)\b/i.test(lower) ||
       /\b(?:have|has|had)\s+(?:been|done|made|seen|tried|learned|learnt|worked|helped|changed|improved|visited|experienced|achieved|grown|become|gained|built)\b/i.test(lower) ||
+      /\b(?:is|are|was|were)\s+(?:related|used|designed|connected|based|linked|interested)\s+(?:to|for|in|on|with)\b/i.test(lower) ||
       /\bnot\s+only\b|\bwhereas\b|\beven\s+though\b|\bdespite\b|\balthough\b/i.test(lower);
 
     const pronErrorCount = errors.filter(e =>
@@ -1408,7 +1434,8 @@
     const hasB2Grammar =
       usedRelative.length > 0 ||
       usedDiscourse.length > 0 ||
-      (usedComplex.length >= 2 && hasAdvancedGrammar && sophCount >= 6);
+      (usedComplex.length >= 2 && hasAdvancedGrammar && sophCount >= 6) ||
+      (usedComplex.length >= 1 && hasAdvancedGrammar && richLexis1.length >= 3 && sophCount >= 7);
     const hasC1Profile =
       errorTypeCount === 0 &&
       wordCount >= 52 &&
