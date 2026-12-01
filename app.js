@@ -37,7 +37,10 @@
     sidebarCollapsed: initialSidebarCollapsed,
     mobileSidebarOpen: false,
     sbPart1Collapsed: false,
-    sbPart2Collapsed: false,
+    sbPart2Collapsed: true,
+    hubStatusFilter: "all", // "all" | "todo" | "in_progress" | "done"
+    historyPartFilter: "all", // "all" | "part1" | "part2"
+    p2OutlineOpen: true,
     p2SwapSituationIdx: 0,
     p2SwapOption2Idx: 0,
     p2SwapHelpIdx: 0,
@@ -2087,7 +2090,20 @@
     `;
   }
 
-  function renderSidebarPartCardHtml(partId, pillText, cardTitle, topicsList, isCollapsed, toggleBtnId) {
+  function getTopicProgressState(topic) {
+    const questions = (topic && topic.questions) || [];
+    const total = questions.length;
+    const done = questions.filter(q => {
+      const qd = currentAccount && currentAccount.questionsData && currentAccount.questionsData[q.id];
+      return qd && qd.submittedTakeId;
+    }).length;
+    let key = "todo";
+    if (total > 0 && done === total) key = "done";
+    else if (done > 0) key = "in_progress";
+    return { key, done, total };
+  }
+
+  function renderSidebarPartCardHtml(partId, pillText, cardTitle, subdividerLabel, topicsList, isCollapsed, toggleBtnId) {
     const isActivePart =
       (state.view === "part-topics" && state.selectedPart === partId) ||
       (state.view === "practice" && (getCurrentTopic().part || "part1") === partId);
@@ -2111,21 +2127,20 @@
             aria-expanded="${isCollapsed ? "false" : "true"}"
             title="Đóng / Mở danh sách ${escapeHtml(cardTitle)}"
           >
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            <i class="fas fa-chevron-down"></i>
           </button>
         </div>
 
         <div class="vs-sb-card-list">
+          <div class="vs-sb-subdivider">${escapeHtml(subdividerLabel)}</div>
           ${topicsList.map(t => {
-            const subCount = t.questions.filter(q => {
-              const qd = currentAccount && currentAccount.questionsData && currentAccount.questionsData[q.id];
-              return qd && qd.submittedTakeId;
-            }).length;
-            const isDone = subCount === t.questions.length;
+            const prog = getTopicProgressState(t);
+            const isDone = prog.key === "done";
+            const isCurr = state.view === "practice" && state.currentTopicId === t.id;
             return `
               <button
                 type="button"
-                class="vs-sb-lesson-btn ${isDone ? "submitted" : ""}"
+                class="vs-sb-lesson-btn ${isDone ? "submitted" : ""} ${isCurr ? "active" : ""}"
                 data-open-topic="${escapeHtml(t.id)}"
                 title="${escapeHtml(t.number)}: ${escapeHtml(t.title)} (${escapeHtml(t.titleVi)})"
               >
@@ -2134,8 +2149,8 @@
                 ${
                   isDone
                     ? `<span class="vs-sb-mini-prog">✓</span>`
-                    : subCount > 0
-                      ? `<span class="vs-sb-mini-prog">${subCount}/${t.questions.length}</span>`
+                    : prog.done > 0
+                      ? `<span class="vs-sb-mini-prog">${prog.done}/${prog.total}</span>`
                       : ""
                 }
               </button>
@@ -2156,13 +2171,9 @@
 
       <aside class="ej-sidebar" id="ej-sidebar" aria-label="Điều hướng khóa học">
         <div class="ej-sidebar-header">
-          <button type="button" class="ej-sb-logo-btn" data-sb-nav="home" title="Về trang 3 phần chính">
+          <button type="button" class="ej-sb-logo-btn" data-sb-nav="home" title="Về trang Tổng quan 3 phần">
             <span class="ej-sb-logo-badge">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
-                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
-                <line x1="12" y1="19" x2="12" y2="22"/>
-              </svg>
+              <i class="fas fa-microphone-alt"></i>
             </span>
             <div class="ej-sb-logo-text">
               <span class="ej-sb-logo-main">VSTEP Speaking</span>
@@ -2177,12 +2188,10 @@
               type="button"
               class="ej-sb-item ${state.view === "home" ? "active" : ""}"
               data-sb-nav="home"
-              title="3 phần thi chính (Part 1, Part 2, Part 3)"
+              title="Tổng quan 3 phần thi (Part 1, Part 2, Part 3)"
             >
-              <span class="ej-sb-ico">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-              </span>
-              <span class="ej-sb-label">3 Phần Chính</span>
+              <i class="fas fa-compass ej-sb-ico"></i>
+              <span class="ej-sb-label">Tổng quan 3 phần</span>
             </button>
 
             <button
@@ -2191,18 +2200,27 @@
               data-sb-nav="my-submissions"
               title="Bài nói đã nộp & Bài sửa"
             >
-              <span class="ej-sb-ico">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
-              </span>
+              <i class="fas fa-history ej-sb-ico"></i>
               <span class="ej-sb-label">Bài nói đã nộp</span>
               ${submittedTotal > 0 ? `<span class="ej-sb-count">${submittedTotal}</span>` : ""}
             </button>
+
+            <button
+              type="button"
+              class="ej-sb-item"
+              data-open-vocab-bank="1"
+              title="Kho từ vựng đã lưu của bạn"
+            >
+              <i class="fas fa-bookmark ej-sb-ico"></i>
+              <span class="ej-sb-label">Kho từ vựng</span>
+              <span class="ej-sb-count vocab-count-sync">${vocabCount}</span>
+            </button>
           </div>
 
-          ${renderSidebarPartCardHtml("part1", "P1", "Speaking Part 1", part1Topics, state.sbPart1Collapsed, "btn-sb-p1-acc")}
-          ${renderSidebarPartCardHtml("part2", "P2", "Speaking Part 2", part2Topics, state.sbPart2Collapsed, "btn-sb-p2-acc")}
+          ${renderSidebarPartCardHtml("part1", "P1", "Speaking Part 1", `PART 1 · ${part1Topics.length} CHỦ ĐỀ PHỎNG VẤN`, part1Topics, state.sbPart1Collapsed, "btn-sb-p1-acc")}
+          ${renderSidebarPartCardHtml("part2", "P2", "Speaking Part 2", `PART 2 · ${part2Topics.length} DẠNG TÌNH HUỐNG`, part2Topics, state.sbPart2Collapsed, "btn-sb-p2-acc")}
 
-          <div class="ej-sb-group" style="margin-top:8px;">
+          <div class="ej-sb-group no-border">
             <button
               type="button"
               class="ej-sb-item ${state.view === "part-topics" && state.selectedPart === "part3" ? "active" : ""}"
@@ -2233,7 +2251,7 @@
             id="ej-sidebar-collapse-btn"
             title="Thu gọn / Mở rộng thanh điều hướng"
           >
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>
+            <i class="fas fa-angle-double-left"></i>
             <span class="ej-sb-label">Thu gọn menu</span>
           </button>
         </div>
@@ -2245,11 +2263,12 @@
     const isFocusLesson = state.view === "practice";
     const topic = getCurrentTopic();
     const topicPart = topic && topic.part ? topic.part : "part1";
-    const partDisplay = topicPart === "part2" ? "Speaking Part 2" : topicPart === "part3" ? "Speaking Part 3" : "Speaking Part 1";
+    const isPart2 = topicPart === "part2";
+    const partTag = isPart2 ? "PART 2" : topicPart === "part3" ? "PART 3" : "PART 1";
     const backLabel =
       state.prevDashboardView === "my-submissions"
         ? "Bài nói đã nộp"
-        : topicPart === "part2"
+        : isPart2
           ? "Danh sách Part 2"
           : "Danh sách Part 1";
 
@@ -2267,17 +2286,24 @@
                 title="Mở thanh điều hướng"
                 aria-label="Mở menu"
               >
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                <i class="fas fa-bars"></i>
               </button>
             `
                 : `
               <div class="ej-focus-nav-group">
                 <button type="button" class="nb-back-btn" id="btn-back-home">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                  <i class="fas fa-arrow-left"></i>
                   <span>${escapeHtml(backLabel)}</span>
                 </button>
-                <h1 class="header-topic-name">${escapeHtml(topic.title)}</h1>
-                <span class="header-part-badge">${escapeHtml(partDisplay)}</span>
+                <button type="button" class="dt-topbar-brand" data-sb-nav="home" title="Về trang Tổng quan">
+                  <span class="dt-brand-badge"><i class="fas fa-microphone-alt"></i></span>
+                  <div class="dt-brand-meta">
+                    <span class="dt-brand-tag">VSTEP SPEAKING · ${escapeHtml(partTag)}</span>
+                    <span class="dt-brand-title">${escapeHtml(topic.title)}</span>
+                  </div>
+                </button>
+                <span class="dt-topbar-divider" aria-hidden="true"></span>
+                <span class="dt-topbar-context">${isPart2 ? "Tình huống" : "Câu"} ${state.currentQuestionIndex + 1} / ${topic.questions.length} · ${escapeHtml(topic.titleVi)}</span>
               </div>
             `
             }
@@ -2300,9 +2326,8 @@
                 aria-expanded="${state.accountMenuOpen ? "true" : "false"}"
                 title="Tài khoản của bạn"
               >
-                <span class="user-initials">${escapeHtml(currentAccount.isAdmin ? "AD" : getInitials(currentAccount.name))}</span>
                 <span>${escapeHtml(currentAccount.name)}</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                <i class="fas fa-chevron-down account-pill-caret" aria-hidden="true"></i>
               </button>
 
               ${
@@ -2314,12 +2339,12 @@
                       <div class="account-dropdown-email">${escapeHtml(currentAccount.email || "")}</div>
                     </div>
                     <button type="button" class="account-menu-item" id="btn-open-vocab-bank">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                      <i class="fas fa-bookmark" style="width:14px;text-align:center;"></i>
                       <span>Kho từ vựng của tôi</span>
-                      <span class="account-menu-count">${vocabCount}</span>
+                      <span class="account-menu-count vocab-count-sync">${vocabCount}</span>
                     </button>
                     <button type="button" class="account-logout-item" id="btn-logout-account">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                      <i class="fas fa-sign-out-alt" style="width:14px;text-align:center;"></i>
                       <span>Đăng xuất</span>
                     </button>
                   </div>
@@ -2351,117 +2376,86 @@
   }
 
   function renderHomeContent() {
+    const p1 = countSubmittedInPart("part1");
+    const p2 = countSubmittedInPart("part2");
+
     return `
-      <main class="home-container">
-        <div class="home-header-block">
-          <div>
-            <div class="home-eyebrow">VSTEP SPEAKING PRACTICE · B1 &amp; B2</div>
-            <h1 class="home-h1">CHỌN PHẦN LUYỆN NÓI VSTEP SPEAKING</h1>
-            <p class="home-desc">
-              Chọn 1 trong 3 phần thi bên dưới để vào danh sách bài học con, luyện nói có dàn ý B1/B2, ghi âm nộp bài và nhận bài sửa chi tiết ở chuông thông báo 🔔 sau ${RELEASE_HOURS} tiếng.
-            </p>
-          </div>
-        </div>
+      <main class="tej-page-container">
+        <header class="tej-hero-header">
+          <div class="tej-eyebrow">VSTEP SPEAKING · B1 &amp; B2 · VSTEP WITH MR. TUNG</div>
+          <h1 class="tej-page-title">CHỌN PHẦN LUYỆN NÓI VSTEP SPEAKING</h1>
+          <p class="tej-page-subtitle">
+            Chọn 1 trong 3 phần thi bên dưới để vào danh sách chủ đề, luyện nói trong phòng chia đôi 50/50 có dàn ý B1/B2, ghi âm nhiều lần và nhận bài sửa chi tiết ở chuông thông báo 🔔 sau ${RELEASE_HOURS} tiếng.
+          </p>
+        </header>
 
         <div class="parts-hub-grid">
-          <article class="topic-card" data-open-part="part1">
-            <div class="topic-card-top">
-              <div class="topic-num-badge">P1</div>
-              <span class="topic-progress-tag done">Đang mở</span>
+          <button type="button" class="skill-entry-card" data-open-part="part1">
+            <div class="skill-card-top">
+              <span class="skill-icon-box">P1</span>
+              <span class="skill-status-pill ${p1.doneQ > 0 ? "has-progress" : ""}">
+                ${p1.doneQ > 0 ? `Đã nộp ${p1.doneQ}/${p1.totalQ} câu` : `Sẵn sàng (${p1.topicsCount} Chủ đề)`}
+              </span>
             </div>
-
-            <h2 class="topic-card-title">Speaking Part 1</h2>
-            <div class="topic-card-vi">Social Interaction · Giao tiếp xã hội</div>
-            <p class="topic-card-desc">
-              Trả lời các câu hỏi giao tiếp ngắn về bản thân, sở thích và thói quen hằng ngày. Yêu cầu đi thẳng vào câu hỏi trong 2–3 câu rõ ý theo mạch A–R–E và giữ nhịp nói tự nhiên.
+            <div class="skill-card-kicker">SOCIAL INTERACTION · GIAO TIẾP XÃ HỘI</div>
+            <h2 class="skill-card-title">Speaking Part 1</h2>
+            <p class="skill-card-sub">
+              Trả lời các câu hỏi giao tiếp ngắn về bản thân, sở thích và thói quen hằng ngày theo mạch A–R–E rõ ý và tự nhiên.
             </p>
-
-            <ul class="topic-questions-preview">
-              <li>
-                <span class="preview-q-num">01.</span>
-                <span>Trả lời trực tiếp, nêu lý do, ví dụ thực tế và cảm xúc.</span>
-              </li>
-              <li>
-                <span class="preview-q-num">02.</span>
-                <span>Tập trung phát âm rõ âm cuối và ngữ điệu tự nhiên.</span>
-              </li>
-              <li>
-                <span class="preview-q-num">03.</span>
-                <span>Thời lượng ngắn gọn, mỗi câu nói tối đa 0:45.</span>
-              </li>
+            <ul class="skill-feature-list">
+              <li><span class="skill-bullet">01</span><span><strong>Trả lời trực tiếp 2–3 câu</strong> — Answer + Reason → Example → Feeling.</span></li>
+              <li><span class="skill-bullet">02</span><span><strong>Phát âm &amp; từ vựng B1/B2</strong> — kèm loa đọc mẫu và phiên âm IPA.</span></li>
+              <li><span class="skill-bullet">03</span><span><strong>Thời lượng tối đa 0:45 / câu</strong> — ghi âm nhiều bản chọn bản tốt nhất.</span></li>
             </ul>
-
-            <div class="topic-card-footer">
-              <span>Level B1 &amp; B2</span>
-              <span>Vào học →</span>
+            <div class="skill-card-footer">
+              <span class="skill-meta-note">${p1.topicsCount} Chủ đề | ${p1.totalQ} Câu hỏi</span>
+              <span class="skill-cta-text">Vào học <i class="fas fa-arrow-right"></i></span>
             </div>
-          </article>
+          </button>
 
-          <article class="topic-card" data-open-part="part2">
-            <div class="topic-card-top">
-              <div class="topic-num-badge">P2</div>
-              <span class="topic-progress-tag done">Đang mở</span>
+          <button type="button" class="skill-entry-card" data-open-part="part2">
+            <div class="skill-card-top">
+              <span class="skill-icon-box">P2</span>
+              <span class="skill-status-pill ${p2.doneQ > 0 ? "has-progress" : ""}">
+                ${p2.doneQ > 0 ? `Đã nộp ${p2.doneQ}/${p2.totalQ} bài` : `Sẵn sàng (${p2.topicsCount} Dạng đề)`}
+              </span>
             </div>
-
-            <h2 class="topic-card-title">Speaking Part 2</h2>
-            <div class="topic-card-vi">Solution Discussion · Thảo luận giải pháp</div>
-            <p class="topic-card-desc">
-              Xử lý một tình huống thực tế với 3 lựa chọn (1 phút chuẩn bị, tối đa 3 phút nói). Yêu cầu chọn 1 phương án phù hợp nhất, giải thích 2 lý do chọn và nói rõ vì sao không chọn 2 phương án còn lại.
+            <div class="skill-card-kicker">SOLUTION DISCUSSION · THẢO LUẬN GIẢI PHÁP</div>
+            <h2 class="skill-card-title">Speaking Part 2</h2>
+            <p class="skill-card-sub">
+              Xử lý một tình huống thực tế với 3 lựa chọn (1 phút chuẩn bị, tối đa 3 phút nói): chọn 1 phương án, nêu 2 lý do và phản biện 2 lựa chọn còn lại.
             </p>
-
-            <ul class="topic-questions-preview">
-              <li>
-                <span class="preview-q-num">01.</span>
-                <span>Mở bài: dẫn nhập tình huống và đưa ra lựa chọn.</span>
-              </li>
-              <li>
-                <span class="preview-q-num">02.</span>
-                <span>Thân bài: 2 lý do chọn + lý do bỏ 2 phương án còn lại.</span>
-              </li>
-              <li>
-                <span class="preview-q-num">03.</span>
-                <span>Kết bài: khẳng định lại lựa chọn (tối đa 3:00 / bài).</span>
-              </li>
+            <ul class="skill-feature-list">
+              <li><span class="skill-bullet">01</span><span><strong>Khung General Outline 3 phần</strong> — mẫu câu linh hoạt dùng chung B1/B2.</span></li>
+              <li><span class="skill-bullet">02</span><span><strong>Phân tích 2 lựa chọn dễ nói</strong> — kèm gợi ý lý do bỏ 2 phương án còn lại.</span></li>
+              <li><span class="skill-bullet">03</span><span><strong>Click dịch từng câu đề bài</strong> — hiểu nhanh tình huống trước khi ghi âm 3:00.</span></li>
             </ul>
-
-            <div class="topic-card-footer">
-              <span>Level B1 &amp; B2</span>
-              <span>Vào học →</span>
+            <div class="skill-card-footer">
+              <span class="skill-meta-note">${p2.topicsCount} Dạng đề | ${p2.totalQ} Tình huống</span>
+              <span class="skill-cta-text">Vào học <i class="fas fa-arrow-right"></i></span>
             </div>
-          </article>
+          </button>
 
-          <article class="topic-card" data-open-part="part3">
-            <div class="topic-card-top">
-              <div class="topic-num-badge" style="background:#F4F4F5;">P3</div>
-              <span class="topic-progress-tag">Sắp ra mắt</span>
+          <button type="button" class="skill-entry-card" data-open-part="part3">
+            <div class="skill-card-top">
+              <span class="skill-icon-box is-soon">P3</span>
+              <span class="skill-status-pill is-soon">Sắp ra mắt</span>
             </div>
-
-            <h2 class="topic-card-title">Speaking Part 3</h2>
-            <div class="topic-card-vi">Topic Development · Phát triển chủ đề</div>
-            <p class="topic-card-desc">
-              Trình bày quan điểm về một chủ đề xã hội theo sơ đồ 3 ý gợi ý kết hợp thêm ý riêng của bản thân (1 phút chuẩn bị, tối đa 4 phút nói) và trả lời câu hỏi mở rộng.
+            <div class="skill-card-kicker">TOPIC DEVELOPMENT · PHÁT TRIỂN CHỦ ĐỀ</div>
+            <h2 class="skill-card-title">Speaking Part 3</h2>
+            <p class="skill-card-sub">
+              Trình bày quan điểm về chủ đề xã hội theo sơ đồ 3 ý gợi ý kết hợp ý kiến cá nhân (1 phút chuẩn bị, tối đa 4 phút nói) và câu hỏi mở rộng.
             </p>
-
-            <ul class="topic-questions-preview">
-              <li>
-                <span class="preview-q-num">01.</span>
-                <span>Mở bài giới thiệu chủ đề và hướng triển khai bài nói.</span>
-              </li>
-              <li>
-                <span class="preview-q-num">02.</span>
-                <span>Phát triển mạch lạc 3 ý gợi ý kèm ý kiến cá nhân.</span>
-              </li>
-              <li>
-                <span class="preview-q-num">03.</span>
-                <span>Kết luận rõ ràng và trả lời thêm câu hỏi mở rộng.</span>
-              </li>
+            <ul class="skill-feature-list">
+              <li><span class="skill-bullet">01</span><span><strong>Mở bài dẫn nhập chủ đề</strong> — giới thiệu hướng triển khai mạch lạc.</span></li>
+              <li><span class="skill-bullet">02</span><span><strong>Phát triển 3 ý sơ đồ + ý riêng</strong> — liên kết lập luận chặt chẽ.</span></li>
+              <li><span class="skill-bullet">03</span><span><strong>Trả lời câu hỏi mở rộng</strong> — nâng band tư duy B2 tự nhiên.</span></li>
             </ul>
-
-            <div class="topic-card-footer">
-              <span>Level B1 &amp; B2</span>
-              <span>Xem thông tin →</span>
+            <div class="skill-card-footer">
+              <span class="skill-meta-note">Level B1 &amp; B2</span>
+              <span class="skill-cta-text is-outline">Xem thông tin <i class="fas fa-arrow-right"></i></span>
             </div>
-          </article>
+          </button>
         </div>
       </main>
     `;
@@ -2486,13 +2480,23 @@
     return `
       <section class="p2-outline-banner">
         <div class="p2-outline-head">
-          <div>
-            <h2 class="topic-card-title" style="margin-bottom:4px;">${escapeHtml(outline.title || "General Outline · Speaking Part 2")}</h2>
-            <div class="topic-card-vi" style="margin-bottom:0;">${escapeHtml(outline.subtitle || "Khung dàn ý 3 phần dùng chung cho cả Level B1 & Level B2")}</div>
+          <div class="p2-outline-head-left">
+            <span class="tej-card-type-pill is-accent">NỀN TẢNG</span>
+            <div>
+              <h2 class="p2-outline-title">${escapeHtml(outline.title || "General Outline · Speaking Part 2")}</h2>
+              <div class="p2-outline-sub">${escapeHtml(outline.subtitle || "Khung dàn ý 3 phần dùng chung cho cả Level B1 & Level B2")}</div>
+            </div>
           </div>
+          <button type="button" class="tej-filter-pill" id="btn-toggle-p2-outline">
+            <span>${state.p2OutlineOpen ? "Thu gọn dàn ý" : "Mở khung dàn ý"}</span>
+            <i class="fas fa-chevron-${state.p2OutlineOpen ? "up" : "down"}"></i>
+          </button>
         </div>
 
-        <div class="p2-outline-list">
+        ${
+          state.p2OutlineOpen
+            ? `
+            <div class="p2-outline-list">
               <div class="p2-outline-row">
                 <div class="p2-outline-row-head">
                   <span class="p2-outline-step-label">1. Mở bài</span>
@@ -2546,7 +2550,10 @@
                   <strong>In conclusion,</strong> I believe ${slot("lựa chọn của tôi")} is the most suitable option in this situation.
                 </div>
               </div>
-        </div>
+            </div>
+          `
+            : ""
+        }
       </section>
     `;
   }
@@ -2557,31 +2564,33 @@
   function renderPartTopicsContent() {
     const partId = state.selectedPart || "part1";
     const partTopics = getTopicsByPart(partId);
+    const vocabCount = (currentAccount && currentAccount.savedVocab ? currentAccount.savedVocab.length : 0);
 
     if (partId === "part3") {
       return `
-        <main class="home-container">
-          <div style="margin-bottom:14px;">
-            <button type="button" class="nb-back-btn" data-sb-nav="home">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-              <span>Quay lại 3 phần chính</span>
+        <main class="tej-page-container">
+          <header class="tej-hero-header">
+            <button type="button" class="tej-back-link" data-sb-nav="home">
+              <i class="fas fa-arrow-left"></i> Tổng quan VSTEP Speaking
             </button>
-          </div>
-          <div class="home-header-block">
-            <div>
-              <div class="home-eyebrow">VSTEP SPEAKING PART 3 · TOPIC DEVELOPMENT</div>
-              <h1 class="home-h1">SPEAKING PART 3 · ĐANG CẬP NHẬT</h1>
-              <p class="home-desc">
-                Nội dung chi tiết, dàn ý mẫu B1/B2 và các chủ đề luyện nói Speaking Part 3 sẽ được bổ sung trong bản cập nhật tiếp theo. Hiện bạn có thể luyện tập đầy đủ các đề <strong>Speaking Part 1</strong> và <strong>Speaking Part 2</strong> ngay hôm nay.
-              </p>
-              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
-                <button type="button" class="top-pill-btn yellow" data-open-part="part2">
-                  <span>Vào học Speaking Part 2 →</span>
-                </button>
-                <button type="button" class="top-pill-btn" data-open-part="part1">
-                  <span>Vào học Speaking Part 1 →</span>
-                </button>
-              </div>
+            <div class="tej-eyebrow">VSTEP SPEAKING PART 3 · TOPIC DEVELOPMENT</div>
+            <h1 class="tej-page-title">SPEAKING PART 3 · ĐANG CẬP NHẬT</h1>
+            <p class="tej-page-subtitle">
+              Nội dung chi tiết, dàn ý mẫu B1/B2 và các chủ đề luyện nói Speaking Part 3 sẽ được bổ sung trong bản cập nhật tiếp theo.
+            </p>
+          </header>
+
+          <div class="tej-empty-state">
+            <p style="margin-bottom:16px;font-weight:700;color:#18181B;">
+              Hiện bạn có thể luyện tập đầy đủ các đề <strong>Speaking Part 1</strong> và <strong>Speaking Part 2</strong> ngay hôm nay.
+            </p>
+            <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
+              <button type="button" class="tej-filter-pill active" data-open-part="part1">
+                <span>Vào học Speaking Part 1 →</span>
+              </button>
+              <button type="button" class="tej-filter-pill" data-open-part="part2">
+                <span>Vào học Speaking Part 2 →</span>
+              </button>
             </div>
           </div>
         </main>
@@ -2589,87 +2598,154 @@
     }
 
     const isPart2 = partId === "part2";
+    const topicEntries = partTopics.map(topic => ({
+      topic,
+      prog: getTopicProgressState(topic)
+    }));
+
+    const totalAll = topicEntries.length;
+    const doneAll = topicEntries.filter(e => e.prog.key === "done").length;
+    const draftAll = topicEntries.filter(e => e.prog.key === "in_progress").length;
+    const todoAll = topicEntries.filter(e => e.prog.key === "todo").length;
+
+    const filterKey = state.hubStatusFilter || "all";
+    const visibleEntries =
+      filterKey === "all" ? topicEntries : topicEntries.filter(e => e.prog.key === filterKey);
+
+    const metaBits = [`${visibleEntries.length} ${isPart2 ? "dạng đề" : "chủ đề"}`];
+    if (doneAll > 0) metaBits.push(`đã làm ${doneAll}`);
+    if (draftAll > 0) metaBits.push(`đang làm ${draftAll}`);
+
     const eyebrowText = isPart2
-      ? "VSTEP SPEAKING PART 2 · SOLUTION DISCUSSION"
-      : "VSTEP SPEAKING PART 1 · PRACTICE TOPICS";
+      ? "LUYỆN THEO KỸ NĂNG · VSTEP SPEAKING PART 2"
+      : "LUYỆN THEO KỸ NĂNG · VSTEP SPEAKING PART 1";
     const headingText = isPart2
-      ? "SPEAKING PART 2 · THẢO LUẬN GIẢI PHÁP (3 LỰA CHỌN)"
-      : "DANH SÁCH ĐỀ LUYỆN SPEAKING PART 1";
+      ? "VSTEP SPEAKING PART 2"
+      : "VSTEP SPEAKING PART 1";
     const descText = isPart2
-      ? `Ôn kỹ khung dàn ý 3 phần ở trên rồi chọn dạng đề & tình huống bên dưới để luyện nói (tối đa 3:00/bài) và nhận bài sửa chi tiết ở chuông thông báo 🔔 sau ${RELEASE_HOURS} tiếng.`
-      : `Chọn một chủ đề bên dưới để bắt đầu luyện nói. Bạn có thể ghi chú ý tưởng, ghi âm nhiều lần để chọn bản tốt nhất nộp bài, và xem bài sửa chi tiết ở chuông thông báo 🔔 sau ${RELEASE_HOURS} tiếng.`;
+      ? "Phần thi Thảo luận giải pháp (Solution Discussion) kéo dài 4 phút (1 phút chuẩn bị, tối đa 3 phút nói). Bạn sẽ nhận một tình huống thực tế với 3 lựa chọn, chọn 1 phương án phù hợp nhất, nêu 2 lý do chọn và giải thích vì sao không chọn 2 phương án còn lại."
+      : "Phần thi Tương tác xã hội (Social Interaction) kéo dài khoảng 3 phút, gồm 3–6 câu hỏi ngắn xoay quanh 2 chủ đề quen thuộc về bản thân, sở thích và đời sống hằng ngày. Bạn chỉ cần trả lời thẳng vào câu hỏi trong 2–3 câu rõ ý, tự nhiên.";
+    const sectionHeading = isPart2
+      ? "PART 2: SOLUTION DISCUSSION — 3 LỰA CHỌN"
+      : "PART 1: SOCIAL INTERACTION TOPICS";
+    const sectionMotivation = isPart2
+      ? "Không cần câu từ quá cầu kỳ — chỉ cần bám chắc khung 3 phần, bình tĩnh và tự tin trình bày lựa chọn của mình là ổn rồi!"
+      : "Không cần nói thật hoàn hảo ngay từ đầu — chỉ cần bình tĩnh, mở micro và tự tin diễn đạt suy nghĩ thật của mình bằng tiếng Anh là ổn rồi!";
 
     return `
-      <main class="home-container">
-        <div style="margin-bottom:14px;">
-          <button type="button" class="nb-back-btn" data-sb-nav="home">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-            <span>Quay lại 3 phần chính</span>
+      <main class="tej-page-container">
+        <header class="tej-hero-header">
+          <button type="button" class="tej-back-link" data-sb-nav="home">
+            <i class="fas fa-arrow-left"></i> Tổng quan VSTEP Speaking
           </button>
-        </div>
-
-        <div class="home-header-block">
-          <div>
-            <div class="home-eyebrow">${eyebrowText}</div>
-            <h1 class="home-h1">${headingText}</h1>
-            <p class="home-desc">${descText}</p>
-          </div>
-        </div>
+          <div class="tej-eyebrow">${eyebrowText}</div>
+          <h1 class="tej-page-title">${headingText}</h1>
+          <p class="tej-page-subtitle">${descText}</p>
+        </header>
 
         ${isPart2 ? renderPart2OutlineCardHtml() : ""}
 
-        <div class="topics-grid">
-          ${partTopics.map(topic => {
-            const submittedCount = topic.questions.filter(q => {
-              const qd = currentAccount.questionsData && currentAccount.questionsData[q.id];
-              return qd && qd.submittedTakeId;
-            }).length;
-            const isAllDone = submittedCount === topic.questions.length;
-            const unitLabel = isPart2 ? "tình huống" : "câu hỏi";
+        <div class="tej-filter-row">
+          <div class="tej-filter-pills" role="group" aria-label="Lọc chủ đề theo trạng thái">
+            <button type="button" class="tej-filter-pill ${filterKey === "all" ? "active" : ""}" data-hub-filter="all">
+              <span>Tất cả</span>
+              <span class="tej-pill-count">${totalAll}</span>
+            </button>
+            <button type="button" class="tej-filter-pill ${filterKey === "todo" ? "active" : ""}" data-hub-filter="todo">
+              <span>Chưa làm</span>
+              <span class="tej-pill-count">${todoAll}</span>
+            </button>
+            <button type="button" class="tej-filter-pill ${filterKey === "in_progress" ? "active" : ""}" data-hub-filter="in_progress">
+              <span>Đang làm</span>
+              <span class="tej-pill-count">${draftAll}</span>
+            </button>
+            <button type="button" class="tej-filter-pill ${filterKey === "done" ? "active" : ""}" data-hub-filter="done">
+              <span>Đã làm</span>
+              <span class="tej-pill-count">${doneAll}</span>
+            </button>
+          </div>
 
-            return `
-              <article class="topic-card" data-open-topic="${topic.id}">
-                <div class="topic-card-top">
-                  <div class="topic-num-badge">${topic.number}</div>
-                  <span class="topic-progress-tag ${isAllDone ? "done" : ""}">
-                    ${isAllDone ? `Đã hoàn thành ${topic.questions.length}/${topic.questions.length} ✓` : `Đã nộp ${submittedCount}/${topic.questions.length} ${isPart2 ? "bài" : "câu"}`}
-                  </span>
-                </div>
-
-                <h2 class="topic-card-title">${escapeHtml(topic.title)}</h2>
-                <div class="topic-card-vi">${escapeHtml(topic.titleVi)}</div>
-                <p class="topic-card-desc">${escapeHtml(topic.description)}</p>
-
-                <ul class="topic-questions-preview">
-                  ${topic.questions
-                    .map((q, idx) => {
-                      const qd = currentAccount.questionsData && currentAccount.questionsData[q.id];
-                      const qDone = Boolean(qd && qd.submittedTakeId);
-                      const labelText = isPart2 && q.situationTitle ? q.situationTitle : q.prompt;
-                      const prefixText = isPart2 ? `S${idx + 1}.` : `Q${idx + 1}.`;
-                      return `
-                        <li
-                          class="topic-q-jump-item ${qDone ? "done" : ""}"
-                          data-open-topic="${escapeHtml(topic.id)}"
-                          data-open-qidx="${idx}"
-                        >
-                          <span class="preview-q-num">${prefixText}</span>
-                          <span style="flex:1;">${escapeHtml(labelText)}</span>
-                          ${qDone ? `<span class="preview-q-done-tag">✓</span>` : ""}
-                        </li>
-                      `;
-                    })
-                    .join("")}
-                </ul>
-
-                <div class="topic-card-footer">
-                  <span>${topic.questions.length} ${unitLabel} · Level B1 &amp; B2</span>
-                  <span>Vào luyện đề →</span>
-                </div>
-              </article>
-            `;
-          }).join("")}
+          <button type="button" class="tej-vocab-btn" data-open-vocab-bank="1">
+            <i class="fas fa-bookmark"></i>
+            <span>Kho từ vựng của tôi</span>
+            <span class="tej-vocab-count vocab-count-sync">${vocabCount}</span>
+          </button>
         </div>
+
+        <section>
+          <div class="tej-section-head">
+            <div class="tej-section-head-main">
+              <div>
+                <h2 class="tej-section-heading">${sectionHeading}</h2>
+                <p class="tej-section-desc">${sectionMotivation}</p>
+              </div>
+              <span class="tej-section-count">${metaBits.join(" · ")}</span>
+            </div>
+          </div>
+
+          ${
+            visibleEntries.length === 0
+              ? `
+                <div class="tej-empty-state">
+                  Không có chủ đề nào khớp bộ lọc hiện tại. Hãy chọn <strong>Tất cả</strong> để xem toàn bộ ${totalAll} ${isPart2 ? "dạng đề" : "chủ đề"}.
+                </div>
+              `
+              : `
+                <div class="tej-cards-grid">
+                  ${visibleEntries.map(({ topic, prog }) => {
+                    let statusHtml = `<span class="tej-status-pill is-todo">Chưa làm</span>`;
+                    let ctaHtml = `<span>LÀM BÀI</span> <i class="fas fa-arrow-right"></i>`;
+                    if (prog.key === "done") {
+                      statusHtml = `<span class="tej-status-pill is-done">✓ ĐÃ LÀM</span>`;
+                      ctaHtml = `<i class="fas fa-redo-alt" style="font-size:11px;"></i> <span>LÀM LẠI</span> <i class="fas fa-arrow-right"></i>`;
+                    } else if (prog.key === "in_progress") {
+                      statusHtml = `<span class="tej-status-pill is-draft">ĐANG LÀM DỞ (${prog.done}/${prog.total})</span>`;
+                      ctaHtml = `<i class="fas fa-redo-alt" style="font-size:11px;"></i> <span>LÀM TIẾP</span> <i class="fas fa-arrow-right"></i>`;
+                    }
+
+                    return `
+                      <article class="tej-lesson-card" data-open-topic="${escapeHtml(topic.id)}">
+                        <div class="tej-card-top">
+                          <span class="tej-card-icon-box">${escapeHtml(topic.number)}</span>
+                          <span class="tej-card-type-pill">${isPart2 ? `Part 2 · ${topic.questions.length} tình huống` : `Part 1 · ${topic.questions.length} câu`}</span>
+                        </div>
+
+                        <h3 class="tej-card-title">${escapeHtml(topic.title)}</h3>
+                        <p class="tej-card-desc">${escapeHtml(topic.titleVi)}</p>
+
+                        <ul class="tej-sp-q-preview">
+                          ${topic.questions
+                            .map((q, idx) => {
+                              const qd = currentAccount.questionsData && currentAccount.questionsData[q.id];
+                              const qDone = Boolean(qd && qd.submittedTakeId);
+                              const labelText = isPart2 && q.situationTitle ? q.situationTitle : q.prompt;
+                              const prefixText = isPart2 ? `S${idx + 1}` : `Q${idx + 1}`;
+                              return `
+                                <li
+                                  class="tej-sp-q-row ${qDone ? "is-done" : ""}"
+                                  data-open-topic="${escapeHtml(topic.id)}"
+                                  data-open-qidx="${idx}"
+                                >
+                                  <span class="tej-sp-q-idx">${prefixText}</span>
+                                  <span class="tej-sp-q-text">${escapeHtml(labelText)}</span>
+                                  ${qDone ? `<span class="tej-sp-q-check">✓</span>` : ""}
+                                </li>
+                              `;
+                            })
+                            .join("")}
+                        </ul>
+
+                        <div class="tej-card-footer">
+                          ${statusHtml}
+                          <span class="tej-card-cta">${ctaHtml}</span>
+                        </div>
+                      </article>
+                    `;
+                  }).join("")}
+                </div>
+              `
+          }
+        </section>
       </main>
     `;
   }
@@ -2678,25 +2754,50 @@
   // VIEW 3: MY SUBMISSIONS HISTORY ("BÀI NÓI ĐÃ NỘP & BÀI SỬA AI")
   // ==========================================================================
   function renderMySubmissionsContent() {
-    const submittedItems = getAllSubmittedItems();
+    const allSubmittedItems = getAllSubmittedItems();
+    const part1Cnt = allSubmittedItems.filter(it => (it.qMeta.part || "part1") === "part1").length;
+    const part2Cnt = allSubmittedItems.filter(it => it.qMeta.part === "part2").length;
+    const filterKey = state.historyPartFilter || "all";
+    const submittedItems =
+      filterKey === "all"
+        ? allSubmittedItems
+        : allSubmittedItems.filter(it => (it.qMeta.part || "part1") === filterKey);
 
     return `
-      <main class="home-container">
-        <div class="home-header-block">
-          <div>
-            <div class="home-eyebrow">VSTEP SPEAKING · SUBMISSION HISTORY</div>
-            <h1 class="home-h1">LỊCH SỬ BÀI NÓI ĐÃ NỘP &amp; BÀI SỬA</h1>
-            <p class="home-desc">
-              Theo dõi toàn bộ các câu trả lời ghi âm bạn đã nộp, thời gian trả bài sửa sau ${RELEASE_HOURS} tiếng và xem lại chi tiết nhận xét phát âm, ngữ điệu, ngữ pháp, cách diễn đạt &amp; mở rộng ý.
-            </p>
+      <main class="tej-page-container">
+        <header class="tej-hero-header">
+          <button type="button" class="tej-back-link" data-sb-nav="home">
+            <i class="fas fa-arrow-left"></i> Tổng quan VSTEP Speaking
+          </button>
+          <div class="tej-eyebrow">VSTEP SPEAKING · SUBMISSION HISTORY</div>
+          <h1 class="tej-page-title">LỊCH SỬ BÀI NÓI ĐÃ NỘP &amp; BÀI SỬA</h1>
+          <p class="tej-page-subtitle">
+            Theo dõi toàn bộ các câu trả lời ghi âm bạn đã nộp, thời gian trả bài sửa sau ${RELEASE_HOURS} tiếng và xem lại chi tiết nhận xét phát âm, ngữ điệu, ngữ pháp, cách diễn đạt &amp; mở rộng ý.
+          </p>
+        </header>
+
+        <div class="tej-filter-row">
+          <div class="tej-filter-pills" role="group" aria-label="Lọc lịch sử bài nộp theo phần thi">
+            <button type="button" class="tej-filter-pill ${filterKey === "all" ? "active" : ""}" data-hist-filter="all">
+              <span>Tất cả</span>
+              <span class="tej-pill-count">${allSubmittedItems.length}</span>
+            </button>
+            <button type="button" class="tej-filter-pill ${filterKey === "part1" ? "active" : ""}" data-hist-filter="part1">
+              <span>Speaking Part 1</span>
+              <span class="tej-pill-count">${part1Cnt}</span>
+            </button>
+            <button type="button" class="tej-filter-pill ${filterKey === "part2" ? "active" : ""}" data-hist-filter="part2">
+              <span>Speaking Part 2</span>
+              <span class="tej-pill-count">${part2Cnt}</span>
+            </button>
           </div>
         </div>
 
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;flex-wrap:wrap;gap:8px;">
-          <h2 style="font-size:16px;font-weight:800;color:#18181B;">
-            Bài nói đã nộp · ${submittedItems.length} câu
-          </h2>
-          <span style="font-size:12.5px;color:#71717A;font-weight:600;">Tự động đồng bộ Supabase Cloud</span>
+        <div class="tej-section-head">
+          <div class="tej-section-head-main">
+            <h2 class="tej-section-heading">BÀI NÓI ĐÃ NỘP (${submittedItems.length} CÂU)</h2>
+            <span class="tej-section-count">Tự động đồng bộ Supabase Cloud</span>
+          </div>
         </div>
 
         ${
@@ -2704,10 +2805,10 @@
             ? `
             <div class="ej-history-empty">
               <p style="font-size:15.5px;font-weight:700;color:#18181B;margin-bottom:6px;">
-                Bạn chưa nộp bản ghi âm nào.
+                ${allSubmittedItems.length === 0 ? "Bạn chưa nộp bản ghi âm nào." : "Chưa có bài nộp nào trong phần này."}
               </p>
               <p style="font-size:13.5px;margin-bottom:16px;">
-                Hãy chọn một chủ đề ở mục <strong>Tổng quan</strong> để luyện nói, ghi âm và nộp bài nhé!
+                Hãy chọn một chủ đề ở mục <strong>Tổng quan 3 phần</strong> để luyện nói, ghi âm và nộp bài nhé!
               </p>
               <button type="button" class="nb-back-btn" data-sb-nav="home">
                 <span>Chọn chủ đề luyện nói →</span>
@@ -2734,29 +2835,29 @@
                       : CLOUD.formatCleanBandLabel(rjHist.estimated_band, rjHist.level_assessment, rjHist.internal_score);
                     const band = cleanBandHist ? ` · ${cleanBandHist}` : "";
                     statusPillHtml = isUnread
-                      ? `<span class="notif-item-tag new-dot">Mới · Đã có bài sửa${escapeHtml(band)}</span>`
-                      : `<span class="notif-item-tag">✅ Đã có bài sửa${escapeHtml(band)}</span>`;
+                      ? `<span class="tej-card-type-pill is-accent">Mới · Đã có bài sửa${escapeHtml(band)}</span>`
+                      : `<span class="tej-status-pill is-done">✓ Đã có bài sửa${escapeHtml(band)}</span>`;
                   } else {
                     const remain = it.aiReleaseAt ? CLOUD.formatRemainingTime(it.aiReleaseAt) : "";
                     statusPillHtml = remain
-                      ? `<span class="notif-item-tag" style="background:#FEF3C7;color:#92400E;">⏳ Trả bài sửa sau ${escapeHtml(remain)}</span>`
-                      : `<span class="notif-item-tag" style="background:#F4F4F5;color:#3F3F46;">Đang hoàn tất bài sửa</span>`;
+                      ? `<span class="tej-card-type-pill is-accent">⏳ Trả bài sửa sau ${escapeHtml(remain)}</span>`
+                      : `<span class="tej-card-type-pill">Đang hoàn tất bài sửa</span>`;
                   }
 
                   return `
                     <div class="ej-history-card">
                       <div class="ej-history-left">
                         <div class="ej-history-badges">
-                          <span style="font-size:11px;font-weight:800;padding:2px 8px;border-radius:4px;background:#FEF3C7;color:#92400E;border:1px solid #F59E0B;">
+                          <span class="tej-card-type-pill">
                             ${escapeHtml(it.qMeta.partLabel || "Part 1")} · ${escapeHtml(it.qMeta.topicNumber)} · ${it.qMeta.part === "part2" ? "Tình huống" : "Câu"} ${it.qMeta.questionNum}
                           </span>
-                          <span style="font-family:var(--font-mono);font-size:11px;font-weight:700;padding:2px 7px;border-radius:4px;background:#F4F4F5;color:#18181B;">
-                            ${correctionOnlyMode ? (att ? `Thời lượng ${formatDuration(att.durationSec)}` : "Đã nộp") : `Mục tiêu Level ${escapeHtml(it.targetLevel)}${att ? ` · ${formatDuration(att.durationSec)}` : ""}`}
+                          <span class="tej-card-type-pill" style="background:#FFFFFF;">
+                            ${correctionOnlyMode ? (att ? `Thời lượng ${formatDuration(att.durationSec)}` : "Đã nộp") : `Level ${escapeHtml(it.targetLevel)}${att ? ` · ${formatDuration(att.durationSec)}` : ""}`}
                           </span>
                           ${statusPillHtml}
                           ${
                             hasTeacherGrade
-                              ? `<span class="notif-item-tag">👨‍🏫 GV đã nhận xét${att.teacherScore ? ` (${escapeHtml(att.teacherScore)})` : ""}</span>`
+                              ? `<span class="tej-status-pill is-done">👨‍🏫 GV đã nhận xét${att.teacherScore ? ` (${escapeHtml(att.teacherScore)})` : ""}</span>`
                               : ""
                           }
                         </div>
@@ -2916,7 +3017,7 @@
             ${
               !isPart2
                 ? `<p class="examiner-instruction">The examiner will ask you some questions about yourself and this topic. Answer each question in two or three sentences.</p>`
-                : ""
+                : `<p class="examiner-instruction">Bấm vào từng câu trong đề bên dưới để bật/tắt bản dịch tiếng Việt hỗ trợ đọc hiểu nhanh.</p>`
             }
 
             <div class="question-prompt-card ${isPart2 ? "part2-prompt-card" : ""}">
@@ -3145,26 +3246,6 @@
               }
             </div>
 
-            <div class="stepper-row">
-              <button
-                type="button"
-                class="btn-prev-q"
-                id="btn-prev-q"
-                ${qIdx === 0 ? "disabled" : ""}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-                <span>${isPart2 ? "Tình huống trước" : "Câu trước"}</span>
-              </button>
-
-              <button
-                type="button"
-                class="btn-next-q"
-                id="btn-next-q"
-              >
-                <span>${qIdx < totalQ - 1 ? (isPart2 ? "Tình huống tiếp" : "Câu tiếp") : (isPart2 ? "Về danh sách Part 2" : "Về danh sách Part 1")}</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </button>
-            </div>
           </div>
         </section>
 
@@ -3271,9 +3352,9 @@
               </blockquote>
             </section>
 
-            <section class="guide-section">
+            <section class="guide-section is-amber-tips">
               <div class="guide-section-header">
-                <h2 class="guide-section-title">${isPart2 ? "III. Lỗi cần tránh" : "IV. Lỗi cần tránh"}</h2>
+                <h2 class="guide-section-title"><i class="fas fa-lightbulb" style="margin-right:6px;"></i>${isPart2 ? "III. Lỗi cần tránh" : "IV. Lỗi cần tránh"}</h2>
               </div>
               <ol class="guide-numbered">
                 ${question.pitfalls.map(p => `<li>${escapeHtml(p)}</li>`).join("")}
@@ -3365,6 +3446,30 @@
             })
             .join("")}
           <span class="bottom-q-counter">Đã nộp ${submittedInTopicCount}/${totalQ}</span>
+        </div>
+
+        <div class="bottom-nav-actions">
+          <button type="button" class="nav-step-btn" data-open-vocab-bank="1" title="Mở Kho từ vựng của tôi">
+            <i class="fas fa-bookmark"></i>
+            <span>Kho từ (<em class="vocab-count-sync" style="font-style:normal;">${(currentAccount && currentAccount.savedVocab ? currentAccount.savedVocab.length : 0)}</em>)</span>
+          </button>
+          <button
+            type="button"
+            class="nav-step-btn"
+            id="btn-prev-q"
+            ${qIdx === 0 ? "disabled" : ""}
+          >
+            <i class="fas fa-arrow-left"></i>
+            <span>${isPart2 ? "Tình huống trước" : "Câu trước"}</span>
+          </button>
+          <button
+            type="button"
+            class="nav-step-btn primary"
+            id="btn-next-q"
+          >
+            <span>${qIdx < totalQ - 1 ? (isPart2 ? "Tình huống tiếp" : "Câu tiếp") : (isPart2 ? "Về danh sách Part 2" : "Về danh sách Part 1")}</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
         </div>
       </nav>
     `;
@@ -3959,6 +4064,7 @@
         if (state.isRecording) stopRecording(getCurrentQuestion().id);
         else if (state.isPreparingMic) forceCleanupActiveRecordingResources();
         state.selectedPart = partId;
+        state.hubStatusFilter = "all";
         state.view = "part-topics";
         state.prevDashboardView = "part-topics";
         state.mobileSidebarOpen = false;
@@ -3968,6 +4074,28 @@
         window.scrollTo({ top: 0, behavior: "smooth" });
       };
     });
+
+    document.querySelectorAll("[data-hub-filter]").forEach(btn => {
+      btn.onclick = () => {
+        state.hubStatusFilter = btn.getAttribute("data-hub-filter") || "all";
+        renderApp();
+      };
+    });
+
+    document.querySelectorAll("[data-hist-filter]").forEach(btn => {
+      btn.onclick = () => {
+        state.historyPartFilter = btn.getAttribute("data-hist-filter") || "all";
+        renderApp();
+      };
+    });
+
+    const btnToggleP2Outline = document.getElementById("btn-toggle-p2-outline");
+    if (btnToggleP2Outline) {
+      btnToggleP2Outline.onclick = () => {
+        state.p2OutlineOpen = !state.p2OutlineOpen;
+        renderApp();
+      };
+    }
 
     document.querySelectorAll("[data-p2-swap]").forEach(btn => {
       btn.onclick = e => {
@@ -4029,17 +4157,19 @@
       };
     });
 
-    // Personal Vocab Modal trigger (inside account dropdown)
+    // Personal Vocab Modal triggers (sidebar, filter row, bottom bar & account dropdown)
+    const openVocabBankModal = () => {
+      state.vocabModalOpen = true;
+      state.accountMenuOpen = false;
+      state.mobileSidebarOpen = false;
+      state.notifOpen = false;
+      renderApp();
+    };
     const btnVocabBank = document.getElementById("btn-open-vocab-bank");
-    if (btnVocabBank) {
-      btnVocabBank.onclick = () => {
-        state.vocabModalOpen = true;
-        state.accountMenuOpen = false;
-        state.mobileSidebarOpen = false;
-        state.notifOpen = false;
-        renderApp();
-      };
-    }
+    if (btnVocabBank) btnVocabBank.onclick = openVocabBankModal;
+    document.querySelectorAll("[data-open-vocab-bank]").forEach(btn => {
+      btn.onclick = openVocabBankModal;
+    });
 
     document.querySelectorAll("[data-open-topic]").forEach(el => {
       el.onclick = e => {
@@ -4318,7 +4448,7 @@
         if (spanEl) {
           spanEl.textContent = nowSaved ? "✓ Đã lưu vào kho" : "+ Lưu vào kho từ";
         }
-        document.querySelectorAll(".account-menu-count").forEach(cnt => {
+        document.querySelectorAll(".account-menu-count, .vocab-count-sync").forEach(cnt => {
           cnt.textContent = String(currentAccount.savedVocab.length);
         });
       };
