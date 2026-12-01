@@ -36,7 +36,7 @@
     regSelectedClass: CLOUD.CLASS_LIST[0],
     sidebarCollapsed: initialSidebarCollapsed,
     mobileSidebarOpen: false,
-    sbPart1Collapsed: false,
+    sbPart1Collapsed: true,
     sbPart2Collapsed: true,
     hubStatusFilter: "all", // "all" | "todo" | "in_progress" | "done"
     historyPartFilter: "all", // "all" | "part1" | "part2"
@@ -2217,8 +2217,8 @@
             </button>
           </div>
 
-          ${renderSidebarPartCardHtml("part1", "P1", "Speaking Part 1", `PART 1 · ${part1Topics.length} CHỦ ĐỀ PHỎNG VẤN`, part1Topics, state.sbPart1Collapsed, "btn-sb-p1-acc")}
-          ${renderSidebarPartCardHtml("part2", "P2", "Speaking Part 2", `PART 2 · ${part2Topics.length} DẠNG TÌNH HUỐNG`, part2Topics, state.sbPart2Collapsed, "btn-sb-p2-acc")}
+          ${renderSidebarPartCardHtml("part1", "P1", "Speaking Part 1", "PART 1 · GIAO TIẾP XÃ HỘI", part1Topics, state.sbPart1Collapsed, "btn-sb-p1-acc")}
+          ${renderSidebarPartCardHtml("part2", "P2", "Speaking Part 2", "PART 2 · THẢO LUẬN GIẢI PHÁP", part2Topics, state.sbPart2Collapsed, "btn-sb-p2-acc")}
 
           <div class="ej-sb-group no-border">
             <button
@@ -3685,6 +3685,11 @@
     bindEvents();
   }
 
+  function syncSidebarAccordionForPart(activePart) {
+    state.sbPart1Collapsed = activePart !== "part1";
+    state.sbPart2Collapsed = activePart !== "part2";
+  }
+
   function openTopicAndQuestion(topicId, qIdx, scrollToSubmitted) {
     if (state.isRecording) stopRecording(getCurrentQuestion().id);
     else if (state.isPreparingMic) forceCleanupActiveRecordingResources();
@@ -3692,9 +3697,9 @@
       state.prevDashboardView = state.view;
     }
     const targetTopic = TOPICS.find(t => t.id === topicId);
-    if (targetTopic && targetTopic.part) {
-      state.selectedPart = targetTopic.part;
-    }
+    const targetPart = (targetTopic && targetTopic.part) || "part1";
+    state.selectedPart = targetPart;
+    syncSidebarAccordionForPart(targetPart);
     state.currentTopicId = topicId;
     state.currentQuestionIndex = Math.max(0, qIdx || 0);
     state.submitErrorMsg = "";
@@ -4021,6 +4026,7 @@
         else if (state.isPreparingMic) forceCleanupActiveRecordingResources();
         state.view = target === "my-submissions" ? "my-submissions" : "home";
         state.prevDashboardView = state.view;
+        syncSidebarAccordionForPart("");
         state.mobileSidebarOpen = false;
         state.notifOpen = false;
         state.accountMenuOpen = false;
@@ -4044,7 +4050,9 @@
     if (btnSbP1Acc) {
       btnSbP1Acc.onclick = e => {
         e.stopPropagation();
-        state.sbPart1Collapsed = !state.sbPart1Collapsed;
+        const willOpen = state.sbPart1Collapsed;
+        state.sbPart1Collapsed = !willOpen;
+        if (willOpen) state.sbPart2Collapsed = true;
         renderApp();
       };
     }
@@ -4053,7 +4061,9 @@
     if (btnSbP2Acc) {
       btnSbP2Acc.onclick = e => {
         e.stopPropagation();
-        state.sbPart2Collapsed = !state.sbPart2Collapsed;
+        const willOpen = state.sbPart2Collapsed;
+        state.sbPart2Collapsed = !willOpen;
+        if (willOpen) state.sbPart1Collapsed = true;
         renderApp();
       };
     }
@@ -4067,6 +4077,7 @@
         state.hubStatusFilter = "all";
         state.view = "part-topics";
         state.prevDashboardView = "part-topics";
+        syncSidebarAccordionForPart(partId);
         state.mobileSidebarOpen = false;
         state.notifOpen = false;
         state.accountMenuOpen = false;
@@ -4188,10 +4199,13 @@
         else if (state.isPreparingMic) forceCleanupActiveRecordingResources();
         if (state.prevDashboardView === "my-submissions") {
           state.view = "my-submissions";
+          syncSidebarAccordionForPart("");
         } else {
           const curTopic = getCurrentTopic();
-          state.selectedPart = (curTopic && curTopic.part) || "part1";
+          const curPart = (curTopic && curTopic.part) || "part1";
+          state.selectedPart = curPart;
           state.view = "part-topics";
+          syncSidebarAccordionForPart(curPart);
         }
         renderApp();
       };
@@ -4363,8 +4377,10 @@
           } else {
             if (state.isRecording) stopRecording(question.id);
             else if (state.isPreparingMic) forceCleanupActiveRecordingResources();
-            state.selectedPart = (topic && topic.part) || "part1";
+            const curPart = (topic && topic.part) || "part1";
+            state.selectedPart = curPart;
             state.view = "part-topics";
+            syncSidebarAccordionForPart(curPart);
             renderApp();
           }
         };
