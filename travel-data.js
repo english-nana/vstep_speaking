@@ -1,5 +1,5 @@
 // ==========================================================================
-// SPEAKING PART 1 — 10 STANDALONE TOPICS (TRAVELLING, TRIPS, TRAVEL PLANS, SEASONS, WEATHER, AI TOOLS, MOBILE PHONES, EMAIL, ADVERTISING, YOUR BIGGEST ACHIEVEMENT)
+// SPEAKING PART 1 — 9 STANDALONE TOPICS (TRAVELLING, TRIPS, SEASONS, WEATHER, AI TOOLS, MOBILE PHONES, EMAIL, ADVERTISING, YOUR BIGGEST ACHIEVEMENT)
 // Áp dụng công thức A-R-E (Answer + Reason -> Example -> Feeling/Result)
 // Thiết kế ngắn gọn, dễ đọc cho học sinh yếu (B1: ~29–36 từ | B2: ~34–40 từ)
 // Mục V: 8 từ/cụm từ mở rộng có đầy đủ IPA & ví dụ cho mỗi Level
@@ -535,9 +535,9 @@ window.SPEAKING_TOPICS = [
     id: "topic-trips",
     number: "02",
     title: "Trips",
-    titleVi: "Những chuyến đi & Kỳ nghỉ ngắn ngày",
+    titleVi: "Những chuyến đi & Kế hoạch du lịch",
     description:
-      "Luyện 3 câu hỏi xoay quanh sở thích đi chơi xa để thư giãn, dự định cho chuyến đi sắp tới và loại hình chuyến đi phù hợp nhất với bản thân.",
+      "Luyện 3 câu hỏi về sở thích đi du lịch để tạm rời nhịp sống thường ngày, kế hoạch đi Đà Lạt sắp tới và loại hình chuyến đi thiên nhiên yêu thích nhất.",
     questionsCount: 3,
     questions: [
       {
@@ -545,165 +545,165 @@ window.SPEAKING_TOPICS = [
         num: 1,
         prompt: "Do you like going on trips?",
         analysis: {
-          questionType: "Câu hỏi Yes/No ('Do you like...'). Áp dụng công thức Dạng 1 + A-R-E (Yes, I do → Reason → Example → Feeling).",
-          tense: "Hiện tại đơn. Trả lời thẳng 'Yes, I do' (B1) hoặc 'Yes, I really do' (B2).",
-          length: "3 câu ngắn gọn (~31–37 từ), rất dễ nhớ và trôi chảy."
+          questionType: "Câu hỏi Yes/No ('Do you like...'). Mở đầu khẳng định mạnh 'Yes, definitely', nêu lý do tạm nghỉ khỏi nhịp sống thường ngày rồi kể hoạt động trải nghiệm cùng bạn bè.",
+          tense: "Hiện tại đơn ('I really enjoy going on trips...' hoặc 'I'm really into travelling...').",
+          length: "3–4 câu mạch lạc (B1 ~37 từ | B2 ~49 từ), đi từ lý do thư giãn đến trải nghiệm và kỷ niệm cùng bạn bè."
         },
         pitfalls: [
-          "Chỉ nói 'Yes, I do.' rồi dừng lại ngay — mất điểm vì trả lời quá cụt.",
-          "Dùng sai cụm 'go to trips' thay vì đúng là 'go on trips'.",
-          "Quên chia '-s' ở động từ 'helps' hoặc 'makes' sau chủ ngữ 'it'."
+          "Dùng sai giới từ 'go to trips' (đúng: 'going on trips') hoặc thiếu V-ing sau 'enjoy' / 'be into' ('enjoy going', 'into travelling', 'enjoy exploring').",
+          "Quên chia động từ ngôi thứ 3 số ít với chủ ngữ số ít hoặc cụm V-ing ('it helps me', 'travelling with friends gives us').",
+          "Quên thêm '-s' ở danh từ đếm được số nhiều ('new places', 'famous attractions', 'wonderful memories', 'different kinds')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Trả lời + Lý do)",
-                text: "Yes, I do. I like going on trips because it helps me reduce stress after school."
+                label: "A + R (Khẳng định mạnh + Lý do)",
+                text: "Yes, definitely. I really enjoy going on trips because I can take a break from my daily routine and relax."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "For example, I love visiting the beach with my family."
+                label: "E (Liệt kê 3 hoạt động thú vị - I also have a chance to...)",
+                text: "Khám phá nơi mới (explore new places), đi ngắm cảnh (go sightseeing) và dành thời gian bên bạn bè (spend time with my friends)."
               },
               {
-                label: "Cảm xúc (Chốt câu)",
-                text: "It makes me feel relaxed."
+                label: "Giữ nhịp nói tự nhiên",
+                text: "Nhấn nhẹ ở 'definitely', ngắt nghỉ rõ sau 'because' và giữa 3 cụm hoạt động cuối câu."
               }
             ],
             modelAnswer:
-              "Yes, I do. I like <strong>going on trips</strong> because it helps me <strong>reduce stress</strong> after school. For example, I love visiting the beach with my family. It makes me <strong>feel relaxed</strong>.",
+              "Yes, definitely. I really enjoy <strong>going on trips</strong> because I can <strong>take a break</strong> from my <strong>daily routine</strong> and relax. I also <strong>have a chance to</strong> <strong>explore new places</strong>, <strong>go sightseeing</strong>, and <strong>spend time with my friends</strong>.",
             vocab: [
               {
-                word: "go on trips",
-                ipa: "/ɡoʊ ɒn trɪps/",
+                word: "going on trips",
+                ipa: "/ˈɡoʊɪŋ ɑːn trɪps/",
                 pos: "v. phr.",
                 meaning: "đi du lịch, đi chơi xa",
-                example: "I really like <strong>going on trips</strong> with my family."
+                example: "I really enjoy <strong>going on trips</strong> on weekends."
               },
               {
-                word: "reduce stress",
-                ipa: "/rɪˈduːs stres/",
+                word: "take a break",
+                ipa: "/teɪk ə breɪk/",
                 pos: "v. phr.",
-                meaning: "giảm căng thẳng",
-                example: "Traveling helps me <strong>reduce stress</strong> after school."
+                meaning: "nghỉ ngơi, tạm xả hơi",
+                example: "Travelling helps me <strong>take a break</strong> from work and study."
               },
               {
-                word: "feel relaxed",
-                ipa: "/fiːl rɪˈlækst/",
-                pos: "v. phr.",
-                meaning: "cảm thấy thư giãn",
-                example: "Every short trip makes me <strong>feel relaxed</strong>."
+                word: "daily routine",
+                ipa: "/ˈdeɪli ruːˈtiːn/",
+                pos: "n. phr.",
+                meaning: "nhịp sống, thói quen hằng ngày",
+                example: "I want to take a break from my <strong>daily routine</strong>."
               },
               {
-                word: "visit new places",
-                ipa: "/ˈvɪzɪt nuː ˈpleɪsɪz/",
+                word: "have a chance to",
+                ipa: "/hæv ə tʃæns tuː/",
                 pos: "v. phr.",
-                meaning: "thăm những địa điểm mới",
-                example: "I love to <strong>visit new places</strong> on holidays."
+                meaning: "có cơ hội làm gì",
+                example: "When I travel, I <strong>have a chance to</strong> meet new people."
               },
               {
-                word: "try local food",
-                ipa: "/traɪ ˈloʊkl fuːd/",
+                word: "explore new places",
+                ipa: "/ɪkˈsplɔːr nuː ˈpleɪsɪz/",
                 pos: "v. phr.",
-                meaning: "thử đồ ăn địa phương",
-                example: "I always <strong>try local food</strong> when I travel."
+                meaning: "khám phá những địa điểm mới",
+                example: "I love to <strong>explore new places</strong> whenever I have free time."
               },
               {
-                word: "spend time with family",
-                ipa: "/spend taɪm wɪð ˈfæməli/",
+                word: "go sightseeing",
+                ipa: "/ɡoʊ ˈsaɪtsiːɪŋ/",
                 pos: "v. phr.",
-                meaning: "dành thời gian cho gia đình",
-                example: "Trips let me <strong>spend time with family</strong>."
+                meaning: "đi ngắm cảnh, tham quan",
+                example: "We usually <strong>go sightseeing</strong> and take photos in the morning."
               },
               {
-                word: "forget about school",
-                ipa: "/fərˈɡet əˈbaʊt skuːl/",
+                word: "spend time with my friends",
+                ipa: "/spend taɪm wɪð maɪ frendz/",
                 pos: "v. phr.",
-                meaning: "quên đi áp lực bài vở",
-                example: "Going out helps me <strong>forget about school</strong> for a day."
+                meaning: "dành thời gian cùng bạn bè",
+                example: "Trips are a great way to <strong>spend time with my friends</strong>."
               },
               {
-                word: "have a good time",
-                ipa: "/hæv ə ɡʊd taɪm/",
-                pos: "v. phr.",
-                meaning: "có khoảng thời gian vui vẻ",
-                example: "We always <strong>have a good time</strong> together."
+                word: "relax",
+                ipa: "/rɪˈlæks/",
+                pos: "v.",
+                meaning: "thư giãn, nghỉ ngơi",
+                example: "Going to the beach helps me <strong>relax</strong> after busy weeks."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu Dạng 1 - Yes, I really do)",
-                text: "Dùng 'Yes, I really do. Honestly, it always cheers me up after a busy week.'"
+                label: "A + R (Khẳng định + Cụm tự nhiên 'be really into' & 'recharge my energy')",
+                text: "Yes, definitely. I'm really into travelling because it helps me take a break from my daily routine and recharge my energy."
               },
               {
-                label: "E (Ví dụ ngắn - For example)",
-                text: "Đi chơi biển cuối tuần cùng bạn thân: taking a short weekend trip to the beach."
+                label: "E (Liệt kê 3 trải nghiệm V-ing song song)",
+                text: "I enjoy exploring new places, trying different kinds of local food, and visiting famous attractions."
               },
               {
-                label: "Cảm xúc (Cụm B2 tự nhiên)",
-                text: "Chốt bằng cụm 'a little reward' (phần thưởng nhỏ) và 'unwind'."
+                label: "Mở rộng ý nghĩa (Besides + create wonderful memories)",
+                text: "Besides, travelling with friends gives us a chance to create wonderful memories together."
               }
             ],
             modelAnswer:
-              "<strong>Yes, I really do. Honestly,</strong> it always <strong>cheers me up</strong> after a busy week. For example, I love taking a short weekend trip to the beach. It feels like <strong>a little reward</strong> and helps me <strong>unwind</strong>.",
+              "Yes, definitely. I'm <strong>really into</strong> travelling because it helps me <strong>take a break</strong> from my daily routine and <strong>recharge my energy</strong>. I enjoy <strong>exploring new places</strong>, trying <strong>different kinds of local food</strong>, and visiting <strong>famous attractions</strong>. <strong>Besides</strong>, travelling with friends <strong>gives us a chance to</strong> <strong>create wonderful memories</strong> together.",
             vocab: [
               {
-                word: "cheer me up",
-                ipa: "/tʃɪr miː ʌp/",
-                pos: "phr. v.",
-                meaning: "làm tôi vui lên, phấn chấn lên",
-                example: "A short trip always <strong>cheers me up</strong> after a busy week."
+                word: "really into",
+                ipa: "/ˈrɪəli ˈɪntuː/",
+                pos: "adj. phr.",
+                meaning: "rất thích, rất đam mê",
+                example: "I'm <strong>really into</strong> travelling because it feels refreshing."
               },
               {
-                word: "a little reward",
-                ipa: "/ə ˈlɪtl rɪˈwɔːrd/",
-                pos: "n. phr.",
-                meaning: "một phần thưởng nhỏ cho bản thân",
-                example: "Every weekend trip feels like <strong>a little reward</strong>."
-              },
-              {
-                word: "unwind",
-                ipa: "/ˌʌnˈwaɪnd/",
-                pos: "v.",
-                meaning: "thư giãn, giải tỏa áp lực",
-                example: "Going to the beach really helps me <strong>unwind</strong>."
-              },
-              {
-                word: "take a break",
-                ipa: "/teɪk ə breɪk/",
-                pos: "v. phr.",
-                meaning: "nghỉ xả hơi một chút",
-                example: "Going away helps me <strong>take a break</strong> from work."
-              },
-              {
-                word: "short weekend trip",
-                ipa: "/ʃɔːrt ˈwiːkend trɪp/",
-                pos: "n. phr.",
-                meaning: "chuyến đi ngắn ngày cuối tuần",
-                example: "I enjoy a <strong>short weekend trip</strong> near the sea."
-              },
-              {
-                word: "recharge my battery",
-                ipa: "/ˌriːˈtʃɑːrdʒ maɪ ˈbætəri/",
+                word: "recharge my energy",
+                ipa: "/ˌriːˈtʃɑːrdʒ maɪ ˈenərdʒi/",
                 pos: "v. phr.",
                 meaning: "nạp lại năng lượng",
-                example: "Traveling helps me <strong>recharge my battery</strong> quickly."
+                example: "A short trip helps me relax and <strong>recharge my energy</strong>."
               },
               {
-                word: "fresh atmosphere",
-                ipa: "/freʃ ˈætməsfɪr/",
-                pos: "n. phr.",
-                meaning: "bầu không khí trong lành, mới mẻ",
-                example: "I love the <strong>fresh atmosphere</strong> of coastal towns."
-              },
-              {
-                word: "broaden my horizons",
-                ipa: "/ˈbrɔːdn maɪ həˈraɪznz/",
+                word: "exploring new places",
+                ipa: "/ɪkˈsplɔːrɪŋ nuː ˈpleɪsɪz/",
                 pos: "v. phr.",
-                meaning: "mở mang tầm mắt",
-                example: "Visiting new cities helps <strong>broaden my horizons</strong>."
+                meaning: "việc khám phá những địa điểm mới",
+                example: "I enjoy <strong>exploring new places</strong> and learning local stories."
+              },
+              {
+                word: "different kinds of local food",
+                ipa: "/ˈdɪfrənt kaɪndz əv ˈloʊkl fuːd/",
+                pos: "n. phr.",
+                meaning: "nhiều loại món ăn địa phương khác nhau",
+                example: "We love trying <strong>different kinds of local food</strong> at night markets."
+              },
+              {
+                word: "famous attractions",
+                ipa: "/ˈfeɪməs əˈtrækʃnz/",
+                pos: "n. phr.",
+                meaning: "các điểm tham quan nổi tiếng",
+                example: "Tourists enjoy visiting <strong>famous attractions</strong> in every city."
+              },
+              {
+                word: "besides",
+                ipa: "/bɪˈsaɪdz/",
+                pos: "adv.",
+                meaning: "bên cạnh đó, ngoài ra",
+                example: "<strong>Besides</strong>, travelling together brings close friends even closer."
+              },
+              {
+                word: "gives us a chance to",
+                ipa: "/ɡɪvz ʌs ə tʃæns tuː/",
+                pos: "v. phr.",
+                meaning: "mang lại cho chúng tôi cơ hội để...",
+                example: "Going away <strong>gives us a chance to</strong> talk and laugh together."
+              },
+              {
+                word: "create wonderful memories",
+                ipa: "/kriˈeɪt ˈwʌndərfl ˈmeməriz/",
+                pos: "v. phr.",
+                meaning: "tạo nên những kỷ niệm tuyệt vời",
+                example: "Travelling with friends helps us <strong>create wonderful memories</strong>."
               }
             ]
           }
@@ -714,165 +714,165 @@ window.SPEAKING_TOPICS = [
         num: 2,
         prompt: "Do you have any plans for your next trip?",
         analysis: {
-          questionType: "Câu hỏi dự định tương lai ('Do you have any plans...'). Áp dụng A-R-E + mở đầu tự nhiên 'Not right now' / 'Not really, to be honest'.",
-          tense: "Hiện tại đơn nêu lý do bận rộn + 'plan to' / 'I'm planning to' nói về dự định sắp tới.",
-          length: "3 câu ngắn gọn (~30–38 từ), rất tự nhiên khi chưa có lịch đi cụ thể."
+          questionType: "Câu hỏi dự định tương lai ('Do you have any plans...'). Xác nhận có dự định đi Đà Lạt cùng bạn bè, kể hoạt động dự kiến rồi nêu cảm xúc mong đợi.",
+          tense: "Hiện tại tiếp diễn nói dự định ('I'm planning to...' / 'I'm hoping to...'), kèm 'we'd love to' và 'would be' ở B2.",
+          length: "4 câu mạch lạc (B1 ~39 từ | B2 ~60 từ), nêu rõ điểm đến, thời gian, hoạt động và ý nghĩa chuyến đi."
         },
         pitfalls: [
-          "Trả lời toàn thì Hiện tại đơn mà quên dùng cụm dự định tương lai ('plan to', 'going to', 'will').",
-          "Dùng sai giới từ 'busy for school' thay vì đúng là 'busy with school'.",
-          "Nói 'No, I don't' rồi im lặng."
+          "Nhầm cấu trúc 'look forward to' + V-ing/danh từ (đúng: 'look forward to it' hoặc 'look forward to going', không nói 'look forward to go').",
+          "Quên thì Hiện tại hoàn thành với 'yet' ở câu B2 (đúng: 'We haven't made any detailed plans yet', không dùng 'We didn't make... yet').",
+          "Quên 'to' sau 'planning' / 'hoping' / 'would love' (đúng: 'planning to visit', 'hoping to take a trip', 'we'd love to visit')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Trả lời + Lý do)",
-                text: "Chưa có ngay vì đang bận học: Not right now, because I am busy with school."
+                label: "A (Xác nhận + Dự định đi Đà Lạt)",
+                text: "Yes, I do. I'm planning to visit Da Lat with some of my friends in the near future."
               },
               {
-                label: "E (Ví dụ lý do - For example)",
-                text: "Tháng tới có nhiều kỳ thi nên cần học chăm: For example, I have many exams next month, so I must study hard first."
+                label: "E (Liệt kê 3 hoạt động mong muốn - We want to...)",
+                text: "Tận hưởng thời tiết mát mẻ (enjoy the cool weather), thăm nơi đẹp (visit some beautiful places) và thử món ăn địa phương (try local food)."
               },
               {
-                label: "Dự định (Chốt câu tương lai)",
-                text: "Chốt dự định đơn giản: Later, I plan to visit Da Lat."
+                label: "Cảm xúc (Chốt sự háo hức)",
+                text: "I really look forward to it."
               }
             ],
             modelAnswer:
-              "Not right now, because I am <strong>busy with school</strong>. For example, I have many exams next month, so I must <strong>study hard</strong> first. Later, I <strong>plan to visit</strong> Da Lat.",
+              "Yes, I do. <strong>I'm planning to</strong> visit Da Lat with <strong>some of my friends</strong> <strong>in the near future</strong>. We want to enjoy the <strong>cool weather</strong>, visit some <strong>beautiful places</strong>, and <strong>try local food</strong>. I really <strong>look forward to</strong> it.",
             vocab: [
               {
-                word: "busy with school",
-                ipa: "/ˈbɪzi wɪð skuːl/",
-                pos: "adj. phr.",
-                meaning: "bận rộn với việc học",
-                example: "Not right now, because I am <strong>busy with school</strong>."
+                word: "I'm planning to",
+                ipa: "/aɪm ˈplænɪŋ tuː/",
+                pos: "phr.",
+                meaning: "tôi đang dự định sẽ...",
+                example: "<strong>I'm planning to</strong> visit Da Lat after my exams."
               },
               {
-                word: "study hard",
-                ipa: "/ˈstʌdi hɑːrd/",
-                pos: "v. phr.",
-                meaning: "học tập chăm chỉ",
-                example: "I have many exams next month, so I must <strong>study hard</strong> first."
-              },
-              {
-                word: "plan to visit",
-                ipa: "/plæn tuː ˈvɪzɪt/",
-                pos: "v. phr.",
-                meaning: "dự định đi thăm",
-                example: "Later, I <strong>plan to visit</strong> Da Lat with my friends."
-              },
-              {
-                word: "next holiday",
-                ipa: "/nekst ˈhɒlədeɪ/",
+                word: "some of my friends",
+                ipa: "/sʌm əv maɪ frendz/",
                 pos: "n. phr.",
-                meaning: "kỳ nghỉ tiếp theo",
-                example: "I will travel during my <strong>next holiday</strong>."
+                meaning: "một vài người bạn của tôi",
+                example: "I want to go on a trip with <strong>some of my friends</strong>."
               },
               {
-                word: "save enough money",
-                ipa: "/seɪv ɪˈnʌf ˈmʌni/",
-                pos: "v. phr.",
-                meaning: "tiết kiệm đủ tiền",
-                example: "I need to <strong>save enough money</strong> for my trip."
+                word: "in the near future",
+                ipa: "/ɪn ðə nɪr ˈfjuːtʃər/",
+                pos: "adv. phr.",
+                meaning: "trong tương lai gần",
+                example: "We hope to travel to the mountains <strong>in the near future</strong>."
               },
               {
-                word: "go with friends",
-                ipa: "/ɡoʊ wɪð frendz/",
-                pos: "v. phr.",
-                meaning: "đi cùng bạn bè",
-                example: "I want to <strong>go with friends</strong> after exams."
+                word: "cool weather",
+                ipa: "/kuːl ˈweðər/",
+                pos: "n. phr.",
+                meaning: "thời tiết mát mẻ",
+                example: "Da Lat is famous for its fresh air and <strong>cool weather</strong>."
               },
               {
-                word: "stay for two days",
-                ipa: "/steɪ fɔːr tuː deɪz/",
-                pos: "v. phr.",
-                meaning: "ở lại hai ngày",
-                example: "We plan to <strong>stay for two days</strong> in a hotel."
+                word: "beautiful places",
+                ipa: "/ˈbjuːtɪfl ˈpleɪsɪz/",
+                pos: "n. phr.",
+                meaning: "những địa điểm đẹp",
+                example: "We want to visit some <strong>beautiful places</strong> and take photos."
               },
               {
-                word: "book bus tickets",
-                ipa: "/bʊk bʌs ˈtɪkɪts/",
+                word: "try local food",
+                ipa: "/traɪ ˈloʊkl fuːd/",
                 pos: "v. phr.",
-                meaning: "đặt vé xe khách",
-                example: "Later, I will <strong>book bus tickets</strong> online."
+                meaning: "thử các món ăn địa phương",
+                example: "Whenever we visit a new city, we always <strong>try local food</strong>."
+              },
+              {
+                word: "look forward to",
+                ipa: "/lʊk ˈfɔːrwərd tuː/",
+                pos: "phr. v.",
+                meaning: "mong chờ, háo hức điều gì",
+                example: "I really <strong>look forward to</strong> our holiday next month."
+              },
+              {
+                word: "visit",
+                ipa: "/ˈvɪzɪt/",
+                pos: "v.",
+                meaning: "ghé thăm, đi tham quan",
+                example: "I'm planning to <strong>visit</strong> Da Lat for three days."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - to be honest)",
-                text: "Not really, to be honest, since I have tight deadlines this month."
+                label: "A (Mở đầu tự nhiên - Yes, actually + I'm hoping to...)",
+                text: "Yes, actually. I'm hoping to take a trip to Da Lat with a few close friends sometime next year."
               },
               {
-                label: "Dự định tương lai (I'm planning to...)",
-                text: "Once my exams finish, I'm planning to go to Da Nang."
+                label: "E (Chưa chốt chi tiết nhưng có danh sách hoạt động)",
+                text: "We haven't made any detailed plans yet, but we'd love to visit some popular tourist attractions, enjoy the cool weather, and try local food."
               },
               {
-                label: "Cảm xúc / Kết quả",
-                text: "Chốt lợi ích bằng 'fresh sea air' và 'clear my mind'."
+                label: "Kết quả / Ý nghĩa (I think it would be a great opportunity...)",
+                text: "I think it would be a great opportunity for us to relax and spend quality time together."
               }
             ],
             modelAnswer:
-              "<strong>Not really, to be honest,</strong> since I have tight deadlines this month. Once my exams finish, <strong>I'm planning to</strong> go to Da Nang. Enjoying the <strong>fresh sea air</strong> will help me <strong>clear my mind</strong>.",
+              "<strong>Yes, actually</strong>. I'm hoping to <strong>take a trip</strong> to Da Lat with a few <strong>close friends</strong> <strong>sometime next year</strong>. We haven't made any <strong>detailed plans</strong> yet, but <strong>we'd love to</strong> visit some <strong>popular tourist attractions</strong>, enjoy the cool weather, and try local food. I think it would be a <strong>great opportunity</strong> for us to relax and <strong>spend quality time</strong> together.",
             vocab: [
               {
-                word: "to be honest",
-                ipa: "/tuː biː ˈɒnɪst/",
-                pos: "phr.",
-                meaning: "thành thật mà nói",
-                example: "Not really, <strong>to be honest</strong>, because I am quite busy."
-              },
-              {
-                word: "I'm planning to",
-                ipa: "/aɪm ˈplænɪŋ tuː/",
-                pos: "phr.",
-                meaning: "tôi đang dự định sẽ...",
-                example: "Once my exams finish, <strong>I'm planning to</strong> go to Da Nang."
-              },
-              {
-                word: "fresh sea air",
-                ipa: "/freʃ siː er/",
-                pos: "n. phr.",
-                meaning: "không khí biển trong lành",
-                example: "Enjoying the <strong>fresh sea air</strong> makes me feel great."
-              },
-              {
-                word: "clear my mind",
-                ipa: "/klɪər maɪ maɪnd/",
+                word: "take a trip",
+                ipa: "/teɪk ə trɪp/",
                 pos: "v. phr.",
-                meaning: "giúp đầu óc nhẹ nhõm, thư thái",
-                example: "A beach trip will help me <strong>clear my mind</strong>."
+                meaning: "thực hiện một chuyến đi",
+                example: "I'm hoping to <strong>take a trip</strong> to Da Lat with my friends."
               },
               {
-                word: "tight deadlines",
-                ipa: "/taɪt ˈdedlaɪnz/",
+                word: "close friends",
+                ipa: "/kloʊs frendz/",
                 pos: "n. phr.",
-                meaning: "những hạn chót công việc gấp",
-                example: "I have <strong>tight deadlines</strong> at work this month."
+                meaning: "những người bạn thân",
+                example: "Travelling with a few <strong>close friends</strong> is always fun."
               },
               {
-                word: "coastal city",
-                ipa: "/ˈkoʊstl ˈsɪti/",
+                word: "sometime next year",
+                ipa: "/ˈsʌmtaɪm nekst jɪr/",
+                pos: "adv. phr.",
+                meaning: "vào một dịp nào đó trong năm tới",
+                example: "We plan to visit the mountains <strong>sometime next year</strong>."
+              },
+              {
+                word: "detailed plans",
+                ipa: "/ˈdiːteɪld plænz/",
                 pos: "n. phr.",
-                meaning: "thành phố biển",
-                example: "Da Nang is a clean and lively <strong>coastal city</strong>."
+                meaning: "những kế hoạch chi tiết",
+                example: "We haven't made any <strong>detailed plans</strong> yet, just a rough idea."
               },
               {
-                word: "take a short getaway",
-                ipa: "/teɪk ə ʃɔːrt ˈɡetəweɪ/",
+                word: "we'd love to",
+                ipa: "/wiːd lʌv tuː/",
+                pos: "phr.",
+                meaning: "chúng tôi rất muốn...",
+                example: "<strong>We'd love to</strong> try hot soy milk at the night market."
+              },
+              {
+                word: "popular tourist attractions",
+                ipa: "/ˈpɑːpjələr ˈtʊrɪst əˈtrækʃnz/",
+                pos: "n. phr.",
+                meaning: "các điểm du lịch nổi tiếng",
+                example: "Da Lat has many <strong>popular tourist attractions</strong> and flower gardens."
+              },
+              {
+                word: "great opportunity",
+                ipa: "/ɡreɪt ˌɑːpərˈtuːnəti/",
+                pos: "n. phr.",
+                meaning: "cơ hội tuyệt vời",
+                example: "This trip would be a <strong>great opportunity</strong> for us to relax."
+              },
+              {
+                word: "spend quality time",
+                ipa: "/spend ˈkwɑːləti taɪm/",
                 pos: "v. phr.",
-                meaning: "làm chuyến đi nghỉ ngắn ngày",
-                example: "I want to <strong>take a short getaway</strong> next month."
-              },
-              {
-                word: "as soon as",
-                ipa: "/æz suːn æz/",
-                pos: "conj.",
-                meaning: "ngay sau khi",
-                example: "I will travel <strong>as soon as</strong> my exams finish."
+                meaning: "dành thời gian chất lượng bên nhau",
+                example: "Going away lets us <strong>spend quality time</strong> together."
               }
             ]
           }
@@ -883,687 +883,165 @@ window.SPEAKING_TOPICS = [
         num: 3,
         prompt: "What kind of trips do you enjoy the most?",
         analysis: {
-          questionType: "Câu hỏi sở thích cụ thể (Dạng 3: 'What kind of...'). Áp dụng mở đầu 'I like...' (B1) / 'I usually go for...' (B2) + A-R-E.",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~31–39 từ)."
+          questionType: "Câu hỏi sở thích cụ thể ('What kind of trips...'). Nêu rõ loại chuyến đi thiên nhiên (biển và núi), kể các hoạt động yêu thích rồi chốt lợi ích thư giãn.",
+          tense: "Hiện tại đơn ('I enjoy trips to places with...', 'I love being surrounded by...').",
+          length: "3–4 câu tự nhiên (B1 ~37 từ | B2 ~56 từ), sử dụng chuỗi V-ing song song rất mượt."
         },
         pitfalls: [
-          "Nói thiếu '-s' ở danh từ đếm được số nhiều ('short trips', 'on weekends').",
-          "Dùng 'I like go' hoặc 'I prefer go' thiếu '-ing' hoặc 'to'.",
-          "Chỉ nêu tên loại chuyến đi mà quên nói ví dụ đi đâu."
+          "Dùng 'scenery' ở dạng số nhiều 'sceneries' (sai — 'scenery' là danh từ không đếm được, không thêm '-s').",
+          "Quên dạng bị động V-ing sau 'love' ở B2 (đúng: 'I love being surrounded by beautiful scenery', không nói 'I love surround by').",
+          "Không giữ song song các động từ V-ing sau 'like' / 'enjoy' (đúng: 'spending..., taking..., and enjoying...' hoặc 'swimming, taking..., and exploring...')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Loại chuyến đi + Lý do)",
-                text: "I like short trips because I am quite busy on weekdays."
+                label: "A (Nêu loại chuyến đi yêu thích + Ví dụ địa điểm)",
+                text: "I enjoy trips to places with beautiful natural scenery, especially beaches and mountains."
               },
               {
-                label: "E (Ví dụ - For example)",
-                text: "For example, I often visit a quiet town near my home."
+                label: "E (Liệt kê 3 hoạt động ngoài trời - I like + V-ing)",
+                text: "I like spending time outdoors, taking photos, and enjoying the fresh air."
               },
               {
-                label: "Cảm xúc / Kết quả",
-                text: "It is cheap and makes me feel relaxed."
+                label: "Kết quả (Lợi ích với việc học)",
+                text: "These trips help me relax and take a break from my study."
               }
             ],
             modelAnswer:
-              "I like <strong>short trips</strong> because I am quite <strong>busy on weekdays</strong>. For example, I often visit a <strong>quiet town</strong> near my home. It is cheap and makes me feel relaxed.",
+              "I enjoy trips to places with beautiful <strong>natural scenery</strong>, <strong>especially</strong> <strong>beaches and mountains</strong>. I like <strong>spending time outdoors</strong>, <strong>taking photos</strong>, and enjoying the <strong>fresh air</strong>. These trips help me relax and <strong>take a break</strong> <strong>from my study</strong>.",
             vocab: [
               {
-                word: "short trips",
-                ipa: "/ʃɔːrt trɪps/",
+                word: "natural scenery",
+                ipa: "/ˈnætʃrəl ˈsiːnəri/",
                 pos: "n. phr.",
-                meaning: "những chuyến đi ngắn ngày",
-                example: "I like <strong>short trips</strong> on Saturday and Sunday."
+                meaning: "phong cảnh thiên nhiên",
+                example: "I love visiting places with beautiful <strong>natural scenery</strong>."
               },
               {
-                word: "busy on weekdays",
-                ipa: "/ˈbɪzi ɒn ˈwiːkdeɪz/",
-                pos: "adj. phr.",
-                meaning: "bận rộn vào các ngày trong tuần",
-                example: "I am quite <strong>busy on weekdays</strong> at school."
+                word: "especially",
+                ipa: "/ɪˈspeʃəli/",
+                pos: "adv.",
+                meaning: "đặc biệt là",
+                example: "I enjoy nature trips, <strong>especially</strong> beaches and mountains."
               },
               {
-                word: "quiet town",
-                ipa: "/ˈkwaɪət taʊn/",
+                word: "beaches and mountains",
+                ipa: "/ˈbiːtʃɪz ænd ˈmaʊntənz/",
                 pos: "n. phr.",
-                meaning: "thị trấn yên tĩnh",
-                example: "For example, I often visit a <strong>quiet town</strong> near my home."
+                meaning: "bãi biển và núi non",
+                example: "Vietnam has many stunning <strong>beaches and mountains</strong>."
               },
               {
-                word: "beach trip",
-                ipa: "/biːtʃ trɪp/",
-                pos: "n. phr.",
-                meaning: "chuyến đi biển",
-                example: "A <strong>beach trip</strong> is great in hot weather."
-              },
-              {
-                word: "mountain trip",
-                ipa: "/ˈmaʊntɪn trɪp/",
-                pos: "n. phr.",
-                meaning: "chuyến đi lên núi",
-                example: "I also like a <strong>mountain trip</strong> for cool air."
-              },
-              {
-                word: "food tour",
-                ipa: "/fuːd tʊr/",
-                pos: "n. phr.",
-                meaning: "chuyến đi khám phá ẩm thực",
-                example: "My friends love doing a local <strong>food tour</strong>."
-              },
-              {
-                word: "family trip",
-                ipa: "/ˈfæməli trɪp/",
-                pos: "n. phr.",
-                meaning: "chuyến du lịch gia đình",
-                example: "We go on a <strong>family trip</strong> once a year."
-              },
-              {
-                word: "cheap and easy",
-                ipa: "/tʃiːp ænd ˈiːzi/",
-                pos: "adj. phr.",
-                meaning: "rẻ và dễ chuẩn bị",
-                example: "Going near home is <strong>cheap and easy</strong>."
-              }
-            ]
-          },
-          b2: {
-            strategy: [
-              {
-                label: "A + R (Mở đầu Dạng 3 - I usually go for...)",
-                text: "I usually go for short weekend trips because my schedule is quite busy."
-              },
-              {
-                label: "E (Ví dụ + Mệnh đề quan hệ where)",
-                text: "Thăm thị trấn yên bình (peaceful town) nơi có thể uống cà phê và chụp ảnh."
-              },
-              {
-                label: "Cảm xúc (Cụm B2 tự nhiên)",
-                text: "Chốt bằng 'affordable' và 'calm and recharged'."
-              }
-            ],
-            modelAnswer:
-              "<strong>I usually go for</strong> <strong>short weekend trips</strong> because my schedule is quite busy. For example, I love visiting a <strong>peaceful town</strong> where I can drink coffee and take photos. They are <strong>affordable</strong> and leave me feeling <strong>calm and recharged</strong>.",
-            vocab: [
-              {
-                word: "usually go for",
-                ipa: "/ˈjuːʒuəli ɡoʊ fɔːr/",
+                word: "spending time outdoors",
+                ipa: "/ˈspendɪŋ taɪm ˌaʊtˈdɔːrz/",
                 pos: "v. phr.",
-                meaning: "thường hay chọn",
-                example: "<strong>I usually go for</strong> short weekend trips."
+                meaning: "dành thời gian ngoài trời",
+                example: "I like <strong>spending time outdoors</strong> on sunny weekends."
               },
               {
-                word: "short weekend trips",
-                ipa: "/ʃɔːrt ˈwiːkend trɪps/",
-                pos: "n. phr.",
-                meaning: "những chuyến đi ngắn cuối tuần",
-                example: "I enjoy <strong>short weekend trips</strong> with close friends."
-              },
-              {
-                word: "peaceful town",
-                ipa: "/ˈpiːsfl taʊn/",
-                pos: "n. phr.",
-                meaning: "thị trấn yên bình",
-                example: "I love visiting a <strong>peaceful town</strong> near the city."
-              },
-              {
-                word: "calm and recharged",
-                ipa: "/kɑːm ænd ˌriːˈtʃɑːrdʒd/",
-                pos: "adj. phr.",
-                meaning: "bình yên và tràn đầy năng lượng trở lại",
-                example: "Short trips leave me feeling <strong>calm and recharged</strong>."
-              },
-              {
-                word: "affordable",
-                ipa: "/əˈfɔːrdəbl/",
-                pos: "adj.",
-                meaning: "giá cả phải chăng",
-                example: "Weekend getaways are very <strong>affordable</strong> for students."
-              },
-              {
-                word: "day trip",
-                ipa: "/deɪ trɪp/",
-                pos: "n. phr.",
-                meaning: "chuyến đi trong ngày",
-                example: "Sometimes a <strong>day trip</strong> is enough to relax."
-              },
-              {
-                word: "cultural trip",
-                ipa: "/ˈkʌltʃərəl trɪp/",
-                pos: "n. phr.",
-                meaning: "chuyến đi tìm hiểu văn hóa",
-                example: "Visiting old museums makes a nice <strong>cultural trip</strong>."
-              },
-              {
-                word: "get back to nature",
-                ipa: "/ɡet bæk tuː ˈneɪtʃər/",
+                word: "taking photos",
+                ipa: "/ˈteɪkɪŋ ˈfoʊtoʊz/",
                 pos: "v. phr.",
-                meaning: "hòa mình về với thiên nhiên",
-                example: "I go camping to <strong>get back to nature</strong>."
-              }
-            ]
-          }
-        }
-      }
-    ]
-  },
-
-  // ==========================================================================
-  // ĐỀ 03: TRAVEL PLANS
-  // ==========================================================================
-  {
-    id: "topic-travel-plans",
-    number: "03",
-    title: "Travel plans",
-    titleVi: "Kế hoạch du lịch & Điểm đến yêu thích",
-    description:
-      "Luyện 3 câu hỏi về kế hoạch đi du lịch trong tháng tới, địa điểm bạn mong muốn ghé thăm nhất và cách chuẩn bị hành lý.",
-    questionsCount: 3,
-    questions: [
-      {
-        id: "plans_q1",
-        num: 1,
-        prompt: "Do you have any plans for a trip next month?",
-        analysis: {
-          questionType: "Câu hỏi kế hoạch tháng tới ('Do you have any plans... next month?'). Áp dụng công thức A-R-E kết hợp tương lai.",
-          tense: "Hiện tại đơn nói lý do + Tương lai ('will', 'I'm planning to').",
-          length: "3 câu ngắn gọn (~32–36 từ), dễ nhớ và dễ phát âm."
-        },
-        pitfalls: [
-          "Chỉ nói 'No' mà không nêu lý do và kế hoạch bù sau khi rảnh.",
-          "Dùng 'stay at home' thì được, hoặc 'stay home' (tuyệt đối không nói 'go to home').",
-          "Quên dấu hiệu thì tương lai cho câu hỏi về tháng tới."
-        ],
-        levels: {
-          b1: {
-            strategy: [
-              {
-                label: "A + R (Trả lời + Lý do)",
-                text: "Chưa có vì có bài thi cuối kỳ: Not yet, because I have my final exams next month."
-              },
-              {
-                label: "E (Ví dụ việc phải làm - For example)",
-                text: "Ở nhà ôn bài mỗi ngày: For example, I need to stay home and study hard every day."
-              },
-              {
-                label: "Dự định tương lai (If + will)",
-                text: "Nếu xong sớm sẽ đi chơi ngắn ngày: If I finish early, I will go on a short trip."
-              }
-            ],
-            modelAnswer:
-              "Not yet, because I have my <strong>final exams</strong> next month. For example, I need to <strong>stay home</strong> and study hard every day. If I finish early, I will <strong>go on a short trip</strong>.",
-            vocab: [
-              {
-                word: "final exams",
-                ipa: "/ˈfaɪnl ɪɡˈzæmz/",
-                pos: "n. phr.",
-                meaning: "các bài thi cuối kỳ",
-                example: "I have my <strong>final exams</strong> next month."
-              },
-              {
-                word: "stay home",
-                ipa: "/steɪ hoʊm/",
-                pos: "v. phr.",
-                meaning: "ở nhà (không dùng 'to home')",
-                example: "I need to <strong>stay home</strong> and study hard."
-              },
-              {
-                word: "go on a short trip",
-                ipa: "/ɡoʊ ɒn ə ʃɔːrt trɪp/",
-                pos: "v. phr.",
-                meaning: "đi một chuyến du lịch ngắn",
-                example: "If I finish early, I will <strong>go on a short trip</strong>."
-              },
-              {
-                word: "next month",
-                ipa: "/nekst mʌnθ/",
-                pos: "n. phr.",
-                meaning: "tháng tới",
-                example: "I am quite busy <strong>next month</strong>."
-              },
-              {
-                word: "not sure yet",
-                ipa: "/nɒt ʃʊr jet/",
-                pos: "phr.",
-                meaning: "vẫn chưa chắc chắn",
-                example: "I am <strong>not sure yet</strong> about my weekend plan."
-              },
-              {
-                word: "have free time",
-                ipa: "/hæv friː taɪm/",
-                pos: "v. phr.",
-                meaning: "có thời gian rảnh",
-                example: "When I <strong>have free time</strong>, I will visit Vung Tau."
-              },
-              {
-                word: "busy with work",
-                ipa: "/ˈbɪzi wɪð wɜːrk/",
-                pos: "adj. phr.",
-                meaning: "bận rộn với công việc",
-                example: "My parents are very <strong>busy with work</strong>."
-              },
-              {
-                word: "travel by bus",
-                ipa: "/ˈtrævl baɪ bʌs/",
-                pos: "v. phr.",
-                meaning: "đi du lịch bằng xe buýt/xe khách",
-                example: "If I go, I will <strong>travel by bus</strong>."
-              }
-            ]
-          },
-          b2: {
-            strategy: [
-              {
-                label: "A + R (Mở đầu tự nhiên - to be honest)",
-                text: "Not really, to be honest, because I have some important projects next month."
-              },
-              {
-                label: "Dự định tương lai (I'm planning to...)",
-                text: "Sau khi xong hết việc, dự định đi Đà Lạt với bạn thân."
-              },
-              {
-                label: "Kết quả / Cảm xúc (recharge)",
-                text: "Nghỉ ngơi một chút sẽ giúp nạp lại năng lượng."
-              }
-            ],
-            modelAnswer:
-              "<strong>Not really, to be honest,</strong> because I have some <strong>important projects</strong> next month. However, once everything is done, <strong>I'm planning to</strong> visit Da Lat with <strong>close friends</strong>. Taking a break then will help me <strong>recharge</strong>.",
-            vocab: [
-              {
-                word: "important projects",
-                ipa: "/ɪmˈpɔːrtnt ˈprɒdʒekts/",
-                pos: "n. phr.",
-                meaning: "các dự án quan trọng",
-                example: "I have some <strong>important projects</strong> next month."
-              },
-              {
-                word: "close friends",
-                ipa: "/kloʊs frendz/",
-                pos: "n. phr.",
-                meaning: "những người bạn thân",
-                example: "I am planning to visit Da Lat with <strong>close friends</strong>."
-              },
-              {
-                word: "recharge",
-                ipa: "/ˌriːˈtʃɑːrdʒ/",
-                pos: "v.",
-                meaning: "nạp lại năng lượng",
-                example: "Taking a short break will help me <strong>recharge</strong>."
-              },
-              {
-                word: "finish a project",
-                ipa: "/ˈfɪnɪʃ ə ˈprɒdʒekt/",
-                pos: "v. phr.",
-                meaning: "hoàn thành một dự án",
-                example: "I have to <strong>finish a project</strong> before going away."
-              },
-              {
-                word: "spontaneous trip",
-                ipa: "/spɒnˈteɪniəs trɪp/",
-                pos: "n. phr.",
-                meaning: "chuyến đi ngẫu hứng không hẹn trước",
-                example: "I might take a <strong>spontaneous trip</strong> if I have time."
-              },
-              {
-                word: "check my schedule",
-                ipa: "/tʃek maɪ ˈskedʒuːl/",
-                pos: "v. phr.",
-                meaning: "kiểm tra lại lịch trình",
-                example: "I need to <strong>check my schedule</strong> first."
-              },
-              {
-                word: "take a few days off",
-                ipa: "/teɪk ə fjuː deɪz ɒf/",
-                pos: "v. phr.",
-                meaning: "xin nghỉ vài ngày",
-                example: "Next month I hope to <strong>take a few days off</strong>."
-              },
-              {
-                word: "look forward to",
-                ipa: "/lʊk ˈfɔːrwərd tuː/",
-                pos: "phr. v.",
-                meaning: "mong chờ (+ V-ing)",
-                example: "I really <strong>look forward to</strong> visiting Da Lat."
-              }
-            ]
-          }
-        }
-      },
-      {
-        id: "plans_q2",
-        num: 2,
-        prompt: "Where would you like to go?",
-        analysis: {
-          questionType: "Câu hỏi địa điểm mong muốn ('Where would you like to go?'). Áp dụng mẫu Dạng 1 'My go-to destination is...' hoặc 'I would like to visit...' + A-R-E.",
-          tense: "'I would like to...' / 'I would love to...' + Hiện tại đơn miêu tả.",
-          length: "3 câu ngắn gọn (~33–39 từ)."
-        },
-        pitfalls: [
-          "Dùng thừa giới từ 'to' sau 'visit' (sai: 'visit to Da Lat'; đúng: 'visit Da Lat').",
-          "Nói 'I would like visit' mà quên 'to' trước động từ nguyên mẫu.",
-          "Quên miêu tả điểm nổi bật (thời tiết, hoạt động) và cảm xúc."
-        ],
-        levels: {
-          b1: {
-            strategy: [
-              {
-                label: "A + R (Địa điểm + Lý do)",
-                text: "I would like to visit Da Lat because the weather is cool and nice."
-              },
-              {
-                label: "E (Ví dụ hoạt động - For example)",
-                text: "For example, I want to see the flowers and sit in a nice cafe."
-              },
-              {
-                label: "Cảm xúc (Chốt câu)",
-                text: "It makes me feel peaceful."
-              }
-            ],
-            modelAnswer:
-              "I <strong>would like to visit</strong> Da Lat because the weather is <strong>cool and nice</strong>. For example, I want to see the flowers and sit in a nice cafe. It makes me <strong>feel peaceful</strong>.",
-            vocab: [
-              {
-                word: "would like to visit",
-                ipa: "/wʊd laɪk tuː ˈvɪzɪt/",
-                pos: "v. phr.",
-                meaning: "muốn đi thăm (không có 'to' sau visit)",
-                example: "I <strong>would like to visit</strong> Da Lat this year."
-              },
-              {
-                word: "cool and nice",
-                ipa: "/kuːl ænd naɪs/",
-                pos: "adj. phr.",
-                meaning: "mát mẻ và dễ chịu",
-                example: "The weather in Da Lat is <strong>cool and nice</strong>."
-              },
-              {
-                word: "feel peaceful",
-                ipa: "/fiːl ˈpiːsfl/",
-                pos: "v. phr.",
-                meaning: "cảm thấy yên bình",
-                example: "Sitting in a nice cafe makes me <strong>feel peaceful</strong>."
+                meaning: "chụp ảnh",
+                example: "My friends and I enjoy <strong>taking photos</strong> of the sea."
               },
               {
                 word: "fresh air",
                 ipa: "/freʃ er/",
                 pos: "n. phr.",
                 meaning: "không khí trong lành",
-                example: "I love the <strong>fresh air</strong> in the mountains."
+                example: "Going to the mountains lets me breathe <strong>fresh air</strong>."
               },
               {
-                word: "flower gardens",
-                ipa: "/ˈflaʊər ˈɡɑːrdnz/",
-                pos: "n. phr.",
-                meaning: "những vườn hoa",
-                example: "Tourists take many photos in <strong>flower gardens</strong>."
-              },
-              {
-                word: "beautiful beaches",
-                ipa: "/ˈbjuːtɪfl ˈbiːtʃɪz/",
-                pos: "n. phr.",
-                meaning: "những bãi biển đẹp",
-                example: "Phu Quoc has very <strong>beautiful beaches</strong>."
-              },
-              {
-                word: "clean streets",
-                ipa: "/kliːn striːts/",
-                pos: "n. phr.",
-                meaning: "những con đường sạch đẹp",
-                example: "That city is famous for its <strong>clean streets</strong>."
-              },
-              {
-                word: "tasty food",
-                ipa: "/ˈteɪsti fuːd/",
-                pos: "n. phr.",
-                meaning: "đồ ăn ngon",
-                example: "I also want to enjoy <strong>tasty food</strong> at night."
-              }
-            ]
-          },
-          b2: {
-            strategy: [
-              {
-                label: "A + R (Mở đầu Dạng 1 - My go-to destination is...)",
-                text: "My go-to destination is Da Lat because its pace of life is slow and peaceful."
-              },
-              {
-                label: "E (Ví dụ + Mệnh đề quan hệ , which helps...)",
-                text: "Uống cà phê nóng ở đó giúp đầu óc thư thái (clear my mind)."
-              },
-              {
-                label: "Chốt cảm xúc (ideal place + unwind)",
-                text: "Thật sự là nơi lý tưởng để thư giãn."
-              }
-            ],
-            modelAnswer:
-              "My <strong>go-to</strong> <strong>destination</strong> is Da Lat because its <strong>pace of life</strong> is slow and peaceful. For example, I would love to drink hot coffee there, <strong>which helps me clear my mind</strong>. It is truly an <strong>ideal place</strong> to unwind.",
-            vocab: [
-              {
-                word: "go-to",
-                ipa: "/ˈɡoʊ tuː/",
-                pos: "adj.",
-                meaning: "lựa chọn yêu thích hàng đầu",
-                example: "My <strong>go-to</strong> destination is always Da Lat."
-              },
-              {
-                word: "destination",
-                ipa: "/ˌdestɪˈneɪʃn/",
-                pos: "n.",
-                meaning: "điểm đến du lịch",
-                example: "Da Lat is a popular <strong>destination</strong> in Vietnam."
-              },
-              {
-                word: "pace of life",
-                ipa: "/peɪs əv laɪf/",
-                pos: "n. phr.",
-                meaning: "nhịp sống",
-                example: "Its <strong>pace of life</strong> is slow and relaxing."
-              },
-              {
-                word: "ideal place",
-                ipa: "/aɪˈdiːəl pleɪs/",
-                pos: "n. phr.",
-                meaning: "nơi lý tưởng",
-                example: "Da Lat is an <strong>ideal place</strong> to unwind."
-              },
-              {
-                word: "get away from",
-                ipa: "/ɡet əˈweɪ frɒm/",
-                pos: "phr. v.",
-                meaning: "tạm rời xa (ồn ào, khói bụi)",
-                example: "I go there to <strong>get away from</strong> city noise."
-              },
-              {
-                word: "cool climate",
-                ipa: "/kuːl ˈklaɪmət/",
-                pos: "n. phr.",
-                meaning: "khí hậu mát mẻ",
-                example: "Its <strong>cool climate</strong> is great all year round."
-              },
-              {
-                word: "scenic views",
-                ipa: "/ˈsiːnɪk vjuːz/",
-                pos: "n. phr.",
-                meaning: "phong cảnh hữu tình",
-                example: "The hills offer amazing <strong>scenic views</strong>."
-              },
-              {
-                word: "breathtaking scenery",
-                ipa: "/ˈbreθteɪkɪŋ ˈsiːnəri/",
-                pos: "n. phr.",
-                meaning: "cảnh đẹp ngoạn mục",
-                example: "Ha Long Bay has <strong>breathtaking scenery</strong>."
-              }
-            ]
-          }
-        }
-      },
-      {
-        id: "plans_q3",
-        num: 3,
-        prompt: "What do you usually prepare before going on a trip?",
-        analysis: {
-          questionType: "Câu hỏi thói quen chuẩn bị ('What do you usually prepare...'). Áp dụng công thức Dạng 2 + A-R-E.",
-          tense: "Hiện tại đơn ('I usually...' hoặc 'Actually, I tend to...').",
-          length: "3 câu ngắn gọn (~34–36 từ), dễ thuộc các cụm đồ dùng."
-        },
-        pitfalls: [
-          "Đếm sai danh từ không đếm được 'money' và 'luggage' (không thêm 'a' hay '-s').",
-          "Quên 'to' sau 'want' ('want to forget').",
-          "Đọc nhầm từ 'clothes' thành 'close'."
-        ],
-        levels: {
-          b1: {
-            strategy: [
-              {
-                label: "A + R (Thói quen + Lý do)",
-                text: "I usually pack my clothes early because I do not want to forget anything."
-              },
-              {
-                label: "E (Ví dụ đồ dùng - For example)",
-                text: "For example, I bring my ID card, money, and a phone charger."
-              },
-              {
-                label: "Cảm xúc (Chốt câu)",
-                text: "It makes me feel safe."
-              }
-            ],
-            modelAnswer:
-              "I usually <strong>pack my clothes</strong> early because I do not want to forget anything. For example, I bring my <strong>ID card</strong>, money, and a <strong>phone charger</strong>. It makes me feel safe.",
-            vocab: [
-              {
-                word: "pack my clothes",
-                ipa: "/pæk maɪ kloʊðz/",
+                word: "take a break",
+                ipa: "/teɪk ə breɪk/",
                 pos: "v. phr.",
-                meaning: "xếp quần áo vào hành lý",
-                example: "I usually <strong>pack my clothes</strong> the night before."
+                meaning: "nghỉ xả hơi, tạm gác lại",
+                example: "Nature trips help me <strong>take a break</strong> from schoolwork."
               },
               {
-                word: "ID card",
-                ipa: "/ˌaɪˈdiː kɑːrd/",
-                pos: "n. phr.",
-                meaning: "thẻ căn cước / giấy tờ tùy thân",
-                example: "I always bring my <strong>ID card</strong> and phone charger."
-              },
-              {
-                word: "phone charger",
-                ipa: "/foʊn ˈtʃɑːrdʒər/",
-                pos: "n. phr.",
-                meaning: "cục sạc điện thoại",
-                example: "Do not forget your <strong>phone charger</strong> before a trip."
-              },
-              {
-                word: "cash and bank card",
-                ipa: "/kæʃ ænd bæŋk kɑːrd/",
-                pos: "n. phr.",
-                meaning: "tiền mặt và thẻ ngân hàng",
-                example: "I carry both <strong>cash and a bank card</strong>."
-              },
-              {
-                word: "bus ticket",
-                ipa: "/bʌs ˈtɪkɪt/",
-                pos: "n. phr.",
-                meaning: "vé xe khách",
-                example: "I check my <strong>bus ticket</strong> on my phone."
-              },
-              {
-                word: "raincoat",
-                ipa: "/ˈreɪnkoʊt/",
-                pos: "n.",
-                meaning: "áo mưa",
-                example: "I bring a light <strong>raincoat</strong> in my backpack."
-              },
-              {
-                word: "sunglasses",
-                ipa: "/ˈsʌnɡlæsɪz/",
-                pos: "n.",
-                meaning: "kính râm",
-                example: "Do not forget <strong>sunglasses</strong> on sunny trips."
-              },
-              {
-                word: "small backpack",
-                ipa: "/smɔːl ˈbækpæk/",
-                pos: "n. phr.",
-                meaning: "ba lô nhỏ gọn",
-                example: "I put my things in a <strong>small backpack</strong>."
-              }
-            ]
-          },
-          b2: {
-            strategy: [
-              {
-                label: "A + R (Mở đầu tự nhiên - Actually, I tend to...)",
-                text: "Đặt phòng khách sạn trước (book in advance) vì giá đặt sát ngày khá cao."
-              },
-              {
-                label: "E (Ví dụ - For example)",
-                text: "Mang quần áo nhẹ và đồ thiết yếu (essential items) để tránh hành lý nặng (heavy luggage)."
-              },
-              {
-                label: "Kết quả / Cảm xúc",
-                text: "Chuẩn bị sớm giúp mình thấy thoải mái suốt chuyến đi."
-              }
-            ],
-            modelAnswer:
-              "<strong>Actually, I tend to</strong> book my hotel <strong>in advance</strong> because last-minute prices are quite high. For example, I also pack light clothes and <strong>essential items</strong> like sunscreen to avoid <strong>heavy luggage</strong>. Preparing early keeps me comfortable.",
-            vocab: [
-              {
-                word: "in advance",
-                ipa: "/ɪn ədˈvæns/",
+                word: "from my study",
+                ipa: "/frʌm maɪ ˈstʌdi/",
                 pos: "adv. phr.",
-                meaning: "trước (về thời gian)",
-                example: "I tend to book my hotel <strong>in advance</strong>."
+                meaning: "khỏi việc học tập của tôi",
+                example: "Short trips give me a nice break <strong>from my study</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Nêu loại chuyến đi thiên nhiên)",
+                text: "I enjoy trips to places with beautiful natural scenery, especially beaches and mountains."
               },
               {
-                word: "essential items",
-                ipa: "/ɪˈsenʃl ˈaɪtəmz/",
-                pos: "n. phr.",
-                meaning: "các món đồ thiết yếu",
-                example: "I pack light clothes and <strong>essential items</strong> like sunscreen."
+                label: "R (Lý do - I love being surrounded by... + daily stress)",
+                text: "I love being surrounded by beautiful scenery because it helps me feel relaxed and forget about my daily stress."
               },
               {
-                word: "heavy luggage",
-                ipa: "/ˈhevi ˈlʌɡɪdʒ/",
-                pos: "n. phr.",
-                meaning: "hành lý nặng (luggage không đếm được)",
-                example: "Packing smartly helps me avoid <strong>heavy luggage</strong>."
-              },
+                label: "E + Kết quả (For example... + recharge my energy)",
+                text: "Kể 3 hoạt động (swimming, taking photos, exploring local attractions) rồi chốt: these trips are a great way to recharge my energy."
+              }
+            ],
+            modelAnswer:
+              "I enjoy trips to places with beautiful <strong>natural scenery</strong>, especially beaches and mountains. I love <strong>being surrounded by</strong> beautiful scenery because it helps me <strong>feel relaxed</strong> and <strong>forget about my daily stress</strong>. For example, I really enjoy <strong>swimming</strong>, taking photos, and <strong>exploring local attractions</strong>. I think these trips are <strong>a great way to</strong> <strong>recharge my energy</strong>.",
+            vocab: [
               {
-                word: "book accommodation",
-                ipa: "/bʊk əˌkɒməˈdeɪʃn/",
+                word: "being surrounded by",
+                ipa: "/ˈbiːɪŋ səˈraʊndɪd baɪ/",
                 pos: "v. phr.",
-                meaning: "đặt chỗ ở / khách sạn",
-                example: "It is safer to <strong>book accommodation</strong> early."
+                meaning: "được bao quanh bởi...",
+                example: "I love <strong>being surrounded by</strong> trees and fresh mountain air."
               },
               {
-                word: "travel itinerary",
-                ipa: "/ˈtrævl aɪˈtɪnəreri/",
-                pos: "n. phr.",
-                meaning: "lịch trình chuyến đi",
-                example: "I write down a simple <strong>travel itinerary</strong>."
-              },
-              {
-                word: "pack light",
-                ipa: "/pæk laɪt/",
+                word: "feel relaxed",
+                ipa: "/fiːl rɪˈlækst/",
                 pos: "v. phr.",
-                meaning: "đóng gói hành lý gọn nhẹ",
-                example: "I prefer to <strong>pack light</strong> so moving is easier."
+                meaning: "cảm thấy thư giãn, thoải mái",
+                example: "Watching the waves always makes me <strong>feel relaxed</strong>."
               },
               {
-                word: "first-aid kit",
-                ipa: "/fɜːrst eɪd kɪt/",
-                pos: "n. phr.",
-                meaning: "bộ dụng cụ sơ cứu nhỏ",
-                example: "A small <strong>first-aid kit</strong> is useful for long trips."
-              },
-              {
-                word: "check travel reviews",
-                ipa: "/tʃek ˈtrævl rɪˈvjuːz/",
+                word: "forget about my daily stress",
+                ipa: "/fərˈɡet əˈbaʊt maɪ ˈdeɪli stres/",
                 pos: "v. phr.",
-                meaning: "xem đánh giá du lịch",
-                example: "I always <strong>check travel reviews</strong> before booking."
+                meaning: "quên đi những căng thẳng hằng ngày",
+                example: "Nature trips help me <strong>forget about my daily stress</strong>."
+              },
+              {
+                word: "swimming",
+                ipa: "/ˈswɪmɪŋ/",
+                pos: "n.",
+                meaning: "bơi lội",
+                example: "When I go to the beach, I really enjoy <strong>swimming</strong>."
+              },
+              {
+                word: "local attractions",
+                ipa: "/ˈloʊkl əˈtrækʃnz/",
+                pos: "n. phr.",
+                meaning: "các điểm tham quan địa phương",
+                example: "We spent the afternoon visiting several <strong>local attractions</strong>."
+              },
+              {
+                word: "exploring local attractions",
+                ipa: "/ɪkˈsplɔːrɪŋ ˈloʊkl əˈtrækʃnz/",
+                pos: "v. phr.",
+                meaning: "khám phá các điểm tham quan địa phương",
+                example: "I enjoy taking photos and <strong>exploring local attractions</strong>."
+              },
+              {
+                word: "a great way to",
+                ipa: "/ə ɡreɪt weɪ tuː/",
+                pos: "n. phr.",
+                meaning: "một cách tuyệt vời để...",
+                example: "Outdoor trips are <strong>a great way to</strong> stay healthy."
+              },
+              {
+                word: "recharge my energy",
+                ipa: "/ˌriːˈtʃɑːrdʒ maɪ ˈenərdʒi/",
+                pos: "v. phr.",
+                meaning: "nạp lại năng lượng",
+                example: "Weekend trips help me rest and <strong>recharge my energy</strong>."
               }
             ]
           }
@@ -1573,15 +1051,15 @@ window.SPEAKING_TOPICS = [
   },
 
   // ==========================================================================
-  // ĐỀ 04: THE SEASONS IN YOUR COUNTRY
+  // ĐỀ 03: THE SEASONS IN YOUR COUNTRY
   // ==========================================================================
   {
     id: "topic-seasons",
-    number: "04",
+    number: "03",
     title: "The seasons in your country",
     titleVi: "Các mùa trong năm & Thời tiết địa phương",
     description:
-      "Luyện 3 câu hỏi về các mùa ở khu vực bạn sống, mùa bạn yêu thích nhất và thời điểm đẹp nhất cho du khách ghé thăm.",
+      "Luyện 3 câu hỏi về sự khác biệt các mùa giữa miền Bắc và miền Nam Việt Nam, mùa yêu thích nhất và thời điểm đẹp nhất cho du khách ghé thăm.",
     questionsCount: 3,
     questions: [
       {
@@ -1589,165 +1067,165 @@ window.SPEAKING_TOPICS = [
         num: 1,
         prompt: "How many seasons are there in your country?",
         analysis: {
-          questionType: "Câu hỏi mô tả số lượng ('How many seasons are there...'). Áp dụng 'There are...' + A-R-E (Answer → Example → Result).",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~33–38 từ), mô tả rõ 2 mùa và ảnh hưởng thực tế."
+          questionType: "Câu hỏi mô tả số lượng ('How many seasons are there...'). Nêu rõ sự khác biệt giữa miền Bắc (4 mùa) và miền Nam (2 mùa: mùa khô và mùa mưa), kèm đặc trưng thời tiết.",
+          tense: "Hiện tại đơn ('There are four seasons...', 'Well, it depends on where you live...').",
+          length: "3–4 câu mạch lạc (B1 ~37 từ | B2 ~54 từ), nêu đủ 2 vùng miền và đặc điểm khí hậu."
         },
         pitfalls: [
-          "Nói 'Have two seasons' hoặc 'There is two seasons' (đúng: 'There are two main seasons').",
-          "Quên '-s' trong 'two seasons' hoặc 'rains' khi đi với 'it'.",
-          "Chỉ nêu tên mùa mà không miêu tả thời tiết mùa đó thế nào."
+          "Nói 'Have four seasons' hoặc 'There is four seasons' (đúng: 'There are four seasons').",
+          "Quên mạo từ 'the' trước vùng miền và tên mùa cụ thể ('the north of Vietnam', 'the south', 'the dry season', 'the rainy season').",
+          "Quên chia '-s' ở động từ ngôi thứ 3 số ít ('it depends on', 'it rains more')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A (Trả lời thẳng - There are...)",
-                text: "In my city, there are two main seasons: dry and rainy."
+                label: "A (So sánh miền Bắc và miền Nam)",
+                text: "There are four seasons in the north of Vietnam, but only two in the south."
               },
               {
-                label: "E (Ví dụ thời tiết 2 mùa - For example)",
-                text: "For example, it is very sunny in the dry months, and it rains a lot in the rainy months."
+                label: "E (Gọi tên 2 mùa ở miền Nam)",
+                text: "They are the dry season and the rainy season."
               },
               {
-                label: "Kết quả thực tế",
-                text: "Wet streets make riding hard."
+                label: "Liên hệ bản thân (Since I live in the south...)",
+                text: "Since I live in the south, I'm more familiar with these two seasons."
               }
             ],
             modelAnswer:
-              "In my city, there are <strong>two main seasons</strong>: dry and rainy. For example, it is very sunny in the <strong>dry months</strong>, and it <strong>rains a lot</strong> in the rainy months. Wet streets make riding hard.",
+              "There are <strong>four seasons</strong> in <strong>the north of Vietnam</strong>, but only two in <strong>the south</strong>. They are <strong>the dry season</strong> and <strong>the rainy season</strong>. <strong>Since</strong> I <strong>live in the south</strong>, I'm more <strong>familiar with</strong> these two seasons.",
             vocab: [
-              {
-                word: "two main seasons",
-                ipa: "/tuː meɪn ˈsiːznz/",
-                pos: "n. phr.",
-                meaning: "hai mùa chính",
-                example: "In my city, there are <strong>two main seasons</strong>: dry and rainy."
-              },
-              {
-                word: "dry months",
-                ipa: "/draɪ mʌnθs/",
-                pos: "n. phr.",
-                meaning: "những tháng mùa khô",
-                example: "It is very sunny in the <strong>dry months</strong>."
-              },
-              {
-                word: "rains a lot",
-                ipa: "/reɪnz ə lɒt/",
-                pos: "v. phr.",
-                meaning: "mưa rất nhiều",
-                example: "It <strong>rains a lot</strong> in the rainy months."
-              },
               {
                 word: "four seasons",
                 ipa: "/fɔːr ˈsiːznz/",
                 pos: "n. phr.",
-                meaning: "bốn mùa (ở miền Bắc)",
-                example: "Northern Vietnam has <strong>four seasons</strong> in a year."
+                meaning: "bốn mùa",
+                example: "There are <strong>four seasons</strong> in the north of Vietnam."
               },
               {
-                word: "spring",
-                ipa: "/sprɪŋ/",
-                pos: "n.",
-                meaning: "mùa xuân",
-                example: "Flowers bloom everywhere in <strong>spring</strong>."
+                word: "the north of Vietnam",
+                ipa: "/ðə nɔːrθ əv ˌvjetˈnæm/",
+                pos: "n. phr.",
+                meaning: "miền Bắc Việt Nam",
+                example: "Winter can be quite cold in <strong>the north of Vietnam</strong>."
               },
               {
-                word: "summer",
-                ipa: "/ˈsʌmər/",
-                pos: "n.",
-                meaning: "mùa hè",
-                example: "<strong>Summer</strong> is quite hot and sunny."
+                word: "the south",
+                ipa: "/ðə saʊθ/",
+                pos: "n. phr.",
+                meaning: "miền Nam",
+                example: "In <strong>the south</strong>, the weather stays warm almost all year."
               },
               {
-                word: "autumn",
-                ipa: "/ˈɔːtəm/",
-                pos: "n.",
-                meaning: "mùa thu",
-                example: "<strong>Autumn</strong> feels cool and nice."
+                word: "the dry season",
+                ipa: "/ðə draɪ ˈsiːzn/",
+                pos: "n. phr.",
+                meaning: "mùa khô",
+                example: "It is usually sunny and bright during <strong>the dry season</strong>."
               },
               {
-                word: "winter",
-                ipa: "/ˈwɪntər/",
-                pos: "n.",
-                meaning: "mùa đông",
-                example: "<strong>Winter</strong> is cold in the north."
+                word: "the rainy season",
+                ipa: "/ðə ˈreɪni ˈsiːzn/",
+                pos: "n. phr.",
+                meaning: "mùa mưa",
+                example: "People always carry raincoats in <strong>the rainy season</strong>."
+              },
+              {
+                word: "since",
+                ipa: "/sɪns/",
+                pos: "conj.",
+                meaning: "bởi vì, do",
+                example: "<strong>Since</strong> I live in the south, I rarely experience cold winters."
+              },
+              {
+                word: "live in the south",
+                ipa: "/lɪv ɪn ðə saʊθ/",
+                pos: "v. phr.",
+                meaning: "sống ở miền Nam",
+                example: "Most of my family members <strong>live in the south</strong>."
+              },
+              {
+                word: "familiar with",
+                ipa: "/fəˈmɪliər wɪð/",
+                pos: "adj. phr.",
+                meaning: "quen thuộc với",
+                example: "I'm more <strong>familiar with</strong> these two seasons."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A (Mở đầu linh hoạt - It depends on the region)",
-                text: "Tùy vùng miền (honestly), nhưng ở miền Nam nơi mình sống có 2 mùa chính."
+                label: "A (Mở đầu linh hoạt - Well, it depends on where you live)",
+                text: "Well, it depends on where you live."
               },
               {
-                label: "E (Ví dụ miêu tả - For example)",
-                text: "Mùa khô thì nóng và oi bức (hot and humid), còn mùa mưa có mưa lớn."
+                label: "E (Đối chiếu miền Bắc 4 mùa & miền Nam 2 mùa - However)",
+                text: "In the north of Vietnam, there are four seasons, including spring, summer, autumn, and winter. However, in the south, we mainly have two seasons: the dry season and the rainy season."
               },
               {
-                label: "Kết quả thực tế",
-                text: "Việc đi lại trên đường (traveling on the roads) khá bất tiện (inconvenient)."
+                label: "Mô tả đặc trưng khí hậu (all year round)",
+                text: "The weather is quite hot all year round, but it rains more during the rainy season."
               }
             ],
             modelAnswer:
-              "It <strong>depends on the region</strong>, honestly. In southern Vietnam where I live, there are two main seasons: dry and rainy. For example, dry days feel <strong>hot and humid</strong>, while heavy rain makes <strong>traveling on the roads</strong> quite <strong>inconvenient</strong>.",
+              "<strong>Well</strong>, it <strong>depends on</strong> where you live. In the north of Vietnam, there are four seasons, <strong>including</strong> spring, summer, autumn, and winter. <strong>However</strong>, in the south, we <strong>mainly</strong> have two seasons: the dry season and the rainy season. The weather is <strong>quite hot</strong> <strong>all year round</strong>, but it rains more <strong>during the rainy season</strong>.",
             vocab: [
               {
-                word: "depends on the region",
-                ipa: "/dɪˈpendz ɒn ðə ˈriːdʒən/",
+                word: "depends on",
+                ipa: "/dɪˈpendz ɑːn/",
                 pos: "v. phr.",
-                meaning: "tùy thuộc vào từng vùng",
-                example: "It <strong>depends on the region</strong>, honestly."
+                meaning: "tùy thuộc vào",
+                example: "Well, it <strong>depends on</strong> where you live in Vietnam."
               },
               {
-                word: "hot and humid",
-                ipa: "/hɒt ænd ˈhjuːmɪd/",
+                word: "including",
+                ipa: "/ɪnˈkluːdɪŋ/",
+                pos: "prep.",
+                meaning: "bao gồm cả",
+                example: "There are four seasons, <strong>including</strong> spring and autumn."
+              },
+              {
+                word: "however",
+                ipa: "/haʊˈevər/",
+                pos: "adv.",
+                meaning: "tuy nhiên",
+                example: "<strong>However</strong>, the south only has two main seasons."
+              },
+              {
+                word: "mainly",
+                ipa: "/ˈmeɪnli/",
+                pos: "adv.",
+                meaning: "chủ yếu",
+                example: "In the south, we <strong>mainly</strong> have dry and rainy months."
+              },
+              {
+                word: "all year round",
+                ipa: "/ɔːl jɪr raʊnd/",
+                pos: "adv. phr.",
+                meaning: "quanh năm, suốt cả năm",
+                example: "The weather is quite hot <strong>all year round</strong>."
+              },
+              {
+                word: "during the rainy season",
+                ipa: "/ˈdʊrɪŋ ðə ˈreɪni ˈsiːzn/",
+                pos: "adv. phr.",
+                meaning: "trong suốt mùa mưa",
+                example: "It often rains in the afternoon <strong>during the rainy season</strong>."
+              },
+              {
+                word: "quite hot",
+                ipa: "/kwaɪt hɑːt/",
                 pos: "adj. phr.",
-                meaning: "nóng và ẩm/oi bức",
-                example: "Dry days often feel <strong>hot and humid</strong>."
+                meaning: "khá nóng",
+                example: "Midday temperatures can be <strong>quite hot</strong> in southern cities."
               },
               {
-                word: "traveling on the roads",
-                ipa: "/ˈtrævəlɪŋ ɒn ðə roʊdz/",
+                word: "spring and autumn",
+                ipa: "/sprɪŋ ænd ˈɔːtəm/",
                 pos: "n. phr.",
-                meaning: "việc đi lại trên đường",
-                example: "Heavy rain makes <strong>traveling on the roads</strong> difficult."
-              },
-              {
-                word: "inconvenient",
-                ipa: "/ˌɪnkənˈviːniənt/",
-                pos: "adj.",
-                meaning: "bất tiện",
-                example: "Wet streets are quite <strong>inconvenient</strong> for riders."
-              },
-              {
-                word: "tropical climate",
-                ipa: "/ˈtrɒpɪkl ˈklaɪmət/",
-                pos: "n. phr.",
-                meaning: "khí hậu nhiệt đới",
-                example: "My country has a warm <strong>tropical climate</strong>."
-              },
-              {
-                word: "northern region",
-                ipa: "/ˈnɔːrðərn ˈriːdʒən/",
-                pos: "n. phr.",
-                meaning: "khu vực miền Bắc",
-                example: "The <strong>northern region</strong> experiences four distinct seasons."
-              },
-              {
-                word: "heavy downpours",
-                ipa: "/ˈhevi ˈdaʊnpɔːrz/",
-                pos: "n. phr.",
-                meaning: "những trận mưa như trút nước",
-                example: "We often get <strong>heavy downpours</strong> in August."
-              },
-              {
-                word: "mild temperature",
-                ipa: "/maɪld ˈtemprətʃər/",
-                pos: "n. phr.",
-                meaning: "nhiệt độ ôn hòa, dễ chịu",
-                example: "December brings a <strong>mild temperature</strong> at night."
+                meaning: "mùa xuân và mùa thu",
+                example: "<strong>Spring and autumn</strong> are very pleasant in northern Vietnam."
               }
             ]
           }
@@ -1758,33 +1236,33 @@ window.SPEAKING_TOPICS = [
         num: 2,
         prompt: "What is your favorite season?",
         analysis: {
-          questionType: "Câu hỏi sở thích mùa yêu thích (Dạng 1: 'What is your favorite...'). Áp dụng mẫu 'My favorite season is...' (B1) / 'Honestly, my go-to season is...' (B2) + A-R-E.",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~33–37 từ)."
+          questionType: "Câu hỏi sở thích ('What is your favorite...'). Chọn rõ mùa khô (the dry season), nêu lý do thời tiết đẹp ít mưa, rồi kể hoạt động đi chơi và sự tiện lợi khi hẹn bạn bè.",
+          tense: "Hiện tại đơn ('My favorite season is...' hoặc 'I would say the dry season is my favorite...').",
+          length: "3 câu rõ ràng (B1 ~42 từ | B2 ~52 từ), mở rộng từ lý do thời tiết sang hoạt động ngoài trời và lập kế hoạch."
         },
         pitfalls: [
-          "Quên đưa ví dụ cụ thể mình thường làm gì vào mùa đó.",
-          "Quên dùng mạo từ 'a' trong cụm 'go for a walk'.",
-          "Lặp lại từ 'very good, very nice' thay vì nói cảm xúc cụ thể hơn."
+          "Dùng nhầm 'there aren't much rain' (đúng: 'there isn't much rain' vì 'rain' không đếm được).",
+          "Quên dùng V-ing sau giới từ 'about' ở B1 (đúng: 'worry about getting wet', không nói 'worry about get wet').",
+          "Dùng thiếu cấu trúc 'find it + adj + to V' ở B2 (đúng: 'I find it easier to make plans', không nói 'I find easier to make plans')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Mùa yêu thích + Lý do)",
-                text: "My favorite season is the dry season because the sky is bright and clean."
+                label: "A + R (Chọn mùa khô + Lý do thời tiết)",
+                text: "My favorite season is the dry season because the weather is nice and there isn't much rain."
               },
               {
-                label: "E (Ví dụ hoạt động - For example)",
-                text: "For example, I can easily go for a walk in the park with friends."
+                label: "E (Hoạt động có thể làm)",
+                text: "I can go out with my friends or travel to different places."
               },
               {
-                label: "Cảm xúc (Chốt câu)",
-                text: "It makes me feel happy."
+                label: "Lợi ích thêm (I also don't have to worry about...)",
+                text: "I also don't have to worry about getting wet when I go outside."
               }
             ],
             modelAnswer:
-              "My <strong>favorite season</strong> is the dry season because the sky is bright and clean. For example, I can easily <strong>go for a walk</strong> in the park with friends. It makes me <strong>feel happy</strong>.",
+              "My <strong>favorite season</strong> is <strong>the dry season</strong> because the weather is nice and <strong>there isn't much rain</strong>. I can <strong>go out with my friends</strong> or travel to <strong>different places</strong>. I also don't have to <strong>worry about</strong> <strong>getting wet</strong> when I <strong>go outside</strong>.",
             vocab: [
               {
                 word: "favorite season",
@@ -1794,129 +1272,129 @@ window.SPEAKING_TOPICS = [
                 example: "My <strong>favorite season</strong> is the dry season."
               },
               {
-                word: "go for a walk",
-                ipa: "/ɡoʊ fɔːr ə wɔːk/",
-                pos: "v. phr.",
-                meaning: "đi dạo bộ",
-                example: "I can easily <strong>go for a walk</strong> in the park."
-              },
-              {
-                word: "feel happy",
-                ipa: "/fiːl ˈhæpi/",
-                pos: "v. phr.",
-                meaning: "cảm thấy vui vẻ",
-                example: "Walking with friends makes me <strong>feel happy</strong>."
-              },
-              {
-                word: "cool breeze",
-                ipa: "/kuːl briːz/",
+                word: "the dry season",
+                ipa: "/ðə draɪ ˈsiːzn/",
                 pos: "n. phr.",
-                meaning: "làn gió mát",
-                example: "I enjoy the <strong>cool breeze</strong> in the evening."
+                meaning: "mùa khô",
+                example: "It is very easy to travel during <strong>the dry season</strong>."
               },
               {
-                word: "wear nice clothes",
-                ipa: "/wer naɪs kloʊðz/",
+                word: "there isn't much rain",
+                ipa: "/ðer ˈɪznt mʌtʃ reɪn/",
+                pos: "phr.",
+                meaning: "không có nhiều mưa",
+                example: "The weather is nice and <strong>there isn't much rain</strong>."
+              },
+              {
+                word: "go out with my friends",
+                ipa: "/ɡoʊ aʊt wɪð maɪ frendz/",
                 pos: "v. phr.",
-                meaning: "mặc quần áo đẹp",
-                example: "In cool weather, I can <strong>wear nice clothes</strong>."
+                meaning: "đi chơi cùng bạn bè",
+                example: "I can <strong>go out with my friends</strong> on weekends."
               },
               {
-                word: "play sports",
-                ipa: "/pleɪ spɔːrts/",
-                pos: "v. phr.",
-                meaning: "chơi thể thao",
-                example: "My friends and I <strong>play sports</strong> on Sunday."
-              },
-              {
-                word: "bright sunshine",
-                ipa: "/braɪt ˈsʌnʃaɪn/",
+                word: "different places",
+                ipa: "/ˈdɪfrənt ˈpleɪsɪz/",
                 pos: "n. phr.",
-                meaning: "ánh nắng tươi sáng",
-                example: "I love the <strong>bright sunshine</strong> in the morning."
+                meaning: "nhiều địa điểm khác nhau",
+                example: "Sunny weather lets me travel to <strong>different places</strong>."
               },
               {
-                word: "sleep well",
-                ipa: "/sliːp wel/",
+                word: "worry about",
+                ipa: "/ˈwɜːri əˈbaʊt/",
                 pos: "v. phr.",
-                meaning: "ngủ ngon giấc",
-                example: "When it is cool at night, I <strong>sleep well</strong>."
+                meaning: "lo lắng về...",
+                example: "I don't have to <strong>worry about</strong> sudden storms."
+              },
+              {
+                word: "getting wet",
+                ipa: "/ˈɡetɪŋ wet/",
+                pos: "v. phr.",
+                meaning: "bị ướt mưa",
+                example: "I hate <strong>getting wet</strong> on my way to school."
+              },
+              {
+                word: "go outside",
+                ipa: "/ɡoʊ ˌaʊtˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "ra ngoài",
+                example: "It feels great to <strong>go outside</strong> when the sky is clear."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu Dạng 1 - Honestly, my go-to...)",
-                text: "Honestly, my go-to season is the dry season because the air is very pleasant."
+                label: "A + R (Mở đầu tự nhiên - I would say + sunny weather)",
+                text: "I would say the dry season is my favorite because I really enjoy sunny weather."
               },
               {
-                label: "E (Ví dụ - For example)",
-                text: "Tụ tập bạn bè (hang out with my friends) ngoài trời mà không lo mưa."
+                label: "E (Hoạt động ngoài trời - During this time...)",
+                text: "During this time, I can go out more often and take part in outdoor activities."
               },
               {
-                label: "Cảm xúc (calm and recharged)",
-                text: "Chốt cảm giác thư thái, nạp năng lượng."
+                label: "Lợi ích thêm (Also, I find it easier to... + sudden rain)",
+                text: "Also, I find it easier to make plans with my friends because I don't have to worry too much about sudden rain."
               }
             ],
             modelAnswer:
-              "<strong>Honestly, my go-to</strong> season is the dry season because the air is very <strong>pleasant</strong>. For example, I can <strong>hang out with my friends</strong> outdoors without worrying about rain. It leaves me feeling <strong>calm and recharged</strong>.",
+              "<strong>I would say</strong> the dry season is my favorite because I really enjoy <strong>sunny weather</strong>. <strong>During this time</strong>, I can go out more often and <strong>take part in</strong> <strong>outdoor activities</strong>. Also, I <strong>find it easier to</strong> <strong>make plans</strong> with my friends because I don't have to worry too much about <strong>sudden rain</strong>.",
             vocab: [
               {
-                word: "pleasant",
-                ipa: "/ˈpleznt/",
-                pos: "adj.",
-                meaning: "dễ chịu, ôn hòa",
-                example: "The air in the dry season is very <strong>pleasant</strong>."
+                word: "I would say",
+                ipa: "/aɪ wʊd seɪ/",
+                pos: "phr.",
+                meaning: "tôi cho rằng, theo tôi thì...",
+                example: "<strong>I would say</strong> the dry season is my favorite time of year."
               },
               {
-                word: "hang out with my friends",
-                ipa: "/hæŋ aʊt wɪð maɪ frendz/",
+                word: "sunny weather",
+                ipa: "/ˈsʌni ˈweðər/",
+                pos: "n. phr.",
+                meaning: "thời tiết nắng đẹp",
+                example: "I really enjoy <strong>sunny weather</strong> because it lifts my mood."
+              },
+              {
+                word: "during this time",
+                ipa: "/ˈdʊrɪŋ ðɪs taɪm/",
+                pos: "adv. phr.",
+                meaning: "trong khoảng thời gian này",
+                example: "<strong>During this time</strong>, I can ride my motorbike comfortably."
+              },
+              {
+                word: "take part in",
+                ipa: "/teɪk pɑːrt ɪn/",
                 pos: "v. phr.",
-                meaning: "đi chơi cùng bạn bè",
-                example: "I can <strong>hang out with my friends</strong> outdoors."
+                meaning: "tham gia vào",
+                example: "We often <strong>take part in</strong> outdoor sports on Sunday."
               },
               {
-                word: "calm and recharged",
-                ipa: "/kɑːm ænd ˌriːˈtʃɑːrdʒd/",
-                pos: "adj. phr.",
-                meaning: "bình yên và tràn đầy năng lượng",
-                example: "It leaves me feeling <strong>calm and recharged</strong>."
-              },
-              {
-                word: "refreshing air",
-                ipa: "/rɪˈfreʃɪŋ er/",
+                word: "outdoor activities",
+                ipa: "/ˈaʊtdɔːr ækˈtɪvətiz/",
                 pos: "n. phr.",
-                meaning: "bầu không khí sảng khoái",
-                example: "Early morning walks offer <strong>refreshing air</strong>."
+                meaning: "các hoạt động ngoài trời",
+                example: "Sunny days are ideal for <strong>outdoor activities</strong>."
               },
               {
-                word: "rarely rains",
-                ipa: "/ˈrerli reɪnz/",
+                word: "find it easier to",
+                ipa: "/faɪnd ɪt ˈiːziər tuː/",
                 pos: "v. phr.",
-                meaning: "hiếm khi mưa",
-                example: "It <strong>rarely rains</strong> from December to March."
+                meaning: "cảm thấy dễ dàng hơn khi làm gì",
+                example: "I <strong>find it easier to</strong> arrange weekend trips in dry weather."
               },
               {
-                word: "outdoor dining",
-                ipa: "/ˈaʊtdɔːr ˈdaɪnɪŋ/",
-                pos: "n. phr.",
-                meaning: "ăn uống ngoài trời",
-                example: "Dry evenings are great for <strong>outdoor dining</strong>."
+                word: "make plans",
+                ipa: "/meɪk plænz/",
+                pos: "v. phr.",
+                meaning: "lên kế hoạch, hẹn lịch",
+                example: "It is simple to <strong>make plans</strong> with friends when it doesn't rain."
               },
               {
-                word: "mild weather",
-                ipa: "/maɪld ˈweðər/",
+                word: "sudden rain",
+                ipa: "/ˈsʌdn reɪn/",
                 pos: "n. phr.",
-                meaning: "thời tiết ôn hòa, dịu nhẹ",
-                example: "Everyone enjoys <strong>mild weather</strong> after summer."
-              },
-              {
-                word: "enjoyable atmosphere",
-                ipa: "/ɪnˈdʒɔɪəbl ˈætməsfɪr/",
-                pos: "n. phr.",
-                meaning: "không khí dễ chịu, vui vẻ",
-                example: "The city has a very <strong>enjoyable atmosphere</strong> then."
+                meaning: "những cơn mưa bất chợt",
+                example: "We don't have to worry too much about <strong>sudden rain</strong>."
               }
             ]
           }
@@ -1927,165 +1405,165 @@ window.SPEAKING_TOPICS = [
         num: 3,
         prompt: "What is the best season to visit your country?",
         analysis: {
-          questionType: "Câu hỏi gợi ý thời điểm du lịch ('What is the best season to visit...'). Áp dụng A-R-E (Answer + Reason → Example → Feeling/Result).",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~34–38 từ), nêu lý do ít mưa và ví dụ hoạt động của du khách."
+          questionType: "Câu hỏi gợi ý thời điểm du lịch ('What is the best season to visit...'). Gợi ý mùa khô đặc biệt ở miền Nam, mô tả thời tiết nắng ấm và đưa ví dụ tham quan Đồng bằng sông Cửu Long.",
+          tense: "Hiện tại đơn ('I think the dry season is...'), kèm mệnh đề quan hệ ', which is great for sightseeing' ở B2.",
+          length: "2–3 câu rõ ràng (B1 ~30 từ | B2 ~50 từ), gắn liền với trải nghiệm thực tế của du khách."
         },
         pitfalls: [
-          "Dùng nhầm 'fewer rain' thay vì đúng lượng từ 'less rain' (vì rain không đếm được).",
-          "Quên nhắc tới trải nghiệm của du khách ('visitors', 'tourists').",
-          "Dùng 'in the beach' thay vì 'on the beach' hoặc 'go to the beach'."
+          "Quên mạo từ 'the' trước 'dry season', 'south', 'southern part', và 'Mekong Delta'.",
+          "Quên V-ing sau giới từ 'without' ở B2 (đúng: 'without worrying too much about sudden rain', không nói 'without worry').",
+          "Dùng nhầm 'that' sau dấu phẩy trong mệnh đề quan hệ không xác định (đúng: ', which is great for sightseeing', không dùng ', that is...')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Mùa đẹp nhất + Lý do)",
-                text: "The dry season is the best time because it is sunny and there is less rain."
+                label: "A (Gợi ý mùa khô - đặc biệt miền Nam)",
+                text: "I think the dry season is the best time to visit Vietnam, especially the south."
               },
               {
-                label: "E (Ví dụ cho du khách - For example)",
-                text: "For example, visitors can go to the beach and eat street food."
+                label: "R + E (Thời tiết nắng & hoạt động cho du khách)",
+                text: "The weather is usually sunny, so tourists can visit different places and enjoy outdoor activities."
               },
               {
-                label: "Cảm xúc / Kết quả",
-                text: "Every trip feels easy and fun."
+                label: "Lưu ý phát âm & ngắt nhịp",
+                text: "Ngắt nhẹ trước 'especially' và trước 'so' để câu nghe trôi chảy, rõ ý."
               }
             ],
             modelAnswer:
-              "<strong>The dry season</strong> is the best time because it is sunny and there is <strong>less rain</strong>. For example, visitors can <strong>go to the beach</strong> and eat street food. Every trip feels easy and fun.",
+              "I think <strong>the dry season</strong> is the <strong>best time to visit</strong> Vietnam, <strong>especially</strong> <strong>the south</strong>. The weather is usually <strong>sunny</strong>, so <strong>tourists</strong> can <strong>visit different places</strong> and enjoy <strong>outdoor activities</strong>.",
             vocab: [
               {
-                word: "less rain",
-                ipa: "/les reɪn/",
+                word: "the dry season",
+                ipa: "/ðə draɪ ˈsiːzn/",
                 pos: "n. phr.",
-                meaning: "ít mưa hơn",
-                example: "It is sunny and there is <strong>less rain</strong>."
+                meaning: "mùa khô",
+                example: "I think <strong>the dry season</strong> is ideal for travelling."
               },
               {
-                word: "go to the beach",
-                ipa: "/ɡoʊ tuː ðə biːtʃ/",
-                pos: "v. phr.",
-                meaning: "đi biển",
-                example: "Visitors can <strong>go to the beach</strong> and swim."
-              },
-              {
-                word: "street food",
-                ipa: "/striːt fuːd/",
+                word: "best time to visit",
+                ipa: "/best taɪm tuː ˈvɪzɪt/",
                 pos: "n. phr.",
-                meaning: "ẩm thực đường phố",
-                example: "They can eat delicious <strong>street food</strong>."
+                meaning: "thời điểm đẹp nhất để ghé thăm",
+                example: "Spring is also the <strong>best time to visit</strong> northern cities."
               },
               {
-                word: "sunny weather",
-                ipa: "/ˈsʌni ˈweðər/",
+                word: "especially",
+                ipa: "/ɪˈspeʃəli/",
+                pos: "adv.",
+                meaning: "đặc biệt là",
+                example: "It is wonderful to travel then, <strong>especially</strong> in the south."
+              },
+              {
+                word: "the south",
+                ipa: "/ðə saʊθ/",
                 pos: "n. phr.",
-                meaning: "thời tiết nắng đẹp",
-                example: "Tourists love <strong>sunny weather</strong> when visiting Vietnam."
+                meaning: "miền Nam",
+                example: "Many visitors prefer travelling to <strong>the south</strong> in winter."
               },
               {
-                word: "swim in the sea",
-                ipa: "/swɪm ɪn ðə siː/",
-                pos: "v. phr.",
-                meaning: "bơi lội ở biển",
-                example: "Guests can <strong>swim in the sea</strong> every morning."
+                word: "sunny",
+                ipa: "/ˈsʌni/",
+                pos: "adj.",
+                meaning: "có nắng, nắng đẹp",
+                example: "The weather is usually <strong>sunny</strong> and bright."
               },
               {
-                word: "visit local markets",
-                ipa: "/ˈvɪzɪt ˈloʊkl ˈmɑːrkɪts/",
-                pos: "v. phr.",
-                meaning: "thăm các khu chợ địa phương",
-                example: "They like to <strong>visit local markets</strong> for souvenirs."
-              },
-              {
-                word: "festivals",
-                ipa: "/ˈfestɪvlz/",
+                word: "tourists",
+                ipa: "/ˈtʊrɪsts/",
                 pos: "n.",
-                meaning: "các lễ hội truyền thống",
-                example: "Spring has many colorful <strong>festivals</strong>."
+                meaning: "khách du lịch",
+                example: "<strong>Tourists</strong> love taking boat trips on sunny days."
               },
               {
-                word: "warm climate",
-                ipa: "/wɔːrm ˈklaɪmət/",
+                word: "visit different places",
+                ipa: "/ˈvɪzɪt ˈdɪfrənt ˈpleɪsɪz/",
+                pos: "v. phr.",
+                meaning: "tham quan nhiều địa điểm khác nhau",
+                example: "Good weather helps guests <strong>visit different places</strong> easily."
+              },
+              {
+                word: "outdoor activities",
+                ipa: "/ˈaʊtdɔːr ækˈtɪvətiz/",
                 pos: "n. phr.",
-                meaning: "khí hậu ấm áp",
-                example: "Visitors come for the <strong>warm climate</strong> in winter."
+                meaning: "các hoạt động ngoài trời",
+                example: "Visitors can enjoy many <strong>outdoor activities</strong> by the river."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu tự nhiên - I'd say)",
-                text: "I'd say the best time is the dry season because the weather is warm and pleasant."
+                label: "A (Gợi ý mùa khô ở khu vực phía Nam)",
+                text: "I think the dry season is the best time to visit Vietnam, especially the southern part of the country."
               },
               {
-                label: "E (Ví dụ + Mệnh đề quan hệ where)",
-                text: "Tham gia hoạt động ngoài trời (outdoor activities) hoặc ghé chợ ăn hải sản (seafood)."
+                label: "R (Thời tiết ấm nắng + Mệnh đề quan hệ ', which is...')",
+                text: "The weather is usually warm and sunny, which is great for sightseeing."
               },
               {
-                label: "Kết quả (sudden showers)",
-                text: "Không có những cơn mưa rào bất chợt nên việc ngắm cảnh rất thư giãn."
+                label: "E (Ví dụ cụ thể - Mekong Delta + without worrying)",
+                text: "For example, tourists can visit the Mekong Delta and do many activities without worrying too much about sudden rain."
               }
             ],
             modelAnswer:
-              "<strong>I'd say</strong> the best time is the dry season because the weather is warm and <strong>pleasant</strong>. For example, tourists can enjoy <strong>outdoor activities</strong> or visit markets where they can try fresh <strong>seafood</strong>. Without <strong>sudden showers</strong>, sightseeing feels relaxing.",
+              "I think the dry season is the best time to visit Vietnam, especially <strong>the southern part</strong> of the country. The weather is usually <strong>warm and sunny</strong>, which is <strong>great for sightseeing</strong>. <strong>For example</strong>, tourists can visit <strong>the Mekong Delta</strong> and <strong>do many activities</strong> <strong>without worrying too much about</strong> <strong>sudden rain</strong>.",
             vocab: [
               {
-                word: "outdoor activities",
-                ipa: "/ˈaʊtdɔːr ækˈtɪvətiz/",
+                word: "the southern part",
+                ipa: "/ðə ˈsʌðərn pɑːrt/",
                 pos: "n. phr.",
-                meaning: "các hoạt động ngoài trời",
-                example: "Tourists can enjoy <strong>outdoor activities</strong> all day."
+                meaning: "khu vực phía Nam",
+                example: "The dry season is ideal in <strong>the southern part</strong> of Vietnam."
               },
               {
-                word: "seafood",
-                ipa: "/ˈsiːfuːd/",
-                pos: "n.",
-                meaning: "hải sản",
-                example: "They visit markets where they can try fresh <strong>seafood</strong>."
+                word: "warm and sunny",
+                ipa: "/wɔːrm ænd ˈsʌni/",
+                pos: "adj. phr.",
+                meaning: "ấm áp và có nắng đẹp",
+                example: "The weather is usually <strong>warm and sunny</strong> from January to April."
               },
               {
-                word: "sudden showers",
-                ipa: "/ˈsʌdn ˈʃaʊərz/",
-                pos: "n. phr.",
-                meaning: "những cơn mưa rào bất chợt",
-                example: "Without <strong>sudden showers</strong>, sightseeing feels relaxing."
+                word: "great for sightseeing",
+                ipa: "/ɡreɪt fɔːr ˈsaɪtsiːɪŋ/",
+                pos: "adj. phr.",
+                meaning: "rất lý tưởng để đi ngắm cảnh",
+                example: "Clear blue skies are <strong>great for sightseeing</strong> and taking photos."
               },
               {
-                word: "ideal weather",
-                ipa: "/aɪˈdiːəl ˈweðər/",
-                pos: "n. phr.",
-                meaning: "thời tiết lý tưởng",
-                example: "Spring offers <strong>ideal weather</strong> for sightseeing."
+                word: "for example",
+                ipa: "/fɔːr ɪɡˈzæmpl/",
+                pos: "phr.",
+                meaning: "ví dụ như",
+                example: "<strong>For example</strong>, tourists can explore local fruit gardens."
               },
               {
-                word: "water sports",
-                ipa: "/ˈwɔːtər spɔːrts/",
+                word: "the Mekong Delta",
+                ipa: "/ðə ˌmeɪˈkɒŋ ˈdeltə/",
                 pos: "n. phr.",
-                meaning: "các môn thể thao dưới nước",
-                example: "Visitors can try fun <strong>water sports</strong> on the coast."
+                meaning: "Đồng bằng sông Cửu Long",
+                example: "Many visitors love taking a boat tour in <strong>the Mekong Delta</strong>."
               },
               {
-                word: "local specialties",
-                ipa: "/ˈloʊkl ˈspeʃəltiz/",
-                pos: "n. phr.",
-                meaning: "đặc sản địa phương",
-                example: "Don't miss tasting <strong>local specialties</strong> at night."
+                word: "do many activities",
+                ipa: "/duː ˈmeni ækˈtɪvətiz/",
+                pos: "v. phr.",
+                meaning: "tham gia nhiều hoạt động",
+                example: "Tourists can <strong>do many activities</strong> outdoors all day."
               },
               {
-                word: "vibrant nightlife",
-                ipa: "/ˈvaɪbrənt ˈnaɪtlaɪf/",
-                pos: "n. phr.",
-                meaning: "cuộc sống về đêm sôi động",
-                example: "Big cities have a very <strong>vibrant nightlife</strong>."
+                word: "without worrying too much about",
+                ipa: "/wɪˈðaʊt ˈwɜːriɪŋ tuː mʌtʃ əˈbaʊt/",
+                pos: "phr.",
+                meaning: "mà không phải lo lắng quá nhiều về...",
+                example: "We can explore all day <strong>without worrying too much about</strong> bad weather."
               },
               {
-                word: "crowded beaches",
-                ipa: "/ˈkraʊdɪd ˈbiːtʃɪz/",
+                word: "sudden rain",
+                ipa: "/ˈsʌdn reɪn/",
                 pos: "n. phr.",
-                meaning: "các bãi biển đông đúc",
-                example: "Be ready for <strong>crowded beaches</strong> during holidays."
+                meaning: "những cơn mưa bất chợt",
+                example: "Sightseeing is much easier when there is no <strong>sudden rain</strong>."
               }
             ]
           }
@@ -2095,11 +1573,11 @@ window.SPEAKING_TOPICS = [
   },
 
   // ==========================================================================
-  // ĐỀ 05: WEATHER
+  // ĐỀ 04: WEATHER
   // ==========================================================================
   {
     id: "topic-weather",
-    number: "05",
+    number: "04",
     title: "Weather",
     titleVi: "Thời tiết & Ảnh hưởng đến tâm trạng, sinh hoạt",
     description:
@@ -2617,11 +2095,11 @@ window.SPEAKING_TOPICS = [
   },
 
   // ==========================================================================
-  // ĐỀ 06: AI TOOLS
+  // ĐỀ 05: AI TOOLS
   // ==========================================================================
   {
     id: "topic-ai-tools",
-    number: "06",
+    number: "05",
     title: "AI tools",
     titleVi: "Công cụ AI & Ứng dụng trí tuệ nhân tạo",
     description:
@@ -3139,11 +2617,11 @@ window.SPEAKING_TOPICS = [
   },
 
   // ==========================================================================
-  // ĐỀ 07: MOBILE PHONES
+  // ĐỀ 06: MOBILE PHONES
   // ==========================================================================
   {
     id: "topic-mobile-phones",
-    number: "07",
+    number: "06",
     title: "Mobile phones",
     titleVi: "Điện thoại di động & Thói quen sử dụng",
     description:
@@ -3661,11 +3139,11 @@ window.SPEAKING_TOPICS = [
   },
 
   // ==========================================================================
-  // ĐỀ 08: EMAIL
+  // ĐỀ 07: EMAIL
   // ==========================================================================
   {
     id: "topic-email",
-    number: "08",
+    number: "07",
     title: "Email",
     titleVi: "Thư điện tử & Giao tiếp trực tuyến",
     description:
@@ -4183,11 +3661,11 @@ window.SPEAKING_TOPICS = [
   },
 
   // ==========================================================================
-  // ĐỀ 09: ADVERTISING
+  // ĐỀ 08: ADVERTISING
   // ==========================================================================
   {
     id: "topic-advertising",
-    number: "09",
+    number: "08",
     title: "Advertising",
     titleVi: "Quảng cáo & Thói quen mua sắm",
     description:
@@ -4705,11 +4183,11 @@ window.SPEAKING_TOPICS = [
   },
 
   // ==========================================================================
-  // ĐỀ 10: YOUR BIGGEST ACHIEVEMENT
+  // ĐỀ 09: YOUR BIGGEST ACHIEVEMENT
   // ==========================================================================
   {
     id: "topic-biggest-achievement",
-    number: "10",
+    number: "09",
     title: "Your biggest achievement",
     titleVi: "Thành tựu lớn nhất của bản thân",
     description:

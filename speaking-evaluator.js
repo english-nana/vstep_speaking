@@ -25,14 +25,15 @@
     "friend", "friends", "family", "alone", "solo", "group", "prepare", "pack", "packing",
     "clothes", "passport", "ticket", "tickets", "money", "cash", "card", "hotel", "booking",
     "book", "resort", "plan", "plans", "planning", "visit", "explore", "place", "places",
-    "destination", "beach", "mountain", "mountains", "city", "country", "hometown", "sea",
+    "destination", "beach", "beaches", "mountain", "mountains", "city", "country", "hometown", "sea",
     "season", "seasons", "spring", "summer", "autumn", "fall", "winter", "rainy", "dry",
     "weather", "climate", "temperature", "cool", "warm", "hot", "cold", "sunny", "windy",
     "food", "photos", "pictures", "memories", "relax", "relaxing", "experience", "budget",
     "affordable", "itinerary", "luggage", "suitcase", "camera", "charger", "flight", "bus",
-    "train", "festival", "scenery", "sightseeing", "memorable", "unforgettable", "north",
-    "south", "region", "countryside", "nature", "air", "fresh", "sunscreen", "medicine", "medicines",
+    "train", "festival", "scenery", "sightseeing", "memorable", "unforgettable", "north", "northern",
+    "south", "southern", "region", "countryside", "nature", "natural", "air", "fresh", "sunscreen", "medicine", "medicines",
     "toiletries", "documents", "checklist", "charged", "directions", "floating", "markets", "tourists", "costs",
+    "attraction", "attractions", "swimming", "delta", "mekong", "sudden", "energy",
     "mood", "affect", "affects", "daily", "activity", "activities", "rain", "rains", "noon", "evening", "outdoors",
     "ai", "app", "apps", "application", "applications", "tool", "tools", "chatgpt", "gemini", "chatbot", "technology",
     "smart", "grammar", "writing", "homework", "translate", "translation", "brainstorm", "summarize", "expression", "unavailable",
@@ -124,7 +125,8 @@
     "during", "before", "always", "feeling", "happier", "easier", "harder",
     "playing", "working", "talking", "watching", "reading", "eating",
     "getting", "helping", "learning", "studying", "visiting", "staying",
-    "nothing", "everything", "enjoyed", "favorite", "favourite"
+    "nothing", "everything", "enjoyed", "favorite", "favourite",
+    "beautiful", "beaches", "mountains", "spending", "enjoying", "outdoors"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -158,6 +160,10 @@
     "there was a time when", "customer reviews", "regret my decision", "fortunately",
     "sharing new experiences", "share the travel costs", "make a checklist", "toiletries",
     "personal documents", "floating markets", "without worrying too much about",
+    "really into", "recharge my energy", "famous attractions", "create wonderful memories",
+    "popular tourist attractions", "detailed plans", "spend quality time", "great opportunity",
+    "being surrounded by", "forget about my daily stress", "local attractions",
+    "all year round", "take part in", "find it easier to", "sudden rain", "great for sightseeing",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "considering the situation", "go for", "out of the three options",
@@ -342,9 +348,7 @@
     const promptText = (question && question.prompt) || "";
     const isPastPrompt = Boolean(
       question &&
-        (question.id === "trips_q1" ||
-          question.id === "trips_q3" ||
-          question.id === "ads_q3" ||
+        (question.id === "ads_q3" ||
           question.id === "achievement_q1" ||
           question.id === "achievement_q2" ||
           question.id === "achievement_q3" ||
@@ -1026,12 +1030,10 @@
       );
     }
 
-    // 12. Kiểm tra thì theo câu hỏi kế hoạch / dự định tương lai (plans_q1, plans_q2, trips_q2)
+    // 12. Kiểm tra thì theo câu hỏi kế hoạch / dự định tương lai (trips_q2)
     const isFuturePrompt =
       question &&
-      (question.id === "plans_q1" ||
-        question.id === "plans_q2" ||
-        question.id === "trips_q2" ||
+      (question.id === "trips_q2" ||
         /would like|next trip|next month|plans/i.test(promptText));
     if (
       isFuturePrompt &&
