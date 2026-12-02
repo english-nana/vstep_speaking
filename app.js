@@ -9,8 +9,30 @@
   const formatDuration = CLOUD.formatDuration;
   const RELEASE_HOURS = CLOUD.RELEASE_DELAY_HOURS || 6;
   const ADMIN_EMAIL = "mtung0208@gmail.com";
+  const IS_LOCALHOST =
+    window.location.hostname === "localhost" ||
+    window.location.hostname === "127.0.0.1";
 
   let currentAccount = null;
+
+  function enterLocalPreviewMode() {
+    if (!IS_LOCALHOST) return;
+    currentAccount = {
+      id: "local-preview",
+      email: "preview@localhost",
+      name: "Xem trước (Local)",
+      className: "",
+      isAdmin: false,
+      isLocalPreview: true,
+      savedVocab: [],
+      questionsData: {}
+    };
+    state.isTeacher = false;
+    state.needsProfileSetup = false;
+    state.reviewsByQuestionId = {};
+    state.view = "home";
+    renderApp();
+  }
 
   let initialSidebarCollapsed = false;
   try {
@@ -38,13 +60,16 @@
     mobileSidebarOpen: false,
     sbPart1Collapsed: true,
     sbPart2Collapsed: true,
+    sbPart3Collapsed: true,
     hubStatusFilter: "all", // "all" | "todo" | "in_progress" | "done"
-    historyPartFilter: "all", // "all" | "part1" | "part2"
+    historyPartFilter: "all", // "all" | "part1" | "part2" | "part3"
     p2OutlineOpen: true,
     p2SwapSituationIdx: 0,
     p2SwapOption2Idx: 0,
     p2SwapHelpIdx: 0,
     revealedPromptSentences: {},
+    revealedMindMapNodes: {},
+    revealedP3IntroItems: {},
     notifOpen: false,
     accountMenuOpen: false,
     reviewsByQuestionId: {},
@@ -84,12 +109,17 @@
   const noteSaveTimers = {};
   const pendingDraftUploads = {};
 
-  // Build catalog of all questions for fast lookup & quick search
+  // Build catalog and O(1) lookup maps for fast rendering & navigation
   const QUESTION_CATALOG = [];
   const QUESTION_META_BY_ID = {};
+  const TOPIC_BY_ID = {};
+  const TOPICS_BY_PART = { part1: [], part2: [], part3: [] };
   TOPICS.forEach(t => {
     const partId = t.part || "part1";
     const partLabel = partId === "part2" ? "Part 2" : partId === "part3" ? "Part 3" : "Part 1";
+    TOPIC_BY_ID[t.id] = t;
+    if (!TOPICS_BY_PART[partId]) TOPICS_BY_PART[partId] = [];
+    TOPICS_BY_PART[partId].push(t);
     (t.questions || []).forEach((q, idx) => {
       const meta = {
         part: partId,
@@ -110,7 +140,7 @@
   });
 
   function getTopicsByPart(partId) {
-    return TOPICS.filter(t => (t.part || "part1") === partId);
+    return TOPICS_BY_PART[partId] || [];
   }
 
   function getMaxRecordingSeconds(topicObj) {
@@ -180,7 +210,7 @@
 
   function touchLastActive(force) {
     const client = CLOUD.getClient();
-    if (!client || !currentAccount) return;
+    if (!client || !currentAccount || currentAccount.isLocalPreview) return;
     const nowMs = Date.now();
     if (!force && nowMs - lastActiveSyncMs < 120000) return;
     lastActiveSyncMs = nowMs;
@@ -499,7 +529,7 @@
       delete noteSaveTimers[qId];
     }
     const client = CLOUD.getClient();
-    if (!client || !currentAccount) return;
+    if (!client || !currentAccount || currentAccount.isLocalPreview) return;
     client
       .from("question_notes")
       .upsert(
@@ -560,7 +590,7 @@
 
   async function markReviewAsSeen(qId) {
     const rev = getReleasedReview(qId);
-    if (!rev || rev.student_seen_at) return;
+    if (!rev || rev.student_seen_at || (currentAccount && currentAccount.isLocalPreview)) return;
     const client = CLOUD.getClient();
     if (!client) return;
     rev.student_seen_at = new Date().toISOString();
@@ -571,7 +601,7 @@
 
   async function refreshStudentReviews(force) {
     const client = CLOUD.getClient();
-    if (!client || !currentAccount || reviewsRefreshInFlight || state.isRecording) return;
+    if (!client || !currentAccount || currentAccount.isLocalPreview || reviewsRefreshInFlight || state.isRecording) return;
     if (!force && getAllSubmittedItems().length === 0) return;
     const now = Date.now();
     if (!force && now - lastReviewsRefreshMs < 30000) return;
@@ -727,7 +757,7 @@
 
   async function cloudAddVocab(item) {
     const client = CLOUD.getClient();
-    if (!client || !currentAccount) return;
+    if (!client || !currentAccount || currentAccount.isLocalPreview) return;
     try {
       await client.from("student_vocab").upsert(
         {
@@ -746,7 +776,7 @@
 
   async function cloudRemoveVocab(word) {
     const client = CLOUD.getClient();
-    if (!client || !currentAccount) return;
+    if (!client || !currentAccount || currentAccount.isLocalPreview) return;
     try {
       await client
         .from("student_vocab")
@@ -758,7 +788,7 @@
 
   async function cloudCreateAttempt(qId, takeObj, audioBlob) {
     const client = CLOUD.getClient();
-    if (!client || !currentAccount || !takeObj || takeObj._deleted) return;
+    if (!client || !currentAccount || currentAccount.isLocalPreview || !takeObj || takeObj._deleted) return;
 
     const ownerUserId = currentAccount.id;
     const runTask = (async () => {
@@ -839,7 +869,7 @@
 
   async function cloudDeleteAttempt(takeObj) {
     const client = CLOUD.getClient();
-    if (!client || !currentAccount || !takeObj) return;
+    if (!client || !currentAccount || currentAccount.isLocalPreview || !takeObj) return;
     takeObj._deleted = true;
     revokeTakeBlobUrl(takeObj);
     takeObj.rawBlob = null;
@@ -852,6 +882,9 @@
   }
 
   async function cloudSubmitAttempt(qId, takeObj, metaInfo) {
+    if (currentAccount && currentAccount.isLocalPreview) {
+      return { ok: false, error: "Đang ở chế độ xem trước nội dung (Local Preview) — không gửi dữ liệu lên máy chủ." };
+    }
     const client = CLOUD.getClient();
     if (!client || !currentAccount || !takeObj) {
       return { ok: false, error: "Chưa kết nối tới hệ thống." };
@@ -1048,7 +1081,7 @@
   }
 
   function getCurrentTopic() {
-    return TOPICS.find(t => t.id === state.currentTopicId) || TOPICS[0];
+    return TOPIC_BY_ID[state.currentTopicId] || TOPICS[0];
   }
 
   function getCurrentQuestion() {
@@ -1111,6 +1144,19 @@
   // ==========================================================================
   // TEXT-TO-SPEECH (VOCABULARY PRONUNCIATION & MODEL / AI REVISED ANSWERS)
   // ==========================================================================
+  function stopSpeakingTts() {
+    if (window.currentTtsAudio) {
+      try {
+        window.currentTtsAudio.pause();
+      } catch (e) {}
+    }
+    if ("speechSynthesis" in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch (e) {}
+    }
+  }
+
   function speakEnglishText(rawText) {
     const cleanText = String(rawText || "")
       .replace(/<br\s*\/?>/gi, " ")
@@ -1119,15 +1165,10 @@
       .trim();
     if (!cleanText) return;
 
-    if (window.currentTtsAudio) {
-      try {
-        window.currentTtsAudio.pause();
-      } catch (e) {}
-    }
+    stopSpeakingTts();
 
     if ("speechSynthesis" in window) {
       try {
-        window.speechSynthesis.cancel();
         const utter = new SpeechSynthesisUtterance(cleanText);
         utter.lang = "en-US";
         utter.rate = 0.92;
@@ -1205,7 +1246,7 @@
           latestCreatedTake.transcript = fullText;
           updateTakeTranscriptInPlace(latestCreatedTake);
           const client = CLOUD.getClient();
-          if (client && currentAccount) {
+          if (client && currentAccount && !currentAccount.isLocalPreview) {
             client
               .from("speaking_attempts")
               .update({ transcript: fullText })
@@ -1497,6 +1538,7 @@
   }
 
   function startRecording(qId) {
+    stopSpeakingTts();
     if (state.isRecording) {
       stopRecording(qId);
       return;
@@ -1804,6 +1846,20 @@
             <span>${state.authLoading ? "Đang kết nối tới Google..." : "Tiếp tục với Google"}</span>
           </button>
 
+          ${
+            IS_LOCALHOST
+              ? `
+            <button
+              type="button"
+              id="btn-local-preview"
+              style="width:100%;margin-top:10px;padding:10px 14px;border:2px dashed #18181B;background:#FFFBEB;color:#18181B;font-weight:800;font-size:13.5px;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;"
+            >
+              <span>👁️ Xem trước nội dung bài học (Chỉ hiện trên Localhost)</span>
+            </button>
+          `
+              : ""
+          }
+
           <div class="auth-or-divider">
             <span>Hoặc dùng tài khoản Email</span>
           </div>
@@ -2002,7 +2058,7 @@
               ? CLOUD.extractReviewGradeInfo(rj)
               : { combinedText: CLOUD.formatCleanBandLabel(rj.estimated_band, rj.level_assessment, rj.internal_score) };
           const bandText = gradeInfo.combinedText ? ` · ${gradeInfo.combinedText}` : "";
-          const title = `${it.qMeta.partLabel} · ${it.qMeta.topicNumber}: ${it.qMeta.topicTitle} · ${it.qMeta.part === "part2" ? "TH" : "Câu"} ${it.qMeta.questionNum}`;
+          const title = `${it.qMeta.partLabel} · ${it.qMeta.topicNumber}: ${it.qMeta.topicTitle} · ${it.qMeta.part === "part2" ? "TH" : it.qMeta.part === "part3" ? "Đề" : "Câu"} ${it.qMeta.questionNum}`;
           return `
             <button
               type="button"
@@ -2027,7 +2083,7 @@
       const pendingHtml = pendingList
         .map(it => {
           const remain = CLOUD.formatRemainingTime(it.aiReleaseAt);
-          const title = `${it.qMeta.partLabel} · ${it.qMeta.topicNumber}: ${it.qMeta.topicTitle} · ${it.qMeta.part === "part2" ? "TH" : "Câu"} ${it.qMeta.questionNum}`;
+          const title = `${it.qMeta.partLabel} · ${it.qMeta.topicNumber}: ${it.qMeta.topicTitle} · ${it.qMeta.part === "part2" ? "TH" : it.qMeta.part === "part3" ? "Đề" : "Câu"} ${it.qMeta.questionNum}`;
           return `
             <button
               type="button"
@@ -2162,6 +2218,7 @@
     const pct = totalQuestions > 0 ? Math.min(100, Math.round((submittedTotal / totalQuestions) * 100)) : 0;
     const part1Topics = getTopicsByPart("part1");
     const part2Topics = getTopicsByPart("part2");
+    const part3Topics = getTopicsByPart("part3");
 
     return `
       <div class="ej-sidebar-backdrop" id="ej-sidebar-backdrop"></div>
@@ -2216,19 +2273,7 @@
 
           ${renderSidebarPartCardHtml("part1", "P1", "Speaking Part 1", "PART 1 · GIAO TIẾP XÃ HỘI", part1Topics, state.sbPart1Collapsed, "btn-sb-p1-acc")}
           ${renderSidebarPartCardHtml("part2", "P2", "Speaking Part 2", "PART 2 · THẢO LUẬN GIẢI PHÁP", part2Topics, state.sbPart2Collapsed, "btn-sb-p2-acc")}
-
-          <div class="ej-sb-group no-border">
-            <button
-              type="button"
-              class="ej-sb-item ${state.view === "part-topics" && state.selectedPart === "part3" ? "active" : ""}"
-              data-open-part="part3"
-              title="Speaking Part 3 · Topic Development"
-            >
-              <span class="vs-sb-task-pill">P3</span>
-              <span class="ej-sb-label">Speaking Part 3</span>
-              <span class="ej-sb-count">Sắp có</span>
-            </button>
-          </div>
+          ${renderSidebarPartCardHtml("part3", "P3", "Speaking Part 3", "PART 3 · PHÁT TRIỂN CHỦ ĐỀ", part3Topics, state.sbPart3Collapsed, "btn-sb-p3-acc")}
         </nav>
 
         <div class="vs-sb-footer">
@@ -2261,13 +2306,16 @@
     const topic = getCurrentTopic();
     const topicPart = topic && topic.part ? topic.part : "part1";
     const isPart2 = topicPart === "part2";
-    const partTag = isPart2 ? "PART 2" : topicPart === "part3" ? "PART 3" : "PART 1";
+    const isPart3 = topicPart === "part3";
+    const partTag = isPart2 ? "PART 2" : isPart3 ? "PART 3" : "PART 1";
     const backLabel =
       state.prevDashboardView === "my-submissions"
         ? "Bài nói đã nộp"
         : isPart2
           ? "Danh sách Part 2"
-          : "Danh sách Part 1";
+          : isPart3
+            ? "Danh sách Part 3"
+            : "Danh sách Part 1";
 
     return `
       <header class="dt-topbar">
@@ -2300,7 +2348,7 @@
                   </div>
                 </button>
                 <span class="dt-topbar-divider" aria-hidden="true"></span>
-                <span class="dt-topbar-context">${isPart2 ? "Tình huống" : "Câu"} ${state.currentQuestionIndex + 1} / ${topic.questions.length} · ${escapeHtml(topic.titleVi)}</span>
+                <span class="dt-topbar-context">${isPart2 ? "Tình huống" : isPart3 ? "Chủ đề" : "Câu"} ${state.currentQuestionIndex + 1} / ${topic.questions.length} · ${escapeHtml(topic.titleVi)}</span>
               </div>
             `
             }
@@ -2375,6 +2423,7 @@
   function renderHomeContent() {
     const p1 = countSubmittedInPart("part1");
     const p2 = countSubmittedInPart("part2");
+    const p3 = countSubmittedInPart("part3");
 
     return `
       <main class="tej-page-container">
@@ -2435,22 +2484,24 @@
 
           <button type="button" class="skill-entry-card" data-open-part="part3">
             <div class="skill-card-top">
-              <span class="skill-icon-box is-soon">P3</span>
-              <span class="skill-status-pill is-soon">Sắp ra mắt</span>
+              <span class="skill-icon-box">P3</span>
+              <span class="skill-status-pill ${p3.doneQ > 0 ? "has-progress" : ""}">
+                ${p3.doneQ > 0 ? `Đã nộp ${p3.doneQ}/${p3.totalQ} bài` : `Sẵn sàng (${p3.topicsCount} Chủ đề)`}
+              </span>
             </div>
             <div class="skill-card-kicker">TOPIC DEVELOPMENT · PHÁT TRIỂN CHỦ ĐỀ</div>
             <h2 class="skill-card-title">Speaking Part 3</h2>
             <p class="skill-card-sub">
-              Trình bày quan điểm về chủ đề xã hội theo sơ đồ 3 ý gợi ý kết hợp ý kiến cá nhân (1 phút chuẩn bị, tối đa 4 phút nói) và câu hỏi mở rộng.
+              Trình bày quan điểm về chủ đề xã hội theo sơ đồ 3 ý gợi ý kết hợp ý kiến cá nhân (1 phút chuẩn bị, tối đa 4 phút nói) theo khung Mở – Thân – Kết mạch lạc.
             </p>
             <ul class="skill-feature-list">
-              <li><span class="skill-bullet">01</span><span><strong>Mở bài dẫn nhập chủ đề</strong> — giới thiệu hướng triển khai mạch lạc.</span></li>
-              <li><span class="skill-bullet">02</span><span><strong>Phát triển 3 ý sơ đồ + ý riêng</strong> — liên kết lập luận chặt chẽ.</span></li>
-              <li><span class="skill-bullet">03</span><span><strong>Trả lời câu hỏi mở rộng</strong> — nâng band tư duy B2 tự nhiên.</span></li>
+              <li><span class="skill-bullet">01</span><span><strong>Khung General Outline 3 phần</strong> — mẫu câu mở bài linh hoạt dùng chung B1/B2.</span></li>
+              <li><span class="skill-bullet">02</span><span><strong>Sơ đồ tư duy 3 ý gợi ý</strong> — bấm xem nghĩa tiếng Việt &amp; bảng triển khai chi tiết.</span></li>
+              <li><span class="skill-bullet">03</span><span><strong>Thời lượng tối đa 4:00 / bài</strong> — ghi âm nhiều bản chọn bản tốt nhất để nộp.</span></li>
             </ul>
             <div class="skill-card-footer">
-              <span class="skill-meta-note">Level B1 &amp; B2</span>
-              <span class="skill-cta-text is-outline">Xem thông tin <i class="fas fa-arrow-right"></i></span>
+              <span class="skill-meta-note">${p3.topicsCount} Chủ đề | ${p3.totalQ} Đề nói</span>
+              <span class="skill-cta-text">Vào học <i class="fas fa-arrow-right"></i></span>
             </div>
           </button>
         </div>
@@ -2555,6 +2606,110 @@
     `;
   }
 
+  function renderPart3OutlineCardHtml() {
+    const outline = window.SPEAKING_PART3_OUTLINE;
+    if (!outline) return "";
+    const slot = label => `<span class="p2-slot">[${escapeHtml(label)}]</span>`;
+    const introOpeners = Array.isArray(outline.introOpeners) ? outline.introOpeners : [];
+
+    return `
+      <section class="p2-outline-banner">
+        <div class="p2-outline-head">
+          <div class="p2-outline-head-left">
+            <span class="tej-card-type-pill is-accent">NỀN TẢNG</span>
+            <div>
+              <h2 class="p2-outline-title">${escapeHtml(outline.title || "General Outline · Speaking Part 3")}</h2>
+              <div class="p2-outline-sub">${escapeHtml(outline.subtitle || "Khung dàn ý 3 phần dùng chung cho cả Level B1 & Level B2")}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p2-outline-list">
+          <div class="p2-outline-row">
+            <div class="p2-outline-row-head">
+              <span class="p2-outline-step-label">1. Mở bài</span>
+              <span class="p2-outline-step-goal">— Giới thiệu chủ đề (bấm vào từng mẫu câu bên dưới để xem nghĩa tiếng Việt)</span>
+            </div>
+            <div class="p2-outline-row-template">
+              <div><strong>Today, I’d like to talk about</strong> ${slot("____")}.</div>
+              <ul class="p2-outline-sublist p3-outline-intro-list">
+                ${introOpeners
+                  .map((item, idx) => {
+                    const isRev = Boolean(state.revealedP3IntroItems[idx]);
+                    return `
+                      <li>
+                        <span
+                          class="p3-intro-clickable ${isRev ? "revealed" : ""}"
+                          data-toggle-p3-intro="${idx}"
+                          data-p3-intro-vi="${escapeHtml(item.meaningVi || "")}"
+                          title="Bấm để bật/tắt nghĩa tiếng Việt"
+                        >${escapeHtml(item.prefix)} ${slot(item.slot)}${
+                          item.altPrefix
+                            ? ` ${escapeHtml(item.altPrefix)} ${slot(item.altSlot || "____")}`
+                            : ""
+                        }${isRev && item.meaningVi ? ` <span class="p3-intro-vi">— ${escapeHtml(item.meaningVi)}</span>` : ""}</span>
+                      </li>
+                    `;
+                  })
+                  .join("")}
+              </ul>
+            </div>
+          </div>
+
+          <div class="p2-outline-row">
+            <div class="p2-outline-row-head">
+              <span class="p2-outline-step-label">2. Thân bài</span>
+              <span class="p2-outline-step-goal">— Triển khai lần lượt 3 ideas kết hợp khung phát triển chung</span>
+            </div>
+            <div class="p2-outline-row-template">
+              <div class="p3-body-grid">
+                <div class="p3-body-ideas-col">
+                  <div class="p3-idea-pill">
+                    <span class="p3-idea-idx">01</span>
+                    <span><strong>Firstly,</strong> ${slot("giới thiệu idea 01")}.</span>
+                  </div>
+                  <div class="p3-idea-pill">
+                    <span class="p3-idea-idx">02</span>
+                    <span><strong>Secondly,</strong> ${slot("giới thiệu idea 02")}.</span>
+                  </div>
+                  <div class="p3-idea-pill">
+                    <span class="p3-idea-idx">03</span>
+                    <span><strong>Finally,</strong> ${slot("giới thiệu idea 03")}.</span>
+                  </div>
+                </div>
+
+                <div class="p3-body-arrow" aria-hidden="true">
+                  <i class="fas fa-arrow-right"></i>
+                </div>
+
+                <div class="p3-body-expand-col">
+                  <div class="p3-body-col-label">Cách phát triển cho cả 3 ideas</div>
+                  <ul class="p2-outline-sublist p3-expand-list">
+                    <li>This is because ${slot("giải thích tại sao")}.</li>
+                    <li>For example, ${slot("đưa ra ví dụ thực tế")}.</li>
+                    <li>Because of this, ${slot("nêu kết quả/lợi ích")}.</li>
+                    <li>In other words, ${slot("giải thích rõ hơn")}.</li>
+                    <li>Moreover, ${slot("bổ sung một lợi ích hoặc ví dụ")}.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p2-outline-row">
+            <div class="p2-outline-row-head">
+              <span class="p2-outline-step-label">3. Kết bài</span>
+              <span class="p2-outline-step-goal">— Tóm tắt &amp; khẳng định lại chủ đề</span>
+            </div>
+            <div class="p2-outline-row-template">
+              <strong>In conclusion, it’s true that</strong> ${slot("nói lại topic sentence")}.
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
   // ==========================================================================
   // VIEW 2B: SUB-LESSONS INSIDE SELECTED PART ("part1" | "part2" | "part3")
   // ==========================================================================
@@ -2563,38 +2718,8 @@
     const partTopics = getTopicsByPart(partId);
     const vocabCount = (currentAccount && currentAccount.savedVocab ? currentAccount.savedVocab.length : 0);
 
-    if (partId === "part3") {
-      return `
-        <main class="tej-page-container">
-          <header class="tej-hero-header">
-            <button type="button" class="tej-back-link" data-sb-nav="home">
-              <i class="fas fa-arrow-left"></i> Tổng quan VSTEP Speaking
-            </button>
-            <div class="tej-eyebrow">VSTEP SPEAKING PART 3 · TOPIC DEVELOPMENT</div>
-            <h1 class="tej-page-title">SPEAKING PART 3 · ĐANG CẬP NHẬT</h1>
-            <p class="tej-page-subtitle">
-              Nội dung chi tiết, dàn ý mẫu B1/B2 và các chủ đề luyện nói Speaking Part 3 sẽ được bổ sung trong bản cập nhật tiếp theo.
-            </p>
-          </header>
-
-          <div class="tej-empty-state">
-            <p style="margin-bottom:16px;font-weight:700;color:#18181B;">
-              Hiện bạn có thể luyện tập đầy đủ các đề <strong>Speaking Part 1</strong> và <strong>Speaking Part 2</strong> ngay hôm nay.
-            </p>
-            <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
-              <button type="button" class="tej-filter-pill active" data-open-part="part1">
-                <span>Vào học Speaking Part 1 →</span>
-              </button>
-              <button type="button" class="tej-filter-pill" data-open-part="part2">
-                <span>Vào học Speaking Part 2 →</span>
-              </button>
-            </div>
-          </div>
-        </main>
-      `;
-    }
-
     const isPart2 = partId === "part2";
+    const isPart3 = partId === "part3";
     const topicEntries = partTopics.map(topic => ({
       topic,
       prog: getTopicProgressState(topic)
@@ -2615,19 +2740,29 @@
 
     const eyebrowText = isPart2
       ? "LUYỆN THEO KỸ NĂNG · VSTEP SPEAKING PART 2"
-      : "LUYỆN THEO KỸ NĂNG · VSTEP SPEAKING PART 1";
+      : isPart3
+        ? "LUYỆN THEO KỸ NĂNG · VSTEP SPEAKING PART 3"
+        : "LUYỆN THEO KỸ NĂNG · VSTEP SPEAKING PART 1";
     const headingText = isPart2
       ? "VSTEP SPEAKING PART 2"
-      : "VSTEP SPEAKING PART 1";
+      : isPart3
+        ? "VSTEP SPEAKING PART 3"
+        : "VSTEP SPEAKING PART 1";
     const descText = isPart2
       ? "Phần thi Thảo luận giải pháp (Solution Discussion) kéo dài 4 phút (1 phút chuẩn bị, tối đa 3 phút nói). Bạn sẽ nhận một tình huống thực tế với 3 lựa chọn, chọn 1 phương án phù hợp nhất, nêu 2 lý do chọn và giải thích vì sao không chọn 2 phương án còn lại."
-      : "Phần thi Tương tác xã hội (Social Interaction) kéo dài khoảng 3 phút, gồm 3–6 câu hỏi ngắn xoay quanh 2 chủ đề quen thuộc về bản thân, sở thích và đời sống hằng ngày. Bạn chỉ cần trả lời thẳng vào câu hỏi trong 2–3 câu rõ ý, tự nhiên.";
+      : isPart3
+        ? "Phần thi Phát triển chủ đề (Topic Development) kéo dài 5 phút (1 phút chuẩn bị, tối đa 4 phút nói). Bạn sẽ trình bày một chủ đề dựa trên sơ đồ 3 ý gợi ý (và ý kiến riêng nếu muốn) theo khung Mở bài → Firstly / Secondly / Finally → Kết bài mạch lạc."
+        : "Phần thi Tương tác xã hội (Social Interaction) kéo dài khoảng 3 phút, gồm 3–6 câu hỏi ngắn xoay quanh 2 chủ đề quen thuộc về bản thân, sở thích và đời sống hằng ngày. Bạn chỉ cần trả lời thẳng vào câu hỏi trong 2–3 câu rõ ý, tự nhiên.";
     const sectionHeading = isPart2
       ? "PART 2: SOLUTION DISCUSSION — 3 LỰA CHỌN"
-      : "PART 1: SOCIAL INTERACTION TOPICS";
+      : isPart3
+        ? "PART 3: TOPIC DEVELOPMENT — PHÁT TRIỂN CHỦ ĐỀ"
+        : "PART 1: SOCIAL INTERACTION TOPICS";
     const sectionMotivation = isPart2
       ? "Không cần câu từ quá cầu kỳ — chỉ cần bám chắc khung 3 phần, bình tĩnh và tự tin trình bày lựa chọn của mình là ổn rồi!"
-      : "Không cần nói thật hoàn hảo ngay từ đầu — chỉ cần bình tĩnh, mở micro và tự tin diễn đạt suy nghĩ thật của mình bằng tiếng Anh là ổn rồi!";
+      : isPart3
+        ? "Chỉ cần bám chắc khung Mở bài → Firstly / Secondly / Finally → Kết bài và bổ sung 1–2 câu giải thích, ví dụ gần gũi cho mỗi ý là bạn sẽ trình bày rất tự nhiên!"
+        : "Không cần nói thật hoàn hảo ngay từ đầu — chỉ cần bình tĩnh, mở micro và tự tin diễn đạt suy nghĩ thật của mình bằng tiếng Anh là ổn rồi!";
 
     return `
       <main class="tej-page-container">
@@ -2640,7 +2775,7 @@
           <p class="tej-page-subtitle">${descText}</p>
         </header>
 
-        ${isPart2 ? renderPart2OutlineCardHtml() : ""}
+        ${isPart2 ? renderPart2OutlineCardHtml() : isPart3 ? renderPart3OutlineCardHtml() : ""}
 
         <div class="tej-filter-row">
           <div class="tej-filter-pills" role="group" aria-label="Lọc chủ đề theo trạng thái">
@@ -2704,7 +2839,13 @@
                       <article class="tej-lesson-card" data-open-topic="${escapeHtml(topic.id)}">
                         <div class="tej-card-top">
                           <span class="tej-card-icon-box">${escapeHtml(topic.number)}</span>
-                          <span class="tej-card-type-pill">${isPart2 ? `Part 2 · ${topic.questions.length} tình huống` : `Part 1 · ${topic.questions.length} câu`}</span>
+                          <span class="tej-card-type-pill">${
+                            isPart2
+                              ? `Part 2 · ${topic.questions.length} tình huống`
+                              : isPart3
+                                ? `Part 3 · ${topic.questions.length} đề nói`
+                                : `Part 1 · ${topic.questions.length} câu`
+                          }</span>
                         </div>
 
                         <h3 class="tej-card-title">${escapeHtml(topic.title)}</h3>
@@ -2715,8 +2856,11 @@
                             .map((q, idx) => {
                               const qd = currentAccount.questionsData && currentAccount.questionsData[q.id];
                               const qDone = Boolean(qd && qd.submittedTakeId);
-                              const labelText = isPart2 && q.situationTitle ? q.situationTitle : q.prompt;
-                              const prefixText = isPart2 ? `S${idx + 1}` : `Q${idx + 1}`;
+                              const labelText =
+                                (isPart2 || isPart3) && (q.topicStatement || q.situationTitle)
+                                  ? q.topicStatement || q.situationTitle
+                                  : q.prompt;
+                              const prefixText = isPart2 ? `S${idx + 1}` : isPart3 ? `T${idx + 1}` : `Q${idx + 1}`;
                               return `
                                 <li
                                   class="tej-sp-q-row ${qDone ? "is-done" : ""}"
@@ -2754,6 +2898,7 @@
     const allSubmittedItems = getAllSubmittedItems();
     const part1Cnt = allSubmittedItems.filter(it => (it.qMeta.part || "part1") === "part1").length;
     const part2Cnt = allSubmittedItems.filter(it => it.qMeta.part === "part2").length;
+    const part3Cnt = allSubmittedItems.filter(it => it.qMeta.part === "part3").length;
     const filterKey = state.historyPartFilter || "all";
     const submittedItems =
       filterKey === "all"
@@ -2786,6 +2931,10 @@
             <button type="button" class="tej-filter-pill ${filterKey === "part2" ? "active" : ""}" data-hist-filter="part2">
               <span>Speaking Part 2</span>
               <span class="tej-pill-count">${part2Cnt}</span>
+            </button>
+            <button type="button" class="tej-filter-pill ${filterKey === "part3" ? "active" : ""}" data-hist-filter="part3">
+              <span>Speaking Part 3</span>
+              <span class="tej-pill-count">${part3Cnt}</span>
             </button>
           </div>
         </div>
@@ -2846,7 +2995,7 @@
                       <div class="ej-history-left">
                         <div class="ej-history-badges">
                           <span class="tej-card-type-pill">
-                            ${escapeHtml(it.qMeta.partLabel || "Part 1")} · ${escapeHtml(it.qMeta.topicNumber)} · ${it.qMeta.part === "part2" ? "Tình huống" : "Câu"} ${it.qMeta.questionNum}
+                            ${escapeHtml(it.qMeta.partLabel || "Part 1")} · ${escapeHtml(it.qMeta.topicNumber)} · ${it.qMeta.part === "part2" ? "Tình huống" : it.qMeta.part === "part3" ? "Đề" : "Câu"} ${it.qMeta.questionNum}
                           </span>
                           <span class="tej-card-type-pill" style="background:#FFFFFF;">
                             Level ${escapeHtml(it.targetLevel)}${att ? ` · ${formatDuration(att.durationSec)}` : ""}
@@ -2977,6 +3126,7 @@
   function renderPracticeContent() {
     const topic = getCurrentTopic();
     const isPart2 = (topic && topic.part) === "part2";
+    const isPart3 = (topic && topic.part) === "part3";
     const question = getCurrentQuestion();
     const qId = question.id;
     const qIdx = state.currentQuestionIndex;
@@ -3005,17 +3155,25 @@
         <section class="left-pane" aria-label="Câu hỏi và ghi âm">
           <div class="left-pane-inner">
             <div class="question-step-tag">
-              ${isPart2 ? `SPEAKING PART 2 · SITUATION ${qIdx + 1} OF ${totalQ}` : `SPEAKING PART 1 · QUESTION ${qIdx + 1} OF ${totalQ}`}
+              ${
+                isPart2
+                  ? `SPEAKING PART 2 · SITUATION ${qIdx + 1} OF ${totalQ}`
+                  : isPart3
+                    ? `SPEAKING PART 3 · TOPIC ${qIdx + 1} OF ${totalQ}`
+                    : `SPEAKING PART 1 · QUESTION ${qIdx + 1} OF ${totalQ}`
+              }
             </div>
 
             <div class="question-topic-heading">${escapeHtml(topic.title)}</div>
             ${
-              !isPart2
-                ? `<p class="examiner-instruction">The examiner will ask you some questions about yourself and this topic. Answer each question in two or three sentences.</p>`
-                : `<p class="examiner-instruction">Bấm vào từng câu trong đề bên dưới để bật/tắt bản dịch tiếng Việt hỗ trợ đọc hiểu nhanh.</p>`
+              isPart2
+                ? `<p class="examiner-instruction">Bấm vào từng câu trong đề bên dưới để bật/tắt bản dịch tiếng Việt hỗ trợ đọc hiểu nhanh.</p>`
+                : isPart3
+                  ? ""
+                  : `<p class="examiner-instruction">The examiner will ask you some questions about yourself and this topic. Answer each question in two or three sentences.</p>`
             }
 
-            <div class="question-prompt-card ${isPart2 ? "part2-prompt-card" : ""}">
+            <div class="question-prompt-card ${isPart2 ? "part2-prompt-card" : isPart3 ? "part3-prompt-card" : ""}">
               ${
                 isPart2 && Array.isArray(question.promptSentences) && question.promptSentences.length > 0
                   ? `
@@ -3031,7 +3189,106 @@
                       .join(" ")}
                   </div>
                 `
-                  : `<p class="question-prompt-text">${escapeHtml(question.prompt)}</p>`
+                  : isPart3 && question.mindMap
+                    ? (() => {
+                        const mm = question.mindMap;
+                        const stmtKey = `${qId}__stmt`;
+                        const stmtRev = Boolean(state.revealedMindMapNodes[stmtKey]);
+                        const centerKey = `${qId}__center`;
+                        const centerRev = Boolean(state.revealedMindMapNodes[centerKey]);
+                        const ideas = Array.isArray(mm.ideas) ? mm.ideas : [];
+                        const followUps = Array.isArray(question.followUpQuestions) ? question.followUpQuestions : [];
+
+                        const renderBranchNode = (idea, idx, posClass) => {
+                          if (!idea) return "";
+                          const nodeKey = `${qId}__idea_${idx}`;
+                          const isRev = Boolean(state.revealedMindMapNodes[nodeKey]);
+                          return `
+                            <div class="p3-cross-slot ${posClass}">
+                              <button
+                                type="button"
+                                class="p3-cross-node ${idea.isOwnIdea ? "is-own" : ""} ${isRev ? "revealed" : ""}"
+                                data-toggle-mm-node="${escapeHtml(nodeKey)}"
+                                data-mm-vi="${escapeHtml(idea.vi || "")}"
+                                title="Bấm để bật/tắt nghĩa tiếng Việt"
+                              >
+                                <span class="p3-mm-node-en">${escapeHtml(idea.en)}</span>
+                                ${isRev && idea.vi ? `<span class="p3-mm-vi">${escapeHtml(idea.vi)}</span>` : ""}
+                              </button>
+                            </div>
+                          `;
+                        };
+
+                        return `
+                          <div class="p3-topic-stmt-wrap">
+                            <span
+                              class="p3-topic-stmt-btn ${stmtRev ? "revealed" : ""}"
+                              data-toggle-mm-node="${escapeHtml(stmtKey)}"
+                              data-mm-vi="${escapeHtml(question.topicStatementVi || "")}"
+                              title="Bấm để bật/tắt nghĩa tiếng Việt"
+                            >${escapeHtml(question.topicStatement || question.prompt)}${
+                              stmtRev && question.topicStatementVi
+                                ? ` <span class="p3-intro-vi">— ${escapeHtml(question.topicStatementVi)}</span>`
+                                : ""
+                            }</span>
+                          </div>
+
+                          <div class="p3-cross-map">
+                            ${renderBranchNode(ideas[0], 0, "is-top")}
+                            ${renderBranchNode(ideas[1], 1, "is-left")}
+
+                            <div class="p3-cross-slot is-center">
+                              <button
+                                type="button"
+                                class="p3-cross-center ${centerRev ? "revealed" : ""}"
+                                data-toggle-mm-node="${escapeHtml(centerKey)}"
+                                data-mm-vi="${escapeHtml(mm.centerVi || "")}"
+                                title="Bấm để bật/tắt nghĩa tiếng Việt"
+                              >
+                                <span class="p3-mm-center-en">${escapeHtml(mm.center || topic.title)}</span>
+                                ${centerRev && mm.centerVi ? `<span class="p3-mm-vi">${escapeHtml(mm.centerVi)}</span>` : ""}
+                              </button>
+                            </div>
+
+                            ${renderBranchNode(ideas[3], 3, "is-right")}
+                            ${renderBranchNode(ideas[2], 2, "is-bottom")}
+                          </div>
+
+                          ${
+                            followUps.length > 0
+                              ? `
+                            <div class="p3-followups-box">
+                              <div class="p3-followups-title">Follow-up Questions:</div>
+                              <ol class="p3-followups-list">
+                                ${followUps
+                                  .map((fq, fIdx) => {
+                                    const fqKey = `${qId}__fq_${fIdx}`;
+                                    const fqRev = Boolean(state.revealedMindMapNodes[fqKey]);
+                                    return `
+                                      <li
+                                        class="p3-followup-item ${fqRev ? "revealed" : ""}"
+                                        data-toggle-mm-node="${escapeHtml(fqKey)}"
+                                        data-mm-vi="${escapeHtml(fq.vi || "")}"
+                                        title="Bấm để bật/tắt nghĩa tiếng Việt"
+                                      >
+                                        <span class="p3-fq-num">${fIdx + 1}</span>
+                                        <span class="p3-fq-text">
+                                          <span class="p3-fq-en">${escapeHtml(fq.en)}</span>${
+                                            fqRev && fq.vi ? ` <span class="p3-intro-vi">— ${escapeHtml(fq.vi)}</span>` : ""
+                                          }
+                                        </span>
+                                      </li>
+                                    `;
+                                  })
+                                  .join("")}
+                              </ol>
+                            </div>
+                          `
+                              : ""
+                          }
+                        `;
+                      })()
+                    : `<p class="question-prompt-text">${escapeHtml(question.prompt)}</p>`
               }
             </div>
 
@@ -3261,13 +3518,14 @@
 
             <section class="guide-section">
               <div class="guide-section-header">
-                <h2 class="guide-section-title">I. Phân tích câu hỏi</h2>
+                <h2 class="guide-section-title">${isPart3 ? "I. Phân tích đề & Triển khai 3 ý sơ đồ" : "I. Phân tích câu hỏi"}</h2>
               </div>
               ${
                 (() => {
                   const activeOptionGuide = (levelData && levelData.optionGuide) || question.optionGuide;
-                  return isPart2 && activeOptionGuide
-                    ? `
+                  const activeIdeaGuide = (levelData && levelData.ideaGuide) || question.ideaGuide;
+                  if (isPart2 && activeOptionGuide) {
+                    return `
                   <div class="vocab-table-wrap">
                     <table class="vocab-table p2-option-table">
                       <thead>
@@ -3305,8 +3563,42 @@
                         .join("")}
                     </ul>
                   </div>
-                `
-                    : `
+                `;
+                  }
+                  if (isPart3 && Array.isArray(activeIdeaGuide) && activeIdeaGuide.length > 0) {
+                    return `
+                  <div class="vocab-table-wrap">
+                    <table class="vocab-table p2-option-table p3-idea-table">
+                      <thead>
+                        <tr>
+                          <th style="width:30%;text-align:center;">Ý trong sơ đồ</th>
+                          <th>Gợi ý triển khai chi tiết</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        ${activeIdeaGuide
+                          .map(
+                            (row, rIdx) => `
+                            <tr>
+                              <td class="p3-idea-cell">
+                                <div class="p3-idea-cell-label">${escapeHtml(row.label || `Idea ${rIdx + 1}`)}</div>
+                                <div class="p3-idea-cell-name">${escapeHtml(row.idea)}</div>
+                              </td>
+                              <td>
+                                <ul class="p2-opt-reasons-list">
+                                  ${(row.points || []).map(p => `<li>${escapeHtml(p)}</li>`).join("")}
+                                </ul>
+                              </td>
+                            </tr>
+                          `
+                          )
+                          .join("")}
+                      </tbody>
+                    </table>
+                  </div>
+                `;
+                  }
+                  return `
                   <ul class="guide-bullets">
                     <li><strong>Loại câu hỏi:</strong> ${escapeHtml(question.analysis.questionType)}</li>
                     <li><strong>Thì &amp; Cấu trúc câu:</strong> ${escapeHtml(question.analysis.tense)}</li>
@@ -3318,7 +3610,7 @@
             </section>
 
             ${
-              !isPart2
+              !isPart2 && !isPart3
                 ? `
                 <section class="guide-section">
                   <div class="guide-section-header">
@@ -3336,23 +3628,69 @@
 
             <section class="guide-section">
               <div class="guide-section-header">
-                <h2 class="guide-section-title">${isPart2 ? "II. Bài nói mẫu" : "III. Câu trả lời mẫu"}</h2>
+                <h2 class="guide-section-title">${isPart2 || isPart3 ? "II. Bài nói mẫu" : "III. Câu trả lời mẫu"}</h2>
                 <button type="button" class="listen-sample-btn" id="btn-listen-sample">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-                  <span>${isPart2 ? "Nghe bài nói mẫu" : "Nghe câu trả lời mẫu"}</span>
+                  <span>${isPart2 || isPart3 ? "Nghe bài nói mẫu" : "Nghe câu trả lời mẫu"}</span>
                 </button>
               </div>
-              <blockquote class="sample-answer-blockquote ${isPart2 ? "part2-sample" : ""}">
+              <blockquote class="sample-answer-blockquote ${isPart2 || isPart3 ? "part2-sample" : ""}">
                 ${levelData.modelAnswer}
               </blockquote>
             </section>
+
+            ${
+              isPart3 && Array.isArray(question.followUpQuestions) && question.followUpQuestions.length > 0
+                ? `
+              <section class="guide-section">
+                <div class="guide-section-header">
+                  <h2 class="guide-section-title">III. Gợi ý trả lời câu hỏi mở rộng (Follow-up)</h2>
+                </div>
+                <div class="p3-fq-guide-list">
+                  ${question.followUpQuestions
+                    .map((fq, fIdx) => {
+                      const sampleAns = lvl === "b2" ? fq.b2Answer || fq.b1Answer : fq.b1Answer || fq.b2Answer;
+                      return `
+                        <div class="p3-fq-guide-card">
+                          <div class="p3-fq-guide-head">
+                            <div class="p3-fq-guide-q">
+                              <span class="p3-fq-num">${fIdx + 1}</span>
+                              <span>${escapeHtml(fq.en)}</span>
+                            </div>
+                            ${
+                              sampleAns
+                                ? `
+                              <button type="button" class="listen-sample-btn p3-fq-listen-btn" data-speak-word="${escapeHtml(sampleAns)}" title="Nghe câu trả lời mẫu">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                                <span>Nghe</span>
+                              </button>
+                            `
+                                : ""
+                            }
+                          </div>
+                          ${sampleAns ? `<p class="p3-fq-guide-ans">${escapeHtml(sampleAns)}</p>` : ""}
+                        </div>
+                      `;
+                    })
+                    .join("")}
+                </div>
+              </section>
+            `
+                : ""
+            }
 
             <section class="guide-section is-amber-tips">
               <div class="guide-section-header">
                 <h2 class="guide-section-title"><i class="fas fa-lightbulb" style="margin-right:6px;"></i>${isPart2 ? "III. Lỗi cần tránh" : "IV. Lỗi cần tránh"}</h2>
               </div>
               <ol class="guide-numbered">
-                ${question.pitfalls.map(p => `<li>${escapeHtml(p)}</li>`).join("")}
+                ${question.pitfalls
+                  .map(p => {
+                    const safe = escapeHtml(p);
+                    const formatted = safe.replace(/^(Phát âm|Ngữ pháp):/i, "<strong>$1:</strong>");
+                    return `<li>${formatted}</li>`;
+                  })
+                  .join("")}
               </ol>
             </section>
 
@@ -3372,12 +3710,14 @@
                     </tr>
                   </thead>
                   <tbody>
-                    ${levelData.vocab
-                      .map(row => {
-                        const isSaved = (currentAccount.savedVocab || []).some(
-                          v => v.word.toLowerCase() === row.word.toLowerCase()
-                        );
-                        return `
+                    ${(() => {
+                      const savedSet = new Set(
+                        (currentAccount.savedVocab || []).map(v => String(v.word || "").toLowerCase())
+                      );
+                      return levelData.vocab
+                        .map(row => {
+                          const isSaved = savedSet.has(String(row.word || "").toLowerCase());
+                          return `
                           <tr>
                             <td class="td-word">
                               <button
@@ -3412,8 +3752,9 @@
                             <td class="td-example">${row.example}</td>
                           </tr>
                         `;
-                      })
-                      .join("")}
+                        })
+                        .join("");
+                    })()}
                   </tbody>
                 </table>
               </div>
@@ -3424,7 +3765,7 @@
 
       <nav class="practice-bottom-nav" aria-label="Danh sách câu hỏi">
         <div class="bottom-q-pills">
-          <span class="bottom-part-text">${isPart2 ? "Part 2" : "Part 1"}</span>
+          <span class="bottom-part-text">${isPart2 ? "Part 2" : isPart3 ? "Part 3" : "Part 1"}</span>
           ${topic.questions
             .map((qItem, idx) => {
               const isActive = idx === qIdx;
@@ -3435,7 +3776,7 @@
                   type="button"
                   class="q-pill-btn ${isActive ? "active" : ""} ${isSubmitted ? "done" : ""}"
                   data-jump-q="${idx}"
-                  title="${isPart2 ? "Tình huống" : "Câu"} ${idx + 1}${isSubmitted ? " (Đã nộp bài)" : ""}"
+                  title="${isPart2 ? "Tình huống" : isPart3 ? "Đề" : "Câu"} ${idx + 1}${isSubmitted ? " (Đã nộp bài)" : ""}"
                 >${idx + 1}</button>
               `;
             })
@@ -3455,14 +3796,26 @@
             ${qIdx === 0 ? "disabled" : ""}
           >
             <i class="fas fa-arrow-left"></i>
-            <span>${isPart2 ? "Tình huống trước" : "Câu trước"}</span>
+            <span>${isPart2 ? "Tình huống trước" : isPart3 ? "Đề trước" : "Câu trước"}</span>
           </button>
           <button
             type="button"
             class="nav-step-btn primary"
             id="btn-next-q"
           >
-            <span>${qIdx < totalQ - 1 ? (isPart2 ? "Tình huống tiếp" : "Câu tiếp") : (isPart2 ? "Về danh sách Part 2" : "Về danh sách Part 1")}</span>
+            <span>${
+              qIdx < totalQ - 1
+                ? isPart2
+                  ? "Tình huống tiếp"
+                  : isPart3
+                    ? "Đề tiếp"
+                    : "Câu tiếp"
+                : isPart2
+                  ? "Về danh sách Part 2"
+                  : isPart3
+                    ? "Về danh sách Part 3"
+                    : "Về danh sách Part 1"
+            }</span>
             <i class="fas fa-arrow-right"></i>
           </button>
         </div>
@@ -3683,15 +4036,17 @@
   function syncSidebarAccordionForPart(activePart) {
     state.sbPart1Collapsed = activePart !== "part1";
     state.sbPart2Collapsed = activePart !== "part2";
+    state.sbPart3Collapsed = activePart !== "part3";
   }
 
   function openTopicAndQuestion(topicId, qIdx, scrollToSubmitted) {
+    stopSpeakingTts();
     if (state.isRecording) stopRecording(getCurrentQuestion().id);
     else if (state.isPreparingMic) forceCleanupActiveRecordingResources();
     if (state.view === "home" || state.view === "part-topics" || state.view === "my-submissions") {
       state.prevDashboardView = state.view;
     }
-    const targetTopic = TOPICS.find(t => t.id === topicId);
+    const targetTopic = TOPIC_BY_ID[topicId];
     const targetPart = (targetTopic && targetTopic.part) || "part1";
     state.selectedPart = targetPart;
     syncSidebarAccordionForPart(targetPart);
@@ -3743,6 +4098,7 @@
   function switchQuestion(newIndex) {
     const topic = getCurrentTopic();
     if (newIndex < 0 || newIndex >= topic.questions.length) return;
+    stopSpeakingTts();
     if (state.isRecording) stopRecording(getCurrentQuestion().id);
     else if (state.isPreparingMic) forceCleanupActiveRecordingResources();
     state.currentQuestionIndex = newIndex;
@@ -3802,6 +4158,11 @@
           renderApp();
         }
       };
+    }
+
+    const btnLocalPreview = document.getElementById("btn-local-preview");
+    if (btnLocalPreview) {
+      btnLocalPreview.onclick = () => enterLocalPreviewMode();
     }
 
     document.querySelectorAll("[data-reg-class]").forEach(btn => {
@@ -3979,7 +4340,9 @@
     const btnLogout = document.getElementById("btn-logout-account");
     if (btnLogout) {
       btnLogout.onclick = async () => {
+        const wasLocalPreview = Boolean(currentAccount && currentAccount.isLocalPreview);
         state.accountMenuOpen = false;
+        stopSpeakingTts();
         forceCleanupActiveRecordingResources();
         clearAllNoteSaveTimers();
         revokeAllLocalBlobUrls();
@@ -3988,7 +4351,7 @@
         }
         stopNotificationPolling();
         const client = CLOUD.getClient();
-        if (client) {
+        if (client && !wasLocalPreview) {
           try {
             await client.auth.signOut();
           } catch (e) {}
@@ -4047,7 +4410,10 @@
         e.stopPropagation();
         const willOpen = state.sbPart1Collapsed;
         state.sbPart1Collapsed = !willOpen;
-        if (willOpen) state.sbPart2Collapsed = true;
+        if (willOpen) {
+          state.sbPart2Collapsed = true;
+          state.sbPart3Collapsed = true;
+        }
         renderApp();
       };
     }
@@ -4058,7 +4424,24 @@
         e.stopPropagation();
         const willOpen = state.sbPart2Collapsed;
         state.sbPart2Collapsed = !willOpen;
-        if (willOpen) state.sbPart1Collapsed = true;
+        if (willOpen) {
+          state.sbPart1Collapsed = true;
+          state.sbPart3Collapsed = true;
+        }
+        renderApp();
+      };
+    }
+
+    const btnSbP3Acc = document.getElementById("btn-sb-p3-acc");
+    if (btnSbP3Acc) {
+      btnSbP3Acc.onclick = e => {
+        e.stopPropagation();
+        const willOpen = state.sbPart3Collapsed;
+        state.sbPart3Collapsed = !willOpen;
+        if (willOpen) {
+          state.sbPart1Collapsed = true;
+          state.sbPart2Collapsed = true;
+        }
         renderApp();
       };
     }
@@ -4102,6 +4485,32 @@
         renderApp();
       };
     }
+
+    document.querySelectorAll("[data-toggle-p3-intro]").forEach(el => {
+      el.onclick = () => {
+        const idx = el.getAttribute("data-toggle-p3-intro");
+        if (idx === null) return;
+        const nextState = !state.revealedP3IntroItems[idx];
+        state.revealedP3IntroItems[idx] = nextState;
+        el.classList.toggle("revealed", nextState);
+        const existingVi = el.querySelector(".p3-intro-vi");
+        const viText = el.getAttribute("data-p3-intro-vi") || "";
+        if (nextState) {
+          if (!existingVi && viText) {
+            el.appendChild(document.createTextNode(" "));
+            const span = document.createElement("span");
+            span.className = "p3-intro-vi";
+            span.textContent = `— ${viText}`;
+            el.appendChild(span);
+          }
+        } else if (existingVi) {
+          if (existingVi.previousSibling && existingVi.previousSibling.nodeType === 3) {
+            existingVi.previousSibling.remove();
+          }
+          existingVi.remove();
+        }
+      };
+    });
 
     document.querySelectorAll("[data-p2-swap]").forEach(btn => {
       btn.onclick = e => {
@@ -4249,6 +4658,35 @@
             }
           } else if (existingVi) {
             if (existingVi.previousSibling && existingVi.previousSibling.nodeType === 3) {
+              existingVi.previousSibling.remove();
+            }
+            existingVi.remove();
+          }
+        };
+      });
+
+      document.querySelectorAll("[data-toggle-mm-node]").forEach(el => {
+        el.onclick = () => {
+          const nodeKey = el.getAttribute("data-toggle-mm-node");
+          if (!nodeKey) return;
+          const nextState = !state.revealedMindMapNodes[nodeKey];
+          state.revealedMindMapNodes[nodeKey] = nextState;
+          el.classList.toggle("revealed", nextState);
+          const viText = el.getAttribute("data-mm-vi") || "";
+          const isInlineStmt = el.classList.contains("p3-topic-stmt-btn") || el.classList.contains("p3-followup-item");
+          const container = el.classList.contains("p3-followup-item") ? el.querySelector(".p3-fq-text") || el : el;
+          const viSelector = isInlineStmt ? ".p3-intro-vi" : ".p3-mm-vi";
+          const existingVi = container.querySelector(viSelector);
+          if (nextState) {
+            if (!existingVi && viText) {
+              if (isInlineStmt) container.appendChild(document.createTextNode(" "));
+              const span = document.createElement("span");
+              span.className = isInlineStmt ? "p3-intro-vi" : "p3-mm-vi";
+              span.textContent = isInlineStmt ? `— ${viText}` : viText;
+              container.appendChild(span);
+            }
+          } else if (existingVi) {
+            if (isInlineStmt && existingVi.previousSibling && existingVi.previousSibling.nodeType === 3) {
               existingVi.previousSibling.remove();
             }
             existingVi.remove();
@@ -4559,9 +4997,11 @@
 
   // Global document listeners registered once (outside renderApp)
   window.addEventListener("pagehide", () => {
+    stopSpeakingTts();
     forceCleanupActiveRecordingResources();
   });
   window.addEventListener("beforeunload", () => {
+    stopSpeakingTts();
     forceCleanupActiveRecordingResources();
   });
 
@@ -4603,6 +5043,11 @@
   });
 
   window.addEventListener("DOMContentLoaded", async () => {
+    if (IS_LOCALHOST && new URLSearchParams(window.location.search).get("preview") === "1") {
+      enterLocalPreviewMode();
+      return;
+    }
+
     const client = CLOUD.getClient();
     if (!client) {
       state.authError = "Chưa cấu hình kết nối Supabase.";

@@ -28,9 +28,9 @@ window.SPEAKING_TOPICS = [
           length: "4 câu mạch lạc (B1 ~49 từ | B2 ~64 từ), nêu hoạt động trải nghiệm, hỗ trợ lẫn nhau và chia sẻ chi phí."
         },
         pitfalls: [
-          "Quên dùng V-ing sau 'prefer' và 'enjoy' (đúng: 'prefer travelling', 'enjoy sharing', không nói 'prefer travel').",
-          "Chia nhầm to be số nhiều sau cụm danh động từ (đúng: 'travelling with friends is a better choice', không dùng 'are').",
-          "Quên thêm '-s' vào danh từ số nhiều ('new places', 'new experiences', 'travel costs', 'hotel rooms')."
+          "Phát âm: Dễ đọc sai từ 'definitely' (/ˈdefɪnətli/ — nhấn âm 1), 'enjoyable' (/ɪnˈdʒɔɪəbl/ — nhấn âm 2), 'transportation' (/ˌtrænspərˈteɪʃn/) và nuốt đuôi /s/, /z/ ở 'experiences', 'costs', 'places'.",
+          "Ngữ pháp: Dùng V-ing sau 'prefer' và 'enjoy' ('prefer travelling', 'enjoy sharing', không nói 'prefer travel'); giữ to be số ít sau cụm V-ing làm chủ ngữ ('travelling with friends is a better choice', không dùng 'are').",
+          "Ngữ pháp: Đừng bỏ '-s' ở danh từ đếm được số nhiều trong bài mẫu ('new places', 'different kinds', 'hotel rooms', 'travel costs')."
         ],
         levels: {
           b1: {
@@ -197,9 +197,9 @@ window.SPEAKING_TOPICS = [
           length: "2–4 câu rõ ràng (B1 ~35 từ | B2 ~55 từ), đi từ đồ cá nhân, giấy tờ, đặt phòng đến chuẩn bị điện thoại."
         },
         pitfalls: [
-          "Quên dạng V-ing sau giới từ 'Before' (đúng: 'Before going on a trip', không nói 'Before go on a trip').",
-          "Đọc nhầm từ 'clothes' (/kloʊðz/ — 1 âm tiết) thành 'close' và quên '-s' trong 'personal items', 'toiletries', 'personal documents'.",
-          "Dùng nhầm 'phone is full charge' thay vì cụm chuẩn 'my phone is fully charged'."
+          "Phát âm: Từ 'clothes' (/kloʊðz/) chỉ có 1 âm tiết (không đọc 'cờ-lô-thịt' hay nhầm sang 'close'); chú ý 'toiletries' (/ˈtɔɪlətriz/), 'medicines' (/ˈmedɪsnz/) và đuôi /d/ ở 'charged' (/tʃɑːrdʒd/).",
+          "Ngữ pháp: Sau giới từ 'Before' phải dùng V-ing ('Before going on a trip', tránh 'Before go on a trip'); giữ cụm bị động 'my phone is fully charged' (không nói 'my phone is full charge').",
+          "Ngữ pháp: Dùng đúng dạng 'to V' chỉ mục đích ('I need it to take photos and find directions') và giữ số nhiều ở 'personal items', 'personal documents'."
         ],
         levels: {
           b1: {
@@ -366,9 +366,9 @@ window.SPEAKING_TOPICS = [
           length: "2–3 câu súc tích (B1 ~30 từ | B2 ~56 từ), gắn với mùa khô, hoạt động ngoài trời và chợ nổi."
         },
         pitfalls: [
-          "Quên mạo từ 'the' trước tên mùa cụ thể ('the dry season', không nói 'dry season is...').",
-          "Quên dùng V-ing sau giới từ 'without' (đúng: 'without worrying too much about heavy rain', không nói 'without worry').",
-          "Dùng nhầm 'there aren't much rain' (đúng: 'there isn't much rain' vì 'rain' là danh từ không đếm được)."
+          "Phát âm: Dễ đọc sai từ 'season' (/ˈsiːzn/ — có âm /z/, không đọc 'si-sần'), 'tourists' (/ˈtʊrɪsts/ — chú ý cụm âm cuối /sts/) và 'activities' (/ækˈtɪvətiz/ — nhấn âm 2).",
+          "Ngữ pháp: Luôn có mạo từ 'the' trước tên mùa cụ thể ('the dry season') và chia số ít với danh từ không đếm được 'rain' ('there isn't much rain', tránh 'there aren't much rain').",
+          "Ngữ pháp: Sau giới từ 'without' phải dùng V-ing ('without worrying too much about heavy rain', tránh 'without worry')."
         ],
         levels: {
           b1: {
@@ -550,9 +550,9 @@ window.SPEAKING_TOPICS = [
           length: "3–4 câu mạch lạc (B1 ~37 từ | B2 ~49 từ), đi từ lý do thư giãn đến trải nghiệm và kỷ niệm cùng bạn bè."
         },
         pitfalls: [
-          "Dùng sai giới từ 'go to trips' (đúng: 'going on trips') hoặc thiếu V-ing sau 'enjoy' / 'be into' ('enjoy going', 'into travelling', 'enjoy exploring').",
-          "Quên chia động từ ngôi thứ 3 số ít với chủ ngữ số ít hoặc cụm V-ing ('it helps me', 'travelling with friends gives us').",
-          "Quên thêm '-s' ở danh từ đếm được số nhiều ('new places', 'famous attractions', 'wonderful memories', 'different kinds')."
+          "Phát âm: Hay nhấn sai trọng âm ở 'routine' (/ruːˈtiːn/ — nhấn âm 2), 'recharge' (/ˌriːˈtʃɑːrdʒ/ — nhấn âm 2), 'attractions' (/əˈtrækʃnz/) và nuốt âm cuối /z/ ở 'memories' (/ˈmeməriz/).",
+          "Ngữ pháp: Dùng đúng cụm 'go on trips' (tránh 'go to trips') và giữ dạng V-ing sau 'enjoy / be into' ('enjoy going / exploring', 'really into travelling').",
+          "Ngữ pháp: Nhớ chia động từ ngôi thứ 3 số ít với 'it' hoặc chủ ngữ V-ing ('it helps me take a break', 'travelling with friends gives us a chance')."
         ],
         levels: {
           b1: {
@@ -719,9 +719,9 @@ window.SPEAKING_TOPICS = [
           length: "4 câu mạch lạc (B1 ~39 từ | B2 ~60 từ), nêu rõ điểm đến, thời gian, hoạt động và ý nghĩa chuyến đi."
         },
         pitfalls: [
-          "Nhầm cấu trúc 'look forward to' + V-ing/danh từ (đúng: 'look forward to it' hoặc 'look forward to going', không nói 'look forward to go').",
-          "Quên thì Hiện tại hoàn thành với 'yet' ở câu B2 (đúng: 'We haven't made any detailed plans yet', không dùng 'We didn't make... yet').",
-          "Quên 'to' sau 'planning' / 'hoping' / 'would love' (đúng: 'planning to visit', 'hoping to take a trip', 'we'd love to visit')."
+          "Phát âm: Dễ đọc sai từ 'actually' (/ˈæktʃuəli/), 'detailed' (/ˈdiːteɪld/ — đuôi /d/), 'opportunity' (/ˌɑːpərˈtuːnəti/ — nhấn âm 3) và 'quality' (/ˈkwɑːləti/ — nhấn âm 1).",
+          "Ngữ pháp: Sau 'look forward to' dùng danh từ/V-ing ('look forward to it / to going', không nói 'look forward to go'); dùng 'to V' sau 'planning / hoping / would love' ('planning to visit', 'we'd love to visit').",
+          "Ngữ pháp: Dùng thì Hiện tại hoàn thành với 'yet' ('We haven't made any detailed plans yet', tránh dùng Quá khứ đơn 'We didn't make... yet')."
         ],
         levels: {
           b1: {
@@ -888,9 +888,9 @@ window.SPEAKING_TOPICS = [
           length: "3–4 câu tự nhiên (B1 ~37 từ | B2 ~56 từ), sử dụng chuỗi V-ing song song rất mượt."
         },
         pitfalls: [
-          "Dùng 'scenery' ở dạng số nhiều 'sceneries' (sai — 'scenery' là danh từ không đếm được, không thêm '-s').",
-          "Quên dạng bị động V-ing sau 'love' ở B2 (đúng: 'I love being surrounded by beautiful scenery', không nói 'I love surround by').",
-          "Không giữ song song các động từ V-ing sau 'like' / 'enjoy' (đúng: 'spending..., taking..., and enjoying...' hoặc 'swimming, taking..., and exploring...')."
+          "Phát âm: Hay đọc sai từ 'natural' (/ˈnætʃrəl/ — 2–3 âm, không đọc 'nây-tu-rồ'), 'scenery' (/ˈsiːnəri/ — âm 'c' câm), 'mountains' (/ˈmaʊntnz/) và đuôi /ɪd/ ở 'surrounded' (/səˈraʊndɪd/), đuôi /t/ ở 'relaxed' (/rɪˈlækst/).",
+          "Ngữ pháp: 'Scenery' là danh từ không đếm được nên KHÔNG thêm '-s' ('beautiful natural scenery', tránh 'sceneries'); dùng dạng bị động V-ing sau 'love' ('I love being surrounded by...').",
+          "Ngữ pháp: Giữ song song các động từ V-ing khi liệt kê sau 'like / enjoy' ('spending time..., taking photos, and enjoying...')."
         ],
         levels: {
           b1: {
@@ -1051,12 +1051,12 @@ window.SPEAKING_TOPICS = [
   },
 
   // ==========================================================================
-  // ĐỀ 03: THE SEASONS IN YOUR COUNTRY
+  // ĐỀ 03: SEASONS
   // ==========================================================================
   {
     id: "topic-seasons",
     number: "03",
-    title: "The seasons in your country",
+    title: "Seasons",
     titleVi: "Các mùa trong năm & Thời tiết địa phương",
     description:
       "Luyện 3 câu hỏi về sự khác biệt các mùa giữa miền Bắc và miền Nam Việt Nam, mùa yêu thích nhất và thời điểm đẹp nhất cho du khách ghé thăm.",
@@ -1072,9 +1072,9 @@ window.SPEAKING_TOPICS = [
           length: "3–4 câu mạch lạc (B1 ~37 từ | B2 ~54 từ), nêu đủ 2 vùng miền và đặc điểm khí hậu."
         },
         pitfalls: [
-          "Nói 'Have four seasons' hoặc 'There is four seasons' (đúng: 'There are four seasons').",
-          "Quên mạo từ 'the' trước vùng miền và tên mùa cụ thể ('the north of Vietnam', 'the south', 'the dry season', 'the rainy season').",
-          "Quên chia '-s' ở động từ ngôi thứ 3 số ít ('it depends on', 'it rains more')."
+          "Phát âm: Không đọc âm 'n' câm cuối từ 'autumn' (/ˈɔːtəm/), chú ý âm /θ/ ở 'north' (/nɔːrθ/) và 'south' (/saʊθ/) — đặt đầu lưỡi giữa hai răng thay vì đọc thành /t/ hay /s/, và nhấn âm 2 ở 'familiar' (/fəˈmɪliər/).",
+          "Ngữ pháp: Dùng 'There are four seasons...' (tuyệt đối không dịch word-by-word thành 'Have four seasons' hay 'There is four seasons').",
+          "Ngữ pháp: Luôn giữ mạo từ 'the' trước vùng miền/mùa cụ thể ('the north of Vietnam', 'the dry season') và thêm '-s' ở động từ ngôi thứ 3 số ít ('it depends on', 'it rains more')."
         ],
         levels: {
           b1: {
@@ -1241,9 +1241,9 @@ window.SPEAKING_TOPICS = [
           length: "3 câu rõ ràng (B1 ~42 từ | B2 ~52 từ), mở rộng từ lý do thời tiết sang hoạt động ngoài trời và lập kế hoạch."
         },
         pitfalls: [
-          "Dùng nhầm 'there aren't much rain' (đúng: 'there isn't much rain' vì 'rain' không đếm được).",
-          "Quên dùng V-ing sau giới từ 'about' ở B1 (đúng: 'worry about getting wet', không nói 'worry about get wet').",
-          "Dùng thiếu cấu trúc 'find it + adj + to V' ở B2 (đúng: 'I find it easier to make plans', không nói 'I find easier to make plans')."
+          "Phát âm: Dễ đọc sai từ 'favorite' (/ˈfeɪvrət/ — 2 âm tiết gọn, tránh đọc 'phây-vơ-rai'), 'often' (/ˈɔːfn/ — chữ 't' thường câm) và nuốt âm cuối /t/ ở 'wet' (/wet/), 'plans' (/plænz/).",
+          "Ngữ pháp: Chia số ít với danh từ không đếm được 'rain' ('there isn't much rain', tránh 'there aren't much rain'); sau giới từ 'about' dùng V-ing ('worry about getting wet', tránh 'worry about get wet').",
+          "Ngữ pháp: Giữ đủ chủ ngữ giả 'it' trong cấu trúc 'find it + adj + to V' ('I find it easier to make plans', không bỏ 'it')."
         ],
         levels: {
           b1: {
@@ -1410,9 +1410,9 @@ window.SPEAKING_TOPICS = [
           length: "2–3 câu rõ ràng (B1 ~30 từ | B2 ~50 từ), gắn liền với trải nghiệm thực tế của du khách."
         },
         pitfalls: [
-          "Quên mạo từ 'the' trước 'dry season', 'south', 'southern part', và 'Mekong Delta'.",
-          "Quên V-ing sau giới từ 'without' ở B2 (đúng: 'without worrying too much about sudden rain', không nói 'without worry').",
-          "Dùng nhầm 'that' sau dấu phẩy trong mệnh đề quan hệ không xác định (đúng: ', which is great for sightseeing', không dùng ', that is...')."
+          "Phát âm: Dễ đọc nhầm 'southern' (/ˈsʌðərn/ — vần /ʌ/ giống 'sun', KHÔNG đọc giống 'south' /saʊθ/), 'especially' (/ɪˈspeʃəli/ — nhấn âm 2) và 'sightseeing' (/ˈsaɪtsiːɪŋ/).",
+          "Ngữ pháp: Không quên mạo từ 'the' trước 'dry season', 'south', 'southern part' và 'Mekong Delta'; sau 'without' phải dùng V-ing ('without worrying too much').",
+          "Ngữ pháp: Trong mệnh đề quan hệ có dấu phẩy, dùng ', which' thay cho cả mệnh đề trước (', which is great for sightseeing', không dùng ', that is...')."
         ],
         levels: {
           b1: {
@@ -1594,9 +1594,9 @@ window.SPEAKING_TOPICS = [
           length: "3 câu ngắn gọn (~33–39 từ), dùng các tính từ thời tiết quen thuộc."
         },
         pitfalls: [
-          "Dùng nhầm động từ 'like' trong 'What is the weather like?' thành 'The weather is like hot' (đúng: 'The weather is hot').",
-          "Quên chủ ngữ 'it' khi miêu tả trời nóng/mưa (sai: 'Is sunny'; đúng: 'It is sunny').",
-          "Không nối thêm chi tiết ví dụ giữa ban ngày và buổi tối hoặc giữa các mùa."
+          "Phát âm: Dễ đọc sai từ 'humid' (/ˈhjuːmɪd/ — có âm /j/, không đọc 'hu-mít'), 'pleasant' (/ˈpleznt/ — vần /e/, KHÔNG đọc 'pờ-li-zần'), 'showers' (/ˈʃaʊərz/) và cụm /θs/ ở 'months' (/mʌnθs/).",
+          "Ngữ pháp: Không giữ từ 'like' khi trả lời câu 'What is the weather like?' (đúng: 'The weather is usually hot and sunny', sai: 'The weather is like hot').",
+          "Ngữ pháp: Luôn có chủ ngữ 'it' khi mô tả thời tiết ('it is very warm at noon', 'it gets cooler') và chia động từ số ít sau 'air' ('the cool air makes / feels')."
         ],
         levels: {
           b1: {
@@ -1763,9 +1763,9 @@ window.SPEAKING_TOPICS = [
           length: "3 câu ngắn gọn (~34–38 từ), trả lời thẳng kiểu thời tiết, lý do, ví dụ và cảm xúc."
         },
         pitfalls: [
-          "Quên trả lời phần 'Why?' ngay trong câu đầu bằng 'because...'.",
-          "Lặp lại nhiều lần từ 'very good' hoặc 'very nice'.",
-          "Quên giới từ hoặc mạo từ trong cụm 'in the park', 'at outdoor cafes'."
+          "Phát âm: Không đọc chữ 'h' đầu từ 'honestly' (/ˈɑːnəstli/ — âm 'h' câm), đọc rõ âm /z/ cuối từ 'ease' (/iːz/), 'cafes' (/kæˈfeɪz/) và đọc đúng 'unwind' (/ʌnˈwaɪnd/ — nhấn âm 2, vần /aɪ/, không đọc 'ăn-win').",
+          "Ngữ pháp: Sau 'without' phải dùng V-ing ('without feeling tired', tránh 'without feel tired'); sau 'make + O' dùng V nguyên mẫu ('makes me feel very happy / at ease', tránh 'makes me to feel').",
+          "Ngữ pháp: Giữ đúng giới từ địa điểm ('in the park', 'at outdoor cafes') và dùng 'it is easy to + V' ('it is easy to go outside')."
         ],
         levels: {
           b1: {
@@ -1932,9 +1932,9 @@ window.SPEAKING_TOPICS = [
           length: "3 câu ngắn gọn (~33–38 từ), nêu rõ ảnh hưởng ở cả tâm trạng và hoạt động."
         },
         pitfalls: [
-          "Quên thêm '-s' sau chủ ngữ số ít 'the weather' (đúng: 'the weather affects my mood').",
-          "Dùng nhầm giới từ 'on sunny days' / 'on rainy days' (không dùng 'in sunny days').",
-          "Chỉ trả lời 'Yes, it does' mà không nói rõ nắng thì làm gì, mưa thì làm gì."
+          "Phát âm: Dễ đọc nhầm 'mood' (/muːd/ — nguyên âm dài /uː/ + âm cuối /d/), 'inconvenient' (/ˌɪnkənˈviːniənt/ — nhấn âm 3), 'cheers' (/tʃɪrz/) và không bỏ âm /d/ cuối 'mind' (/maɪnd/).",
+          "Ngữ pháp: Phân biệt động từ 'affect' với danh từ 'effect' và nhớ thêm '-s' sau chủ ngữ số ít ('The weather affects my mood', không nói 'The weather effect my mood').",
+          "Ngữ pháp: Dùng giới từ 'on' trước ngày ('on sunny days', 'on rainy days', tránh 'in sunny days') và giữ dạng V-ing làm tân ngữ ('makes going out quite inconvenient')."
         ],
         levels: {
           b1: {
@@ -2116,9 +2116,9 @@ window.SPEAKING_TOPICS = [
           length: "3–4 câu ngắn gọn (B1 ~36 từ | B2 ~50 từ), gắn với tình huống học tiếng Anh và công việc hằng ngày."
         },
         pitfalls: [
-          "Chỉ nói 'Yes, of course.' rồi dừng lại mà không nêu tên ứng dụng (ChatGPT) và mục đích sử dụng cụ thể.",
-          "Quên dạng V-ing trong cấu trúc 'have difficulty + V-ing' (đúng: 'have difficulty understanding', không nói 'have difficulty to understand').",
-          "Quên 'to' trong cấu trúc 'ask + somebody/something + to V' (đúng: 'ask ChatGPT to explain it')."
+          "Phát âm: Hay đọc sai trọng âm từ 'applications' (/ˌæplɪˈkeɪʃnz/ — nhấn âm 3), 'expression' (/ɪkˈspreʃn/ — âm /ʃ/), 'convenient' (/kənˈviːniənt/ — nhấn âm 2) và cụm âm cuối /sks/ ở 'tasks' (/tæsks/).",
+          "Ngữ pháp: Sau 'have difficulty' phải dùng V-ing ('have difficulty understanding', tránh 'have difficulty to understand'); sau 'ask + O' dùng 'to V' ('ask ChatGPT to explain it').",
+          "Ngữ pháp: Chia động từ ngôi thứ 3 số ít với 'it' ('it helps me', 'it saves me a lot of time and makes learning more convenient')."
         ],
         levels: {
           b1: {
@@ -2285,9 +2285,9 @@ window.SPEAKING_TOPICS = [
           length: "2–4 câu tự nhiên (B1 ~31 từ | B2 ~56 từ), tập trung vào tính tiện lợi, tiết kiệm thời gian và hỗ trợ tự học."
         },
         pitfalls: [
-          "Quên giới từ trong cụm động từ 'type in' (nhập vào) và 'search for' (tìm kiếm — không nói 'search information').",
-          "Quên dùng V-ing sau 'Instead of' (đúng: 'Instead of spending hours searching...', không nói 'Instead of spend').",
-          "Dùng nhầm 'it' thay vì 'them / they' khi câu hỏi đang hỏi về số nhiều ('Why do you use them?')."
+          "Phát âm: Chú ý âm 'h' câm trong 'hours' (/ˈaʊərz/), nhấn đúng trọng âm 'immediately' (/ɪˈmiːdiətli/ — âm 2), 'unavailable' (/ˌʌnəˈveɪləbl/ — âm 3) và đọc rõ đuôi /l/ ở 'install' (/ɪnˈstɔːl/).",
+          "Ngữ pháp: Luôn giữ giới từ trong 'type in' và 'search for' ('searching for information', tránh 'searching information'); sau 'Instead of' dùng V-ing ('Instead of spending hours searching...').",
+          "Ngữ pháp: Câu hỏi dùng đại từ số nhiều 'them' nên trả lời thống nhất bằng 'they / them' ('I use them because they are helpful / they save me time')."
         ],
         levels: {
           b1: {
@@ -2454,9 +2454,9 @@ window.SPEAKING_TOPICS = [
           length: "3–5 câu rõ ý (B1 ~43 từ | B2 ~56 từ), đề cập sinh viên, giáo viên và nhân viên văn phòng."
         },
         pitfalls: [
-          "Quên chia động từ theo chủ ngữ số ít 'AI' ('AI is very popular', 'AI has become...').",
-          "Dùng sai 'help me doing homework' (đúng: 'help me do homework' hoặc 'help me with my homework').",
-          "Quên '-s' ở các danh từ số nhiều chỉ nhóm người ('many students', 'teachers', 'office workers')."
+          "Phát âm: Dễ nhấn sai trọng âm ở 'technology' (/tekˈnɑːlədʒi/ — nhấn âm 2, không nhấn âm 1), 'popular' (/ˈpɑːpjələr/), 'realise' (/ˈriːəlaɪz/) và đọc rõ âm /k/ cuối 'homework' (/ˈhoʊmwɜːrk/).",
+          "Ngữ pháp: 'AI' là chủ ngữ số ít nên chia 'is / has become' ('AI is very popular', 'AI has become quite popular'); 'homework' là danh từ không đếm được (không nói 'homeworks').",
+          "Ngữ pháp: Sau 'help + O' dùng V nguyên mẫu ('help me do homework', tránh 'help me doing homework') và giữ số nhiều ở 'many students', 'teachers', 'office workers'."
         ],
         levels: {
           b1: {
@@ -2638,9 +2638,9 @@ window.SPEAKING_TOPICS = [
           length: "2–4 câu mạch lạc (B1 ~39 từ | B2 ~58 từ), nêu đủ lợi ích liên lạc, học tập và giải trí."
         },
         pitfalls: [
-          "Quên giới từ 'with' trong cụm 'stay in touch with somebody' (không nói 'stay in touch my family').",
-          "Quên giới từ 'for' trong 'search for information' hoặc dùng sai 'informations' (danh từ không đếm được).",
-          "Nhầm cấu trúc 'use it to + V' với 'use it for + V-ing/N' (đúng: 'use it to study' / 'use it for studying')."
+          "Phát âm: Dễ đọc sai từ 'basis' (/ˈbeɪsɪs/ — không đọc 'ba-sít'), 'mobile' (/ˈmoʊbl/), 'entertainment' (/ˌentərˈteɪnmənt/ — nhấn âm 3) và nuốt âm cuối /tʃ/ ở 'touch' (/tʌtʃ/).",
+          "Ngữ pháp: Không bỏ giới từ 'with' trong 'stay in touch with my family' và 'for' trong 'search for information' ('information' là danh từ không đếm được, không thêm '-s').",
+          "Ngữ pháp: Phân biệt 'use it to + V' ('use it to search / study') với 'use it for + V-ing/N' ('use it for studying, working, and entertainment')."
         ],
         levels: {
           b1: {
@@ -2807,9 +2807,9 @@ window.SPEAKING_TOPICS = [
           length: "3–4 câu tự nhiên (B1 ~37 từ | B2 ~56 từ), kết hợp nhu cầu giải trí và học tiếng Anh."
         },
         pitfalls: [
-          "Dùng sai giới từ sau 'use my phone' (đúng: 'use it for + N/V-ing', ví dụ 'for entertainment / for learning').",
-          "Dùng sai giới từ trước tên nền tảng (đúng: 'on YouTube', 'on TikTok', không dùng 'in YouTube').",
-          "Đọc nhầm từ 'vocabulary' (/voʊˈkæbjəleri/) hoặc quên '-s' trong 'listening skills', 'funny videos'."
+          "Phát âm: Hay đọc sai từ 'vocabulary' (/voʊˈkæbjəleri/ — nhấn âm 2), 'source' (/sɔːrs/ — âm cuối /s/, tránh nhầm 'short') và không đọc chữ 't' câm ở 'listening' (/ˈlɪsnɪŋ/).",
+          "Ngữ pháp: Dùng giới từ 'on' trước tên nền tảng ('on YouTube', 'on TikTok', tránh dùng 'in YouTube') và 'for' chỉ mục đích ('use it mostly for learning and entertainment').",
+          "Ngữ pháp: Giữ số nhiều ở 'listening skills', 'funny videos' và không thêm '-s' vào danh từ không đếm được 'vocabulary / free time'."
         ],
         levels: {
           b1: {
@@ -2976,9 +2976,9 @@ window.SPEAKING_TOPICS = [
           length: "4–5 câu chặt chẽ (B1 ~45 từ | B2 ~71 từ), nêu thực trạng lướt mạng xã hội và cách quản lý thời gian màn hình."
         },
         pitfalls: [
-          "Dùng sai 'spend time to V' thay vì đúng là 'spend + thời gian + V-ing' ('spend hours using / scrolling').",
-          "Dùng nhầm 'too many time' hoặc 'fewer time' (đúng: 'too much time', 'less time' vì 'time' không đếm được).",
-          "Quên giới từ 'to' trong cụm 'pay attention to' (đúng: 'pay less attention to the people around them')."
+          "Phát âm: Dễ đọc sai từ 'extent' (/ɪkˈstent/ — nhấn âm 2), 'scrolling' (/ˈskroʊlɪŋ/), 'manage' (/ˈmænɪdʒ/ — đuôi /dʒ/) và nuốt âm cuối /st/ ở 'waste' (/weɪst/).",
+          "Ngữ pháp: Sau 'spend + thời gian' luôn dùng V-ing ('spend hours using / scrolling', tránh 'spend hours to use'); giữ đủ giới từ 'to' trong 'pay less attention to the people around them'.",
+          "Ngữ pháp: 'Time' là danh từ không đếm được nên dùng 'too much time / less time' (tránh 'too many time' hay 'fewer time')."
         ],
         levels: {
           b1: {
@@ -3160,9 +3160,9 @@ window.SPEAKING_TOPICS = [
           length: "2–4 câu tự nhiên (B1 ~31 từ | B2 ~68 từ), có thể so sánh thêm với ứng dụng nhắn tin ở mức B2."
         },
         pitfalls: [
-          "Dùng 'see my email' thay vì cụm chuẩn 'check my email'.",
-          "Quên thêm '-s' trong danh từ số nhiều ('important messages', 'deadlines', 'announcements').",
-          "Dùng sai 'prefer to using' (đúng: 'prefer using' hoặc 'prefer to use')."
+          "Phát âm: Dễ đọc sai từ 'twice' (/twaɪs/ — không bỏ âm /s/ cuối), 'announcements' (/əˈnaʊnsmənts/ — nhấn âm 2), 'communicate' (/kəˈmjuːnɪkeɪt/ — nhấn âm 2) và nuốt đuôi /ɪz/ ở 'messages' (/ˈmesɪdʒɪz/).",
+          "Ngữ pháp: Dùng 'check my email' (không dịch từng chữ thành 'see my email') và dùng 'prefer using' hoặc 'prefer to use' (tránh ghép sai thành 'prefer to using').",
+          "Ngữ pháp: Không quên '-s' ở danh từ đếm được số nhiều ('important messages', 'deadlines', 'announcements') và giữ số ít với 'any important information' (không thêm '-s')."
         ],
         levels: {
           b1: {
@@ -3329,9 +3329,9 @@ window.SPEAKING_TOPICS = [
           length: "3–4 câu mạch lạc (B1 ~43 từ | B2 ~56 từ), nhắc Messenger/Zalo và phân biệt giao tiếp hằng ngày vs trang trọng."
         },
         pitfalls: [
-          "Quên so sánh hơn đúng dạng ('faster and easier to use', không nói 'more fast' hoặc 'more easy').",
-          "Dùng sai giới từ sau 'suitable' (đúng: 'suitable for formal communication') và 'apply' (đúng: 'applying for a job').",
-          "Nhầm giới từ 'depend of' thay vì đúng là 'depending on the situation'."
+          "Phát âm: Hay đọc sai từ 'suitable' (/ˈsuːtəbl/ — vần /uː/, không đọc 'sui-tây-bồ'), 'effort' (/ˈefərt/ — nhấn âm 1), 'situation' (/ˌsɪtʃuˈeɪʃn/) và nhấn âm 4 ở 'communication' (/kəˌmjuːnɪˈkeɪʃn/).",
+          "Ngữ pháp: Dùng so sánh hơn đúng dạng ('faster and easier to use', tránh nói 'more fast / more easy') và không quên giới từ 'for' trong 'suitable for formal communication', 'applying for a job'.",
+          "Ngữ pháp: Luôn đi với giới từ 'on' trong cụm 'depending on the situation' (không dùng 'depend of' hay 'depend in')."
         ],
         levels: {
           b1: {
@@ -3498,9 +3498,9 @@ window.SPEAKING_TOPICS = [
           length: "2–3 câu rõ ràng (B1 ~25 từ | B2 ~47 từ), gắn với thông báo đại học, lịch học và email xác nhận tài khoản/mua sắm."
         },
         pitfalls: [
-          "Quên giới từ 'to' trong cụm 'be related to' (đúng: 'are related to my studies').",
-          "Quên giới từ 'for' trong 'register for an online account' hoặc quên '-s' trong 'emails', 'announcements', 'activities'.",
-          "Đọc nhầm từ 'schedule' (/ˈskedʒuːl/) và 'confirmation' (/ˌkɑːnfərˈmeɪʃn/)."
+          "Phát âm: Dễ đọc sai từ 'schedule' (/ˈskedʒuːl/), 'confirmation' (/ˌkɑːnfərˈmeɪʃn/ — nhấn âm 3), 'register' (/ˈredʒɪstər/ — âm /dʒ/) và đuôi /ɪd/ ở 'related' (/rɪˈleɪtɪd/).",
+          "Ngữ pháp: Luôn giữ giới từ 'to' trong 'are related to my studies' và giới từ 'for' trong 'register for an online account' (tránh bỏ thiếu giới từ).",
+          "Ngữ pháp: Giữ đúng dạng số nhiều ở 'emails', 'online services', 'announcements', 'important dates', 'changes'."
         ],
         levels: {
           b1: {
@@ -3682,9 +3682,9 @@ window.SPEAKING_TOPICS = [
           length: "3–4 câu cân bằng (B1 ~38 từ | B2 ~45 từ), phản ánh thực tế quảng cáo trên Facebook, TikTok, YouTube."
         },
         pitfalls: [
-          "Nhầm tính từ đuôi '-ing' và '-ed' ('annoying' dùng để mô tả quảng cáo gây phiền, không nói 'ads are annoyed').",
-          "Phát âm sai từ 'advertisements' (/ˌædvərˈtaɪzmənts/ hoặc /ədˈvɜːrtɪsmənts/) và 'interrupt' (/ˌɪntəˈrʌpt/).",
-          "Quên số nhiều khi nói chung ('advertisements', 'interesting products', 'special discounts')."
+          "Phát âm: Dễ nhấn sai trọng âm ở 'advertisements' (/ˌædvərˈtaɪzmənts/ hoặc /ədˈvɜːrtɪsmənts/), 'interrupt' (/ˌɪntəˈrʌpt/ — nhấn âm 3), 'frequently' (/ˈfriːkwəntli/) và 'discounts' (/ˈdɪskaʊnts/).",
+          "Ngữ pháp: Phân biệt tính từ đuôi '-ing' (gây ra cảm giác) và '-ed' (cảm thấy) — phải nói 'others can be annoying / find them annoying' (tránh nói 'ads are annoyed').",
+          "Ngữ pháp: Khi nói chung về đối tượng đếm được, nhớ dùng số nhiều ('advertisements', 'interesting products', 'special discounts', 'social media platforms')."
         ],
         levels: {
           b1: {
@@ -3851,9 +3851,9 @@ window.SPEAKING_TOPICS = [
           length: "2–3 câu rõ ràng (B1 ~24 từ | B2 ~47 từ), liệt kê cụ thể địa điểm trực tuyến và ngoài trời."
         },
         pitfalls: [
-          "Dùng sai giới từ địa điểm: 'on social media / websites', 'along the streets', 'in shopping malls'.",
-          "Dùng sai 'advertisements of clothes' thay vì tự nhiên là 'advertisements for clothes, food, and electronic products'.",
-          "Quên '-s' trong danh từ số nhiều ('platforms', 'websites', 'billboards', 'shopping malls')."
+          "Phát âm: Hay đọc sai từ 'electronic' (/ɪˌlekˈtrɑːnɪk/ — nhấn âm 3), 'billboards' (/ˈbɪlbɔːrdz/ — âm cuối /dz/), 'clothes' (/kloʊðz/ — 1 âm tiết) và 'malls' (/mɔːlz/).",
+          "Ngữ pháp: Dùng đúng giới từ địa điểm trong bài mẫu: 'on social media / websites', 'along the streets', 'in shopping malls' và dùng 'advertisements for clothes' (tránh 'advertisements of clothes').",
+          "Ngữ pháp: Rút gọn mệnh đề thời gian dùng V-ing ('when watching YouTube videos or walking around...') và không bỏ '-s' ở 'platforms', 'websites', 'products'."
         ],
         levels: {
           b1: {
@@ -4020,9 +4020,9 @@ window.SPEAKING_TOPICS = [
           length: "4–5 câu có cốt truyện rõ ràng (B1 ~42 từ | B2 ~61 từ), gồm món đồ đã mua, lý do bị thu hút và kết quả hài lòng."
         },
         pitfalls: [
-          "Quên dùng V-ing sau 'remember' khi nhớ lại việc đã làm trong quá khứ ('I remember buying...', không dùng 'I remember to buy').",
-          "Quên chuyển động từ sang Quá khứ đơn khi kể chuyện ('bought', 'showed', 'offered', 'became', 'decided', 'didn't regret').",
-          "Quên '-s' trong cụm 'a pair of shoes' và 'a pair of headphones'."
+          "Phát âm: Dễ đọc sai từ 'purchase' (/ˈpɜːrtʃəs/ — nhấn âm 1, KHÔNG đọc 'pơ-chây'), 'features' (/ˈfiːtʃərz/), 'decision' (/dɪˈsɪʒn/ — âm /ʒ/) và đuôi /t/ ở 'looked' (/lʊkt/), 'worked' (/wɜːrkt/).",
+          "Ngữ pháp: Dùng 'remember + V-ing' khi nhớ lại việc đã làm ('I remember buying...', tránh 'remember to buy'); sau giới từ 'after' dùng V-ing ('after seeing', 'after checking').",
+          "Ngữ pháp: Giữ nhất quán thì Quá khứ đơn khi kể lại trải nghiệm ('bought', 'looked', 'were', 'showed', 'became', 'decided', 'didn't regret') và luôn có '-s' trong 'a pair of shoes / headphones'."
         ],
         levels: {
           b1: {
@@ -4204,9 +4204,9 @@ window.SPEAKING_TOPICS = [
           length: "3 câu ngắn gọn (~36–39 từ), dùng mốc quen thuộc là thi đỗ đại học."
         },
         pitfalls: [
-          "Dùng thiếu V-ing sau 'is' khi nói thành tựu là một việc làm ('My biggest achievement is pass' → sai; đúng: 'is passing...').",
-          "Dùng nhầm 'go to outside' hoặc 'stay at home/stay home' sai giới từ.",
-          "Quên chia quá khứ động từ khi kể lại nỗ lực trước kỳ thi ('had to...', 'changed')."
+          "Phát âm: Hay đọc sai từ 'achievement' (/əˈtʃiːvmənt/ — nhấn âm 2), 'entrance' (/ˈentrəns/ — nhấn âm 1), 'exam' (/ɪɡˈzæm/ — âm /ɡz/) và cụm phụ âm cuối /nθs/ ở 'months' (/mʌnθs/).",
+          "Ngữ pháp: Sau 'is' khi nói thành tựu là một hành động phải dùng V-ing ('My biggest achievement is passing / getting into...', tránh 'is pass'); dùng 'give up + V-ing' ('give up going out').",
+          "Ngữ pháp: Giữ thì Quá khứ đơn khi kể nỗ lực trước kỳ thi ('I had to study / handle', 'made my parents feel happy', 'was truly meaningful and changed my life')."
         ],
         levels: {
           b1: {
@@ -4373,9 +4373,9 @@ window.SPEAKING_TOPICS = [
           length: "3 câu ngắn gọn (~35–39 từ), dùng cảm xúc tự nhiên và bữa ăn mừng cùng gia đình."
         },
         pitfalls: [
-          "Lẫn lộn thì Hiện tại đơn và Quá khứ đơn ('When I see my score, I feel...' → sai; phải là 'saw... felt...').",
-          "Nhầm danh từ 'pride' và tính từ 'proud' (đúng: 'felt really proud').",
-          "Dùng 'celebrate a party' (đúng: 'celebrate' đi thẳng hoặc 'had tasty food together to celebrate')."
+          "Phát âm: Chú ý 3 cách đọc đuôi '-ed' trong bài mẫu: 'excited / boosted' (/ɪd/), 'relaxed' (/t/), 'called / disappeared / relieved' (/d/); đọc đúng 'relieved' (/rɪˈliːvd/) và 'pressure' (/ˈpreʃər/ — âm /ʃ/).",
+          "Ngữ pháp: Câu hỏi ở Quá khứ đơn ('How did you feel...?') nên toàn bộ động từ phải chia quá khứ ('saw', 'felt', 'called', 'had', 'came out', 'gave', 'boosted', tránh trộn Hiện tại đơn 'see / feel').",
+          "Ngữ pháp: Dùng tính từ 'proud' sau 'felt' ('felt really proud', tránh dùng danh từ 'pride'); 'celebrate' không ghép với 'a party' ('had tasty food together to celebrate')."
         ],
         levels: {
           b1: {
@@ -4542,9 +4542,9 @@ window.SPEAKING_TOPICS = [
           length: "3 câu ngắn gọn (~34–39 từ), nhắc đến cha mẹ, thầy cô và bạn thân."
         },
         pitfalls: [
-          "Quên 'to' hoặc V nguyên mẫu sau 'helped me' (đúng: 'helped me to reach' hoặc 'helped me reach').",
-          "Chia sai quá khứ của 'study' (đúng: 'studied') hoặc 'make' (đúng: 'made').",
-          "Chỉ nêu mỗi tên người ('My parents') mà thiếu ví dụ cụ thể họ đã làm gì."
+          "Phát âm: Dễ đọc sai từ 'owe' (/oʊ/ — đọc giống chữ 'O'), 'tough' (/tʌf/ — vần /ʌf/, không đọc 'thao'), 'encouragement' (/ɪnˈkɜːrɪdʒmənt/ — nhấn âm 2) và phân biệt đuôi '-ed': 'helped / cooked' (/t/), 'guided' (/ɪd/), 'studied / cheered' (/d/).",
+          "Ngữ pháp: Giữ đúng cấu trúc 'helped me (to) reach my goal' và 'made me feel confident / at ease' (sau 'make + O' là V nguyên mẫu, không thêm 'to').",
+          "Ngữ pháp: Chia đúng Quá khứ đơn của các động từ bất quy tắc và quy tắc ('made', 'studied', 'cooked', 'guided', 'cheered me up')."
         ],
         levels: {
           b1: {

@@ -97,9 +97,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Chỉ nói mỗi lý do chọn mà quên giải thích tại sao không chọn 2 yếu tố còn lại (khoảng cách & học phí).",
-          "Chọn yếu tố không ăn khớp với mục tiêu đề bài ('high-quality education'): nói về ranking sẽ thuyết phục và dễ liên hệ giáo viên, cơ sở vật chất, việc làm nhất.",
-          "Lặp đi lặp lại cụm 'very good' cho cả giáo viên, phòng học lẫn việc làm; nên thay bằng useful lessons, modern library, good job."
+          "Phát âm: Dễ đọc sai trọng âm ở 'tuition' (/tuˈɪʃn/ — nhấn âm 2), 'dormitory' (/ˈdɔːrmətɔːri/ — nhấn âm 1), 'curriculum' (/kəˈrɪkjələm/ — nhấn âm 2) và nuốt âm cuối /s/, /z/ ở 'scholarships', 'facilities', 'graduates'.",
+          "Phát âm: Hay đọc nhầm 'library' (/ˈlaɪbreri/ — có âm /r/ sau /b/), 'reputable' (/ˈrepjətəbl/ — nhấn âm 1) và đuôi /t/ ở 'experienced' (/ɪkˈspɪriənst/).",
+          "Ngữ pháp: Câu điều kiện loại 2 phải dùng 'If I were her, I think I would choose...' (tránh dùng 'If I am her' hay 'I will choose'); sau 'apply for' dùng danh từ ('apply for scholarships') và sau 'help + O' dùng V nguyên mẫu ('help her get a good job')."
         ],
         levels: {
           b1: {
@@ -347,9 +347,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Nhầm nghĩa từ 'affordable fees' thành 'rẻ nhất' (cheap); đúng phải là 'vừa túi tiền, hợp khả năng chi trả'.",
-          "Quên nhắc đến việc ngoài học phí, sinh viên đại học còn phải tốn tiền trọ, ăn uống và sách vở suốt 4 năm.",
-          "Khi phản biện 'campus facilities' hay 'student support', tránh chê vô lý (nói 'không cần chút nào'); hãy công nhận mặt tốt rồi nêu lý do chưa cấp bách bằng học phí."
+          "Phát âm: Chú ý nhấn âm 2 ở 'affordable' (/əˈfɔːrdəbl/), 'financial' (/faɪˈnænʃl/), 'exhausting' (/ɪɡˈzɔːstɪŋ/ — âm /h/ câm) và đọc rõ đuôi /z/ ở 'fees' (/fiːz/), 'expenses' (/ɪkˈspensɪz/), 'lectures' (/ˈlektʃərz/).",
+          "Phát âm: Đọc đúng từ 'cousin' (/ˈkʌzn/ — vần /ʌ/, không đọc 'cao-din') và không nuốt đuôi /t/ ở 'stressed' (/strest/), 'confused' (/kənˈfjuːzd/ — đuôi /d/).",
+          "Ngữ pháp: Sau 'instead of' dùng V-ing ('instead of taking exhausting part-time shifts', tránh 'instead of take'); 'focus on + V-ing' ('focus on studying') và dùng 'does not need to work' (không nói 'does not need working')."
         ],
         levels: {
           b1: {
@@ -597,9 +597,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Phát âm nhầm âm /h/ câm trong từ 'honesty' (/ˈɑːnəsti/) và 'honest' (/ˈɑːnɪst/) — KHÔNG đọc chữ 'h' đầu từ!",
-          "Nói chung chung 'honesty is good' mà thiếu ví dụ công việc thực tế (giữ tiền, bảo mật khách hàng, nhận lỗi sớm để cả nhóm sửa).",
-          "Quên thừa nhận vai trò của professional skills trước khi giải thích lý do chưa chọn (kỹ năng có thể đào tạo dần còn tính cách rất khó sửa)."
+          "Phát âm: Âm 'h' trong 'honesty' (/ˈɑːnəsti/) và 'honest' (/ˈɑːnɪst/) là âm câm — tuyệt đối KHÔNG đọc 'ho-nét'; chú ý từ 'recruiter' (/rɪˈkruːtər/ — nhấn âm 2) và 'budgets' (/ˈbʌdʒɪts/).",
+          "Phát âm: Đọc đúng 'character' (/ˈkærəktər/ — âm /k/, không đọc 'cha-rắc-tơ'), 'clients' (/ˈklaɪənts/) và 'productive' (/prəˈdʌktɪv/ — nhấn âm 2).",
+          "Ngữ pháp: Dùng cấu trúc 'allow + O + to V' ('allows coworkers to step in', tránh 'allows coworkers step in'); sau 'instead of' dùng V-ing ('instead of covering them up') và chia câu bị động 'can easily be trained on the job'."
         ],
         levels: {
           b1: {
@@ -863,9 +863,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Chỉ nói cuốn sách hay mà quên giải thích nó kích thích trí tưởng tượng (picture scenes, guess clues) như thế nào.",
-          "Phát âm thiếu âm cuối /s/ trong 'clues', 'twists', 'stories', 'scenes' (đây đều là âm cuối quan trọng của từ).",
-          "Nhầm cấu trúc 'recommend + Noun / V-ing' — nói đúng là 'I recommend a mystery novel', không nói 'recommend her a mystery novel' thiếu giới từ."
+          "Phát âm: Dễ đọc sai từ 'imagination' (/ɪˌmædʒɪˈneɪʃn/ — nhấn âm 4), 'mystery' (/ˈmɪstəri/ — nhấn âm 1), 'curiosity' (/ˌkjʊriˈɑːsəti/ — nhấn âm 3) và 'scenes' (/siːnz/ — không đọc âm /k/).",
+          "Phát âm: Không nuốt âm cuối /s/, /z/ ở 'clues' (/kluːz/), 'twists' (/twɪsts/), 'stories' (/ˈstɔːriz/) và đọc đúng 'predictable' (/prɪˈdɪktəbl/ — nhấn âm 2).",
+          "Ngữ pháp: Sau 'make + O' dùng V nguyên mẫu ('make readers think', 'make her picture scenes', tránh 'make readers to think'); sau 'focus on' và 'rather than' dùng V-ing ('focuses on fights', 'rather than putting the book down')."
         ],
         levels: {
           b1: {
@@ -1109,9 +1109,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Lẫn lộn đại từ nhân xưng ('her' là cô con gái nhỏ trong đề, còn bố mẹ là 'they / the parents').",
-          "Quên nhắc tới yếu tố 'near her home' trong tên lựa chọn — đây là điểm mạnh thực tế nhất cho trẻ 6–10 tuổi (đỡ dậy sớm, đỡ kẹt xe).",
-          "Chỉ trích trường quốc tế thiếu thực tế; nên giải thích hợp lý là học phí quá cao với đa số gia đình và trẻ nhỏ cần vững tiếng Việt trước."
+          "Phát âm: Dễ đọc sai từ 'daughter' (/ˈdɔːtər/ — không đọc 'gh'), 'neighborhood' (/ˈneɪbərhʊd/), 'commute' (/kəˈmjuːt/ — nhấn âm 2) và 'energetic' (/ˌenərˈdʒetɪk/ — nhấn âm 3).",
+          "Phát âm: Đọc rõ chữ 'r' và âm cuối ở 'primary' (/ˈpraɪmeri/), 'subjects' (/ˈsʌbdʒekts/), 'foundation' (/faʊnˈdeɪʃn/) và 'private' (/ˈpraɪvət/ — không đọc 'pờ-ri-vết').",
+          "Ngữ pháp: Giữ đúng đại từ trong bài ('her' chỉ cô con gái nhỏ, 'they / the parents' chỉ bố mẹ); dùng 'instead of + V-ing' ('instead of sitting in heavy traffic') và chia số ít với 'every school day / a private school costs'."
         ],
         levels: {
           b1: {
@@ -1375,9 +1375,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Quên giữ dạng V-ing cho cả 3 lựa chọn ('working for...', 'starting her own business') khi dùng làm chủ ngữ.",
-          "Phát âm thiếu âm cuối trong các từ khóa quan trọng như 'benefits', 'expenses', 'colleagues', 'experience'.",
-          "Chỉ khen công ty nước ngoài mà quên giải thích ngắn gọn lý do chưa chọn làm nhà nước (lương chưa cao) và tự kinh doanh (cần nhiều vốn & kinh nghiệm)."
+          "Phát âm: Dễ đọc sai từ 'foreign' (/ˈfɔːrən/ — âm 'g' câm, không đọc 'pho-ren-gờ'), 'colleagues' (/ˈkɑːliːɡz/ — 2 âm tiết), 'insurance' (/ɪnˈʃʊrəns/ — nhấn âm 2) và 'competitive' (/kəmˈpetətɪv/ — nhấn âm 2).",
+          "Phát âm: Không nuốt âm cuối /s/, /z/ trong 'benefits', 'salaries', 'expenses', 'opportunities' và đọc đúng 'government' (/ˈɡʌvərnmənt/ — có âm /n/).",
+          "Ngữ pháp: Giữ dạng V-ing cho cả 3 lựa chọn khi làm chủ ngữ số ít ('working for the government is...', 'starting her own business requires...'); dùng 'allow + O + to V' ('allows her to cover her living expenses')."
         ],
         levels: {
           b1: {
@@ -1625,9 +1625,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Phát âm thiếu âm cuối /s/ trong 'freelancer' (/ˈfriːlænsər/), 'hours' (/ˈaʊərz/), 'activities', 'stress'.",
-          "Quên gắn lý do với mục tiêu 'work-life balance' (có thêm thời gian cho bản thân, gia đình, giảm căng thẳng).",
-          "Không giải thích rõ tại sao 'running a small business' khó giữ cân bằng cuộc sống (tốn nhiều thời gian, áp lực tìm khách hàng)."
+          "Phát âm: Hay đọc sai âm 'h' câm ở 'hours' (/ˈaʊərz/ — không đọc 'hao-ơ'), đọc nhầm 'schedule' (/ˈskedʒuːl/), 'flexible' (/ˈfleksəbl/) và 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết).",
+          "Phát âm: Chú ý đuôi /t/ ở 'fixed' (/fɪkst/ — không đọc 'phích-xợt'), 'predictable' (/prɪˈdɪktəbl/ — nhấn âm 2) và âm cuối /θ/ ở 'health' (/helθ/).",
+          "Ngữ pháp: Dùng 'doesn't have to + V' ('he doesn't have to commute to the office', tránh 'doesn't have to commuting'); giữ chủ ngữ số ít với V-ing ('becoming a freelancer gives him...', 'running a small business is...')."
         ],
         levels: {
           b1: {
@@ -1879,9 +1879,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Phát âm nhầm trọng âm từ 'creativity' (/ˌkriːeɪˈtɪvəti/ — trọng âm rơi vào âm thứ 3) và 'advertisements' (/ˌædvərˈtaɪzmənts/).",
-          "Chỉ khen 'graphic designer is creative' chung chung mà quên nêu ví dụ sản phẩm cụ thể (logos, posters, advertisements) và môi trường làm việc đa dạng (advertising companies, fashion brands, freelancer).",
-          "Quên nhắc lý do chưa chọn 2 nghề còn lại (fashion designer cạnh tranh rất cao & tốn vốn; interior decorator hay bị giới hạn bởi ngân sách và không gian của khách)."
+          "Phát âm: Hay nhấn sai trọng âm ở 'creativity' (/ˌkriːeɪˈtɪvəti/ — âm 3), 'advertisements' (/ˌædvərˈtaɪzmənts/ — âm 3), 'interior' (/ɪnˈtɪriər/ — âm 2) và đọc đúng 'visual' (/ˈvɪʒuəl/).",
+          "Phát âm: Chú ý đọc đúng 'pursue' (/pərˈsuː/), 'succeed' (/səkˈsiːd/ — nhấn âm 2) và không nuốt âm cuối /s/, /z/ ở 'logos', 'posters', 'brands', 'budgets'.",
+          "Ngữ pháp: Sau 'let + O' dùng V nguyên mẫu ('lets her use / express', tránh 'lets her to use'); dùng 'instead of + Noun' ('instead of her own') và phân biệt 'different fields' (số nhiều sau 'many different')."
         ],
         levels: {
           b1: {
@@ -2129,9 +2129,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Quên chi tiết quan trọng 'has just graduated' (vừa mới tốt nghiệp) — đây là điểm phản biện rất thuyết phục để giải thích vì sao chưa dễ vào ngay trường quốc tế.",
-          "Dùng sai cấu trúc 'ways to making' — đúng phải là 'ways to make his lessons more engaging' hoặc 'ways of making...'.",
-          "Phát âm nhầm từ 'rural' (/ˈrʊrəl/) và thiếu âm cuối /s/ trong 'salaries', 'expenses', 'resources', 'techniques'."
+          "Phát âm: Dễ đọc sai từ 'rural' (/ˈrʊrəl/), 'techniques' (/tekˈniːks/ — âm cuối /ks/, không đọc 'tếch-ni-kiu'), 'dynamic' (/daɪˈnæmɪk/ — nhấn âm 2) và 'engaging' (/ɪnˈɡeɪdʒɪŋ/).",
+          "Phát âm: Không nuốt âm cuối /s/, /z/ ở 'salaries', 'expenses', 'resources', 'qualifications' (/ˌkwɑːlɪfəˈkeɪʃnz/) và nhấn âm 2 ở 'financially' (/faɪˈnænʃəli/).",
+          "Ngữ pháp: Dùng đúng 'a great way to + V' ('a great way to develop', tránh 'a way to developing'); chia số ít khi chủ ngữ là V-ing ('teaching in a rural school lacks...', 'having a solid income helps him...')."
         ],
         levels: {
           b1: {
@@ -2395,9 +2395,9 @@ window.SPEAKING_PART2_TOPICS = [
           length: "B1: ~150–170 từ (60–75s) · B2: ~175–215 từ (80–95s)."
         },
         pitfalls: [
-          "Phát âm sai từ 'museum' (/mjuˈziːəm/ — trọng âm âm 2), 'exhibits' (/ɪɡˈzɪbɪts/ — âm /h/ câm), và 'documentaries' (/ˌdɑːkjuˈmentəriz/).",
-          "Quên gắn lý do với đối tượng 'foreign students' (sinh viên nước ngoài cần trải nghiệm trực quan, hướng dẫn viên giải thích dễ hiểu thay vì sách chữ dài khó đọc).",
-          "Chỉ nói 'museums are interesting' chung chung mà thiếu ví dụ cụ thể (real objects, old photos, guided tours, asking questions)."
+          "Phát âm: Dễ đọc sai từ 'museum' (/mjuˈziːəm/ — nhấn âm 2), 'exhibits' (/ɪɡˈzɪbɪts/ — âm 'h' câm), 'knowledgeable' (/ˈnɑːlɪdʒəbl/ — không đọc âm 'k') và 'documentaries' (/ˌdɑːkjuˈmentəriz/).",
+          "Phát âm: Chú ý từ 'foreigners' (/ˈfɔːrənərz/ — âm 'g' câm), 'photographs' (/ˈfoʊtəɡræfs/ — nhấn âm 1) và không bỏ âm cuối /s/, /z/ ở 'objects', 'dates', 'subtitles', 'artifacts'.",
+          "Ngữ pháp: Dùng 'instead of + V-ing' ('Instead of just reading...', tránh 'Instead of just read'); sau 'make + O + adj' ('makes historical events easier to remember') và 'let + O + V' ('lets students explore')."
         ],
         levels: {
           b1: {
