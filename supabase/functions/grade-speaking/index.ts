@@ -271,14 +271,23 @@ function resolveCleanAudioMimeType(audioPath: string, blobType?: string): string
   return "audio/webm";
 }
 
+interface ScoreRange {
+  min: number;
+  max: number;
+}
+
 interface Stage1AudioAnalysis {
   attempt_id?: string;
   recognized_transcript: string;
   has_english_speech: boolean;
   pronunciation_notes_vi: string;
   fluency_notes_vi: string;
+  intelligibility?: string;
+  hesitation_level?: string;
   pronunciation_band_estimate: number | null;
   fluency_band_estimate: number | null;
+  pronunciation_range?: ScoreRange | null;
+  fluency_range?: ScoreRange | null;
   pronunciation_fixes: Array<{ word: string; ipa: string; issue_vi: string }>;
 }
 
@@ -287,7 +296,7 @@ function buildAudioTranscribePrompt(params: {
   promptText: string;
   durationSec: number;
 }) {
-  return `Bạn là chuyên gia phiên âm (Verbatim ASR) và giám khảo nghe Phát âm / Độ trôi chảy cho bài thi VSTEP Speaking của học viên Việt Nam.
+  return `Bạn là chuyên gia phiên âm (Verbatim ASR) và giám khảo nghe Phát âm / Độ trôi chảy chuẩn VSTEP Speaking Scoring Guide cho học viên Việt Nam.
 
 NGỮ CẢNH THAM KHẢO (CHỈ dùng để viết đúng chính tả từ khóa nếu học viên thực sự nói, TUYỆT ĐỐI KHÔNG chép lại hay tự bịa nội dung từ đề bài):
 - Chủ đề: ${params.topicTitle || "Speaking"}
@@ -299,24 +308,36 @@ NHIỆM VỤ BẮT BUỘC — CHỈ NGHE FILE ÂM THANH ĐÍNH KÈM:
    - TUYỆT ĐỐI KHÔNG sửa lỗi ngữ pháp, KHÔNG viết lại câu cho mượt, KHÔNG tóm tắt, KHÔNG bỏ sót bất kỳ ý/câu/đoạn nào (kể cả phần giữa và phần kết luận).
    - Giữ nguyên lỗi nói thật và chỗ tự sửa; chỉ ghi "[inaudible]" ở đoạn thực sự mất tiếng/không thể nghe ra.
    - Nếu toàn bộ file im lặng, chỉ có tiếng ồn hoặc hoàn toàn không có tiếng Anh thì đặt "recognized_transcript": "" và "has_english_speech": false.
-2. "pronunciation_notes_vi": 2–3 câu tiếng Việt mô tả trực tiếp những gì nghe được về độ rõ chữ, độ dễ hiểu, trọng âm từ/câu, ngữ điệu lên xuống tự nhiên (lưu ý: giọng có âm sắc Việt nhẹ nhưng rõ ràng, dễ hiểu vẫn đánh giá tích cực; BỎ QUA hoàn toàn đuôi chia động từ "-s", "-es", "-ed").
-3. "fluency_notes_vi": 2–3 câu tiếng Việt mô tả tốc độ nói, nhịp điệu, mức độ ngập ngừng/lặp từ/tự sửa lỗi nghe thấy thực tế.
-4. "pronunciation_band_estimate" và "fluency_band_estimate": điểm ước lượng thang 0.0–10.0 (bước 0.5) theo VSTEP Speaking Scoring Guide (đặt 0 nếu không có tiếng Anh).
-5. "pronunciation_fixes": tối đa 6 từ thực sự phát âm sai hoặc nuốt mất final sound CỐ HỮU của từ gốc (như nice, house, place, price, stress, relax...) nghe được trong audio. BỎ QUA lỗi thiếu đuôi chia động từ "-s/-es/-ed". Mỗi từ chỉ ghi 1 lần. Nếu nghe rõ dễ hiểu hết thì trả [].
+2. "intelligibility": chọn 1 mức phản ánh đúng thực tế nghe được: "clear" (rõ ràng, dễ hiểu), "mostly_clear" (phần lớn dễ hiểu, đôi chỗ hơi mờ), "partly_unclear" (khó nghe ở nhiều cụm), hoặc "unclear" (hầu như không hiểu/không có tiếng Anh).
+3. "hesitation_level": chọn 1 mức: "very_low" (rất trôi chảy, hầu như không ngập ngừng), "low" (ít ngập ngừng, nhịp đều), "moderate" (có ngập ngừng/tự sửa rõ khi tìm từ hoặc ngữ pháp), hoặc "high" (ngập ngừng nhiều, ngắt quãng/lặp lại thường xuyên).
+4. "pronunciation_notes_vi": 2–3 câu tiếng Việt cụ thể, khách quan về những gì nghe được: (a) độ rõ âm đơn lẻ & âm cuối cố hữu của từ gốc, (b) trọng âm từ, (c) trọng âm câu và ngữ điệu lên xuống tự nhiên (lưu ý: giọng có âm sắc Việt nhẹ nhưng rõ ràng, dễ hiểu vẫn đánh giá công tâm; BỎ QUA hoàn toàn đuôi chia động từ "-s", "-es", "-ed"; TUYỆT ĐỐI không ghi điểm tuyệt đối đơn lẻ).
+5. "fluency_notes_vi": 2–3 câu tiếng Việt cụ thể, khách quan về tốc độ nói, nhịp điệu, mức độ ngập ngừng/lặp từ/tự sửa lỗi và độ liền mạch nghe thấy thực tế (TUYỆT ĐỐI không ghi điểm tuyệt đối đơn lẻ).
+6. "pronunciation_range" và "fluency_range": khoảng điểm ước lượng ĐÚNG BỀ RỘNG 0.5 ĐIỂM trên thang 0.0–10.0 theo VSTEP Speaking Scoring Guide (ví dụ {"min": 6.0, "max": 6.5} hoặc {"min": 5.0, "max": 5.5}; đặt {"min": 0.0, "max": 0.5} nếu không có tiếng Anh).
+   - Quy chuẩn tham chiếu nhanh:
+     * 0.0–3.5: Chưa đạt B1 (khó hiểu hoặc chỉ nói cụm ngắn, ngập ngừng nặng)
+     * 3.5–4.0: Xấp xỉ B1
+     * 4.0–5.5: Đạt B1 (nhìn chung dễ hiểu, còn sai một số âm đơn lẻ / ngập ngừng tìm từ rõ)
+     * 5.5–6.0: Xấp xỉ B2
+     * 6.0–8.5: Đạt B2 (rõ, khá/rất tự nhiên, trọng âm từ tốt, có trọng âm câu & ngữ điệu ở 7.0–8.5, trôi chảy nhịp đều ít ngập ngừng)
+     * 8.5–9.0: Xấp xỉ C1
+     * 9.0–10.0: Đạt C1 (phát âm rất rõ, trọng âm từ & câu chính xác, ngữ điệu linh hoạt, nói mạch lạc dài hầu như không ngập ngừng)
+7. "pronunciation_fixes": tối đa 6 từ thực sự phát âm sai, sai trọng âm hoặc nuốt mất final sound CỐ HỮU của từ gốc (như nice, house, place, price, stress, relax...) nghe được trong audio. BỎ QUA lỗi thiếu đuôi chia động từ "-s/-es/-ed". Mỗi từ chỉ ghi 1 lần. Nếu nghe rõ dễ hiểu hết thì trả [].
 
 TRẢ VỀ DUY NHẤT 1 JSON HỢP LỆ (không bọc markdown):
 {
   "has_english_speech": true,
   "recognized_transcript": "Chép nguyên văn toàn bộ lời nói tiếng Anh từ đầu đến cuối file âm thanh",
-  "pronunciation_notes_vi": "Nhận xét ngắn gọn về phát âm, trọng âm, ngữ điệu nghe thực tế",
-  "fluency_notes_vi": "Nhận xét ngắn gọn về độ trôi chảy, tốc độ, ngập ngừng nghe thực tế",
-  "pronunciation_band_estimate": 6.5,
-  "fluency_band_estimate": 6.5,
+  "intelligibility": "clear | mostly_clear | partly_unclear | unclear",
+  "hesitation_level": "very_low | low | moderate | high",
+  "pronunciation_notes_vi": "Nhận xét cụ thể, khách quan về âm đơn lẻ, trọng âm từ/câu và ngữ điệu nghe thực tế",
+  "fluency_notes_vi": "Nhận xét cụ thể, khách quan về tốc độ, nhịp điệu, ngập ngừng và tự sửa nghe thực tế",
+  "pronunciation_range": { "min": 6.0, "max": 6.5 },
+  "fluency_range": { "min": 6.0, "max": 6.5 },
   "pronunciation_fixes": [
     {
       "word": "từ phát âm chưa chuẩn",
       "ipa": "/US IPA/",
-      "issue_vi": "Mô tả ngắn lỗi phát âm và mẹo đọc chuẩn"
+      "issue_vi": "Mô tả ngắn lỗi phát âm/trọng âm và mẹo đọc chuẩn"
     }
   ]
 }`;
@@ -332,102 +353,144 @@ function buildSpeakingGradingPrompt(params: {
   targetLevel: string;
   hasAudio: boolean;
   audioAnalysis?: Stage1AudioAnalysis | null;
-  correctionOnly?: boolean;
 }) {
   const practiceTabLevel = String(params.targetLevel || "B1").toUpperCase() === "B2" ? "B2" : "B1";
-  const isCorrectionOnly = Boolean(params.correctionOnly);
+  const isPart3 =
+    /^part3[-_]/i.test(params.topicId || "") || /^p3_/i.test(params.questionId || "");
   const isPart2 =
-    /^part2[-_]/i.test(params.topicId || "") || /^p2_/i.test(params.questionId || "");
+    !isPart3 && (/^part2[-_]/i.test(params.topicId || "") || /^p2_/i.test(params.questionId || ""));
 
-  const partLabel = isPart2
-    ? "VSTEP Speaking Part 2 (Solution Discussion — chọn 1 trong 3 phương án, nêu lý do thuyết phục, đối chiếu/so sánh với các phương án còn lại và kết luận rõ ràng)"
-    : "VSTEP Speaking Part 1 (Social Interaction — trả lời tự nhiên, rõ ý, có giải thích và ví dụ/cảm xúc ngắn gọn)";
+  const partLabel = isPart3
+    ? "VSTEP Speaking Part 3 (Topic Development — trình bày quan điểm/chủ đề, phát triển 3 ý gợi ý + ý riêng kèm giải thích/ví dụ và kết luận mạch lạc)"
+    : isPart2
+      ? "VSTEP Speaking Part 2 (Solution Discussion — chọn 1 trong 3 phương án, nêu lý do thuyết phục kèm chi tiết/ví dụ, đối chiếu/so sánh với 2 phương án còn lại và kết luận rõ ràng)"
+      : "VSTEP Speaking Part 1 (Social Interaction — trả lời tự nhiên, đúng trọng tâm, có lý do và ví dụ/cảm nhận rõ ràng)";
 
-  const partCalibration = isPart2
-    ? `CHUẨN ĐÁNH GIÁ THEO PART 2 (Solution Discussion):
-- Bài nói tốt thường dài khoảng 1.5–3 phút (~120–240+ từ): nêu rõ lựa chọn trong 3 phương án, phát triển các lý do thuyết phục kèm ví dụ/giải thích cụ thể, có đề cập hợp lý đến 2 phương án còn lại và kết luận tự nhiên.
-- KHÔNG chấm rập khuôn theo một mẫu câu cố định nào: miễn là học viên lựa chọn rõ ràng, lập luận mạch lạc và phát triển ý tự nhiên bằng BẤT KỲ cách diễn đạt tiếng Anh chuẩn nào thì đều đánh giá đúng theo năng lực thực tế (B1, B2 hoặc C1).`
-    : `CHUẨN ĐÁNH GIÁ THEO PART 1 (Social Interaction):
-- Trong đề thi VSTEP Part 1, câu trả lời tự nhiên thường dài khoảng 20–45 giây (~30–80 từ). KHÔNG trừ điểm chỉ vì bài Part 1 ngắn gọn theo đúng định dạng phỏng vấn: một câu trả lời ~35–70 từ nhưng phát âm tự nhiên, trôi chảy, từ vựng chính xác/linh hoạt, có mệnh đề phức và ví dụ/giải thích rõ ràng HOÀN TOÀN có thể đạt B2 (6.0–8.5) hoặc C1 (9.0–10.0).
+  const wordCount = String(params.spokenTranscript || "")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+
+  const partCalibration = isPart3
+    ? `CHUẨN ĐÁNH GIÁ THEO PART 3 (Topic Development):
+- Bài nói tốt thường dài khoảng 2–3 phút (~150–280+ từ): giới thiệu rõ chủ đề, triển khai mạch lạc các nhánh ý và có thêm ví dụ/chi tiết thực tế, dùng phương tiện liên kết mượt mà và kết luận rõ ràng.
+- Nếu bài quá ngắn (< 85 từ), chỉ liệt kê ý rời rạc không giải thích, hoặc bỏ sót hoàn toàn mạch phát triển chủ đề thì tiêu chí Discourse Management & Fluency KHÔNG được chấm vượt quá ngưỡng 5.0–5.5.`
+    : isPart2
+      ? `CHUẨN ĐÁNH GIÁ THEO PART 2 (Solution Discussion):
+- Bài nói tốt thường dài khoảng 1.5–3 phút (~120–240+ từ): nêu rõ lựa chọn trong 3 phương án, phát triển các lý do thuyết phục kèm ví dụ/giải thích cụ thể, có đề cập/so sánh hợp lý với 2 phương án còn lại và kết luận tự nhiên.
+- Nếu bài dưới 75 từ, chỉ chọn phương án mà không giải thích cụ thể, hoặc không hề nhắc tới các phương án còn lại thì Discourse Management KHÔNG thể đạt mức B2 (tối đa 5.0–5.5).
+- KHÔNG chấm rập khuôn theo một mẫu câu cố định nào: miễn là học viên lựa chọn rõ ràng, lập luận mạch lạc và phát triển ý tự nhiên bằng BẤT KỲ cách diễn đạt tiếng Anh chuẩn nào thì đều đánh giá đúng năng lực thực tế (B1, B2 hoặc C1).`
+      : `CHUẨN ĐÁNH GIÁ THEO PART 1 (Social Interaction):
+- Trong đề thi VSTEP Part 1, câu trả lời tự nhiên thường dài khoảng 20–45 giây (~30–80 từ). KHÔNG trừ điểm chỉ vì bài Part 1 ngắn gọn theo đúng định dạng phỏng vấn: một câu trả lời ~35–75 từ nhưng phát âm tự nhiên, trôi chảy, từ vựng linh hoạt/chính xác, có cấu trúc câu phức và lý do + ví dụ rõ ràng HOÀN TOÀN có thể đạt B2 (6.0–8.5) hoặc C1 (9.0–10.0).
+- Ngược lại, nếu bài chỉ trả lời cụt 1 câu (< 20 từ), thiếu lý do/ví dụ hoặc lặp lại nguyên đề bài thì KHÔNG đủ dữ liệu để đạt B2 ở Discourse Management và Fluency (tối đa 3.5–4.5 tùy độ chính xác).
 - KHÔNG ép dùng từ C1/C2 sách vở cứng nhắc; văn nói tự nhiên, lưu loát, đúng ngữ cảnh luôn được đánh giá cao.`;
 
   const audioObs = params.audioAnalysis;
+  const pronRangeStr = audioObs?.pronunciation_range
+    ? `${audioObs.pronunciation_range.min.toFixed(1)}–${audioObs.pronunciation_range.max.toFixed(1)}/10`
+    : audioObs?.pronunciation_band_estimate !== null && audioObs?.pronunciation_band_estimate !== undefined
+      ? `${scoreToRange(audioObs.pronunciation_band_estimate)?.min.toFixed(1)}–${scoreToRange(audioObs.pronunciation_band_estimate)?.max.toFixed(1)}/10`
+      : "";
+  const fluRangeStr = audioObs?.fluency_range
+    ? `${audioObs.fluency_range.min.toFixed(1)}–${audioObs.fluency_range.max.toFixed(1)}/10`
+    : audioObs?.fluency_band_estimate !== null && audioObs?.fluency_band_estimate !== undefined
+      ? `${scoreToRange(audioObs.fluency_band_estimate)?.min.toFixed(1)}–${scoreToRange(audioObs.fluency_band_estimate)?.max.toFixed(1)}/10`
+      : "";
+
   const audioContextNote =
     params.hasAudio && audioObs
-      ? `BƯỚC 1 ĐÃ NGHE TRỰC TIẾP FILE GHI ÂM THẬT CỦA HỌC VIÊN (~${params.durationSec || 0} giây) VÀ GHI NHẬN:
-- Phát âm nghe thực tế: ${audioObs.pronunciation_notes_vi || "(Không có ghi chú riêng)"} ${audioObs.pronunciation_band_estimate !== null ? `(ước lượng ~${audioObs.pronunciation_band_estimate}/10)` : ""}
-- Độ trôi chảy nghe thực tế: ${audioObs.fluency_notes_vi || "(Không có ghi chú riêng)"} ${audioObs.fluency_band_estimate !== null ? `(ước lượng ~${audioObs.fluency_band_estimate}/10)` : ""}
+      ? `BƯỚC 1 ĐÃ NGHE TRỰC TIẾP FILE GHI ÂM THẬT CỦA HỌC VIÊN (~${params.durationSec || 0} giây · ~${wordCount} từ) VÀ GHI NHẬN:
+- Độ dễ hiểu (Intelligibility): ${audioObs.intelligibility || "(chưa phân loại)"} | Mức ngập ngừng (Hesitation): ${audioObs.hesitation_level || "(chưa phân loại)"}
+- Phát âm nghe thực tế: ${audioObs.pronunciation_notes_vi || "(Không có ghi chú riêng)"} ${pronRangeStr ? `(khoảng ước lượng: ${pronRangeStr})` : ""}
+- Độ trôi chảy nghe thực tế: ${audioObs.fluency_notes_vi || "(Không có ghi chú riêng)"} ${fluRangeStr ? `(khoảng ước lượng: ${fluRangeStr})` : ""}
 - Các từ phát âm chưa chuẩn nghe thấy: ${
           audioObs.pronunciation_fixes.length > 0
             ? audioObs.pronunciation_fixes.map(p => `${p.word} (${p.ipa || ""}): ${p.issue_vi}`).join(" | ")
             : "Không phát hiện từ phát âm sai gây khó hiểu."
         }
-- HÃY DỰA VÀO ĐÚNG GHI NHẬN NGHE THỰC TẾ NÀY cho tiêu chí Pronunciation & Fluency (không tự bịa thêm lỗi phát âm không có trong ghi nhận).`
-      : `CẢNH BÁO: Không đọc được file âm thanh gốc, hệ thống chỉ có transcript văn bản sơ bộ từ trình duyệt (~${params.durationSec || 0} giây):
-- Dựa vào transcript văn bản và thời lượng nói để đánh giá công bằng độ trôi chảy (tốc độ/độ dài diễn đạt) và lưu ý phát âm/ngữ điệu những từ khóa quan trọng nếu cần.`;
+- BẮT BUỘC bám sát ghi nhận nghe thực tế này cho tiêu chí Pronunciation & Fluency (không tự bịa thêm lỗi phát âm không có trong ghi nhận, và không chấm chênh lệch phi lý so với khoảng ước lượng nghe thực tế).`
+      : `CẢNH BÁO: Không đọc được file âm thanh gốc, hệ thống chỉ có transcript văn bản sơ bộ từ trình duyệt (~${params.durationSec || 0} giây · ~${wordCount} từ):
+- Dựa vào transcript văn bản, độ dài/mạch diễn đạt và thời lượng nói để ước lượng thận trọng, khách quan tiêu chí Pronunciation & Fluency (không chấm phóng đại lên 8.0–10.0 cho Phát âm khi chưa nghe trực tiếp audio).`;
 
-  return `Bạn là giám khảo chấm thi VSTEP Speaking chính thức và là giáo viên hướng dẫn tận tâm, công tâm, giàu tính xây dựng (constructive) dành cho học viên Việt Nam.
+  return `Bạn là giám khảo chấm thi VSTEP Speaking chính thức (chấm theo đúng VSTEP Speaking Scoring Guide) và là giáo viên hướng dẫn công tâm, kỹ lưỡng, khách quan, giàu tính xây dựng (constructive) dành cho học viên Việt Nam.
 
 THÔNG TIN BÀI NÓI:
 - Phần thi: ${partLabel}
-- Chủ đề: ${params.topicTitle || (isPart2 ? "Speaking Part 2" : "Speaking Part 1")}
+- Chủ đề: ${params.topicTitle || (isPart3 ? "Speaking Part 3" : isPart2 ? "Speaking Part 2" : "Speaking Part 1")}
 - Câu hỏi / Tình huống của giám khảo: "${params.promptText || "(Không có câu hỏi)"}"
 - Tab bài luyện học viên đang mở: Level ${practiceTabLevel} (CHỈ LÀ NGỮ CẢNH THAM KHẢO — TUYỆT ĐỐI KHÔNG DÙNG ĐỂ KHỐNG CHẾ HAY ÉP ĐIỂM)
-- Thời lượng ghi âm: ${params.durationSec || 0} giây
+- Thời lượng ghi âm: ${params.durationSec || 0} giây | Số từ ghi nhận: ${wordCount} từ
 - Lời nói nguyên văn của học viên (VERBATIM TRANSCRIPT — TUYỆT ĐỐI KHÔNG THAY ĐỔI, KHÔNG THÊM BỚT):
 """
 ${params.spokenTranscript || ""}
 """
 - Ghi nhận âm thanh: ${audioContextNote}
 
-${
-  isCorrectionOnly
-    ? `CHẾ ĐỘ CHỈ SỬA LỖI & GÓP Ý CHUYÊN SÂU (DÀNH RIÊNG CHO HỌC VIÊN LỚP C1):
-- Học viên này thuộc lớp C1 và CHỈ CẦN SỬA LỖI + NÂNG CẤP DIỄN ĐẠT, KHÔNG chấm band hay xếp loại B1/B2/C1 và KHÔNG chấm điểm số.
-- TUYỆT ĐỐI KHÔNG nhắc tới nhãn trình độ ("B1", "B2", "C1", "Đạt B1/B2/C1", "Xấp xỉ...") hoặc bất kỳ con số điểm nào trong "overall_comment", "next_level_tip", hay bất kỳ trường nào trong "criteria".
-- Đặt "estimated_band": "", "level_assessment": "", "suggested_level": "", "internal_score": null, "criterion_scores": null.
-- Tập trung hoàn toàn vào: (1) chỉ ra lỗi phát âm/trọng âm/ngữ điệu thực tế, (2) sửa lỗi ngữ pháp & chỗ diễn đạt còn gượng/Vietlish, (3) gợi ý collocations, cách nói tự nhiên/sắc nét hơn, và (4) viết lại phiên bản hoàn chỉnh mượt mà, giữ nguyên ý của học viên.`
-    : `NGUYÊN TẮC CHỐNG THIÊN LỆCH TRÌNH ĐỘ (CỰC KỲ QUAN TRỌNG):
-- Tab "Level ${practiceTabLevel}" CHỈ là thẻ luyện tập học viên bấm vào khi ghi âm, KHÔNG PHẢI trình độ thật của học viên.
-- Nếu học viên chọn nhầm tab B1 nhưng nói lưu loát, tự nhiên, giàu từ vựng và cấu trúc câu ở mức B2 hoặc C1, BẠN PHẢI CHẤM ĐÚNG MỨC B2 HOẶC C1 THỰC TẾ CỦA HỌ — TUYỆT ĐỐI KHÔNG kéo điểm xuống hoặc giữ ở ngưỡng B1.
-- Ngược lại, đánh giá hoàn toàn khách quan theo năng lực thể hiện thực tế trong bài nói qua thang 7 mức: Chưa đạt B1 | Xấp xỉ B1 | Đạt B1 | Xấp xỉ B2 | Đạt B2 | Xấp xỉ C1 | Đạt C1.
-- Theo VSTEP Speaking Scoring Guide chính thức, người nói đạt Band 6–8 (B2) và Band 9 (C1) VẪN ĐƯỢC PHÉP có một vài lỗi nhỏ không mang tính hệ thống (non-systematic errors) hoặc tự sửa (self-correction) miễn không gây hiểu nhầm. KHÔNG hạ một bài nói B2/C1 xuống B1 chỉ vì 1–3 lỗi nhỏ hoặc vì không dùng đúng câu chữ trong bài mẫu.`
-}
+NGUYÊN TẮC CHẤM KỸ, CHÍNH XÁC & KHÁCH QUAN (CỰC KỲ QUAN TRỌNG):
+1. CHỐNG THIÊN LỆCH TRÌNH ĐỘ:
+   - Tab "Level ${practiceTabLevel}" hay lớp học của học viên KHÔNG PHẢI trình độ thật. Hãy chấm 100% dựa trên bằng chứng thực tế trong bài nói (transcript + ghi nhận âm thanh).
+   - Nếu bài nói thực sự đạt B2 hoặc C1 dù đang mở tab B1, PHẢI chấm đúng khoảng điểm B2 hoặc C1. Ngược lại, nếu mở tab B2 nhưng chỉ dùng câu đơn cơ bản hoặc nhiều lỗi hệ thống, PHẢI chấm đúng mức B1 hoặc Chưa đạt B1.
+2. CHỐNG THỔI PHỒNG ĐIỂM (ANTI-INFLATION):
+   - KHÔNG nâng một bài chỉ dùng câu đơn giản, từ vựng lặp lại, phát triển ý mỏng lên B2 (6.0+) chỉ vì nói trôi hoặc không mắc nhiều lỗi. Để đạt B2 (6.0+), bài nói PHẢI thể hiện rõ: có kiểm soát câu phức, vốn từ đủ rộng/tránh lặp từ, phát triển ý có chi tiết/ví dụ rõ ràng, và phát âm/trôi chảy đạt mức tương xứng.
+   - Nếu trả lời LẠC ĐỀ hoàn toàn: Discourse Management tối đa 2.0–2.5 và điểm chung không vượt quá 3.5–4.0.
+3. CHỐNG DÌM ĐIỂM BẤT CÔNG (ANTI-DEFLATION):
+   - Theo VSTEP Speaking Scoring Guide chính thức, Band 6–8 (B2) và Band 9 (C1) VẪN ĐƯỢC PHÉP có một vài lỗi nhỏ không mang tính hệ thống (non-systematic errors) hoặc tự sửa lỗi (self-correction) miễn không gây hiểu nhầm.
+   - Giọng có âm sắc Việt nhẹ nhưng phát âm rõ âm, dễ hiểu, có trọng âm từ/câu tốt vẫn hoàn toàn có thể đạt Pronunciation 6.5–8.5.
+   - KHÔNG trừ điểm chỉ vì học viên không dùng câu chữ trong bài mẫu.
+4. CHỈ DÙNG KHOẢNG ĐIỂM — TUYỆT ĐỐI KHÔNG ĐƯA ĐIỂM TUYỆT ĐỐI:
+   - Với MỖI tiêu chí trong 5 tiêu chí, hãy đối chiếu kỹ từng mức mô tả từ Band 2 đến Band 10 bên dưới và chấm thành một KHOẢNG ĐIỂM rộng ĐÚNG 0.5 điểm: {"min": x, "max": x + 0.5} (ví dụ: {"min": 4.5, "max": 5.0}, {"min": 5.5, "max": 6.0}, {"min": 6.5, "max": 7.0}, {"min": 8.5, "max": 9.0}, {"min": 9.0, "max": 9.5}).
+   - Hệ thống sẽ tự tính tổng hợp khoảng điểm chung và điểm chữ (Chưa đạt B1 / Xấp xỉ B1 / Đạt B1 / Xấp xỉ B2 / Đạt B2 / Xấp xỉ C1 / Đạt C1) từ 5 khoảng điểm tiêu chí này.
+   - TUYỆT ĐỐI KHÔNG viết con số điểm tuyệt đối đơn lẻ (như "6.75/10", "7.0 điểm", "band 6.5") trong "overall_comment", "level_assessment", "next_level_tip", hay bất kỳ trường nào trong "criteria". Nếu cần nhắc mức năng lực trong lời nhận xét, hãy dùng mức chữ (ví dụ: B1, B2, C1) hoặc khoảng điểm (ví dụ: 6.5–7.0/10).
 
 ${partCalibration}
 
-BẢNG MÔ TẢ CHUẨN VSTEP SPEAKING SCORING GUIDE (5 TIÊU CHÍ ĐỒNG TRỌNG SỐ, THANG 0–10):
-Hãy chấm điểm từng tiêu chí theo bước 0.5 (ví dụ: 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5):
+BẢNG MÔ TẢ CHUẨN VSTEP SPEAKING SCORING GUIDE (5 TIÊU CHÍ ĐỒNG TRỌNG SỐ 20%, THANG 0.0–10.0):
+Hãy chấm mỗi tiêu chí thành khoảng 0.5 điểm sát nhất với năng lực thực tế:
 
 1. GRAMMAR (Ngữ pháp - 20%):
-   - Band 2–3 (Chưa đạt B1): Chỉ kiểm soát hạn chế vài mẫu câu đơn giản hoặc dùng câu đơn còn sai lỗi cơ bản mang tính hệ thống.
-   - Band 4–5 (B1): Dùng tương đối chính xác các cấu trúc đơn giản quen thuộc; có vài lỗi nhưng vẫn dễ hiểu; ở Band 5 có cố gắng dùng câu phức nhưng còn nhiều lỗi.
-   - Band 6–8 (B2): Dùng linh hoạt, chính xác cấu trúc đơn và thể hiện khả năng kiểm soát câu phức (Band 6: kiểm soát một số câu phức; Band 7: kiểm soát tốt câu phức; Band 8: dùng linh hoạt, chính xác nhiều cấu trúc phức tạp). Lỗi không mang tính hệ thống đôi khi vẫn xuất hiện (hoặc có tự sửa lỗi ở Band 8) nhưng KHÔNG gây hiểu nhầm.
-   - Band 9–10 (C1): Dùng linh hoạt và chính xác đa dạng cấu trúc ngữ pháp; Band 9 thỉnh thoảng có lỗi nhỏ không hệ thống; Band 10 hầu như không mắc lỗi.
+   - 0.0–3.5 (Band 2–3 · Chưa đạt B1): Kiểm soát hạn chế vài mẫu câu đơn giản hoặc dùng được vài câu đơn nhưng vẫn sai lỗi cơ bản mang tính hệ thống.
+   - 4.0–4.5 (Band 4 · B1): Dùng tương đối chính xác các cấu trúc đơn giản quen thuộc; có vài lỗi nhưng vẫn dễ hiểu.
+   - 5.0–5.5 (Band 5 · B1): Dùng tương đối chính xác cấu trúc đơn giản quen thuộc; có cố gắng dùng câu phức nhưng còn nhiều lỗi.
+   - 6.0–6.5 (Band 6 · B2): Dùng tương đối linh hoạt, chính xác cấu trúc đơn và kiểm soát được một số cấu trúc phức; có lỗi không hệ thống nhưng không gây hiểu nhầm.
+   - 7.0–7.5 (Band 7 · B2): Dùng linh hoạt, chính xác cấu trúc đơn và kiểm soát tốt các cấu trúc phức; thỉnh thoảng có lỗi không hệ thống nhưng không gây hiểu nhầm.
+   - 8.0–8.5 (Band 8 · B2): Dùng linh hoạt, chính xác cả cấu trúc đơn lẫn đa dạng cấu trúc phức tạp; thỉnh thoảng có lỗi không hệ thống kèm tự sửa lỗi.
+   - 9.0–10.0 (Band 9–10 · C1): Dùng linh hoạt và chính xác rất đa dạng cấu trúc ngữ pháp; 9.0–9.5 thỉnh thoảng có sơ suất nhỏ không hệ thống; 9.5–10.0 hầu như không mắc lỗi.
 
 2. VOCABULARY (Từ vựng - 20%):
-   - Band 2–3 (Chưa đạt B1): Vốn từ cơ bản/hẹp, chỉ đủ xử lý tình huống quen thuộc hoặc từ rời rạc.
-   - Band 4–5 (B1): Đủ/khá đa dạng từ vựng cho chủ đề quen thuộc nhưng đôi khi lặp từ; còn lúng túng và mắc lỗi dùng từ ở chủ đề lạ.
-   - Band 6–8 (B2): Có vốn từ tốt cho hầu hết chủ đề và nỗ lực tránh lặp từ; độ chính xác từ vựng khá cao/cao dù thỉnh thoảng vẫn có nhầm lẫn nhỏ hoặc chọn từ chưa tối ưu; Band 8 chủ động dùng một số từ ít phổ biến và cụm diễn đạt tự nhiên/idiomatic.
-   - Band 9–10 (C1): Làm chủ vốn từ rộng, bao gồm từ ít phổ biến, thành ngữ (idiomatic expressions) và cách nói tự nhiên (colloquialisms); có thể tìm cách diễn đạt thay thế khi cần; hầu như không có lỗi từ vựng đáng kể (Band 9 có thể có sơ suất nhỏ).
+   - 0.0–3.5 (Band 2–3 · Chưa đạt B1): Vốn từ cơ bản/hẹp, rời rạc hoặc chỉ kiểm soát được lượng từ ít ỏi cho tình huống quen thuộc.
+   - 4.0–4.5 (Band 4 · B1): Đủ từ vựng cho chủ đề quen thuộc nhưng hay lặp từ; khó khăn và nhiều lỗi từ vựng ở chủ đề lạ.
+   - 5.0–5.5 (Band 5 · B1): Có vốn từ khá cho chủ đề quen thuộc, đôi khi lặp từ; còn lúng túng và có vài lỗi từ vựng khi diễn đạt ý phức tạp/chủ đề lạ.
+   - 6.0–6.5 (Band 6 · B2): Có vốn từ khá rộng cho hầu hết chủ đề, thỉnh thoảng biết tránh lặp từ; độ chính xác khá cao dù còn vài lỗi chọn từ hoặc sai từ loại (word form).
+   - 7.0–7.5 (Band 7 · B2): Vốn từ rộng cho hầu hết chủ đề, có nỗ lực tránh lặp từ; độ chính xác nhìn chung cao dù thỉnh thoảng có nhầm lẫn nhỏ.
+   - 8.0–8.5 (Band 8 · B2): Vốn từ rộng, rất chủ động tránh lặp từ, biết dùng một số từ ít phổ biến và cụm diễn đạt tự nhiên/idiomatic; độ chính xác cao.
+   - 9.0–10.0 (Band 9–10 · C1): Làm chủ vốn từ rộng, gồm từ ít phổ biến, thành ngữ (idiomatic expressions) và cách nói tự nhiên (colloquialisms); hầu như không có lỗi từ vựng đáng kể.
 
 3. PRONUNCIATION (Phát âm - 20%):
-   - Band 2–3 (Chưa đạt B1): Khó hiểu hoặc chỉ phát âm được từ/cụm đơn giản, người nghe đôi khi phải hỏi lại.
-   - Band 4–5 (B1): Nhìn chung dễ hiểu, phát âm khá rõ nhưng thỉnh thoảng sai âm đơn lẻ; có cố gắng nhấn trọng âm từ dù còn phát âm sai một số từ.
-   - Band 6–8 (B2): Dễ hiểu, phát âm khá rõ và tự nhiên (Band 8 rất rõ và tự nhiên); phát âm rõ hầu hết âm đơn lẻ; đặt trọng âm từ nhìn chung đúng; có nỗ lực với trọng âm câu và ngữ điệu (Band 6 chưa rõ trọng âm câu, Band 7 có cố gắng rõ hơn, Band 8 thể hiện tốt ngữ điệu và trọng âm từ/câu).
-   - Band 9–10 (C1): Dễ hiểu, phát âm rõ ràng các âm, đặt chính xác cả trọng âm từ và trọng âm câu, ngữ điệu phù hợp và linh hoạt để truyền tải sắc thái ý nghĩa.
+   - 0.0–3.5 (Band 2–3 · Chưa đạt B1): Thường khó hiểu hoặc chỉ phát âm được từ/cụm đơn giản, người nghe phải đoán/hỏi lại.
+   - 4.0–4.5 (Band 4 · B1): Phần lớn dễ hiểu, khá rõ nhưng sai nhiều âm đơn lẻ; có cố gắng trọng âm từ dù phát âm sai còn phổ biến.
+   - 5.0–5.5 (Band 5 · B1): Phần lớn dễ hiểu, khá rõ; thỉnh thoảng sai âm đơn lẻ; có cố gắng trọng âm từ dù còn vài từ sai.
+   - 6.0–6.5 (Band 6 · B2): Dễ hiểu, khá rõ và tự nhiên; phát âm rõ hầu hết âm đơn lẻ; đặt đúng trọng âm từ nhưng chưa rõ trọng âm câu; có cố gắng ngữ điệu.
+   - 7.0–7.5 (Band 7 · B2): Dễ hiểu, khá rõ và tự nhiên; đặt tốt trọng âm từ và có nỗ lực trọng âm câu (dù chưa thật chuẩn); có nỗ lực ngữ điệu.
+   - 8.0–8.5 (Band 8 · B2): Rất rõ ràng và tự nhiên; phát âm rõ các âm đơn lẻ; nhìn chung đặt đúng cả trọng âm từ và trọng âm câu; thể hiện tốt ngữ điệu.
+   - 9.0–10.0 (Band 9–10 · C1): Phát âm rõ ràng, đặt chính xác trọng âm từ và trọng âm câu, ngữ điệu tự nhiên và linh hoạt truyền tải sắc thái ý nghĩa.
 
 4. FLUENCY (Độ trôi chảy - 20%):
-   - Band 2–3 (Chưa đạt B1): Chỉ nói được từ/cụm ngắn, ngập ngừng rõ rệt, nhiều lần bắt đầu lại hoặc lặp lại.
-   - Band 4–5 (B1): Giữ được mạch nói dễ hiểu ở chủ đề quen thuộc, nói được câu trả lời có độ dài nhất định nhưng vẫn còn ngập ngừng rõ/một chút để tìm ngữ pháp và từ vựng, có dấu hiệu tự sửa lỗi.
-   - Band 6–8 (B2): Xử lý chủ đề quen thuộc và lạ tương đối thoải mái/dễ dàng với độ trôi chảy tốt và tốc độ khá đều; ngập ngừng tìm từ/ngữ pháp ít gây chú ý (Band 6: chưa quá lộ; Band 7: thỉnh thoảng mới thấy; Band 8: hiếm khi thấy); nói được đoạn dài mạch lạc với ít lần lặp lại hoặc tự sửa lỗi.
-   - Band 9–10 (C1): Thường xuyên nói các đoạn dài với rất ít ngập ngừng, duy trì dòng chảy tự nhiên, dễ dàng, hiếm khi lặp hay sửa lỗi; nếu có dừng lại chủ yếu là để tìm ý cho khái niệm khó.
+   - 0.0–3.5 (Band 2–3 · Chưa đạt B1): Chỉ nói được từ/cụm ngắn, ngập ngừng rõ rệt, nhiều lần dừng lâu, bắt đầu lại hoặc lặp từ.
+   - 4.0–4.5 (Band 4 · B1): Giữ được mạch nói dễ hiểu ở chủ đề quen thuộc nhưng ngập ngừng rõ để tìm từ/ngữ pháp; nói đoạn dài chủ yếu bằng câu đơn.
+   - 5.0–5.5 (Band 5 · B1): Duy trì mạch nói dễ hiểu dù còn một số chỗ ngập ngừng tìm từ/ngữ pháp và có dấu hiệu tự sửa lỗi rõ.
+   - 6.0–6.5 (Band 6 · B2): Xử lý chủ đề tương đối thoải mái; có thể ngập ngừng tìm từ/ngữ pháp nhưng không quá lộ; có chút tự sửa lỗi.
+   - 7.0–7.5 (Band 7 · B2): Nói dễ dàng, trôi chảy tốt và nhịp khá đều; thỉnh thoảng mới thấy ngập ngừng hoặc lặp/tự sửa lỗi.
+   - 8.0–8.5 (Band 8 · B2): Rất trôi chảy, nhịp đều tự nhiên; hiếm khi thấy ngập ngừng, rất ít lặp lại hay tự sửa lỗi.
+   - 9.0–10.0 (Band 9–10 · C1): Thường xuyên nói các đoạn dài rất mượt, hầu như không ngập ngừng/lặp từ; nếu dừng chủ yếu chỉ để sắp xếp ý cho khái niệm khó.
 
 5. DISCOURSE MANAGEMENT (Tổ chức & Phát triển ý - 20%):
-   - Band 2–3 (Chưa đạt B1): Hầu như chưa phát triển được ý hoặc liên quan hạn chế, dựa vào lặp lại đề bài, nối ý bằng từ cơ bản (and, but, because, then).
-   - Band 4–5 (B1): Trả lời đúng trọng tâm, phát triển ý theo dạng liệt kê đơn giản; có cố gắng mở rộng (chi tiết/ví dụ) nhưng còn mơ hồ hoặc lặp ý; dùng từ nối đơn giản khá linh hoạt (Band 5).
-   - Band 6–8 (B2): Phát triển ý đúng trọng tâm tương đối thoải mái/dễ dàng, mở rộng bằng chi tiết và ví dụ phù hợp; Band 6 dùng từ nối phức tạp hơn (đôi khi đánh dấu quan hệ ý chưa thật sắc); Band 7–8 dùng đa dạng từ nối hiệu quả để thể hiện rõ ràng mối quan hệ giữa các ý.
-   - Band 9–10 (C1): Phát triển ý mạch lạc, sâu sắc với chi tiết và ví dụ phong phú, biết kết/chốt ý gọn gàng; lời nói trôi chảy, cấu trúc chặt chẽ, sử dụng nhuần nhuyễn các mô hình tổ chức ý và phương tiện liên kết (cohesive devices).
+   - 0.0–3.5 (Band 2–3 · Chưa đạt B1): Hầu như không phát triển ý hoặc liên quan hạn chế, lặp lại đề bài, chỉ nối bằng and/but/because/then.
+   - 4.0–4.5 (Band 4 · B1): Trả lời đúng trọng tâm theo dạng liệt kê điểm đơn giản, có chút mở rộng nhưng còn lặp ý; dùng từ nối đơn giản.
+   - 5.0–5.5 (Band 5 · B1): Trả lời đúng trọng tâm, phát triển ý theo danh sách điểm, có mở rộng chi tiết/ví dụ nhưng còn hơi chung chung hoặc lặp; dùng linh hoạt từ nối đơn giản.
+   - 6.0–6.5 (Band 6 · B2): Phát triển ý đúng trọng tâm tương đối thoải mái, mở rộng bằng một số chi tiết/ví dụ phù hợp; bắt đầu dùng từ nối phức tạp hơn dù liên kết quan hệ ý đôi chỗ chưa thật sắc.
+   - 7.0–7.5 (Band 7 · B2): Phát triển ý dễ dàng, mở rộng bằng nhiều chi tiết/ví dụ xác đáng; dùng đa dạng từ nối thể hiện rõ quan hệ giữa các ý.
+   - 8.0–8.5 (Band 8 · B2): Phát triển ý mạch lạc, tự nhiên với chi tiết/ví dụ thuyết phục; dùng từ nối đa dạng và hiệu quả cao.
+   - 9.0–10.0 (Band 9–10 · C1): Phát triển ý sâu sắc, mạch lạc với chi tiết/ví dụ phong phú, chốt/kết ý gọn gàng; bố cục chặt chẽ và dùng nhuần nhuyễn cohesive devices.
 
 QUY TẮC ĐẶC BIỆT BẮT BUỘC PHẢI TUÂN THỦ:
 - QUY TẮC 1 (BỎ QUA ĐUÔI CHIA ĐỘNG TỪ "-s", "-es", "-ed" — CHỈ BẮT FINAL SOUND CỐ HỮU CỦA TỪ):
@@ -435,55 +498,42 @@ QUY TẮC ĐẶC BIỆT BẮT BUỘC PHẢI TUÂN THỦ:
   + NHƯNG vẫn lưu ý nhẹ nhàng, mang tính xây dựng nếu học viên nuốt mất final sound CỐ HỮU của từ gốc gây khó phân biệt nghĩa (ví dụ: nice /naɪs/, house /haʊs/, place /pleɪs/, price /praɪs/, office /ˈɔːfɪs/, because /bɪˈkɔːz/, always /ˈɔːlweɪz/, relax /rɪˈlæks/, stress /stres/, bus /bʌs/, class /klæs/, famous /ˈfeɪməs/...).
 - QUY TẮC 2 (TÍNH THEO DẠNG LỖI — KHÔNG CỘNG DỒN LẶP LỖI):
   + Nếu cùng 1 từ bị phát âm chưa chuẩn hoặc cùng 1 dạng lỗi ngữ pháp/Vietlish lặp lại nhiều lần trong bài thì chỉ tính là 1 DẠNG LỖI DUY NHẤT, không trừ điểm lặp lại và chỉ liệt kê 1 lần.
-- QUY TẮC 3 (TÍNH ĐIỂM 5 TIÊU CHÍ & QUY ĐỔI MỨC — KHÔNG HIỆN CON SỐ ĐIỂM CHO HỌC VIÊN):
-  + Chấm 5 điểm thành phần (0.0 – 10.0, bước 0.5) vào "criterion_scores": grammar, vocabulary, pronunciation, fluency, discourse_management.
-  + "internal_score" phải đúng bằng trung bình cộng 5 tiêu chí trên và làm tròn theo bước 0.25 (0.00, 0.25, 0.50, 0.75, ..., 10.00).
-  + Quy đổi "internal_score" sang "estimated_band":
-    * 0.00 – 3.50 : "Chưa đạt B1"
-    * 3.75        : "Xấp xỉ B1"
-    * 4.00 – 5.50 : "Đạt B1"
-    * 5.75        : "Xấp xỉ B2"
-    * 6.00 – 8.50 : "Đạt B2"
-    * 8.75        : "Xấp xỉ C1"
-    * 9.00 – 10.00: "Đạt C1"
-  + TUYỆT ĐỐI KHÔNG viết con số điểm (ví dụ 5.5/10, 6.25 điểm, band 7.5...) trong "overall_comment", "level_assessment", "next_level_tip" hay bất kỳ trường nào trong "criteria" vì học viên chỉ xem mức trình độ (B1/B2/C1) và nhận xét chữ.
+- QUY TẮC 3 (CHẤM DỰA TRÊN BẰNG CHỨNG CỤ THỂ):
+  + Ở mỗi tiêu chí trong "criteria", PHẢI trích dẫn/chỉ rõ dẫn chứng cụ thể từ chính bài nói của học viên (ví dụ: cụm câu phức học viên dùng được, lỗi cấu trúc/Vietlish cụ thể, chỗ mở rộng ý tốt hoặc còn chung chung) để học viên thấy rõ lý do đạt khoảng điểm đó.
 
 PHONG CÁCH NHẬN XÉT MANG TÍNH XÂY DỰNG (CONSTRUCTIVE COACHING):
-- Luôn ghi nhận rõ điểm làm tốt trước tiên (từ phát âm, sự tự tin, từ vựng hay, cấu trúc câu đẹp, đến cách triển khai ý), rồi mới chỉ ra 1–2 điểm ưu tiên cải thiện để tiến lên band tiếp theo (hoặc duy trì phong độ C1).
-- Ở cả 5 mục trong "criteria", mỗi mục viết 2–3 câu rõ ràng: (1) Đánh giá công tâm điểm mạnh đạt được theo chuẩn VSTEP Band Descriptor + (2) Gợi ý cụ thể, tích cực để nâng cấp hơn nữa (nếu đã rất tốt ở mức B2/C1 thì khen ngợi và gợi mở tinh tế chứ không bới móc lỗi vặt).
-- "next_level_tip": Đưa ra 1 lời khuyên hành động thực tế nhất (actionable tip) giúp học viên bước lên trình độ cao hơn (ví dụ: từ B1 lên B2 hoặc từ B2 lên C1).
+- Luôn ghi nhận rõ điểm làm tốt trước tiên (từ phát âm, sự tự tin, từ vựng hay, cấu trúc câu đẹp, đến cách triển khai ý), rồi mới chỉ ra 1–2 điểm ưu tiên cải thiện sát nhất để bật lên khoảng điểm cao hơn.
+- "next_level_tip": Đưa ra 1 lời khuyên hành động thực tế nhất (actionable tip) giúp học viên nâng cấp bài nói lên mức tiếp theo.
 - "language_corrections": Tối đa 8 mục thực sự giá trị. Chỉ điền "category" là 1 trong 4 nhãn: "Ngữ pháp", "Vietlish", "Từ vựng tự nhiên", hoặc "Nâng cấp diễn đạt".
-  + BẮT BUỘC rà soát kỹ từng câu trong VERBATIM TRANSCRIPT: nếu có lỗi sai rõ ràng về cấu trúc câu (thiếu chủ ngữ/động từ, sai động từ khuyết thiếu như "can makes", sai giới từ như "affect to", sai bị động như "get flood", lặp/rối câu...) hoặc lỗi dùng từ/Vietlish (chọn nhầm từ sai nghĩa/không tự nhiên) thì PHẢI liệt kê đầy đủ các lỗi quan trọng nhất, TUYỆT ĐỐI không bỏ sót hay trả về [] khi bài còn lỗi rõ ràng.
+  + BẮT BUỘC rà soát kỹ từng câu trong VERBATIM TRANSCRIPT: nếu có lỗi sai rõ ràng về cấu trúc câu (thiếu chủ ngữ/động từ, sai động từ khuyết thiếu như "can makes", sai giới từ như "affect to", sai bị động như "get flood", sai mạo từ/danh từ số nhiều, lặp/rối câu...) hoặc lỗi dùng từ/Vietlish (chọn nhầm từ sai nghĩa/không tự nhiên) thì PHẢI liệt kê đầy đủ các lỗi quan trọng nhất, TUYỆT ĐỐI không bỏ sót hay trả về [] khi bài còn lỗi rõ ràng.
   + Với bài nói đã sạch lỗi ở mức B2/C1, KHÔNG tự bịa lỗi sai; có thể chọn 1–2 cụm câu hay của học viên để gợi ý "Nâng cấp diễn đạt" mượt hơn/idiomatic hơn nếu hữu ích, hoặc trả về [] nếu thực sự hoàn hảo.
   + "original" BẮT BUỘC phải COPY CHÍNH XÁC NGUYÊN VĂN TỪNG KÝ TỰ (2–10 từ, giữ đúng chính tả/lỗi sai gốc) từ đoạn "VERBATIM TRANSCRIPT" ở trên để hệ thống gạch đỏ/sửa xanh trực tiếp trên văn bản. "corrected" phải phù hợp với trình độ thực tế của học viên (TUYỆT ĐỐI không sửa câu B2/C1 thành câu đơn giản cấp B1).
 - "idea_expansions": Tối đa 2 gợi ý mang tính mở rộng chiều sâu (chi tiết, ví dụ, so sánh hoặc kết nối ý) nếu ý còn hơi mỏng; nếu bài nói đã phát triển ý đầy đủ, mạch lạc ở mức hiện tại thì trả về [].
 - "natural_spoken_version" & "suggested_level": Đặt "suggested_level" là "B1", "B2" hoặc "C1" tương ứng với năng lực thực tế của bài nói (hoặc nhỉnh hơn 1 nấc nhẹ để học viên học hỏi), rồi viết lại phiên bản hoàn chỉnh dựa trên CHÍNH Ý TƯỞNG CỦA HỌC VIÊN ở đúng "suggested_level" đó — giữ nguyên phong thái tự nhiên, KHÔNG hạ cấp câu B2/C1 xuống B1.
 
 NẾU FILE GHI ÂM IM LẶNG, CHỈ CÓ TIẾNG ỒN, HOẶC KHÔNG CÓ TIẾNG ANH:
-- TUYỆT ĐỐI KHÔNG tự nghĩ ra hay bịa đặt nội dung bài nói trong "recognized_transcript" — hãy đặt "recognized_transcript": "".
-- Trả về JSON hợp lệ với các điểm "criterion_scores" = 0, "internal_score": 0, "estimated_band": "Chưa đạt B1", nhắc nhẹ nhàng để học viên kiểm tra micro và ghi âm lại, kèm gợi ý trong "idea_expansions" và "natural_spoken_version".
+- Trả về JSON hợp lệ với tất cả "criterion_ranges" = {"min": 0.0, "max": 0.5}, "estimated_band": "Chưa đạt B1", nhắc nhẹ nhàng để học viên kiểm tra micro và ghi âm lại, kèm gợi ý trong "idea_expansions" và "natural_spoken_version".
 
 TRẢ VỀ DUY NHẤT MỘT JSON HỢP LỆ (không bọc markdown ngoài JSON) theo đúng cấu trúc sau:
 {
-  "criterion_scores": {
-    "grammar": "<số 0.0-10.0 bước 0.5>",
-    "vocabulary": "<số 0.0-10.0 bước 0.5>",
-    "pronunciation": "<số 0.0-10.0 bước 0.5>",
-    "fluency": "<số 0.0-10.0 bước 0.5>",
-    "discourse_management": "<số 0.0-10.0 bước 0.5>"
+  "criterion_ranges": {
+    "grammar": { "min": 6.0, "max": 6.5 },
+    "vocabulary": { "min": 6.0, "max": 6.5 },
+    "pronunciation": { "min": 6.0, "max": 6.5 },
+    "fluency": { "min": 6.0, "max": 6.5 },
+    "discourse_management": { "min": 6.0, "max": 6.5 }
   },
-  "internal_score": "<trung bình cộng 5 tiêu chí trên, làm tròn bước 0.25>",
-  "level_assessment": "Nhận xét ngắn gọn 1 cụm về năng lực thực tế (TUYỆT ĐỐI không ghi điểm số)",
+  "level_assessment": "Nhận xét ngắn gọn 1 cụm về năng lực thực tế (KHÔNG ghi điểm tuyệt đối đơn lẻ)",
   "estimated_band": "Chưa đạt B1 | Xấp xỉ B1 | Đạt B1 | Xấp xỉ B2 | Đạt B2 | Xấp xỉ C1 | Đạt C1",
   "suggested_level": "B1 | B2 | C1",
-  "overall_comment": "2-3 câu nhận xét tổng quan mang tính khích lệ và xây dựng bằng tiếng Việt (TUYỆT ĐỐI không ghi con số điểm): khen rõ điểm nổi bật trước, rồi nêu định hướng cải thiện trọng tâm.",
-  "next_level_tip": "1-2 câu gợi ý bước đi cụ thể nhất để nâng cấp bài nói lên mức tiếp theo (TUYỆT ĐỐI không ghi con số điểm).",
+  "overall_comment": "2-3 câu nhận xét tổng quan công tâm, khích lệ và xây dựng bằng tiếng Việt (KHÔNG ghi con số điểm tuyệt đối đơn lẻ): nêu rõ điểm mạnh thực tế trước, rồi chỉ trọng tâm cần nâng cấp.",
+  "next_level_tip": "1-2 câu gợi ý bước đi cụ thể nhất để nâng cấp bài nói lên khoảng điểm tiếp theo (KHÔNG ghi con số điểm tuyệt đối đơn lẻ).",
   "criteria": {
-    "grammar": "Nhận xét mang tính xây dựng về độ đa dạng và độ chính xác cấu trúc câu theo VSTEP Band Descriptor (bỏ qua đuôi -s/-es/-ed chia động từ).",
-    "vocabulary": "Nhận xét về vốn từ, độ tự nhiên, collocations/idioms và các chỗ Vietlish (nếu có).",
-    "pronunciation": "Nhận xét về độ rõ chữ, dễ hiểu, âm cuối gốc của từ, trọng âm và ngữ điệu.",
-    "fluency": "Nhận xét về độ trôi chảy, tốc độ, nhịp nói, ngập ngừng và khả năng tự sửa lỗi.",
-    "discourse_management": "Nhận xét về độ bám sát đề, cách sắp xếp mạch ý, phát triển chi tiết/ví dụ và từ nối."
+    "grammar": "2-3 câu nhận xét có dẫn chứng cụ thể từ bài nói về độ đa dạng & độ chính xác cấu trúc câu theo VSTEP Band Descriptor (bỏ qua đuôi -s/-es/-ed chia động từ).",
+    "vocabulary": "2-3 câu nhận xét có dẫn chứng cụ thể về vốn từ, độ tự nhiên, collocations/idioms và chỗ Vietlish/lặp từ (nếu có).",
+    "pronunciation": "2-3 câu nhận xét sát ghi nhận audio về độ rõ âm, final sound gốc của từ, trọng âm từ/câu và ngữ điệu.",
+    "fluency": "2-3 câu nhận xét sát ghi nhận audio về độ trôi chảy, tốc độ, nhịp nói, ngập ngừng và khả năng tự sửa lỗi.",
+    "discourse_management": "2-3 câu nhận xét có dẫn chứng về độ bám sát đề, cách sắp xếp mạch ý, phát triển chi tiết/ví dụ và từ nối."
   },
   "pronunciation_fixes": [
     {
@@ -519,6 +569,12 @@ function roundQuarterStep(score: number): number {
   return Math.round(clamped * 4) / 4;
 }
 
+function roundHalfStep(score: number): number {
+  if (!Number.isFinite(score)) return 0;
+  const clamped = Math.max(0, Math.min(10, score));
+  return Math.round(clamped * 2) / 2;
+}
+
 function scoreToBandLabel(score: number): string {
   const r = roundQuarterStep(score);
   if (r >= 9.0) return "Đạt C1";
@@ -530,11 +586,77 @@ function scoreToBandLabel(score: number): string {
   return "Chưa đạt B1";
 }
 
-function stripNumericScores(text: string): string {
+function scoreToRange(score: number): ScoreRange {
+  const r = roundQuarterStep(score);
+  if (r >= 9.5) return { min: 9.5, max: 10.0 };
+  if (r >= 9.0) return { min: 9.0, max: 9.5 };
+  if (r >= 8.75) return { min: 8.5, max: 9.0 };
+  if (r >= 8.0) return { min: 8.0, max: 8.5 };
+  if (r >= 7.5) return { min: 7.5, max: 8.0 };
+  if (r >= 7.0) return { min: 7.0, max: 7.5 };
+  if (r >= 6.5) return { min: 6.5, max: 7.0 };
+  if (r >= 6.0) return { min: 6.0, max: 6.5 };
+  if (r >= 5.75) return { min: 5.5, max: 6.0 };
+  if (r >= 5.0) return { min: 5.0, max: 5.5 };
+  if (r >= 4.5) return { min: 4.5, max: 5.0 };
+  if (r >= 4.0) return { min: 4.0, max: 4.5 };
+  if (r >= 3.75) return { min: 3.5, max: 4.0 };
+  if (r >= 3.0) return { min: 3.0, max: 3.5 };
+  if (r >= 2.5) return { min: 2.5, max: 3.0 };
+  if (r >= 2.0) return { min: 2.0, max: 2.5 };
+  if (r >= 1.5) return { min: 1.5, max: 2.0 };
+  if (r >= 1.0) return { min: 1.0, max: 1.5 };
+  if (r >= 0.5) return { min: 0.5, max: 1.0 };
+  return { min: 0.0, max: 0.5 };
+}
+
+function parseCriterionRange(rawRange: unknown, fallbackScore?: unknown): ScoreRange | null {
+  if (rawRange && typeof rawRange === "object" && !Array.isArray(rawRange)) {
+    const r = rawRange as Record<string, unknown>;
+    const rawMin = Number(r.min);
+    const rawMax = Number(r.max);
+    if (Number.isFinite(rawMin) && Number.isFinite(rawMax)) {
+      const low = roundHalfStep(Math.min(rawMin, rawMax));
+      const high = roundHalfStep(Math.max(rawMin, rawMax));
+      if (high - low === 0.5) {
+        return { min: low, max: high };
+      }
+      const mid = (low + high) / 2;
+      return scoreToRange(mid);
+    }
+  }
+  if (typeof rawRange === "string") {
+    const m = rawRange.match(/(\d+(?:[.,]\d+)?)\s*[-–—]\s*(\d+(?:[.,]\d+)?)/);
+    if (m) {
+      const a = Number(m[1].replace(",", "."));
+      const b = Number(m[2].replace(",", "."));
+      if (Number.isFinite(a) && Number.isFinite(b)) {
+        const low = roundHalfStep(Math.min(a, b));
+        const high = roundHalfStep(Math.max(a, b));
+        if (high - low === 0.5) return { min: low, max: high };
+        return scoreToRange((low + high) / 2);
+      }
+    }
+  }
+  const fb = parseHalfStepScore(fallbackScore);
+  if (fb !== null) {
+    return scoreToRange(fb);
+  }
+  return null;
+}
+
+function clampRangeMidpoint(range: ScoreRange, minMid: number, maxMid: number): ScoreRange {
+  const mid = (range.min + range.max) / 2;
+  const clamped = Math.max(minMid, Math.min(maxMid, mid));
+  return clamped === mid ? range : scoreToRange(clamped);
+}
+
+function stripAbsoluteScores(text: string): string {
   return String(text || "")
-    .replace(/[·\-–—]?\s*\(?\s*\d+([.,]\d+)?\s*\/\s*10\s*\)?/gi, "")
-    .replace(/\(\s*\d+([.,]\d+)?\s*(?:điểm|đ|pts?)\s*\)/gi, "")
-    .replace(/\b(?:band|mức điểm|số điểm)\s*\d+([.,]\d+)?\b/gi, "")
+    // Strip standalone single scores like "6.75/10" or "(7.0/10)" while keeping ranges like "6.5–7.0/10"
+    .replace(/(?<![\d.,]\s*[-–—]\s*)[·]?\s*\(?\s*\b\d+(?:[.,]\d+)?\s*\/\s*10\s*\)?/gi, "")
+    .replace(/\(\s*\d+(?:[.,]\d+)?\s*(?:điểm|đ|pts?)\s*\)/gi, "")
+    .replace(/\b(?:band|mức điểm|số điểm)\s*\d+(?:[.,]\d+)?(?![\s]*[-–—][\s]*\d)\b/gi, "")
     .replace(/\s{2,}/g, " ")
     .trim();
 }
@@ -701,13 +823,21 @@ function parseStage1AudioJson(rawText: string): Stage1AudioAnalysis {
   const transcript = obj.recognized_transcript.trim();
   const hasSpeech =
     typeof obj.has_english_speech === "boolean" ? obj.has_english_speech && transcript.length > 0 : transcript.length > 0;
+  const pronRange = parseCriterionRange(obj.pronunciation_range, obj.pronunciation_band_estimate);
+  const fluRange = parseCriterionRange(obj.fluency_range, obj.fluency_band_estimate);
+  const pronEst = pronRange ? roundQuarterStep((pronRange.min + pronRange.max) / 2) : parseHalfStepScore(obj.pronunciation_band_estimate);
+  const fluEst = fluRange ? roundQuarterStep((fluRange.min + fluRange.max) / 2) : parseHalfStepScore(obj.fluency_band_estimate);
   return {
     recognized_transcript: hasSpeech ? transcript : "",
     has_english_speech: hasSpeech,
-    pronunciation_notes_vi: stripNumericScores(String(obj.pronunciation_notes_vi || "")),
-    fluency_notes_vi: stripNumericScores(String(obj.fluency_notes_vi || "")),
-    pronunciation_band_estimate: parseHalfStepScore(obj.pronunciation_band_estimate),
-    fluency_band_estimate: parseHalfStepScore(obj.fluency_band_estimate),
+    intelligibility: String(obj.intelligibility || "").trim(),
+    hesitation_level: String(obj.hesitation_level || "").trim(),
+    pronunciation_notes_vi: stripAbsoluteScores(String(obj.pronunciation_notes_vi || "")),
+    fluency_notes_vi: stripAbsoluteScores(String(obj.fluency_notes_vi || "")),
+    pronunciation_band_estimate: pronEst,
+    fluency_band_estimate: fluEst,
+    pronunciation_range: pronRange,
+    fluency_range: fluRange,
     pronunciation_fixes: normalizePronFixesList(obj.pronunciation_fixes, 6)
   };
 }
@@ -790,7 +920,12 @@ function buildGeminiGenerationConfig(
       const supportsMinimalLevel =
         lower.includes("flash-lite") || lower === "gemini-3-flash-preview";
       cfg.thinkingConfig = {
-        thinkingLevel: opts.thinkingBudget <= 0 && supportsMinimalLevel ? "minimal" : "low"
+        thinkingLevel:
+          opts.thinkingBudget <= 0 && supportsMinimalLevel
+            ? "minimal"
+            : opts.thinkingBudget >= 2048
+              ? "medium"
+              : "low"
       };
     } else if (isGemini25) {
       const isPro = lower.includes("-pro");
@@ -812,12 +947,17 @@ function parseModelJson(rawText: string): Record<string, unknown> {
     obj.criterion_scores && typeof obj.criterion_scores === "object" && !Array.isArray(obj.criterion_scores)
       ? (obj.criterion_scores as Record<string, unknown>)
       : null;
+  const critRangesObj =
+    obj.criterion_ranges && typeof obj.criterion_ranges === "object" && !Array.isArray(obj.criterion_ranges)
+      ? (obj.criterion_ranges as Record<string, unknown>)
+      : null;
   const hasRealContent =
     (typeof obj.overall_comment === "string" && obj.overall_comment.trim().length > 0) ||
     (typeof obj.estimated_band === "string" && obj.estimated_band.trim().length > 0) ||
     (typeof obj.natural_spoken_version === "string" && obj.natural_spoken_version.trim().length > 0) ||
     Boolean(critObj && Object.values(critObj).some(v => typeof v === "string" && v.trim().length > 0)) ||
-    Boolean(critScoresObj && Object.values(critScoresObj).some(v => typeof v === "number" && Number.isFinite(v)));
+    Boolean(critScoresObj && Object.values(critScoresObj).some(v => typeof v === "number" && Number.isFinite(v))) ||
+    Boolean(critRangesObj && Object.values(critRangesObj).some(v => v && typeof v === "object"));
   if (!hasRealContent) {
     throw new Error("Phản hồi AI thiếu nội dung chấm bài hợp lệ");
   }
@@ -1036,18 +1176,6 @@ async function gradeSingleAttempt(
   const topicTitle = String(options.overrideTopicTitle || att.topic_title || att.topic_id || "Speaking Part 1").trim();
   const promptText = String(options.overridePromptText || att.prompt_text || att.question_id || "").trim();
 
-  let isCorrectionOnlyClass = false;
-  try {
-    const { data: profData } = await admin
-      .from("profiles")
-      .select("full_name")
-      .eq("id", att.user_id)
-      .maybeSingle();
-    isCorrectionOnlyClass = /^\[C1\]\s*/i.test(String(profData?.full_name || "").trim());
-  } catch (_e) {
-    isCorrectionOnlyClass = false;
-  }
-
   const lockNowMs = Date.now();
   const lockNowIso = new Date(lockNowMs).toISOString();
   const submittedMs = new Date(att.submitted_at || att.created_at || lockNowMs).getTime();
@@ -1123,10 +1251,14 @@ async function gradeSingleAttempt(
             attempt_id: att.id,
             recognized_transcript: String(rawCachedStage1.recognized_transcript || "").trim(),
             has_english_speech: Boolean(rawCachedStage1.has_english_speech),
+            intelligibility: String(rawCachedStage1.intelligibility || "").trim(),
+            hesitation_level: String(rawCachedStage1.hesitation_level || "").trim(),
             pronunciation_notes_vi: String(rawCachedStage1.pronunciation_notes_vi || "").trim(),
             fluency_notes_vi: String(rawCachedStage1.fluency_notes_vi || "").trim(),
             pronunciation_band_estimate: parseHalfStepScore(rawCachedStage1.pronunciation_band_estimate),
             fluency_band_estimate: parseHalfStepScore(rawCachedStage1.fluency_band_estimate),
+            pronunciation_range: parseCriterionRange(rawCachedStage1.pronunciation_range, rawCachedStage1.pronunciation_band_estimate),
+            fluency_range: parseCriterionRange(rawCachedStage1.fluency_range, rawCachedStage1.fluency_band_estimate),
             pronunciation_fixes: normalizePronFixesList(rawCachedStage1.pronunciation_fixes, 6)
           }
         : null;
@@ -1698,16 +1830,15 @@ async function gradeSingleAttempt(
       durationSec: Number(att.duration_sec) || 0,
       targetLevel,
       hasAudio: Boolean(usedAudio && stage1Result),
-      audioAnalysis: usedAudio ? stage1Result : null,
-      correctionOnly: isCorrectionOnlyClass
+      audioAnalysis: usedAudio ? stage1Result : null
     });
 
     const s2Call = await callGeminiStage({
       models: gradeModels,
       parts: [{ text: stage2Prompt }],
-      temperature: 0.25,
+      temperature: 0.15,
       maxOutputTokens: 8192,
-      thinkingBudget: 1024,
+      thinkingBudget: 2048,
       perReqTimeoutMs: GEMINI_GRADE_TIMEOUT_MS
     });
 
@@ -1736,6 +1867,23 @@ async function gradeSingleAttempt(
 
     // Khóa chặt recognized_transcript đúng theo Bước 1 (Bước 2 không bao giờ được sửa/bịa transcript)
     const recognizedTranscript = lockedTranscript;
+    const spokenWords = recognizedTranscript
+      .replace(/\[inaudible\]/gi, " ")
+      .trim()
+      .split(/\s+/)
+      .filter(w => /[a-zA-Z]/.test(w));
+    const spokenWordCount = spokenWords.length;
+    const hasSpokenEnglish = Boolean(
+      spokenWordCount >= 2 && (!usedAudio || !stage1Result || stage1Result.has_english_speech)
+    );
+
+    const rawCritRanges = (
+      parsedReview?.criterion_ranges &&
+      typeof parsedReview.criterion_ranges === "object" &&
+      !Array.isArray(parsedReview.criterion_ranges)
+        ? parsedReview.criterion_ranges
+        : {}
+    ) as Record<string, unknown>;
 
     const rawCritScores = (
       parsedReview?.criterion_scores &&
@@ -1745,12 +1893,71 @@ async function gradeSingleAttempt(
         : {}
     ) as Record<string, unknown>;
 
+    const isPart3Attempt =
+      /^part3[-_]/i.test(att.topic_id || "") || /^p3_/i.test(att.question_id || "");
+    const isPart2Attempt =
+      !isPart3Attempt && (/^part2[-_]/i.test(att.topic_id || "") || /^p2_/i.test(att.question_id || ""));
+
+    let criterionRanges: {
+      grammar: ScoreRange | null;
+      vocabulary: ScoreRange | null;
+      pronunciation: ScoreRange | null;
+      fluency: ScoreRange | null;
+      discourse_management: ScoreRange | null;
+    } = {
+      grammar: parseCriterionRange(rawCritRanges.grammar, rawCritScores.grammar),
+      vocabulary: parseCriterionRange(rawCritRanges.vocabulary, rawCritScores.vocabulary),
+      pronunciation: parseCriterionRange(rawCritRanges.pronunciation, rawCritScores.pronunciation),
+      fluency: parseCriterionRange(rawCritRanges.fluency, rawCritScores.fluency),
+      discourse_management: parseCriterionRange(rawCritRanges.discourse_management, rawCritScores.discourse_management)
+    };
+
+    // Bảo vệ tính khách quan: đồng bộ nhẹ tiêu chí Pronunciation/Fluency với ghi nhận nghe trực tiếp ở Bước 1
+    if (hasSpokenEnglish && usedAudio && stage1Result) {
+      const s1Pron = stage1Result.pronunciation_range ||
+        (stage1Result.pronunciation_band_estimate !== null ? scoreToRange(stage1Result.pronunciation_band_estimate) : null);
+      const s1Flu = stage1Result.fluency_range ||
+        (stage1Result.fluency_band_estimate !== null ? scoreToRange(stage1Result.fluency_band_estimate) : null);
+      if (s1Pron && criterionRanges.pronunciation) {
+        const s1Mid = (s1Pron.min + s1Pron.max) / 2;
+        criterionRanges.pronunciation = clampRangeMidpoint(criterionRanges.pronunciation, Math.max(0, s1Mid - 1.25), Math.min(10, s1Mid + 1.25));
+      } else if (s1Pron && !criterionRanges.pronunciation) {
+        criterionRanges.pronunciation = s1Pron;
+      }
+      if (s1Flu && criterionRanges.fluency) {
+        const s1Mid = (s1Flu.min + s1Flu.max) / 2;
+        criterionRanges.fluency = clampRangeMidpoint(criterionRanges.fluency, Math.max(0, s1Mid - 1.25), Math.min(10, s1Mid + 1.25));
+      } else if (s1Flu && !criterionRanges.fluency) {
+        criterionRanges.fluency = s1Flu;
+      }
+    }
+
+    // Bảo vệ tính khách quan khi bài nói im lặng / quá ngắn không đủ dữ liệu
+    if (!hasSpokenEnglish) {
+      const zeroRange: ScoreRange = { min: 0.0, max: 0.5 };
+      criterionRanges = {
+        grammar: zeroRange,
+        vocabulary: zeroRange,
+        pronunciation: zeroRange,
+        fluency: zeroRange,
+        discourse_management: zeroRange
+      };
+    } else if ((!isPart2Attempt && !isPart3Attempt && spokenWordCount < 12) || ((isPart2Attempt || isPart3Attempt) && spokenWordCount < 35)) {
+      // Câu trả lời cực ngắn không thể đạt B2 trở lên ở Fluency & Discourse Management
+      if (criterionRanges.fluency) {
+        criterionRanges.fluency = clampRangeMidpoint(criterionRanges.fluency, 0, 3.75);
+      }
+      if (criterionRanges.discourse_management) {
+        criterionRanges.discourse_management = clampRangeMidpoint(criterionRanges.discourse_management, 0, 3.75);
+      }
+    }
+
     const criterionScores = {
-      grammar: parseHalfStepScore(rawCritScores.grammar),
-      vocabulary: parseHalfStepScore(rawCritScores.vocabulary),
-      pronunciation: parseHalfStepScore(rawCritScores.pronunciation),
-      fluency: parseHalfStepScore(rawCritScores.fluency),
-      discourse_management: parseHalfStepScore(rawCritScores.discourse_management)
+      grammar: criterionRanges.grammar ? roundQuarterStep((criterionRanges.grammar.min + criterionRanges.grammar.max) / 2) : null,
+      vocabulary: criterionRanges.vocabulary ? roundQuarterStep((criterionRanges.vocabulary.min + criterionRanges.vocabulary.max) / 2) : null,
+      pronunciation: criterionRanges.pronunciation ? roundQuarterStep((criterionRanges.pronunciation.min + criterionRanges.pronunciation.max) / 2) : null,
+      fluency: criterionRanges.fluency ? roundQuarterStep((criterionRanges.fluency.min + criterionRanges.fluency.max) / 2) : null,
+      discourse_management: criterionRanges.discourse_management ? roundQuarterStep((criterionRanges.discourse_management.min + criterionRanges.discourse_management.max) / 2) : null
     };
 
     const critScoreValues = [
@@ -1761,6 +1968,7 @@ async function gradeSingleAttempt(
       criterionScores.discourse_management
     ];
     const hasAllFiveCriterionScores = critScoreValues.every((v): v is number => v !== null);
+    const validCritValues = critScoreValues.filter((v): v is number => v !== null);
 
     const rawInternalScore = Number(parsedReview?.internal_score);
     const hasValidScore =
@@ -1769,14 +1977,30 @@ async function gradeSingleAttempt(
       parsedReview?.internal_score !== null &&
       parsedReview?.internal_score !== undefined;
 
-    const roundedScore = hasAllFiveCriterionScores
-      ? roundQuarterStep(critScoreValues.reduce((sum, v) => sum + v, 0) / 5)
-      : hasValidScore
-        ? roundQuarterStep(rawInternalScore)
-        : null;
+    const parsedExplicitOverallRange = parseCriterionRange(parsedReview?.score_range);
 
-    const cleanBandLabel =
-      roundedScore !== null
+    let roundedScore: number | null = !hasSpokenEnglish
+      ? 0.25
+      : hasAllFiveCriterionScores
+        ? roundQuarterStep(critScoreValues.reduce((sum, v) => sum + v, 0) / 5)
+        : validCritValues.length > 0
+          ? roundQuarterStep(validCritValues.reduce((sum, v) => sum + v, 0) / validCritValues.length)
+          : parsedExplicitOverallRange
+            ? roundQuarterStep((parsedExplicitOverallRange.min + parsedExplicitOverallRange.max) / 2)
+            : hasValidScore
+              ? roundQuarterStep(rawInternalScore)
+              : null;
+
+    if (roundedScore !== null && !hasSpokenEnglish) {
+      roundedScore = 0.25;
+    }
+
+    const overallScoreRange: ScoreRange | null =
+      roundedScore !== null ? scoreToRange(roundedScore) : parsedExplicitOverallRange;
+
+    const cleanBandLabel = !hasSpokenEnglish
+      ? "Chưa đạt B1"
+      : roundedScore !== null
         ? scoreToBandLabel(roundedScore)
         : normalizeLevelBandLabel(
             String(parsedReview?.estimated_band || ""),
@@ -1844,27 +2068,27 @@ async function gradeSingleAttempt(
 
     const normalizedReview = {
       recognized_transcript: recognizedTranscript,
-      grading_pipeline: "two_stage_v2",
+      grading_pipeline: "two_stage_v3_range",
       transcribe_model: stage1ModelUsed || (stage1Result ? "cached_stage1" : ""),
       grade_model: s2Call.usedModel || "",
       transcript_source: usedAudio ? "audio" : "browser_fallback",
       audio_fallback_reason: usedAudio ? "" : audioFallbackReason,
-      correction_only: isCorrectionOnlyClass,
-      criterion_scores: isCorrectionOnlyClass ? null : criterionScores,
-      internal_score: isCorrectionOnlyClass ? null : roundedScore,
-      level_assessment: isCorrectionOnlyClass
-        ? ""
-        : stripNumericScores(String(parsedReview?.level_assessment || "")),
-      estimated_band: isCorrectionOnlyClass ? "" : cleanBandLabel,
-      suggested_level: isCorrectionOnlyClass ? "" : cleanSuggestedLevel,
-      overall_comment: stripNumericScores(String(parsedReview?.overall_comment || "")),
-      next_level_tip: stripNumericScores(String(parsedReview?.next_level_tip || "")),
+      correction_only: false,
+      score_range: overallScoreRange,
+      criterion_ranges: criterionRanges,
+      criterion_scores: criterionScores,
+      internal_score: roundedScore,
+      level_assessment: stripAbsoluteScores(String(parsedReview?.level_assessment || "")),
+      estimated_band: cleanBandLabel,
+      suggested_level: cleanSuggestedLevel,
+      overall_comment: stripAbsoluteScores(String(parsedReview?.overall_comment || "")),
+      next_level_tip: stripAbsoluteScores(String(parsedReview?.next_level_tip || "")),
       criteria: {
-        grammar: stripNumericScores(String(rawCriteria.grammar || "")),
-        vocabulary: stripNumericScores(String(rawCriteria.vocabulary || rawCriteria.vocabulary_vietlish || "")),
-        pronunciation: stripNumericScores(String(rawCriteria.pronunciation || rawCriteria.pronunciation_intonation || "")),
-        fluency: stripNumericScores(String(rawCriteria.fluency || "")),
-        discourse_management: stripNumericScores(String(rawCriteria.discourse_management || rawCriteria.coherence_logic || ""))
+        grammar: stripAbsoluteScores(String(rawCriteria.grammar || "")),
+        vocabulary: stripAbsoluteScores(String(rawCriteria.vocabulary || rawCriteria.vocabulary_vietlish || "")),
+        pronunciation: stripAbsoluteScores(String(rawCriteria.pronunciation || rawCriteria.pronunciation_intonation || "")),
+        fluency: stripAbsoluteScores(String(rawCriteria.fluency || "")),
+        discourse_management: stripAbsoluteScores(String(rawCriteria.discourse_management || rawCriteria.coherence_logic || ""))
       },
       pronunciation_fixes: dedupedPronFixes,
       language_corrections: dedupedLangCorrections,

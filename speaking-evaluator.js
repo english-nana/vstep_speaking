@@ -1110,13 +1110,55 @@
 
   function scoreToBandInfo(score) {
     const r = roundQuarterStep(score);
-    if (r >= 9.0) return { levelLabel: "Đạt C1", badgeTone: "c1" };
-    if (r >= 8.75) return { levelLabel: "Xấp xỉ C1", badgeTone: "approx" };
-    if (r >= 6.0) return { levelLabel: "Đạt B2", badgeTone: "b2" };
-    if (r >= 5.75) return { levelLabel: "Xấp xỉ B2", badgeTone: "approx" };
-    if (r >= 4.0) return { levelLabel: "Đạt B1", badgeTone: "b1" };
-    if (r >= 3.75) return { levelLabel: "Xấp xỉ B1", badgeTone: "approx" };
-    return { levelLabel: "Chưa đạt B1", badgeTone: "below" };
+    if (r >= 9.0) return { levelLabel: "Đạt C1", shortLetter: "C1", badgeTone: "c1" };
+    if (r >= 8.75) return { levelLabel: "Xấp xỉ C1", shortLetter: "~C1", badgeTone: "approx" };
+    if (r >= 6.0) return { levelLabel: "Đạt B2", shortLetter: "B2", badgeTone: "b2" };
+    if (r >= 5.75) return { levelLabel: "Xấp xỉ B2", shortLetter: "~B2", badgeTone: "approx" };
+    if (r >= 4.0) return { levelLabel: "Đạt B1", shortLetter: "B1", badgeTone: "b1" };
+    if (r >= 3.75) return { levelLabel: "Xấp xỉ B1", shortLetter: "~B1", badgeTone: "approx" };
+    return { levelLabel: "Chưa đạt B1", shortLetter: "<B1", badgeTone: "below" };
+  }
+
+  function scoreToRange(score) {
+    const r = roundQuarterStep(score);
+    if (r >= 9.5) return { min: 9.5, max: 10.0 };
+    if (r >= 9.0) return { min: 9.0, max: 9.5 };
+    if (r >= 8.75) return { min: 8.5, max: 9.0 };
+    if (r >= 8.0) return { min: 8.0, max: 8.5 };
+    if (r >= 7.5) return { min: 7.5, max: 8.0 };
+    if (r >= 7.0) return { min: 7.0, max: 7.5 };
+    if (r >= 6.5) return { min: 6.5, max: 7.0 };
+    if (r >= 6.0) return { min: 6.0, max: 6.5 };
+    if (r >= 5.75) return { min: 5.5, max: 6.0 };
+    if (r >= 5.0) return { min: 5.0, max: 5.5 };
+    if (r >= 4.5) return { min: 4.5, max: 5.0 };
+    if (r >= 4.0) return { min: 4.0, max: 4.5 };
+    if (r >= 3.75) return { min: 3.5, max: 4.0 };
+    if (r >= 3.0) return { min: 3.0, max: 3.5 };
+    if (r >= 2.5) return { min: 2.5, max: 3.0 };
+    if (r >= 2.0) return { min: 2.0, max: 2.5 };
+    if (r >= 1.5) return { min: 1.5, max: 2.0 };
+    if (r >= 1.0) return { min: 1.0, max: 1.5 };
+    if (r >= 0.5) return { min: 0.5, max: 1.0 };
+    return { min: 0.0, max: 0.5 };
+  }
+
+  function formatScoreRangeText(rangeObj, withScale) {
+    if (!rangeObj || !Number.isFinite(Number(rangeObj.min)) || !Number.isFinite(Number(rangeObj.max))) return "";
+    const low = Number(rangeObj.min).toFixed(1);
+    const high = Number(rangeObj.max).toFixed(1);
+    return withScale === false ? `${low} – ${high}` : `${low} – ${high}/10`;
+  }
+
+  function buildCriterionRanges(critScores) {
+    if (!critScores) return null;
+    const out = {};
+    ["grammar", "vocabulary", "pronunciation", "fluency", "discourse_management"].forEach(k => {
+      if (Number.isFinite(Number(critScores[k]))) {
+        out[k] = scoreToRange(critScores[k]);
+      }
+    });
+    return out;
   }
 
   function evaluate(question, takeObj) {
@@ -1328,7 +1370,10 @@
       }
 
       const finalScore = roundQuarterStep(Math.max(0, Math.min(10, rawScore2)));
-      const { levelLabel, badgeTone } = scoreToBandInfo(finalScore);
+      const { levelLabel, shortLetter, badgeTone } = scoreToBandInfo(finalScore);
+      const scoreRange = scoreToRange(finalScore);
+      const scoreRangeText = formatScoreRangeText(scoreRange, true);
+      const criterionRanges2 = buildCriterionRanges(criterionScores2);
       const timeNote = durationSec ? ` / ${durationSec} giây` : "";
       const notes = [];
       if (errorTypeCount === 0) {
@@ -1341,19 +1386,23 @@
       } else if (badgeTone === "below") {
         notes.push(`Bạn đã có ý trả lời (${wordCount} từ${timeNote}), tuy nhiên cần khắc phục ${errorTypeCount} dạng lỗi bên trên để đạt mức B1.`);
       } else if (badgeTone === "b1" || levelLabel === "Xấp xỉ B1") {
-        notes.push(`Bài nói đạt ${levelLabel} (${wordCount} từ${timeNote}). Để vươn lên B2, bạn có thể bổ sung thêm từ nối đa dạng, mệnh đề quan hệ (which/who/where) và từ vựng tự nhiên hơn.`);
+        notes.push(`Bài nói đạt ${levelLabel} (${scoreRangeText} · ${wordCount} từ${timeNote}). Để vươn lên B2, bạn có thể bổ sung thêm từ nối đa dạng, mệnh đề quan hệ (which/who/where) và từ vựng tự nhiên hơn.`);
       } else if (badgeTone === "c1") {
-        notes.push(`Xuất sắc (${levelLabel} · ${wordCount} từ${timeNote}): lập luận chặt chẽ, từ vựng phong phú và kiểm soát cấu trúc linh hoạt.`);
+        notes.push(`Xuất sắc (${levelLabel} · ${scoreRangeText} · ${wordCount} từ${timeNote}): lập luận chặt chẽ, từ vựng phong phú và kiểm soát cấu trúc linh hoạt.`);
       } else {
-        notes.push(`Rất tốt (${levelLabel} · ${wordCount} từ${timeNote}): trình bày mạch lạc, tự nhiên và biết so sánh hợp lý giữa các lựa chọn.`);
+        notes.push(`Rất tốt (${levelLabel} · ${scoreRangeText} · ${wordCount} từ${timeNote}): trình bày mạch lạc, tự nhiên và biết so sánh hợp lý giữa các lựa chọn.`);
       }
 
       return {
         hasTranscript: true,
         score: finalScore,
-        scoreText: finalScore.toFixed(2),
+        scoreRange,
+        scoreRangeText,
+        scoreText: scoreRangeText,
         criterionScores: criterionScores2,
+        criterionRanges: criterionRanges2,
         levelLabel,
+        shortLetter,
         badgeTone,
         errorTypeCount,
         wordCount,
@@ -1472,7 +1521,10 @@
     }
 
     const finalScore = roundQuarterStep(Math.max(0, Math.min(10, rawScore)));
-    const { levelLabel, badgeTone } = scoreToBandInfo(finalScore);
+    const { levelLabel, shortLetter, badgeTone } = scoreToBandInfo(finalScore);
+    const scoreRange = scoreToRange(finalScore);
+    const scoreRangeText = formatScoreRangeText(scoreRange, true);
+    const criterionRanges1 = buildCriterionRanges(criterionScores1);
 
     const timeNote = durationSec ? ` / ${durationSec} giây` : "";
     const notes = [];
@@ -1488,26 +1540,30 @@
       notes.push(`Bạn đã có ý trả lời (${wordCount} từ${timeNote}), hãy chỉnh ${errorTypeCount} dạng lỗi bên trên để vững vàng ở mức B1.`);
     } else if (badgeTone === "b1" || levelLabel === "Xấp xỉ B1") {
       if (wordCount < 34) {
-        notes.push(`Đạt ${levelLabel} (${wordCount} từ${timeNote}). Để nâng lên B2, hãy mở rộng nhẹ khoảng 35+ từ, thêm từ nối tự nhiên (Honestly / Actually) và mệnh đề quan hệ (which/who/where).`);
+        notes.push(`Đạt ${levelLabel} (${scoreRangeText} · ${wordCount} từ${timeNote}). Để nâng lên B2, hãy mở rộng nhẹ khoảng 35+ từ, thêm từ nối tự nhiên (Honestly / Actually) và mệnh đề quan hệ (which/who/where).`);
       } else if (errorTypeCount > 0) {
-        notes.push(`Đạt ${levelLabel} (${wordCount} từ${timeNote}). Chỉnh nhẹ điểm lỗi bên trên và thêm cụm từ tự nhiên B2 sẽ giúp bạn bật lên mức B2.`);
+        notes.push(`Đạt ${levelLabel} (${scoreRangeText} · ${wordCount} từ${timeNote}). Chỉnh nhẹ điểm lỗi bên trên và thêm cụm từ tự nhiên B2 sẽ giúp bạn bật lên mức B2.`);
       } else {
-        notes.push(`Đạt ${levelLabel} (${wordCount} từ${timeNote}). Bạn đã nói đúng ngữ pháp; hãy thêm 1–2 cụm tự nhiên (Honestly / tend to / , which...) để tiến lên B2.`);
+        notes.push(`Đạt ${levelLabel} (${scoreRangeText} · ${wordCount} từ${timeNote}). Bạn đã nói đúng ngữ pháp; hãy thêm 1–2 cụm tự nhiên (Honestly / tend to / , which...) để tiến lên B2.`);
       }
     } else if (badgeTone === "c1") {
-      notes.push(`Xuất sắc (${levelLabel} · ${wordCount} từ${timeNote}): vốn từ rộng, liên kết tự nhiên và cấu trúc câu linh hoạt.`);
+      notes.push(`Xuất sắc (${levelLabel} · ${scoreRangeText} · ${wordCount} từ${timeNote}): vốn từ rộng, liên kết tự nhiên và cấu trúc câu linh hoạt.`);
     } else if (errorTypeCount > 0) {
-      notes.push(`Tốt (${levelLabel} · ${wordCount} từ${timeNote}). Bạn đã đạt độ linh hoạt mức B2; khắc phục thêm lỗi nhỏ bên trên sẽ giúp bài nói mượt mà hơn nữa.`);
+      notes.push(`Tốt (${levelLabel} · ${scoreRangeText} · ${wordCount} từ${timeNote}). Bạn đã đạt độ linh hoạt mức B2; khắc phục thêm lỗi nhỏ bên trên sẽ giúp bài nói mượt mà hơn nữa.`);
     } else {
-      notes.push(`Rất tốt (${levelLabel} · ${wordCount} từ${timeNote}): trả lời tự nhiên, mạch lạc và dùng được cấu trúc/từ vựng nâng cao.`);
+      notes.push(`Rất tốt (${levelLabel} · ${scoreRangeText} · ${wordCount} từ${timeNote}): trả lời tự nhiên, mạch lạc và dùng được cấu trúc/từ vựng nâng cao.`);
     }
 
     return {
       hasTranscript: true,
       score: finalScore,
-      scoreText: finalScore.toFixed(2),
+      scoreRange,
+      scoreRangeText,
+      scoreText: scoreRangeText,
       criterionScores: criterionScores1,
+      criterionRanges: criterionRanges1,
       levelLabel,
+      shortLetter,
       badgeTone,
       errorTypeCount,
       wordCount,
@@ -1521,10 +1577,18 @@
   function renderFeedbackCardHtml(res, escFn) {
     if (!res) return "";
     const esc = escFn || (s => String(s || ""));
-    // Chỉ hiển thị mức đánh giá cho học viên, không hiển thị điểm số cụ thể
+    // Hiển thị đầy đủ cả điểm chữ và khoảng điểm số (không hiển thị điểm tuyệt đối đơn lẻ)
+    const rangeText =
+      res.scoreRangeText ||
+      (res.scoreRange ? formatScoreRangeText(res.scoreRange, true) : res.score !== null && res.score !== undefined ? formatScoreRangeText(scoreToRange(res.score), true) : "");
     const scorePill =
       res.hasTranscript && res.levelLabel
-        ? `<span class="ai-eval-score-pill tone-${esc(res.badgeTone)}">${esc(res.levelLabel)}</span>`
+        ? `
+          <div class="ai-eval-score-group">
+            <span class="ai-eval-score-pill tone-${esc(res.badgeTone)}">${esc(res.levelLabel)}</span>
+            ${rangeText ? `<span class="ai-eval-range-pill tone-${esc(res.badgeTone)}">${esc(rangeText)}</span>` : ""}
+          </div>
+        `
         : `<span class="ai-eval-score-pill tone-neutral">${esc(res.levelLabel)}</span>`;
 
     if (!res.hasTranscript) {
@@ -1545,6 +1609,30 @@
         </div>
       `;
     }
+
+    const critLabels = [
+      { key: "grammar", label: "Ngữ pháp" },
+      { key: "vocabulary", label: "Từ vựng" },
+      { key: "pronunciation", label: "Phát âm" },
+      { key: "fluency", label: "Trôi chảy" },
+      { key: "discourse_management", label: "Tổ chức ý" }
+    ];
+    const critRanges = res.criterionRanges || buildCriterionRanges(res.criterionScores);
+    const critStripHtml = critRanges
+      ? `
+        <div class="ai-eval-criteria-strip">
+          ${critLabels
+            .map(c => {
+              const rg = critRanges[c.key];
+              if (!rg) return "";
+              const mid = (rg.min + rg.max) / 2;
+              const info = scoreToBandInfo(mid);
+              return `<span class="ai-eval-crit-chip tone-${esc(info.badgeTone)}"><strong>${esc(c.label)}:</strong> ${esc(info.shortLetter)} · ${esc(formatScoreRangeText(rg, false))}</span>`;
+            })
+            .join("")}
+        </div>
+      `
+      : "";
 
     const errorsHtml =
       res.errors && res.errors.length > 0
@@ -1594,6 +1682,7 @@
           </div>
           ${scorePill}
         </div>
+        ${critStripHtml}
         ${errorsHtml}
         ${rewriteHtml}
         ${notesHtml}
@@ -1603,6 +1692,8 @@
 
   window.SpeakingEvaluator = {
     evaluate,
+    scoreToRange,
+    formatScoreRangeText,
     renderFeedbackCardHtml
   };
 })();

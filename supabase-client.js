@@ -708,6 +708,13 @@
     return Math.round(clamped * 4) / 4;
   }
 
+  function roundHalfStep(score) {
+    const n = Number(score);
+    if (!Number.isFinite(n)) return null;
+    const clamped = Math.max(0, Math.min(10, n));
+    return Math.round(clamped * 2) / 2;
+  }
+
   function scoreToBandLabel(score) {
     const r = roundQuarterStep(score);
     if (r === null) return "";
@@ -720,11 +727,107 @@
     return "Chưa đạt B1";
   }
 
+  function scoreToShortLetter(score) {
+    const r = roundQuarterStep(score);
+    if (r === null) return "";
+    if (r >= 9.0) return "C1";
+    if (r >= 8.75) return "~C1";
+    if (r >= 6.0) return "B2";
+    if (r >= 5.75) return "~B2";
+    if (r >= 4.0) return "B1";
+    if (r >= 3.75) return "~B1";
+    return "<B1";
+  }
+
+  function scoreToRange(score) {
+    const r = roundQuarterStep(score);
+    if (r === null) return null;
+    if (r >= 9.5) return { min: 9.5, max: 10.0 };
+    if (r >= 9.0) return { min: 9.0, max: 9.5 };
+    if (r >= 8.75) return { min: 8.5, max: 9.0 };
+    if (r >= 8.0) return { min: 8.0, max: 8.5 };
+    if (r >= 7.5) return { min: 7.5, max: 8.0 };
+    if (r >= 7.0) return { min: 7.0, max: 7.5 };
+    if (r >= 6.5) return { min: 6.5, max: 7.0 };
+    if (r >= 6.0) return { min: 6.0, max: 6.5 };
+    if (r >= 5.75) return { min: 5.5, max: 6.0 };
+    if (r >= 5.0) return { min: 5.0, max: 5.5 };
+    if (r >= 4.5) return { min: 4.5, max: 5.0 };
+    if (r >= 4.0) return { min: 4.0, max: 4.5 };
+    if (r >= 3.75) return { min: 3.5, max: 4.0 };
+    if (r >= 3.0) return { min: 3.0, max: 3.5 };
+    if (r >= 2.5) return { min: 2.5, max: 3.0 };
+    if (r >= 2.0) return { min: 2.0, max: 2.5 };
+    if (r >= 1.5) return { min: 1.5, max: 2.0 };
+    if (r >= 1.0) return { min: 1.0, max: 1.5 };
+    if (r >= 0.5) return { min: 0.5, max: 1.0 };
+    return { min: 0.0, max: 0.5 };
+  }
+
+  function bandLabelToFallbackRange(bandLabel) {
+    const lower = String(bandLabel || "").toLowerCase();
+    if (!lower) return null;
+    if (lower.includes("xấp xỉ c1")) return { min: 8.5, max: 9.0 };
+    if (lower.includes("c1")) return { min: 9.0, max: 10.0 };
+    if (lower.includes("xấp xỉ b2")) return { min: 5.5, max: 6.0 };
+    if (lower.includes("b2")) return { min: 6.0, max: 8.5 };
+    if (lower.includes("chưa đạt")) return { min: 0.0, max: 3.5 };
+    if (lower.includes("xấp xỉ b1")) return { min: 3.5, max: 4.0 };
+    if (lower.includes("b1")) return { min: 4.0, max: 5.5 };
+    return null;
+  }
+
+  function normalizeScoreRange(rawRange, fallbackScore, fallbackBand) {
+    if (rawRange && typeof rawRange === "object" && !Array.isArray(rawRange)) {
+      const a = Number(rawRange.min);
+      const b = Number(rawRange.max);
+      if (Number.isFinite(a) && Number.isFinite(b)) {
+        const low = roundHalfStep(Math.min(a, b));
+        const high = roundHalfStep(Math.max(a, b));
+        if (low !== null && high !== null) {
+          if (high > low) return { min: low, max: high };
+          return scoreToRange(low);
+        }
+      }
+    }
+    if (typeof rawRange === "string") {
+      const m = rawRange.match(/(\d+(?:[.,]\d+)?)\s*[-–—]\s*(\d+(?:[.,]\d+)?)/);
+      if (m) {
+        const a = Number(m[1].replace(",", "."));
+        const b = Number(m[2].replace(",", "."));
+        if (Number.isFinite(a) && Number.isFinite(b)) {
+          const low = roundHalfStep(Math.min(a, b));
+          const high = roundHalfStep(Math.max(a, b));
+          if (low !== null && high !== null) {
+            if (high > low) return { min: low, max: high };
+            return scoreToRange(low);
+          }
+        }
+      }
+    }
+    if (fallbackScore !== null && fallbackScore !== undefined && fallbackScore !== "") {
+      const fromScore = scoreToRange(fallbackScore);
+      if (fromScore) return fromScore;
+    }
+    if (fallbackBand) {
+      return bandLabelToFallbackRange(fallbackBand);
+    }
+    return null;
+  }
+
+  function formatScoreRangeText(rangeObj, withScale) {
+    if (!rangeObj || !Number.isFinite(Number(rangeObj.min)) || !Number.isFinite(Number(rangeObj.max))) return "";
+    const low = Number(rangeObj.min).toFixed(1);
+    const high = Number(rangeObj.max).toFixed(1);
+    return withScale === false ? `${low} – ${high}` : `${low} – ${high}/10`;
+  }
+
   function stripNumericScores(text) {
     return String(text || "")
-      .replace(/[·\-–—]?\s*\(?\s*\d+([.,]\d+)?\s*\/\s*10\s*\)?/gi, "")
-      .replace(/\(\s*\d+([.,]\d+)?\s*(?:điểm|đ|pts?)\s*\)/gi, "")
-      .replace(/\b(?:band|mức điểm|số điểm)\s*\d+([.,]\d+)?\b/gi, "")
+      // Chỉ loại bỏ con số điểm tuyệt đối đơn lẻ (ví dụ 6.75/10, 7.0 điểm), giữ nguyên khoảng điểm như 6.5–7.0/10
+      .replace(/(^|[^\d.,\-–—\s])\s*\(?\s*\b\d+(?:[.,]\d+)?\s*\/\s*10\s*\)?/gi, "$1")
+      .replace(/\(\s*\d+(?:[.,]\d+)?\s*(?:điểm|đ|pts?)\s*\)/gi, "")
+      .replace(/\b(?:band|mức điểm|số điểm)\s*\d+(?:[.,]\d+)?(?![\s]*[-–—][\s]*\d)\b/gi, "")
       .replace(/\s{2,}/g, " ")
       .trim();
   }
@@ -746,14 +849,55 @@
     return cleaned || "";
   }
 
-  function isCorrectionOnlyClass(className) {
-    return String(className || "").trim().toUpperCase() === "C1";
+  function extractReviewGradeInfo(reviewJson) {
+    if (!reviewJson || typeof reviewJson !== "object") {
+      return { band: "", shortLetter: "", range: null, rangeText: "", rangeShort: "", combinedText: "", hasGrade: false };
+    }
+    const rawScore =
+      reviewJson.internal_score !== null &&
+      reviewJson.internal_score !== undefined &&
+      reviewJson.internal_score !== ""
+        ? roundQuarterStep(reviewJson.internal_score)
+        : null;
+    const explicitRange = normalizeScoreRange(reviewJson.score_range, null, "");
+    const effectiveScore =
+      rawScore !== null
+        ? rawScore
+        : explicitRange
+          ? roundQuarterStep((explicitRange.min + explicitRange.max) / 2)
+          : null;
+    const band = formatCleanBandLabel(reviewJson.estimated_band, reviewJson.level_assessment, effectiveScore);
+    const range = normalizeScoreRange(reviewJson.score_range, effectiveScore, band);
+    const rangeText = formatScoreRangeText(range, true);
+    const rangeShort = formatScoreRangeText(range, false);
+    const shortLetter =
+      effectiveScore !== null
+        ? scoreToShortLetter(effectiveScore)
+        : range
+          ? scoreToShortLetter((range.min + range.max) / 2)
+          : "";
+    const combinedText =
+      band && rangeText ? `${band} (${rangeText})` : band || rangeText || "";
+    return {
+      band,
+      shortLetter,
+      range,
+      rangeText,
+      rangeShort,
+      combinedText,
+      hasGrade: Boolean(band || rangeText)
+    };
+  }
+
+  // Tất cả các lớp (kể cả C1) đều hiển thị đầy đủ điểm chữ & khoảng điểm số
+  function isCorrectionOnlyClass(_className) {
+    return false;
   }
 
   function getBandToneClass(bandLabel) {
     const lower = String(bandLabel || "").toLowerCase();
-    if (lower.includes("chưa đạt")) return "band-below";
-    if (lower.includes("xấp xỉ")) return "band-approx";
+    if (lower.includes("chưa đạt") || lower.includes("<b1")) return "band-below";
+    if (lower.includes("xấp xỉ") || lower.startsWith("~")) return "band-approx";
     if (lower.includes("c1")) return "band-achieved band-c1";
     if (lower.includes("b2")) return "band-achieved band-b2";
     return "band-achieved band-b1";
@@ -763,10 +907,6 @@
     if (!reviewJson || typeof reviewJson !== "object") return "";
     const info = meta || {};
     const isTeacherView = Boolean(info.isTeacherView);
-    const hideBandAndScore =
-      Boolean(info.hideBandAndScore) ||
-      isCorrectionOnlyClass(info.studentClass) ||
-      Boolean(reviewJson.correction_only);
     const targetLevel = String(info.targetLevel || "B1").toUpperCase();
     const transcriptSource = String(reviewJson.transcript_source || "").trim();
     const audioFallbackReason = String(reviewJson.audio_fallback_reason || "").trim();
@@ -787,38 +927,29 @@
         ? reviewJson.idea_additions
         : [];
     const criteria = reviewJson.criteria || {};
+    const criterionRanges =
+      reviewJson.criterion_ranges && typeof reviewJson.criterion_ranges === "object"
+        ? reviewJson.criterion_ranges
+        : null;
     const criterionScores =
-      !hideBandAndScore && reviewJson.criterion_scores && typeof reviewJson.criterion_scores === "object"
+      reviewJson.criterion_scores && typeof reviewJson.criterion_scores === "object"
         ? reviewJson.criterion_scores
         : null;
     const naturalVersion = String(reviewJson.natural_spoken_version || reviewJson.revised_version || "").trim();
-    const roundedInternalScore =
-      !hideBandAndScore &&
-      reviewJson.internal_score !== null &&
-      reviewJson.internal_score !== undefined &&
-      reviewJson.internal_score !== ""
-        ? roundQuarterStep(reviewJson.internal_score)
-        : null;
-    const cleanBand = hideBandAndScore
-      ? ""
-      : formatCleanBandLabel(
-          reviewJson.estimated_band,
-          reviewJson.level_assessment,
-          roundedInternalScore
-        );
-    const rawAssessClean = hideBandAndScore ? "" : stripNumericScores(reviewJson.level_assessment);
+    const gradeInfo = extractReviewGradeInfo(reviewJson);
+    const cleanBand = gradeInfo.band;
+    const scoreRangeText = gradeInfo.rangeText;
+    const rawAssessClean = stripNumericScores(reviewJson.level_assessment);
     const cleanOverallComment = stripNumericScores(reviewJson.overall_comment);
     const cleanNextTip = stripNumericScores(reviewJson.next_level_tip);
     const showAssessNote =
-      !hideBandAndScore &&
       rawAssessClean &&
       rawAssessClean.toLowerCase() !== cleanBand.toLowerCase() &&
       rawAssessClean.length > cleanBand.length + 4;
 
     const rawSuggestedLevel = String(reviewJson.suggested_level || "").trim().toUpperCase();
-    const suggestedLevelLabel = hideBandAndScore
-      ? ""
-      : rawSuggestedLevel === "C1" || rawSuggestedLevel === "B2" || rawSuggestedLevel === "B1"
+    const suggestedLevelLabel =
+      rawSuggestedLevel === "C1" || rawSuggestedLevel === "B2" || rawSuggestedLevel === "B1"
         ? rawSuggestedLevel
         : cleanBand.includes("C1")
           ? "C1"
@@ -854,24 +985,29 @@
           ]
     ).filter(item => criteria[item.key]);
 
+    const bandToneCls = getBandToneClass(cleanBand);
+
     return `
       <div class="ai-review-panel">
         <div class="ai-review-summary">
           <div class="ai-review-badges">
             ${
-              hideBandAndScore
-                ? `<span class="ai-level-badge">Chỉnh sửa &amp; Góp ý bài nói</span>`
-                : `
-                  ${cleanBand ? `<span class="ai-band-badge ${getBandToneClass(cleanBand)}">Đánh giá: ${escapeHtml(cleanBand)}</span>` : ""}
-                  <span class="ai-level-badge">Bài luyện: Level ${escapeHtml(targetLevel)}</span>
-                  ${
-                    isTeacherView && roundedInternalScore !== null
-                      ? `<span class="ai-level-badge" style="background:#FEF3C7;color:#92400E;border-color:#D97706;">Điểm quy đổi (GV): ${escapeHtml(roundedInternalScore.toFixed(2))}/10</span>`
-                      : ""
-                  }
-                  ${showAssessNote ? `<span class="ai-assess-text">${escapeHtml(rawAssessClean)}</span>` : ""}
-                `
+              cleanBand
+                ? `<span class="ai-band-badge ${bandToneCls}">Điểm chữ: ${escapeHtml(cleanBand)}</span>`
+                : ""
             }
+            ${
+              scoreRangeText
+                ? `<span class="ai-score-range-badge ${bandToneCls}">Khoảng điểm: ${escapeHtml(scoreRangeText)}</span>`
+                : ""
+            }
+            ${
+              !cleanBand && !scoreRangeText
+                ? `<span class="ai-level-badge">${isTeacherView ? "Bài chấm cũ chưa có điểm — bấm Chấm lại để cập nhật" : "Đang cập nhật điểm chữ &amp; khoảng điểm"}</span>`
+                : ""
+            }
+            <span class="ai-level-badge">Bài luyện: Level ${escapeHtml(targetLevel)}</span>
+            ${showAssessNote ? `<span class="ai-assess-text">${escapeHtml(rawAssessClean)}</span>` : ""}
           </div>
           ${cleanOverallComment ? `<p class="ai-overall-comment">${escapeHtml(cleanOverallComment)}</p>` : ""}
           ${
@@ -886,21 +1022,22 @@
               <div class="ai-criteria-grid">
                 ${criteriaItems
                   .map(item => {
-                    const rawCritScore = criterionScores ? Number(criterionScores[item.scoreKey]) : NaN;
-                    const showCritScore =
-                      isTeacherView &&
-                      criterionScores &&
-                      criterionScores[item.scoreKey] !== null &&
-                      criterionScores[item.scoreKey] !== undefined &&
-                      criterionScores[item.scoreKey] !== "" &&
-                      Number.isFinite(rawCritScore);
+                    const critRange = normalizeScoreRange(
+                      criterionRanges ? criterionRanges[item.scoreKey] : null,
+                      criterionScores ? criterionScores[item.scoreKey] : null,
+                      ""
+                    );
+                    const critMid = critRange ? (critRange.min + critRange.max) / 2 : null;
+                    const critLetter = critMid !== null ? scoreToShortLetter(critMid) : "";
+                    const critBand = critMid !== null ? scoreToBandLabel(critMid) : "";
+                    const critRangeStr = formatScoreRangeText(critRange, true);
                     return `
                     <div class="ai-criteria-item">
                       <div class="ai-criteria-head">
                         <div class="ai-criteria-label">${escapeHtml(item.label)}</div>
                         ${
-                          showCritScore
-                            ? `<span class="ai-criteria-score-tag">${escapeHtml(rawCritScore.toFixed(1))}/10</span>`
+                          critRangeStr
+                            ? `<span class="ai-criteria-score-tag ${getBandToneClass(critBand)}">${critLetter ? `${escapeHtml(critLetter)} · ` : ""}${escapeHtml(critRangeStr)}</span>`
                             : ""
                         }
                       </div>
@@ -1036,7 +1173,7 @@
             ? `
             <details class="ai-revised-details" open>
               <summary class="ai-revised-summary">
-                <span>✨ Phiên bản diễn đạt hoàn chỉnh, tự nhiên (giữ nguyên ý của bạn${!hideBandAndScore && suggestedLevelLabel ? ` · Gợi ý mức ${escapeHtml(suggestedLevelLabel)}` : ""})</span>
+                <span>✨ Phiên bản diễn đạt hoàn chỉnh, tự nhiên (giữ nguyên ý của bạn${suggestedLevelLabel ? ` · Gợi ý mức ${escapeHtml(suggestedLevelLabel)}` : ""})</span>
               </summary>
               <div class="ai-revised-body">
                 <div style="margin-bottom:8px;">“${escapeHtml(naturalVersion)}”</div>
@@ -1075,6 +1212,12 @@
     invokeGradeSpeaking,
     invokeProcessSpeakingQueue,
     isCorrectionOnlyClass,
+    scoreToBandLabel,
+    scoreToShortLetter,
+    scoreToRange,
+    normalizeScoreRange,
+    formatScoreRangeText,
+    extractReviewGradeInfo,
     formatCleanBandLabel,
     getBandToneClass,
     renderSpeakingReviewHtml

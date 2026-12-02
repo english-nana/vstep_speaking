@@ -12,16 +12,16 @@
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Lexend:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=20261201c" />
+  <link rel="stylesheet" href="./styles.css?v=20261202a" />
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
   <div id="teacher-app"></div>
-  <script src="./supabase-config.js?v=20261201c"></script>
-  <script src="./supabase-client.js?v=20261201c"></script>
-  <script src="./travel-data.js?v=20261201c"></script>
-  <script src="./part2-data.js?v=20261201c"></script>
-  <script src="./speaking-evaluator.js?v=20261201c"></script>
+  <script src="./supabase-config.js?v=20261202a"></script>
+  <script src="./supabase-client.js?v=20261202a"></script>
+  <script src="./travel-data.js?v=20261202a"></script>
+  <script src="./part2-data.js?v=20261202a"></script>
+  <script src="./speaking-evaluator.js?v=20261202a"></script>
   <script>
     (function () {
       const TOPICS = window.SPEAKING_TOPICS || [];
@@ -415,13 +415,12 @@
                 : null;
 
             const rj = activeAiReview && activeAiReview.review_json ? activeAiReview.review_json : null;
-            const isC1Student =
-              typeof CLOUD.isCorrectionOnlyClass === "function" &&
-              CLOUD.isCorrectionOnlyClass(parsedProf.className);
-            const evaluatedBand =
-              !isC1Student && rj && !rj.correction_only && typeof CLOUD.formatCleanBandLabel === "function"
-                ? CLOUD.formatCleanBandLabel(rj.estimated_band, rj.level_assessment, rj.internal_score)
-                : "";
+            const gradeInfo =
+              rj && typeof CLOUD.extractReviewGradeInfo === "function"
+                ? CLOUD.extractReviewGradeInfo(rj)
+                : { band: "", rangeText: "", combinedText: "" };
+            const evaluatedBand = gradeInfo.band;
+            const evaluatedScoreRange = gradeInfo.rangeText;
             const hasReadyReview = Boolean(activeAiReview && activeAiReview.status === "ready" && rj);
             const relMs = activeAiReview && activeAiReview.release_at ? new Date(activeAiReview.release_at).getTime() : 0;
             const isReviewReleased = hasReadyReview && relMs > 0 && relMs <= nowMs;
@@ -454,6 +453,7 @@
               prompt: qMeta.prompt,
               targetLevel: String(chosen.target_level || (activeAiReview && activeAiReview.target_level) || "B1").toUpperCase(),
               evaluatedBand,
+              evaluatedScoreRange,
               isOfficiallySubmitted: true,
               isReviewReleased,
               isReviewSeen,
@@ -625,13 +625,12 @@
               } else if (newBrowserTranscript || newAiTranscript) {
                 subObj.transcript = newBrowserTranscript || newAiTranscript;
               }
-              const isC1Sub =
-                typeof CLOUD.isCorrectionOnlyClass === "function" &&
-                CLOUD.isCorrectionOnlyClass(subObj.studentClass);
-              subObj.evaluatedBand =
-                !isC1Sub && rj && !rj.correction_only && typeof CLOUD.formatCleanBandLabel === "function"
-                  ? CLOUD.formatCleanBandLabel(rj.estimated_band, rj.level_assessment, rj.internal_score)
-                  : "";
+              const refreshedGrade =
+                rj && typeof CLOUD.extractReviewGradeInfo === "function"
+                  ? CLOUD.extractReviewGradeInfo(rj)
+                  : { band: "", rangeText: "" };
+              subObj.evaluatedBand = refreshedGrade.band;
+              subObj.evaluatedScoreRange = refreshedGrade.rangeText;
               const relMs = revRes.data.release_at ? new Date(revRes.data.release_at).getTime() : 0;
               subObj.isReviewReleased = Boolean(revRes.data.status === "ready" && rj && relMs > 0 && relMs <= Date.now());
               subObj.isReviewSeen = subObj.isReviewReleased && Boolean(revRes.data.student_seen_at);
@@ -982,7 +981,8 @@
           "Chủ đề",
           "Câu hỏi",
           "Mục tiêu Level",
-          "Đánh giá mức",
+          "Điểm chữ (AI)",
+          "Khoảng điểm số (AI)",
           "Đã đọc bài sửa",
           "Trạng thái nộp",
           "Thời gian nộp",
@@ -1009,9 +1009,8 @@
               sub.topicTitle,
               `Q${sub.questionNum}: ${sub.prompt}`,
               sub.targetLevel || "B1",
-              typeof CLOUD.isCorrectionOnlyClass === "function" && CLOUD.isCorrectionOnlyClass(sub.studentClass)
-                ? ""
-                : sub.evaluatedBand || "",
+              sub.evaluatedBand || "",
+              sub.evaluatedScoreRange || "",
               readLabel,
               sub.isOfficiallySubmitted ? "Đã nộp chính thức" : "Bản nháp",
               sub.submittedAt,
@@ -1351,9 +1350,7 @@
                       statusHtml = `<span style="font-size:12.5px;font-weight:700;color:#92400E;">⏳ Đang trong hàng đợi chấm tự động (trả sau ${RELEASE_HOURS} tiếng).</span>`;
                     }
 
-                    const isC1CorrectionOnly =
-                      typeof CLOUD.isCorrectionOnlyClass === "function" &&
-                      CLOUD.isCorrectionOnlyClass(sub.studentClass);
+                    const bandToneCls = CLOUD.getBandToneClass ? CLOUD.getBandToneClass(sub.evaluatedBand) : "band-achieved";
                     return `
                       <div class="submission-review-card" style="border:2px solid #18181B;box-shadow:3px 3px 0px #18181B;">
                         <div class="submission-review-top">
@@ -1365,11 +1362,16 @@
                               ${escapeHtml(sub.topicTitle)} · Câu ${sub.questionNum}
                             </span>
                             <span style="font-family:var(--font-mono);font-size:11.5px;font-weight:700;color:#27272A;background:#F4F4F5;padding:2px 8px;border-radius:4px;">
-                              ${isC1CorrectionOnly ? formatDuration(sub.durationSec) : `Level ${escapeHtml(sub.targetLevel)} · ${formatDuration(sub.durationSec)}`}
+                              Level ${escapeHtml(sub.targetLevel)} · ${formatDuration(sub.durationSec)}
                             </span>
                             ${
-                              !isC1CorrectionOnly && sub.evaluatedBand
-                                ? `<span class="ai-band-badge ${CLOUD.getBandToneClass ? CLOUD.getBandToneClass(sub.evaluatedBand) : "band-achieved"}">${escapeHtml(sub.evaluatedBand)}</span>`
+                              sub.evaluatedBand
+                                ? `<span class="ai-band-badge ${bandToneCls}">${escapeHtml(sub.evaluatedBand)}</span>`
+                                : ""
+                            }
+                            ${
+                              sub.evaluatedScoreRange
+                                ? `<span class="ai-score-range-badge ${bandToneCls}">${escapeHtml(sub.evaluatedScoreRange)}</span>`
                                 : ""
                             }
                           </div>
@@ -1460,13 +1462,12 @@
                             ? `
                               <details class="teacher-ai-details">
                                 <summary>
-                                  📝 Xem chi tiết bài sửa (${totalFixCount} mục góp ý${!isC1CorrectionOnly ? ` · Level ${escapeHtml(rev.target_level || sub.targetLevel)}${sub.evaluatedBand ? ` · ${escapeHtml(sub.evaluatedBand)}` : ""}` : ""})
+                                  📝 Xem chi tiết bài sửa (${totalFixCount} mục góp ý · Level ${escapeHtml(rev.target_level || sub.targetLevel)}${sub.evaluatedBand ? ` · ${escapeHtml(sub.evaluatedBand)}` : ""}${sub.evaluatedScoreRange ? ` · ${escapeHtml(sub.evaluatedScoreRange)}` : ""})
                                 </summary>
                                 ${CLOUD.renderSpeakingReviewHtml(sub.transcript || "", rj, {
                                   targetLevel: rev.target_level || sub.targetLevel,
                                   isTeacherView: true,
-                                  studentClass: sub.studentClass,
-                                  hideBandAndScore: isC1CorrectionOnly
+                                  studentClass: sub.studentClass
                                 })}
                               </details>
                             `
@@ -1477,7 +1478,7 @@
                           <input
                             type="text"
                             class="form-input grade-score-input"
-                            placeholder="Mức đạt (VD: Xấp xỉ B2)"
+                            placeholder="Điểm chữ & khoảng điểm (VD: Đạt B2 · 6.5–7.0)"
                             value="${escapeHtml(sub.teacherScore)}"
                             id="inp-score-${escapeHtml(sub.attemptId)}"
                           />

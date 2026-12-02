@@ -1022,11 +1022,7 @@
   // HELPERS & STATE ACCESSORS
   // ==========================================================================
   function isCorrectionOnlyStudent() {
-    return Boolean(
-      currentAccount &&
-        typeof CLOUD.isCorrectionOnlyClass === "function" &&
-        CLOUD.isCorrectionOnlyClass(currentAccount.className)
-    );
+    return false;
   }
 
   function getInitials(name) {
@@ -2001,10 +1997,11 @@
             (Array.isArray(rj.pronunciation_fixes) ? rj.pronunciation_fixes.length : 0) +
             (Array.isArray(rj.language_corrections) ? rj.language_corrections.length : 0) +
             (Array.isArray(rj.idea_expansions) ? rj.idea_expansions.length : 0);
-          const cleanBand = isCorrectionOnlyStudent()
-            ? ""
-            : CLOUD.formatCleanBandLabel(rj.estimated_band, rj.level_assessment, rj.internal_score);
-          const bandText = cleanBand ? ` · ${cleanBand}` : "";
+          const gradeInfo =
+            typeof CLOUD.extractReviewGradeInfo === "function"
+              ? CLOUD.extractReviewGradeInfo(rj)
+              : { combinedText: CLOUD.formatCleanBandLabel(rj.estimated_band, rj.level_assessment, rj.internal_score) };
+          const bandText = gradeInfo.combinedText ? ` · ${gradeInfo.combinedText}` : "";
           const title = `${it.qMeta.partLabel} · ${it.qMeta.topicNumber}: ${it.qMeta.topicTitle} · ${it.qMeta.part === "part2" ? "TH" : "Câu"} ${it.qMeta.questionNum}`;
           return `
             <button
@@ -2020,7 +2017,7 @@
               </div>
               <div class="notif-item-title">${escapeHtml(title)}</div>
               <div class="notif-item-sub">
-                ${isCorrectionOnlyStudent() ? `${fixCount} mục góp ý · Xem chi tiết →` : `Level ${escapeHtml(rev.target_level || it.targetLevel)}${escapeHtml(bandText)} · ${fixCount} mục góp ý · Xem chi tiết →`}
+                Level ${escapeHtml(rev.target_level || it.targetLevel)}${escapeHtml(bandText)} · ${fixCount} mục góp ý · Xem chi tiết →
               </div>
             </button>
           `;
@@ -2826,14 +2823,14 @@
                   );
 
                   let statusPillHtml = "";
-                  const correctionOnlyMode = isCorrectionOnlyStudent();
                   if (rev) {
                     const isUnread = !rev.student_seen_at;
                     const rjHist = rev.review_json || {};
-                    const cleanBandHist = correctionOnlyMode
-                      ? ""
-                      : CLOUD.formatCleanBandLabel(rjHist.estimated_band, rjHist.level_assessment, rjHist.internal_score);
-                    const band = cleanBandHist ? ` · ${cleanBandHist}` : "";
+                    const gradeHist =
+                      typeof CLOUD.extractReviewGradeInfo === "function"
+                        ? CLOUD.extractReviewGradeInfo(rjHist)
+                        : { combinedText: CLOUD.formatCleanBandLabel(rjHist.estimated_band, rjHist.level_assessment, rjHist.internal_score) };
+                    const band = gradeHist.combinedText ? ` · ${gradeHist.combinedText}` : "";
                     statusPillHtml = isUnread
                       ? `<span class="tej-card-type-pill is-accent">Mới · Đã có bài sửa${escapeHtml(band)}</span>`
                       : `<span class="tej-status-pill is-done">✓ Đã có bài sửa${escapeHtml(band)}</span>`;
@@ -2852,7 +2849,7 @@
                             ${escapeHtml(it.qMeta.partLabel || "Part 1")} · ${escapeHtml(it.qMeta.topicNumber)} · ${it.qMeta.part === "part2" ? "Tình huống" : "Câu"} ${it.qMeta.questionNum}
                           </span>
                           <span class="tej-card-type-pill" style="background:#FFFFFF;">
-                            ${correctionOnlyMode ? (att ? `Thời lượng ${formatDuration(att.durationSec)}` : "Đã nộp") : `Level ${escapeHtml(it.targetLevel)}${att ? ` · ${formatDuration(att.durationSec)}` : ""}`}
+                            Level ${escapeHtml(it.targetLevel)}${att ? ` · ${formatDuration(att.durationSec)}` : ""}
                           </span>
                           ${statusPillHtml}
                           ${
@@ -2912,23 +2909,21 @@
 
     const releasedReview = getReleasedReview(qId);
     const targetLevel = (releasedReview && releasedReview.target_level) || qData.targetLevel || att.targetLevel || "B1";
-    const correctionOnlyMode = isCorrectionOnlyStudent();
 
     if (releasedReview && typeof CLOUD.renderSpeakingReviewHtml === "function") {
       const relTime = CLOUD.formatDateTime(releasedReview.release_at);
       blocks.push(`
         <div class="speaking-ready-banner">
           <span style="font-weight:800;">
-            ✅ ${correctionOnlyMode ? "Bài sửa Speaking chi tiết đã sẵn sàng" : "Bài chấm &amp; sửa Speaking chi tiết đã sẵn sàng"}${relTime ? ` · Trả lúc ${escapeHtml(relTime)}` : ""}
+            ✅ Bài chấm &amp; sửa Speaking chi tiết đã sẵn sàng${relTime ? ` · Trả lúc ${escapeHtml(relTime)}` : ""}
           </span>
           <span style="font-family:var(--font-mono);font-size:11.5px;font-weight:700;">
-            ${correctionOnlyMode ? `Thời lượng ${formatDuration(att.durationSec)}` : `Thời lượng ${formatDuration(att.durationSec)} · Level ${escapeHtml(targetLevel)}`}
+            Thời lượng ${formatDuration(att.durationSec)} · Level ${escapeHtml(targetLevel)}
           </span>
         </div>
         ${CLOUD.renderSpeakingReviewHtml(att.transcript || "", releasedReview.review_json, {
           targetLevel,
-          studentClass: currentAccount ? currentAccount.className : "",
-          hideBandAndScore: correctionOnlyMode
+          studentClass: currentAccount ? currentAccount.className : ""
         })}
       `);
     } else {
