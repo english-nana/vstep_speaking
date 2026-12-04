@@ -6676,91 +6676,8 @@ button,
 }
 
 /* ==========================================================================
-   PART 1 THEME GROUPS — FILTER BAR, GROUPED SECTIONS & SIDEBAR SUB-GROUPS
+   PART 1 THEME GROUPS — GROUPED SECTIONS & SIDEBAR SUB-GROUPS
    ========================================================================== */
-.p1-group-filter-bar {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 14px 16px;
-  margin-top: -12px;
-  margin-bottom: 24px;
-  background: #FAFAFA;
-  border: 2px solid var(--tej-ink);
-}
-
-.p1-group-filter-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding-top: 6px;
-  font-family: var(--font-display);
-  font-size: 12.5px;
-  font-weight: 800;
-  color: var(--tej-ink);
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.p1-group-filter-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-}
-
-.p1-group-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 6px 11px;
-  border: 1.5px solid var(--tej-ink);
-  border-radius: 0;
-  background: #FFFFFF;
-  color: var(--tej-ink);
-  font-family: var(--font-body);
-  font-size: 12.5px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: transform 0.1s ease, background-color 0.12s ease, box-shadow 0.12s ease;
-}
-
-.p1-group-pill:hover {
-  background: var(--tej-info);
-  transform: translate(-1px, -1px);
-  box-shadow: 2px 2px 0 var(--tej-ink);
-}
-
-.p1-group-pill.active {
-  background: var(--tej-ink);
-  color: #FFFFFF;
-  box-shadow: 2px 2px 0 var(--tej-accent);
-}
-
-.p1-group-pill.is-muted:not(.active) {
-  opacity: 0.45;
-}
-
-.p1-group-pill-count {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 20px;
-  height: 18px;
-  padding: 0 5px;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 800;
-  background: #F4F4F5;
-  color: var(--tej-ink);
-  border: 1px solid rgba(24, 24, 27, 0.2);
-}
-
-.p1-group-pill.active .p1-group-pill-count {
-  background: var(--tej-accent);
-  color: var(--tej-ink);
-  border-color: var(--tej-accent);
-}
-
 .p1-theme-groups-stack {
   display: flex;
   flex-direction: column;
@@ -6951,16 +6868,6 @@ button,
 }
 
 @media (max-width: 680px) {
-  .p1-group-filter-bar {
-    flex-direction: column;
-    gap: 8px;
-    padding: 12px;
-  }
-
-  .p1-group-filter-label {
-    padding-top: 0;
-  }
-
   .p1-theme-header {
     flex-direction: column;
     align-items: flex-start;

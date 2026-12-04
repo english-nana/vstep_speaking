@@ -63,7 +63,6 @@
     sbPart2Collapsed: true,
     sbPart3Collapsed: true,
     hubStatusFilter: "all", // "all" | "todo" | "in_progress" | "done"
-    part1GroupFilter: "all", // "all" | group.id
     part1CollapsedGroups: {},
     sbPart1OpenGroupId: "",
     historyPartFilter: "all", // "all" | "part1" | "part2" | "part3"
@@ -2805,22 +2804,16 @@
 
     const filterKey = state.hubStatusFilter || "all";
     const isPart1 = !isPart2 && !isPart3;
-    const activeP1GroupFilter = isPart1 ? state.part1GroupFilter || "all" : "all";
-    const statusFilteredEntries =
-      filterKey === "all" ? topicEntries : topicEntries.filter(e => e.prog.key === filterKey);
     const visibleEntries =
-      isPart1 && activeP1GroupFilter !== "all"
-        ? statusFilteredEntries.filter(e => e.topic.groupId === activeP1GroupFilter)
-        : statusFilteredEntries;
+      filterKey === "all" ? topicEntries : topicEntries.filter(e => e.prog.key === filterKey);
 
     const p1AllGroups = isPart1 ? buildPart1GroupedList(partTopics) : [];
     const entryByTopicId = {};
-    statusFilteredEntries.forEach(e => {
+    visibleEntries.forEach(e => {
       entryByTopicId[e.topic.id] = e;
     });
     const visibleP1Groups = isPart1
       ? p1AllGroups
-          .filter(g => activeP1GroupFilter === "all" || g.group.id === activeP1GroupFilter)
           .map(({ group, topics }) => ({
             group,
             totalInGroup: topics.length,
@@ -2966,45 +2959,6 @@
           </button>
         </div>
 
-        ${
-          isPart1 && p1AllGroups.length > 0
-            ? `
-            <div class="p1-group-filter-bar" role="group" aria-label="Lọc theo cụm chủ đề Part 1">
-              <div class="p1-group-filter-label">
-                <i class="fas fa-layer-group"></i>
-                <span>Cụm chủ đề:</span>
-              </div>
-              <div class="p1-group-filter-pills">
-                <button
-                  type="button"
-                  class="p1-group-pill ${activeP1GroupFilter === "all" ? "active" : ""}"
-                  data-p1-group-filter="all"
-                >
-                  <span>Tất cả ${p1AllGroups.length} nhóm</span>
-                  <span class="p1-group-pill-count">${statusFilteredEntries.length}</span>
-                </button>
-                ${p1AllGroups
-                  .map(({ group, topics }) => {
-                    const matchCnt = topics.filter(t => Boolean(entryByTopicId[t.id])).length;
-                    return `
-                      <button
-                        type="button"
-                        class="p1-group-pill ${activeP1GroupFilter === group.id ? "active" : ""} ${matchCnt === 0 ? "is-muted" : ""}"
-                        data-p1-group-filter="${escapeHtml(group.id)}"
-                        title="${escapeHtml(group.code)}: ${escapeHtml(group.title)}"
-                      >
-                        <span>${escapeHtml(group.shortTitle || group.title)}</span>
-                        <span class="p1-group-pill-count">${matchCnt}</span>
-                      </button>
-                    `;
-                  })
-                  .join("")}
-              </div>
-            </div>
-          `
-            : ""
-        }
-
         <section>
           <div class="tej-section-head">
             <div class="tej-section-head-main">
@@ -3028,8 +2982,7 @@
                   <div class="p1-theme-groups-stack">
                     ${visibleP1Groups
                       .map(({ group, entries, totalInGroup, doneInGroup }) => {
-                        const isCollapsed =
-                          activeP1GroupFilter === "all" && Boolean(state.part1CollapsedGroups[group.id]);
+                        const isCollapsed = Boolean(state.part1CollapsedGroups[group.id]);
                         return `
                           <div class="p1-theme-section ${isCollapsed ? "is-collapsed" : ""}">
                             <button
@@ -4677,7 +4630,6 @@
         else if (state.isPreparingMic) forceCleanupActiveRecordingResources();
         state.selectedPart = partId;
         state.hubStatusFilter = "all";
-        if (partId === "part1") state.part1GroupFilter = "all";
         state.view = "part-topics";
         state.prevDashboardView = "part-topics";
         syncSidebarAccordionForPart(partId);
@@ -4696,27 +4648,11 @@
       };
     });
 
-    document.querySelectorAll("[data-p1-group-filter]").forEach(btn => {
-      btn.onclick = () => {
-        const gid = btn.getAttribute("data-p1-group-filter") || "all";
-        state.part1GroupFilter = gid;
-        if (gid !== "all") {
-          state.part1CollapsedGroups[gid] = false;
-        }
-        renderApp();
-      };
-    });
-
     document.querySelectorAll("[data-toggle-p1-group]").forEach(btn => {
       btn.onclick = () => {
         const gid = btn.getAttribute("data-toggle-p1-group");
         if (!gid) return;
-        if (state.part1GroupFilter !== "all") {
-          state.part1GroupFilter = "all";
-          state.part1CollapsedGroups[gid] = false;
-        } else {
-          state.part1CollapsedGroups[gid] = !state.part1CollapsedGroups[gid];
-        }
+        state.part1CollapsedGroups[gid] = !state.part1CollapsedGroups[gid];
         renderApp();
       };
     });
