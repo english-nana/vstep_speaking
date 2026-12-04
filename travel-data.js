@@ -1589,165 +1589,165 @@ window.SPEAKING_TOPICS = [
         num: 1,
         prompt: "What is the weather like in your hometown?",
         analysis: {
-          questionType: "Câu hỏi mô tả thời tiết ('What is the weather like...'). Áp dụng công thức A-R-E (Answer → Example → Feeling).",
-          tense: "Hiện tại đơn ('The weather in my hometown is...' / 'Well, the weather...').",
-          length: "3 câu ngắn gọn (~33–39 từ), dùng các tính từ thời tiết quen thuộc."
+          questionType: "Câu hỏi mô tả thời tiết ('What is the weather like...'). Nêu đặc trưng thời tiết thất thường, cho ví dụ mưa bất chợt rồi chia sẻ cảm nhận thật.",
+          tense: "Hiện tại đơn ('is', 'have', 'catches', 'get') kết hợp Hiện tại hoàn thành ('it's been sunny') và động từ khuyết thiếu ('can rain', 'might get sick').",
+          length: "3–4 câu mạch lạc (B1 ~38 từ | B2 ~62 từ), tập trung vào thời tiết miền Nam nắng mưa thất thường."
         },
         pitfalls: [
-          "Phát âm: Dễ đọc sai từ 'humid' (/ˈhjuːmɪd/ — có âm /j/, không đọc 'hu-mít'), 'pleasant' (/ˈpleznt/ — vần /e/, KHÔNG đọc 'pờ-li-zần'), 'showers' (/ˈʃaʊərz/) và cụm /θs/ ở 'months' (/mʌnθs/).",
-          "Ngữ pháp: Không giữ từ 'like' khi trả lời câu 'What is the weather like?' (đúng: 'The weather is usually hot and sunny', sai: 'The weather is like hot').",
-          "Ngữ pháp: Luôn có chủ ngữ 'it' khi mô tả thời tiết ('it is very warm at noon', 'it gets cooler') và chia động từ số ít sau 'air' ('the cool air makes / feels')."
+          "Phát âm: Dễ đọc sai 'unpredictable' (/ˌʌnprɪˈdɪktəbl/ — nhấn âm 3), 'showers' (/ˈʃaʊərz/), 'soaked' (/soʊkt/ — âm cuối /t/, 1 âm tiết), 'afterwards' (/ˈæftərwərdz/) và 'caught' (/kɔːt/).",
+          "Ngữ pháp: Không giữ từ 'like' khi trả lời 'What is the weather like?' (đúng: 'It's quite unpredictable', sai: 'It is like unpredictable'); dùng đúng cấu trúc 'get caught in the rain' và 'get completely soaked'.",
+          "Ngữ pháp: Chia động từ số ít sau 'the sudden rain' ('catches me off guard'); dùng tính từ 'sick' sau 'get' ('might get sick afterwards', không dùng danh từ 'sickness')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A (Trả lời thẳng đặc trưng thời tiết)",
-                text: "The weather in my hometown is usually hot and sunny."
+                label: "A (Nhận xét ngắn đặc trưng thời tiết)",
+                text: "It's quite unpredictable."
               },
               {
-                label: "E (Ví dụ sáng/trưa và tối - For example)",
-                text: "For example, it is very warm at noon, and it gets cooler in the evening."
+                label: "E (Ví dụ sự thay đổi bất ngờ)",
+                text: "Trời có thể đổ mưa đột ngột ngay cả khi đang nắng: It can rain suddenly even when it's sunny."
               },
               {
-                label: "Cảm xúc (Chốt câu)",
-                text: "The cool air at night makes me feel good."
+                label: "Cảm nhận & Hệ quả (get caught in the rain + might get sick)",
+                text: "Không thích kiểu thời tiết này vì thỉnh thoảng bị mắc mưa, bị ướt và cảm giác dễ bị ốm sau đó."
               }
             ],
             modelAnswer:
-              "The weather in my hometown is usually <strong>hot and sunny</strong>. For example, it is very warm at noon, and it gets <strong>cooler in the evening</strong>. The cool air at night makes me <strong>feel good</strong>.",
+              "It's quite <strong>unpredictable</strong>. It can <strong>rain suddenly</strong> even when it's sunny. I really don't like <strong>this kind of weather</strong> because I sometimes <strong>get caught in the rain</strong>, <strong>get wet</strong> and I <strong>feel like</strong> I <strong>might get sick</strong> <strong>afterwards</strong>.",
             vocab: [
               {
-                word: "hot and sunny",
-                ipa: "/hɒt ænd ˈsʌni/",
-                pos: "adj. phr.",
-                meaning: "nóng và nhiều nắng",
-                example: "The weather in my hometown is usually <strong>hot and sunny</strong>."
+                word: "unpredictable",
+                ipa: "/ˌʌnprɪˈdɪktəbl/",
+                pos: "adj.",
+                meaning: "khó đoán, thay đổi thất thường",
+                example: "The weather in my hometown is quite <strong>unpredictable</strong>."
               },
               {
-                word: "cooler in the evening",
-                ipa: "/ˈkuːlər ɪn ði ˈiːvnɪŋ/",
-                pos: "phr.",
-                meaning: "mát mẻ hơn vào buổi tối",
-                example: "It is warm at noon, and it gets <strong>cooler in the evening</strong>."
-              },
-              {
-                word: "feel good",
-                ipa: "/fiːl ɡʊd/",
+                word: "rain suddenly",
+                ipa: "/reɪn ˈsʌdnli/",
                 pos: "v. phr.",
-                meaning: "cảm thấy dễ chịu, thoải mái",
-                example: "The cool air at night makes me <strong>feel good</strong>."
+                meaning: "đổ mưa đột ngột",
+                example: "It can <strong>rain suddenly</strong> even on a bright afternoon."
               },
               {
-                word: "warm at noon",
-                ipa: "/wɔːrm æt nuːn/",
-                pos: "phr.",
-                meaning: "ấm / nóng vào buổi trưa",
-                example: "It is quite <strong>warm at noon</strong> in summer."
-              },
-              {
-                word: "windy",
-                ipa: "/ˈwɪndi/",
-                pos: "adj.",
-                meaning: "có nhiều gió",
-                example: "By the river, it is often <strong>windy</strong>."
-              },
-              {
-                word: "cloudy",
-                ipa: "/ˈklaʊdi/",
-                pos: "adj.",
-                meaning: "nhiều mây, âm u",
-                example: "Before it rains, the sky looks very <strong>cloudy</strong>."
-              },
-              {
-                word: "light rain",
-                ipa: "/laɪt reɪn/",
+                word: "this kind of weather",
+                ipa: "/ðɪs kaɪnd əv ˈweðər/",
                 pos: "n. phr.",
-                meaning: "mưa nhẹ, mưa phùn",
-                example: "Sometimes we get a <strong>light rain</strong> in the afternoon."
+                meaning: "kiểu thời tiết này",
+                example: "I really don't like <strong>this kind of weather</strong> when I travel."
               },
               {
-                word: "cold in winter",
-                ipa: "/koʊld ɪn ˈwɪntər/",
-                pos: "phr.",
-                meaning: "lạnh vào mùa đông",
-                example: "Northern towns get very <strong>cold in winter</strong>."
+                word: "get caught in the rain",
+                ipa: "/ɡet kɔːt ɪn ðə reɪn/",
+                pos: "v. phr.",
+                meaning: "bị mắc mưa bất chợt",
+                example: "I forgot my raincoat and <strong>got caught in the rain</strong>."
+              },
+              {
+                word: "get wet",
+                ipa: "/ɡet wet/",
+                pos: "v. phr.",
+                meaning: "bị ướt",
+                example: "Bring an umbrella so you don't <strong>get wet</strong>."
+              },
+              {
+                word: "feel like",
+                ipa: "/fiːl laɪk/",
+                pos: "v. phr.",
+                meaning: "cảm thấy như là",
+                example: "After walking in the rain, I <strong>feel like</strong> I'm catching a cold."
+              },
+              {
+                word: "might get sick",
+                ipa: "/maɪt ɡet sɪk/",
+                pos: "v. phr.",
+                meaning: "có thể bị ốm",
+                example: "If you stay in wet clothes too long, you <strong>might get sick</strong>."
+              },
+              {
+                word: "afterwards",
+                ipa: "/ˈæftərwərdz/",
+                pos: "adv.",
+                meaning: "sau đó",
+                example: "I got soaked and felt really tired <strong>afterwards</strong>."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A (Mở đầu tự nhiên - Well)",
-                text: "Well, the weather in my hometown is mostly hot and humid all year round."
+                label: "A (Giới thiệu vùng miền + đặc trưng thời tiết)",
+                text: "My hometown is in the South of Vietnam, so the weather is quite unpredictable."
               },
               {
-                label: "E (Ví dụ cụ thể - For example)",
-                text: "Buổi chiều nhiều nắng và có mưa rào bất chợt (sudden showers) vào mùa mưa."
+                label: "E (Ví dụ mưa rào bất chợt - sudden showers)",
+                text: "Thường có những cơn mưa rào bất chợt (sudden showers) ngay cả khi mới nắng chỉ vài phút trước đó (just a few minutes earlier)."
               },
               {
-                label: "Cảm xúc (Mệnh đề when + cool and pleasant)",
-                text: "Yêu thích buổi tối khi không khí mát mẻ và dễ chịu."
+                label: "Cảm xúc & Hệ quả (To be honest + catches me off guard + completely soaked)",
+                text: "Thú thật rất ghét kiểu thời tiết này vì mưa bất chợt hay làm mình trở tay không kịp, bị ướt sũng và cảm giác dễ bị ốm sau đó."
               }
             ],
             modelAnswer:
-              "<strong>Well</strong>, the weather in my hometown is mostly <strong>hot and humid</strong> all year round. For example, afternoons are quite sunny, and we often get <strong>sudden showers</strong> in the rainy months. I love evenings when the air feels <strong>cool and pleasant</strong>.",
+              "My hometown is in <strong>the South of Vietnam</strong>, so the weather is quite unpredictable. We often have <strong>sudden showers</strong>, even when it's been sunny <strong>just a few minutes earlier</strong>. <strong>To be honest</strong>, I really hate this kind of weather because the <strong>sudden rain</strong> often <strong>catches me off guard</strong>. Sometimes, I get <strong>completely soaked</strong>, and I feel like I might <strong>get sick</strong> afterwards.",
             vocab: [
               {
-                word: "hot and humid",
-                ipa: "/hɒt ænd ˈhjuːmɪd/",
-                pos: "adj. phr.",
-                meaning: "nóng và ẩm",
-                example: "The weather in my hometown is mostly <strong>hot and humid</strong>."
+                word: "the South of Vietnam",
+                ipa: "/ðə saʊθ əv ˌvjetˈnæm/",
+                pos: "n. phr.",
+                meaning: "miền Nam Việt Nam",
+                example: "My hometown is in <strong>the South of Vietnam</strong>, where it is warm all year."
               },
               {
                 word: "sudden showers",
                 ipa: "/ˈsʌdn ˈʃaʊərz/",
                 pos: "n. phr.",
                 meaning: "những cơn mưa rào bất chợt",
-                example: "We often get <strong>sudden showers</strong> in the rainy months."
+                example: "We often have <strong>sudden showers</strong> in the late afternoon."
               },
               {
-                word: "cool and pleasant",
-                ipa: "/kuːl ænd ˈpleznt/",
-                pos: "adj. phr.",
-                meaning: "mát mẻ và dễ chịu",
-                example: "Evenings feel really <strong>cool and pleasant</strong>."
+                word: "just a few minutes earlier",
+                ipa: "/dʒʌst ə fjuː ˈmɪnɪts ˈɜːrliər/",
+                pos: "adv. phr.",
+                meaning: "chỉ vài phút trước đó",
+                example: "It started pouring even though it was sunny <strong>just a few minutes earlier</strong>."
               },
               {
-                word: "unpredictable",
-                ipa: "/ˌʌnprɪˈdɪktəbl/",
-                pos: "adj.",
-                meaning: "khó đoán, thay đổi thất thường",
-                example: "Rainy season weather can be quite <strong>unpredictable</strong>."
-              },
-              {
-                word: "scorching hot",
-                ipa: "/ˈskɔːrtʃɪŋ hɒt/",
-                pos: "adj. phr.",
-                meaning: "nóng như đổ lửa",
-                example: "In April, the sun is <strong>scorching hot</strong> at midday."
-              },
-              {
-                word: "chilly at night",
-                ipa: "/ˈtʃɪli æt naɪt/",
+                word: "to be honest",
+                ipa: "/tuː bi ˈɑːnɪst/",
                 pos: "phr.",
-                meaning: "se lạnh vào ban đêm",
-                example: "Mountain towns get a bit <strong>chilly at night</strong>."
+                meaning: "thành thật mà nói",
+                example: "<strong>To be honest</strong>, I really dislike unpredictable rain."
               },
               {
-                word: "gentle breeze",
-                ipa: "/ˈdʒentl briːz/",
+                word: "sudden rain",
+                ipa: "/ˈsʌdn reɪn/",
                 pos: "n. phr.",
-                meaning: "cơn gió nhẹ dịu mát",
-                example: "A <strong>gentle breeze</strong> makes evening walks enjoyable."
+                meaning: "cơn mưa bất chợt",
+                example: "The <strong>sudden rain</strong> made traffic slow down quickly."
               },
               {
-                word: "tropical weather",
-                ipa: "/ˈtrɒpɪkl ˈweðər/",
-                pos: "n. phr.",
-                meaning: "thời tiết nhiệt đới",
-                example: "My hometown has warm <strong>tropical weather</strong> all year."
+                word: "catches me off guard",
+                ipa: "/ˈkætʃɪz miː ɔːf ɡɑːrd/",
+                pos: "idiom",
+                meaning: "làm tôi bất ngờ, trở tay không kịp",
+                example: "The sudden rain often <strong>catches me off guard</strong> on my way home."
+              },
+              {
+                word: "completely soaked",
+                ipa: "/kəmˈpliːtli soʊkt/",
+                pos: "adj. phr.",
+                meaning: "ướt sũng, ướt hoàn toàn",
+                example: "Without a raincoat, I easily get <strong>completely soaked</strong>."
+              },
+              {
+                word: "get sick",
+                ipa: "/ɡet sɪk/",
+                pos: "v. phr.",
+                meaning: "bị ốm, bị cảm",
+                example: "Getting caught in heavy rain can make me <strong>get sick</strong> afterwards."
               }
             ]
           }
@@ -1758,165 +1758,165 @@ window.SPEAKING_TOPICS = [
         num: 2,
         prompt: "What kind of weather do you like most? Why?",
         analysis: {
-          questionType: "Câu hỏi sở thích kèm lý do (Dạng 3: 'What kind of... Why?'). Áp dụng 'I like... because...' (B1) hoặc 'Honestly, I usually go for...' (B2) + A-R-E.",
-          tense: "Hiện tại đơn.",
-          length: "3 câu ngắn gọn (~34–38 từ), trả lời thẳng kiểu thời tiết, lý do, ví dụ và cảm xúc."
+          questionType: "Câu hỏi sở thích kèm lý do ('What kind of weather do you like most? Why?'). Nêu rõ kiểu thời tiết mát mẻ, giải thích vì sao phù hợp hoạt động ngoài trời và đưa ví dụ cụ thể.",
+          tense: "Hiện tại đơn ('like', 'enjoy', 'is', 'can hang out', 'makes').",
+          length: "3–4 câu mạch lạc (B1 ~33 từ | B2 ~54 từ), dùng ví dụ gần gũi như đi chơi cùng bạn bè hoặc đi du lịch."
         },
         pitfalls: [
-          "Phát âm: Không đọc chữ 'h' đầu từ 'honestly' (/ˈɑːnəstli/ — âm 'h' câm), đọc rõ âm /z/ cuối từ 'ease' (/iːz/), 'cafes' (/kæˈfeɪz/) và đọc đúng 'unwind' (/ʌnˈwaɪnd/ — nhấn âm 2, vần /aɪ/, không đọc 'ăn-win').",
-          "Ngữ pháp: Sau 'without' phải dùng V-ing ('without feeling tired', tránh 'without feel tired'); sau 'make + O' dùng V nguyên mẫu ('makes me feel very happy / at ease', tránh 'makes me to feel').",
-          "Ngữ pháp: Giữ đúng giới từ địa điểm ('in the park', 'at outdoor cafes') và dùng 'it is easy to + V' ('it is easy to go outside')."
+          "Phát âm: Dễ đọc sai 'comfortable' (/ˈkʌmftəbl/ — chỉ đọc 3 âm tiết), 'especially' (/ɪˈspeʃəli/ — nhấn âm 2), 'enjoyable' (/ɪnˈdʒɔɪəbl/) và 'worrying' (/ˈwɜːriɪŋ/).",
+          "Ngữ pháp: Sau giới từ 'without' phải dùng V-ing ('without worrying about rain / heavy rain', tránh 'without worry'); dùng đúng cụm 'go on a trip' (không nói 'go a trip').",
+          "Ngữ pháp: Dùng 'make + O + adj' ('makes outdoor activities much more enjoyable') và đặt 'the most' ở cuối mệnh đề ('I enjoy cool and dry weather the most')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A + R (Thời tiết thích nhất + Lý do)",
-                text: "I like cool and sunny weather the most because it is easy to go outside."
+                label: "A + R (Chọn thời tiết mát mẻ + Lý do)",
+                text: "I like cool weather because it's comfortable and not too hot."
               },
               {
-                label: "E (Ví dụ hoạt động - For example)",
-                text: "For example, I can walk in the park or drink coffee with my friends."
+                label: "Mở rộng lợi ích (great for outdoor activities)",
+                text: "Khẳng định kiểu thời tiết này cũng rất tuyệt cho các hoạt động ngoài trời (great for outdoor activities)."
               },
               {
-                label: "Cảm xúc (Chốt câu)",
-                text: "It always makes me feel very happy."
+                label: "E (Ví dụ cụ thể - hang out / go on a trip)",
+                text: "Có thể đi chơi cùng bạn bè hoặc đi du lịch mà không phải lo trời mưa (without worrying about rain)."
               }
             ],
             modelAnswer:
-              "I like <strong>cool and sunny weather</strong> the most because it is easy to <strong>go outside</strong>. For example, I can walk in the park or drink coffee with my friends. It always makes me <strong>feel very happy</strong>.",
+              "I like <strong>cool weather</strong> because it's <strong>comfortable</strong> and <strong>not too hot</strong>. It's also <strong>great for</strong> <strong>outdoor activities</strong>. I can <strong>hang out with my friends</strong> or <strong>go on a trip</strong> <strong>without worrying about</strong> rain.",
             vocab: [
               {
-                word: "cool and sunny weather",
-                ipa: "/kuːl ænd ˈsʌni ˈweðər/",
+                word: "cool weather",
+                ipa: "/kuːl ˈweðər/",
                 pos: "n. phr.",
-                meaning: "thời tiết mát mẻ và có nắng",
-                example: "I like <strong>cool and sunny weather</strong> the most."
+                meaning: "thời tiết mát mẻ",
+                example: "I like <strong>cool weather</strong> because it feels very pleasant."
               },
               {
-                word: "go outside",
-                ipa: "/ɡoʊ ˈaʊtsaɪd/",
-                pos: "v. phr.",
-                meaning: "đi ra ngoài trời",
-                example: "It is very easy to <strong>go outside</strong> when the sky is cool."
-              },
-              {
-                word: "feel very happy",
-                ipa: "/fiːl ˈveri ˈhæpi/",
-                pos: "v. phr.",
-                meaning: "cảm thấy rất vui vẻ",
-                example: "Nice weather always makes me <strong>feel very happy</strong>."
-              },
-              {
-                word: "cool wind",
-                ipa: "/kuːl wɪnd/",
-                pos: "n. phr.",
-                meaning: "gió mát",
-                example: "I love walking when there is a <strong>cool wind</strong>."
-              },
-              {
-                word: "cold days",
-                ipa: "/koʊld deɪz/",
-                pos: "n. phr.",
-                meaning: "những ngày trời lạnh",
-                example: "On <strong>cold days</strong>, I like eating hot soup."
-              },
-              {
-                word: "ride a motorbike",
-                ipa: "/raɪd ə ˈmoʊtərbaɪk/",
-                pos: "v. phr.",
-                meaning: "chạy xe máy",
-                example: "It is nice to <strong>ride a motorbike</strong> without rain."
+                word: "comfortable",
+                ipa: "/ˈkʌmftəbl/",
+                pos: "adj.",
+                meaning: "thoải mái, dễ chịu",
+                example: "The temperature in autumn is really <strong>comfortable</strong>."
               },
               {
                 word: "not too hot",
                 ipa: "/nɒt tuː hɒt/",
                 pos: "phr.",
-                meaning: "không quá nóng bức",
-                example: "I love days that are <strong>not too hot</strong>."
+                meaning: "không quá nóng",
+                example: "I love days that are breezy and <strong>not too hot</strong>."
               },
               {
-                word: "eat hot pot",
-                ipa: "/iːt hɒt pɒt/",
+                word: "great for",
+                ipa: "/ɡreɪt fɔːr/",
+                pos: "adj. phr.",
+                meaning: "rất tuyệt vời, phù hợp cho",
+                example: "Cool and sunny days are <strong>great for</strong> walking outside."
+              },
+              {
+                word: "outdoor activities",
+                ipa: "/ˈaʊtdɔːr ækˈtɪvətiz/",
+                pos: "n. phr.",
+                meaning: "các hoạt động ngoài trời",
+                example: "Nice weather is great for <strong>outdoor activities</strong> like picnics."
+              },
+              {
+                word: "hang out with my friends",
+                ipa: "/hæŋ aʊt wɪð maɪ frendz/",
                 pos: "v. phr.",
-                meaning: "ăn lẩu",
-                example: "Friends love to <strong>eat hot pot</strong> in cool weather."
+                meaning: "đi chơi, tụ tập với bạn bè",
+                example: "On weekends, I can <strong>hang out with my friends</strong> at a park."
+              },
+              {
+                word: "go on a trip",
+                ipa: "/ɡoʊ ɒn ə trɪp/",
+                pos: "v. phr.",
+                meaning: "đi du lịch, đi chơi xa",
+                example: "We plan to <strong>go on a trip</strong> to Da Lat next month."
+              },
+              {
+                word: "without worrying about",
+                ipa: "/wɪˈðaʊt ˈwɜːriɪŋ əˈbaʊt/",
+                pos: "phr.",
+                meaning: "mà không phải lo lắng về",
+                example: "I can ride my motorbike <strong>without worrying about</strong> rain."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A + R (Mở đầu Dạng 3 - Honestly, I usually go for...)",
-                text: "Chọn thời tiết mát mẻ vì rất hợp với các hoạt động ngoài trời (outdoor activities)."
+                label: "A (Chọn kiểu thời tiết + Làm rõ bằng 'especially when')",
+                text: "I enjoy cool and dry weather the most, especially when it's not raining or too sunny."
               },
               {
-                label: "E (Ví dụ - For example)",
-                text: "Tụ tập với bạn bè (hang out with my friends) ở quán cà phê ngoài trời mà không thấy mệt."
+                label: "R + E (Hoàn hảo cho hoạt động ngoài trời + Ví dụ cụ thể)",
+                text: "Hoàn hảo cho hoạt động ngoài trời (perfect for outdoor activities): đi chơi cùng bạn bè hoặc đi du lịch mà không lo mưa lớn (heavy rain)."
               },
               {
-                label: "Cảm xúc (feel at ease + unwind)",
-                text: "Cảm thấy nhẹ nhõm, thoải mái và dễ thư giãn."
+                label: "Chốt cảm nhận (much more enjoyable)",
+                text: "Kiểu thời tiết đó khiến các hoạt động ngoài trời trở nên thú vị hơn nhiều (much more enjoyable)."
               }
             ],
             modelAnswer:
-              "<strong>Honestly, I usually go for</strong> cool weather because it is perfect for <strong>outdoor activities</strong>. For example, I often <strong>hang out with my friends</strong> at outdoor cafes without feeling tired. It always makes me <strong>feel at ease</strong> and helps me <strong>unwind</strong>.",
+              "I enjoy <strong>cool and dry weather</strong> <strong>the most</strong>, <strong>especially when</strong> it's not raining or <strong>too sunny</strong>. I think <strong>this kind of weather</strong> is <strong>perfect for</strong> outdoor activities. For example, I can hang out with my friends or go on a trip without worrying about <strong>heavy rain</strong>. It just makes outdoor activities <strong>much more enjoyable</strong>.",
             vocab: [
               {
-                word: "outdoor activities",
-                ipa: "/ˈaʊtdɔːr ækˈtɪvətiz/",
+                word: "cool and dry weather",
+                ipa: "/kuːl ænd draɪ ˈweðər/",
                 pos: "n. phr.",
-                meaning: "các hoạt động ngoài trời",
-                example: "Cool weather is perfect for <strong>outdoor activities</strong>."
+                meaning: "thời tiết mát mẻ và khô ráo",
+                example: "I enjoy <strong>cool and dry weather</strong> the most during the year."
               },
               {
-                word: "hang out with my friends",
-                ipa: "/hæŋ aʊt wɪð maɪ frendz/",
-                pos: "v. phr.",
-                meaning: "đi chơi, tụ tập cùng bạn bè",
-                example: "I often <strong>hang out with my friends</strong> at outdoor cafes."
+                word: "the most",
+                ipa: "/ðə moʊst/",
+                pos: "adv. phr.",
+                meaning: "nhất (mức độ cao nhất)",
+                example: "Out of all weather types, I enjoy mild days <strong>the most</strong>."
               },
               {
-                word: "feel at ease",
-                ipa: "/fiːl æt iːz/",
-                pos: "v. phr.",
-                meaning: "cảm thấy thoải mái, dễ chịu",
-                example: "It always makes me <strong>feel at ease</strong> and helps me unwind."
+                word: "especially when",
+                ipa: "/ɪˈspeʃəli wen/",
+                pos: "conj. phr.",
+                meaning: "đặc biệt là khi",
+                example: "I love going out, <strong>especially when</strong> there is a gentle breeze."
               },
               {
-                word: "mild temperature",
-                ipa: "/maɪld ˈtemprətʃər/",
+                word: "too sunny",
+                ipa: "/tuː ˈsʌni/",
+                pos: "adj. phr.",
+                meaning: "quá nắng gắt",
+                example: "It is tiring to walk outside when it is <strong>too sunny</strong>."
+              },
+              {
+                word: "this kind of weather",
+                ipa: "/ðɪs kaɪnd əv ˈweðər/",
                 pos: "n. phr.",
-                meaning: "nhiệt độ dịu mát, vừa phải",
-                example: "I really prefer a <strong>mild temperature</strong> around 22 degrees."
+                meaning: "kiểu thời tiết này",
+                example: "I think <strong>this kind of weather</strong> is ideal for travelling."
               },
               {
-                word: "refreshing breeze",
-                ipa: "/rɪˈfreʃɪŋ briːz/",
+                word: "perfect for",
+                ipa: "/ˈpɜːrfɪkt fɔːr/",
+                pos: "adj. phr.",
+                meaning: "hoàn hảo, lý tưởng cho",
+                example: "Dry and cool weekends are <strong>perfect for</strong> camping."
+              },
+              {
+                word: "heavy rain",
+                ipa: "/ˈhevi reɪn/",
                 pos: "n. phr.",
-                meaning: "làn gió mát sảng khoái",
-                example: "A <strong>refreshing breeze</strong> helps me forget the heat."
+                meaning: "mưa lớn, mưa nặng hạt",
+                example: "We can travel comfortably without worrying about <strong>heavy rain</strong>."
               },
               {
-                word: "comfortable atmosphere",
-                ipa: "/ˈkʌmftəbl ˈætməsfɪr/",
-                pos: "n. phr.",
-                meaning: "bầu không khí dễ chịu",
-                example: "Autumn creates a <strong>comfortable atmosphere</strong> outdoors."
-              },
-              {
-                word: "stay active",
-                ipa: "/steɪ ˈæktɪv/",
-                pos: "v. phr.",
-                meaning: "duy trì vận động năng nổ",
-                example: "Nice weather helps me <strong>stay active</strong> after school."
-              },
-              {
-                word: "boost my energy",
-                ipa: "/buːst maɪ ˈenərdʒi/",
-                pos: "v. phr.",
-                meaning: "tăng cường năng lượng",
-                example: "Morning sunlight always <strong>boosts my energy</strong>."
+                word: "much more enjoyable",
+                ipa: "/mʌtʃ mɔːr ɪnˈdʒɔɪəbl/",
+                pos: "adj. phr.",
+                meaning: "thú vị, vui vẻ hơn nhiều",
+                example: "Good weather makes weekend trips <strong>much more enjoyable</strong>."
               }
             ]
           }
@@ -1927,165 +1927,165 @@ window.SPEAKING_TOPICS = [
         num: 3,
         prompt: "Does the weather affect your mood or your daily activities?",
         analysis: {
-          questionType: "Câu hỏi Yes/No về sự ảnh hưởng ('Does the weather affect...'). Áp dụng A-R-E (Yes → Contrast Example → Feeling/Result).",
-          tense: "Hiện tại đơn. Chú ý chia '-s' ở động từ 'affects' khi chủ ngữ là 'the weather'.",
-          length: "3 câu ngắn gọn (~33–38 từ), nêu rõ ảnh hưởng ở cả tâm trạng và hoạt động."
+          questionType: "Câu hỏi Yes/No về sự ảnh hưởng ('Does the weather affect...'). Khẳng định mạnh, rồi so sánh đối lập 2 kiểu thời tiết: mát mẻ khô ráo ↔ mưa lớn.",
+          tense: "Hiện tại đơn ('has', 'feel', 'can enjoy', 'rains', 'find', 'have to change').",
+          length: "4–5 câu mạch lạc (B1 ~44 từ | B2 ~71 từ), tái sử dụng trực tiếp ý tưởng từ câu 2 để nói trôi chảy hơn."
         },
         pitfalls: [
-          "Phát âm: Dễ đọc nhầm 'mood' (/muːd/ — nguyên âm dài /uː/ + âm cuối /d/), 'inconvenient' (/ˌɪnkənˈviːniənt/ — nhấn âm 3), 'cheers' (/tʃɪrz/) và không bỏ âm /d/ cuối 'mind' (/maɪnd/).",
-          "Ngữ pháp: Phân biệt động từ 'affect' với danh từ 'effect' và nhớ thêm '-s' sau chủ ngữ số ít ('The weather affects my mood', không nói 'The weather effect my mood').",
-          "Ngữ pháp: Dùng giới từ 'on' trước ngày ('on sunny days', 'on rainy days', tránh 'in sunny days') và giữ dạng V-ing làm tân ngữ ('makes going out quite inconvenient')."
+          "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/ — nhấn âm 1), 'energetic' (/ˌenərˈdʒetɪk/ — nhấn âm 3), 'annoying' (/əˈnɔɪɪŋ/), 'inconvenient' (/ˌɪnkənˈviːniənt/ — nhấn âm 3) và 'heavily' (/ˈhevɪli/).",
+          "Ngữ pháp: Dùng đúng cấu trúc 'have a big impact on + N' ('has a big impact on both my mood and daily activities'); dùng trạng từ 'heavily' sau động từ 'rains' ('when it rains heavily', tránh 'rains heavy').",
+          "Ngữ pháp: Dùng 'find it + adj' ('I find it quite annoying and inconvenient') và giữ V nguyên mẫu sau 'can't / have to' ('can't go outside and have to change my plans')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A (Trả lời thẳng mức độ ảnh hưởng)",
-                text: "Yes, it does. The weather affects my mood a lot."
+                label: "A (Khẳng định ngắn gọn - Yes, definitely)",
+                text: "Yes, definitely."
               },
               {
-                label: "E (Ví dụ so sánh ngày nắng - ngày mưa)",
-                text: "For example, on sunny days I go out with friends, but on rainy days I just stay home."
+                label: "Ý 1 (Trời mát mẻ khô ráo + Ví dụ tái sử dụng từ câu 2)",
+                text: "Thích trời mát và khô (cool and dry weather) vì ra ngoài làm được nhiều hoạt động như đi chơi với bạn bè hoặc đi du lịch."
               },
               {
-                label: "Cảm xúc (Chốt câu)",
-                text: "Sunny weather makes me feel happy."
+                label: "Ý 2 đối lập (However + heavy rain)",
+                text: "Tuy nhiên không thích mưa lớn vì rất khó đi ra ngoài (difficult to go outside)."
               }
             ],
             modelAnswer:
-              "Yes, it does. The weather <strong>affects my mood</strong> a lot. For example, on <strong>sunny days</strong> I go out with friends, but on rainy days I just <strong>stay home</strong>. Sunny weather makes me feel happy.",
+              "<strong>Yes, definitely</strong>. I really enjoy <strong>cool and dry weather</strong> because I can <strong>go outside</strong> and <strong>do many activities</strong>. For example, I can <strong>hang out with my friends</strong> or <strong>go on a trip</strong>. However, I don't like <strong>heavy rain</strong> because it's <strong>difficult to go outside</strong>.",
             vocab: [
               {
-                word: "affect my mood",
-                ipa: "/əˈfekt maɪ muːd/",
-                pos: "v. phr.",
-                meaning: "ảnh hưởng đến tâm trạng của tôi",
-                example: "The weather <strong>affects my mood</strong> and plans a lot."
+                word: "yes, definitely",
+                ipa: "/jes ˈdefɪnətli/",
+                pos: "phr.",
+                meaning: "vâng, chắc chắn rồi",
+                example: "<strong>Yes, definitely</strong>, the weather changes my plans quite often."
               },
               {
-                word: "sunny days",
-                ipa: "/ˈsʌni deɪz/",
+                word: "cool and dry weather",
+                ipa: "/kuːl ænd draɪ ˈweðər/",
                 pos: "n. phr.",
-                meaning: "những ngày nắng đẹp",
-                example: "On <strong>sunny days</strong>, I go out with my friends."
+                meaning: "thời tiết mát mẻ và khô ráo",
+                example: "I really enjoy <strong>cool and dry weather</strong> on weekends."
               },
               {
-                word: "stay home",
-                ipa: "/steɪ hoʊm/",
+                word: "go outside",
+                ipa: "/ɡoʊ ˈaʊtsaɪd/",
                 pos: "v. phr.",
-                meaning: "ở nhà",
-                example: "On rainy days, I just <strong>stay home</strong> and rest."
+                meaning: "đi ra ngoài",
+                example: "When the sun shines softly, I love to <strong>go outside</strong>."
               },
               {
-                word: "rainy days",
-                ipa: "/ˈreɪni deɪz/",
+                word: "do many activities",
+                ipa: "/duː ˈmeni ækˈtɪvətiz/",
+                pos: "v. phr.",
+                meaning: "làm nhiều hoạt động",
+                example: "In nice weather, I can <strong>do many activities</strong> with friends."
+              },
+              {
+                word: "hang out with my friends",
+                ipa: "/hæŋ aʊt wɪð maɪ frendz/",
+                pos: "v. phr.",
+                meaning: "đi chơi, tụ tập với bạn bè",
+                example: "I often <strong>hang out with my friends</strong> at coffee shops."
+              },
+              {
+                word: "go on a trip",
+                ipa: "/ɡoʊ ɒn ə trɪp/",
+                pos: "v. phr.",
+                meaning: "đi du lịch, đi chơi xa",
+                example: "My classmates and I like to <strong>go on a trip</strong> after exams."
+              },
+              {
+                word: "heavy rain",
+                ipa: "/ˈhevi reɪn/",
                 pos: "n. phr.",
-                meaning: "những ngày trời mưa",
-                example: "On <strong>rainy days</strong>, I prefer to sleep longer."
+                meaning: "mưa lớn, mưa nặng hạt",
+                example: "I don't like <strong>heavy rain</strong> because the roads get flooded."
               },
               {
-                word: "feel lazy",
-                ipa: "/fiːl ˈleɪzi/",
-                pos: "v. phr.",
-                meaning: "cảm thấy lười biếng, uể oải",
-                example: "Cold rain makes me <strong>feel lazy</strong> at home."
-              },
-              {
-                word: "feel active",
-                ipa: "/fiːl ˈæktɪv/",
-                pos: "v. phr.",
-                meaning: "cảm thấy năng động, hào hứng",
-                example: "Bright mornings help me <strong>feel active</strong>."
-              },
-              {
-                word: "cancel plans",
-                ipa: "/ˈkænsl plænz/",
-                pos: "v. phr.",
-                meaning: "hủy bỏ kế hoạch",
-                example: "Sometimes heavy rain makes me <strong>cancel plans</strong>."
-              },
-              {
-                word: "traffic jam",
-                ipa: "/ˈtræfɪk dʒæm/",
-                pos: "n. phr.",
-                meaning: "kẹt xe, tắc đường",
-                example: "Rain often causes a bad <strong>traffic jam</strong>."
+                word: "difficult to go outside",
+                ipa: "/ˈdɪfɪkəlt tuː ɡoʊ ˈaʊtsaɪd/",
+                pos: "adj. phr.",
+                meaning: "khó đi ra ngoài",
+                example: "When it storms, it is <strong>difficult to go outside</strong>."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A (Mở đầu khẳng định - Definitely)",
-                text: "Definitely, the weather affects both my mood and my daily plans."
+                label: "A (Khẳng định mạnh + has a big impact on)",
+                text: "Definitely. The weather has a big impact on both my mood and daily activities."
               },
               {
-                label: "E (Ví dụ đối lập: cheers me up vs inconvenient)",
-                text: "Ngày nắng đẹp làm phấn chấn lên (cheers me up), còn mưa lớn làm việc đi lại bất tiện (inconvenient)."
+                label: "Ý 1 tích cực (cool and dry → feel more energetic + ví dụ)",
+                text: "Trời mát mẻ và khô ráo giúp thấy tràn đầy năng lượng hơn (feel more energetic), thoải mái đi chơi với bạn bè hoặc đi du lịch không lo mưa lớn."
               },
               {
-                label: "Kết quả / Cảm xúc (clear my mind)",
-                text: "Thời tiết đẹp giúp đầu óc minh mẫn và làm việc tốt hơn."
+                label: "Ý 2 đối lập (However + rains heavily → annoying and inconvenient + change my plans)",
+                text: "Khi trời mưa to (rains heavily), thấy khá phiền phức và bất tiện vì không ra ngoài được và phải thay đổi kế hoạch."
               }
             ],
             modelAnswer:
-              "<strong>Definitely</strong>, the weather affects both my mood and my daily plans. For example, a bright sunny day always <strong>cheers me up</strong>, while heavy rain makes going out quite <strong>inconvenient</strong>. Nice weather really helps me <strong>clear my mind</strong> and work better.",
+              "<strong>Definitely</strong>. The weather <strong>has a big impact on</strong> both my mood and <strong>daily activities</strong>. When it's cool and dry, I <strong>feel more energetic</strong> and I can enjoy <strong>outdoor activities</strong>. For example, I can hang out with my friends or go on a trip <strong>without worrying about</strong> heavy rain. However, when it <strong>rains heavily</strong>, I find it quite <strong>annoying and inconvenient</strong> because I can't go outside and have to <strong>change my plans</strong>.",
             vocab: [
               {
-                word: "cheers me up",
-                ipa: "/tʃɪrz miː ʌp/",
-                pos: "phr. v.",
-                meaning: "làm tôi vui vẻ, phấn chấn hơn",
-                example: "A bright sunny day always <strong>cheers me up</strong>."
-              },
-              {
-                word: "inconvenient",
-                ipa: "/ˌɪnkənˈviːniənt/",
-                pos: "adj.",
-                meaning: "bất tiện, gây trở ngại",
-                example: "Heavy rain makes going out quite <strong>inconvenient</strong>."
-              },
-              {
-                word: "clear my mind",
-                ipa: "/klɪər maɪ maɪnd/",
+                word: "has a big impact on",
+                ipa: "/hæz ə bɪɡ ˈɪmpækt ɒn/",
                 pos: "v. phr.",
-                meaning: "giúp đầu óc nhẹ nhõm, tỉnh táo",
-                example: "Nice weather helps me <strong>clear my mind</strong> and focus better."
+                meaning: "có tác động lớn đến",
+                example: "The weather <strong>has a big impact on</strong> my mood every day."
               },
               {
-                word: "daily routine",
-                ipa: "/ˈdeɪli ruːˈtiːn/",
+                word: "daily activities",
+                ipa: "/ˈdeɪli ækˈtɪvətiz/",
                 pos: "n. phr.",
-                meaning: "thói quen sinh hoạt hằng ngày",
-                example: "Sudden storms easily change my <strong>daily routine</strong>."
+                meaning: "các hoạt động hằng ngày",
+                example: "Heavy storms often interrupt my <strong>daily activities</strong>."
               },
               {
-                word: "boost my productivity",
-                ipa: "/buːst maɪ ˌprɒdʌkˈtɪvəti/",
+                word: "feel more energetic",
+                ipa: "/fiːl mɔːr ˌenərˈdʒetɪk/",
                 pos: "v. phr.",
-                meaning: "nâng cao hiệu suất học tập/làm việc",
-                example: "Cool sunny mornings <strong>boost my productivity</strong>."
+                meaning: "cảm thấy tràn đầy năng lượng hơn",
+                example: "Cool mornings help me <strong>feel more energetic</strong> for studying."
               },
               {
-                word: "feel sluggish",
-                ipa: "/fiːl ˈslʌɡɪʃ/",
-                pos: "v. phr.",
-                meaning: "cảm thấy uể oải, chậm chạp",
-                example: "Extreme heat often makes me <strong>feel sluggish</strong>."
+                word: "outdoor activities",
+                ipa: "/ˈaʊtdɔːr ækˈtɪvətiz/",
+                pos: "n. phr.",
+                meaning: "các hoạt động ngoài trời",
+                example: "When it's dry, I can easily enjoy <strong>outdoor activities</strong>."
               },
               {
-                word: "ruin my plans",
-                ipa: "/ˈruːɪn maɪ plænz/",
-                pos: "v. phr.",
-                meaning: "làm hỏng kế hoạch của tôi",
-                example: "Heavy showers can <strong>ruin my plans</strong> for the weekend."
+                word: "without worrying about",
+                ipa: "/wɪˈðaʊt ˈwɜːriɪŋ əˈbaʊt/",
+                pos: "phr.",
+                meaning: "mà không phải lo lắng về",
+                example: "We went sightseeing <strong>without worrying about</strong> sudden storms."
               },
               {
-                word: "stay indoors",
-                ipa: "/steɪ ˌɪnˈdɔːrz/",
+                word: "rains heavily",
+                ipa: "/reɪnz ˈhevɪli/",
                 pos: "v. phr.",
-                meaning: "ở trong nhà",
-                example: "I prefer to <strong>stay indoors</strong> and read when it storms."
+                meaning: "mưa rất to, mưa nặng hạt",
+                example: "When it <strong>rains heavily</strong>, I prefer staying indoors."
+              },
+              {
+                word: "annoying and inconvenient",
+                ipa: "/əˈnɔɪɪŋ ænd ˌɪnkənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "phiền phức và bất tiện",
+                example: "Getting stuck in traffic during a storm is <strong>annoying and inconvenient</strong>."
+              },
+              {
+                word: "change my plans",
+                ipa: "/tʃeɪndʒ maɪ plænz/",
+                pos: "v. phr.",
+                meaning: "thay đổi kế hoạch của tôi",
+                example: "Bad weather sometimes forces me to <strong>change my plans</strong>."
               }
             ]
           }
