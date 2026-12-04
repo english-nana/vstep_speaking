@@ -53,6 +53,10 @@
     "ad", "ads", "advertisement", "advertisements", "advertising", "commercial", "commercials",
     "billboard", "billboards", "poster", "posters", "sign", "signs", "brand", "product", "products",
     "shop", "shopping", "buy", "bought", "sale", "deal", "deals", "review", "reviews",
+    "supermarket", "groceries", "unnecessary", "purchases", "compare", "prices", "codes", "physical",
+    "fashion", "trends", "trend", "brand", "brands", "uniqlo", "stylish", "durable", "tidy",
+    "dark-colored", "bright-colored", "outfit", "casual", "polo", "shorts", "jeans", "trousers",
+    "shirt", "shirts", "appointment", "presentable", "personality", "reflect", "easy-going", "judge", "dress",
     "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
@@ -120,7 +124,8 @@
     "i usually go for", "my go-to", "i tend to", "yes, i really do",
     "from my perspective", "in my opinion", "to be fair", "in contrast",
     "all in all", "to sum up", "ultimately", "generally speaking",
-    "apart from that", "to some extent", "not only that", "another reason is that"
+    "apart from that", "to some extent", "not only that", "another reason is that",
+    "that way", "another thing i like is that", "one reason is that", "besides"
   ];
   const GENERAL_HIGHER_LEXIS = [
     "in the long run", "from my perspective", "as far as i'm concerned",
@@ -156,7 +161,8 @@
     "getting", "helping", "learning", "studying", "visiting", "staying",
     "nothing", "everything", "enjoyed", "favorite", "favourite",
     "beautiful", "beaches", "mountains", "spending", "enjoying", "outdoors",
-    "walking", "animals", "monkeys", "elephants", "giraffes", "interesting", "children"
+    "walking", "animals", "monkeys", "elephants", "giraffes", "interesting", "children",
+    "wearing", "looking", "expensive", "important", "comfortable", "trousers", "friendly", "serious", "clothes", "confident", "situation", "someone"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -203,6 +209,12 @@
     "one of the greatest inventions", "even when they live far away", "much easier and more convenient",
     "english-learning videos", "really useful tool", "if i were an inventor", "solve everyday problems",
     "handle difficult tasks", "save me a lot of time",
+    "buy groceries", "manage my budget better", "avoid making unnecessary purchases", "unnecessary purchases",
+    "take advantage of discounts", "get better deals", "physical stores", "time and effort",
+    "pretty well-known clothing brand", "caught my attention", "mostly positive", "turned out to be",
+    "stylish and durable", "suit my personal style", "make a good impression on others",
+    "mix and match", "neat and simple look", "have an appointment", "more presentable",
+    "reflect their personality", "appear to be", "judge someone's personality",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",
@@ -573,7 +585,10 @@
     const aPluralRegex = /\b(an?\s+(?:[a-z]+\s+)?(friends|photos|pictures|places|clothes|things|trips|seasons|hotels|memories|dishes|plans|tickets|bags|items|mountains|beaches|luggage|baggage|information|advice|equipment|weather|money|food|scenery|accommodation|music|time))\b/gi;
     let m;
     while ((m = aPluralRegex.exec(raw)) !== null) {
-      if (/^an?\s+(?:long|short|good|great|hard|nice|wonderful|fun|busy|tough|difficult|free)\s+time$/i.test(m[1])) {
+      if (
+        /^an?\s+(?:long|short|good|great|hard|nice|wonderful|fun|busy|tough|difficult|free)\s+time$/i.test(m[1]) ||
+        /^a\s+(?:few|little|bit|lot|couple|number|bunch|pair|set|group|variety)\s+/i.test(m[1])
+      ) {
         continue;
       }
       const beforeMatch = raw.slice(Math.max(0, m.index - 20), m.index);
@@ -1315,7 +1330,7 @@
       /\b(would|could|might)\s+(?:be|have|help|allow|enable|make|prefer|choose|rather|say|love|enjoy)\b/i.test(lower) ||
       /\b(?:have|has|had)\s+(?:(?:finally|always|already|never|really|gradually)\s+)?(?:been|done|made|seen|tried|learned|learnt|worked|helped|changed|improved|visited|experienced|achieved|grown|become|gained|built|completed|graduated|paid|supported)\b/i.test(lower) ||
       /\b(?:is|are|was|were)\s+(?:related|used|designed|connected|based|linked|interested|impressed|endangered)\s*(?:to|for|in|on|with|by)?\b/i.test(lower) ||
-      /\bsuch\s+an?\s+[a-z]+\s+[a-z]+\b|\bhave\s+a\s+habit\s+of\s+[a-z]+ing\b|\bby\s+[a-z]+ing\b/i.test(lower) ||
+      /\bsuch\s+an?\s+[a-z]+\s+[a-z]+\b|\bhave\s+a\s+habit\s+of\s+[a-z]+ing\b|\bby\s+[a-z]+ing\b|\bavoid\s+[a-z]+ing\b/i.test(lower) ||
       /\bnot\s+only\b|\bwhereas\b|\beven\s+though\b|\bdespite\b|\balthough\b/i.test(lower);
 
     const pronErrorCount = errors.filter(e =>

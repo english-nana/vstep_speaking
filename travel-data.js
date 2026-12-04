@@ -1,5 +1,5 @@
 // ==========================================================================
-// SPEAKING PART 1 — 40 STANDALONE TOPICS (12 CHỦ ĐỀ ĐẦY ĐỦ BÀI HỌC · 28 CHỦ ĐỀ ĐANG CẬP NHẬT BÀI MẪU)
+// SPEAKING PART 1 — 40 STANDALONE TOPICS (15 CHỦ ĐỀ ĐẦY ĐỦ BÀI HỌC · 25 CHỦ ĐỀ ĐANG CẬP NHẬT BÀI MẪU)
 // Áp dụng công thức A-R-E (Answer + Reason -> Example -> Feeling/Result)
 // Thiết kế ngắn gọn, dễ đọc cho học sinh yếu (B1: ~29–36 từ | B2: ~34–40 từ)
 // Mục V: 8 từ/cụm từ mở rộng có đầy đủ IPA & ví dụ cho mỗi Level
@@ -4786,31 +4786,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Mua sắm",
     description: "Luyện 3 câu hỏi về tần suất mua sắm, mua online hay tại cửa hàng và món đồ gần nhất bạn đã mua.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "shopping_q1",
         num: 1,
         prompt: "How often do you go shopping?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tần suất ('How often do you go shopping?'). Nêu rõ tần suất đi siêu thị mỗi tuần, mục đích mua sắm rồi giải thích lợi ích tiết kiệm thời gian và quản lý chi tiêu.",
+          tense: "Hiện tại đơn ('go', 'visit', 'prefer', 'saves', 'helps', 'can avoid').",
+          length: "3–4 câu mạch lạc (B1 ~42 từ | B2 ~57 từ), gần gũi với thói quen đi siêu thị hằng tuần."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'supermarket' (/ˈsuːpərmɑːrkɪt/ — nhấn âm 1), 'groceries' (/ˈɡroʊsəriz/), 'budget' (/ˈbʌdʒɪt/ — âm /dʒ/), 'unnecessary' (/ʌnˈnesəseri/) và 'purchases' (/ˈpɜːrtʃəsɪz/).",
+          "Ngữ pháp: Dùng V-ing sau 'prefer' và 'avoid' ('prefer doing my shopping', 'avoid making unnecessary purchases', tránh 'avoid to make'); giữ số ít sau 'It' ('saves me a lot of time and helps me...').",
+          "Ngữ pháp: Dùng 'once or twice a week' (không nói 'one or two times week') và 'spend less money' (dùng 'less' trước danh từ không đếm được 'money', không dùng 'fewer')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Nêu tần suất mua sắm)",
+                text: "I usually go shopping once or twice a week."
+              },
+              {
+                label: "E (Địa điểm & Mục đích mua sắm)",
+                text: "Hay đi siêu thị gần nhà để mua thức ăn và những thứ cần thiết cho cả tuần."
+              },
+              {
+                label: "Lợi ích (saves time & spend less money)",
+                text: "Giúp tiết kiệm nhiều thời gian và tiêu ít tiền hơn."
+              }
+            ],
+            modelAnswer:
+              "I usually <strong>go shopping</strong> <strong>once or twice a week</strong>. I often go to a <strong>supermarket near my house</strong> to <strong>buy food</strong> and <strong>other things I need</strong> for the week. It <strong>saves me a lot of time</strong> and helps me <strong>spend less money</strong>.",
+            vocab: [
+              {
+                word: "go shopping",
+                ipa: "/ɡoʊ ˈʃɒpɪŋ/",
+                pos: "v. phr.",
+                meaning: "đi mua sắm",
+                example: "I usually <strong>go shopping</strong> on Sunday mornings."
+              },
+              {
+                word: "once or twice a week",
+                ipa: "/wʌns ɔːr twaɪs ə wiːk/",
+                pos: "adv. phr.",
+                meaning: "một hoặc hai lần một tuần",
+                example: "My family buys fresh food <strong>once or twice a week</strong>."
+              },
+              {
+                word: "supermarket near my house",
+                ipa: "/ˈsuːpərmɑːrkɪt nɪr maɪ haʊs/",
+                pos: "n. phr.",
+                meaning: "siêu thị gần nhà tôi",
+                example: "It is easy to walk to the <strong>supermarket near my house</strong>."
+              },
+              {
+                word: "buy food",
+                ipa: "/baɪ fuːd/",
+                pos: "v. phr.",
+                meaning: "mua thực phẩm, thức ăn",
+                example: "I go to the market early to <strong>buy food</strong> for dinner."
+              },
+              {
+                word: "other things I need",
+                ipa: "/ˈʌðər θɪŋz aɪ niːd/",
+                pos: "n. phr.",
+                meaning: "những thứ khác tôi cần",
+                example: "I make a short list of food and <strong>other things I need</strong>."
+              },
+              {
+                word: "saves me a lot of time",
+                ipa: "/seɪvz miː ə lɑːt əv taɪm/",
+                pos: "v. phr.",
+                meaning: "giúp tôi tiết kiệm nhiều thời gian",
+                example: "Buying everything in one visit <strong>saves me a lot of time</strong>."
+              },
+              {
+                word: "spend less money",
+                ipa: "/spend les ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "tiêu ít tiền hơn",
+                example: "Planning meals ahead helps students <strong>spend less money</strong>."
+              },
+              {
+                word: "for the week",
+                ipa: "/fɔːr ðə wiːk/",
+                pos: "adv. phr.",
+                meaning: "cho cả tuần",
+                example: "We usually buy enough vegetables and milk <strong>for the week</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + E (Tần suất & Mua thực phẩm cho cả tuần)",
+                text: "Đi siêu thị gần nhà 1–2 lần/tuần để mua đồ tạp hóa, thực phẩm cho cả tuần (buy groceries for the whole week)."
+              },
+              {
+                label: "R (Lý do gom 1–2 lần đi - manage my budget better)",
+                text: "Thích mua gọn trong 1–2 chuyến vì tiết kiệm thời gian và quản lý ngân sách tốt hơn."
+              },
+              {
+                label: "Hệ quả (That way + avoid making unnecessary purchases)",
+                text: "Nhờ vậy tránh được việc mua những món đồ không cần thiết."
+              }
+            ],
+            modelAnswer:
+              "I usually go shopping once or twice a week. I often visit a supermarket near my house to <strong>buy groceries</strong> <strong>for the whole week</strong>. I prefer <strong>doing my shopping</strong> in <strong>one or two trips</strong> because it saves me a lot of time and helps me <strong>manage my budget better</strong>. <strong>That way</strong>, I can <strong>avoid making unnecessary purchases</strong>.",
+            vocab: [
+              {
+                word: "buy groceries",
+                ipa: "/baɪ ˈɡroʊsəriz/",
+                pos: "v. phr.",
+                meaning: "mua đồ tạp hóa, thực phẩm hằng ngày",
+                example: "I go to the supermarket every Saturday to <strong>buy groceries</strong>."
+              },
+              {
+                word: "for the whole week",
+                ipa: "/fɔːr ðə hoʊl wiːk/",
+                pos: "adv. phr.",
+                meaning: "cho trọn cả tuần",
+                example: "We stock up on fresh fruit and meat <strong>for the whole week</strong>."
+              },
+              {
+                word: "doing my shopping",
+                ipa: "/ˈduːɪŋ maɪ ˈʃɒpɪŋ/",
+                pos: "n. phr.",
+                meaning: "việc mua sắm của tôi",
+                example: "I prefer <strong>doing my shopping</strong> in the morning when it's quiet."
+              },
+              {
+                word: "one or two trips",
+                ipa: "/wʌn ɔːr tuː trɪps/",
+                pos: "n. phr.",
+                meaning: "một hoặc hai lần đi",
+                example: "Finishing all errands in <strong>one or two trips</strong> is very efficient."
+              },
+              {
+                word: "manage my budget better",
+                ipa: "/ˈmænɪdʒ maɪ ˈbʌdʒɪt ˈbetər/",
+                pos: "v. phr.",
+                meaning: "quản lý ngân sách tốt hơn",
+                example: "Writing a shopping list helps me <strong>manage my budget better</strong>."
+              },
+              {
+                word: "that way",
+                ipa: "/ðæt weɪ/",
+                pos: "adv. phr.",
+                meaning: "bằng cách đó, nhờ vậy",
+                example: "<strong>That way</strong>, I never run out of essentials during busy days."
+              },
+              {
+                word: "avoid making unnecessary purchases",
+                ipa: "/əˈvɔɪd ˈmeɪkɪŋ ʌnˈnesəseri ˈpɜːrtʃəsɪz/",
+                pos: "v. phr.",
+                meaning: "tránh mua những món đồ không cần thiết",
+                example: "Sticking to a list helps shoppers <strong>avoid making unnecessary purchases</strong>."
+              },
+              {
+                word: "saves me a lot of time",
+                ipa: "/seɪvz miː ə lɑːt əv taɪm/",
+                pos: "v. phr.",
+                meaning: "giúp tôi tiết kiệm nhiều thời gian",
+                example: "Shopping near home <strong>saves me a lot of time</strong> on commuting."
+              }
+            ]
+          }
+        }
       },
       {
         id: "shopping_q2",
         num: 2,
         prompt: "Do you prefer shopping online or in stores? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi lựa chọn ('Do you prefer shopping online or in stores? Why?'). Chọn rõ mua sắm trực tuyến, đưa 2 lợi ích chính (tiết kiệm tiền qua mã giảm giá + tiện lợi mọi lúc mọi nơi) rồi chốt lại.",
+          tense: "Hiện tại đơn ('prefer', 'is', 'can compare', 'take advantage of', 'saves').",
+          length: "4 câu mạch lạc (B1 ~35 từ | B2 ~59 từ), lập luận thực tế và dễ nhớ."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'convenient' (/kənˈviːniənt/ — nhấn âm 2), 'compare' (/kəmˈper/ — nhấn âm 2), 'advantage' (/ədˈvæntɪdʒ/), 'physical' (/ˈfɪzɪkl/) và 'effort' (/ˈefərt/).",
+          "Ngữ pháp: Dùng V-ing sau 'prefer' và 'without' ('prefer shopping online', 'without leaving my house', 'without having to travel to physical stores', tránh 'without leave').",
+          "Ngữ pháp: Nhớ giới từ 'of' trong cụm 'take advantage of discounts' (tận dụng ưu đãi giảm giá) và chia động từ số ít sau 'This' ('This saves me a lot of time and effort')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Chọn mua online + Lý do tiện lợi)",
+                text: "I prefer shopping online because it's more convenient."
+              },
+              {
+                label: "Lợi ích 1 (compare prices + discount codes)",
+                text: "Có thể so sánh giá và dùng mã giảm giá để tiết kiệm tiền."
+              },
+              {
+                label: "Lợi ích 2 & Chốt (shop anytime without leaving my house)",
+                text: "Có thể mua bất cứ lúc nào mà không cần ra khỏi nhà, tiết kiệm rất nhiều thời gian."
+              }
+            ],
+            modelAnswer:
+              "I prefer <strong>shopping online</strong> because it's <strong>more convenient</strong>. I can <strong>compare prices</strong> and use <strong>discount codes</strong> to <strong>save money</strong>. I can also <strong>shop anytime</strong> <strong>without leaving my house</strong>. This <strong>saves me a lot of time</strong>.",
+            vocab: [
+              {
+                word: "shopping online",
+                ipa: "/ˈʃɒpɪŋ ˌɒnˈlaɪn/",
+                pos: "n. phr.",
+                meaning: "việc mua sắm trực tuyến",
+                example: "Many young people prefer <strong>shopping online</strong> nowadays."
+              },
+              {
+                word: "more convenient",
+                ipa: "/mɔːr kənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "tiện lợi hơn",
+                example: "Ordering daily items through an app is much <strong>more convenient</strong>."
+              },
+              {
+                word: "compare prices",
+                ipa: "/kəmˈper ˈpraɪsɪz/",
+                pos: "v. phr.",
+                meaning: "so sánh giá cả",
+                example: "Before buying electronics, I always <strong>compare prices</strong> carefully."
+              },
+              {
+                word: "discount codes",
+                ipa: "/ˈdɪskaʊnt koʊdz/",
+                pos: "n. phr.",
+                meaning: "mã giảm giá",
+                example: "I collect free shipping vouchers and <strong>discount codes</strong> on sale days."
+              },
+              {
+                word: "save money",
+                ipa: "/seɪv ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "tiết kiệm tiền",
+                example: "Buying during flash sales helps students <strong>save money</strong>."
+              },
+              {
+                word: "shop anytime",
+                ipa: "/ʃɒp ˈenitaɪm/",
+                pos: "v. phr.",
+                meaning: "mua sắm bất cứ lúc nào",
+                example: "With a phone, I can <strong>shop anytime</strong>, even late at night."
+              },
+              {
+                word: "without leaving my house",
+                ipa: "/wɪˈðaʊt ˈliːvɪŋ maɪ haʊs/",
+                pos: "adv. phr.",
+                meaning: "mà không cần rời khỏi nhà",
+                example: "I can order clothes and books <strong>without leaving my house</strong>."
+              },
+              {
+                word: "saves me a lot of time",
+                ipa: "/seɪvz miː ə lɑːt əv taɪm/",
+                pos: "v. phr.",
+                meaning: "giúp tôi tiết kiệm nhiều thời gian",
+                example: "Avoiding traffic jams really <strong>saves me a lot of time</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (I definitely prefer shopping online)",
+                text: "Chắc chắn chọn mua sắm online vì vừa tiện lợi hơn vừa giúp tiết kiệm tiền."
+              },
+              {
+                label: "Lợi ích 1 (compare prices across different stores + take advantage of discounts)",
+                text: "Dễ dàng so sánh giá giữa các cửa hàng khác nhau và tận dụng giảm giá để săn deal hời."
+              },
+              {
+                label: "Lợi ích 2 & Chốt (Another thing I like + physical stores + time and effort)",
+                text: "Có thể mua mọi lúc mọi nơi mà không phải di chuyển ra cửa hàng trực tiếp, tiết kiệm nhiều thời gian và công sức."
+              }
+            ],
+            modelAnswer:
+              "<strong>I definitely prefer</strong> shopping online because it's more convenient and helps me save money. I can easily <strong>compare prices across different stores</strong> and <strong>take advantage of discounts</strong> to <strong>get better deals</strong>. <strong>Another thing I like is that</strong> I can <strong>shop anytime and anywhere</strong> without having to travel to <strong>physical stores</strong>. This saves me a lot of <strong>time and effort</strong>.",
+            vocab: [
+              {
+                word: "I definitely prefer",
+                ipa: "/aɪ ˈdefɪnətli prɪˈfɜːr/",
+                pos: "v. phr.",
+                meaning: "tôi chắc chắn thích ... hơn",
+                example: "<strong>I definitely prefer</strong> ordering online when it rains heavily."
+              },
+              {
+                word: "compare prices across different stores",
+                ipa: "/kəmˈper ˈpraɪsɪz əˈkrɒs ˈdɪfrənt stɔːrz/",
+                pos: "v. phr.",
+                meaning: "so sánh giá giữa nhiều cửa hàng khác nhau",
+                example: "Online platforms make it easy to <strong>compare prices across different stores</strong>."
+              },
+              {
+                word: "take advantage of discounts",
+                ipa: "/teɪk ədˈvæntɪdʒ əv ˈdɪskaʊnts/",
+                pos: "v. phr.",
+                meaning: "tận dụng các chương trình giảm giá",
+                example: "Smart shoppers always <strong>take advantage of discounts</strong> on special days."
+              },
+              {
+                word: "get better deals",
+                ipa: "/ɡet ˈbetər diːlz/",
+                pos: "v. phr.",
+                meaning: "có được mức giá / ưu đãi tốt hơn",
+                example: "Checking multiple sellers helps you <strong>get better deals</strong>."
+              },
+              {
+                word: "another thing I like is that",
+                ipa: "/əˈnʌðər θɪŋ aɪ laɪk ɪz ðæt/",
+                pos: "phr.",
+                meaning: "một điểm nữa tôi thích là...",
+                example: "<strong>Another thing I like is that</strong> delivery is super fast."
+              },
+              {
+                word: "shop anytime and anywhere",
+                ipa: "/ʃɒp ˈenitaɪm ænd ˈeniwer/",
+                pos: "v. phr.",
+                meaning: "mua sắm mọi lúc mọi nơi",
+                example: "Busy workers can <strong>shop anytime and anywhere</strong> on their phones."
+              },
+              {
+                word: "physical stores",
+                ipa: "/ˈfɪzɪkl stɔːrz/",
+                pos: "n. phr.",
+                meaning: "các cửa hàng trực tiếp (cửa hàng vật lý)",
+                example: "I rarely visit <strong>physical stores</strong> unless I need to try on shoes."
+              },
+              {
+                word: "time and effort",
+                ipa: "/taɪm ænd ˈefərt/",
+                pos: "n. phr.",
+                meaning: "thời gian và công sức",
+                example: "Home delivery saves customers a lot of <strong>time and effort</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "shopping_q3",
         num: 3,
         prompt: "What was the last thing you bought? Why did you buy it?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi kể lại trải nghiệm quá khứ ('What was the last thing you bought? Why did you buy it?'). Nêu món đồ đã mua (tai nghe), kể lý do mua từ quảng cáo TikTok, bước xem đánh giá rồi chốt kết quả hài lòng.",
+          tense: "Quá khứ đơn xuyên suốt ('bought', 'was', 'decided', 'showed', 'offered', 'became', 'worked', 'didn't regret').",
+          length: "4–5 câu mạch lạc (B1 ~45 từ | B2 ~62 từ), tái sử dụng trực tiếp câu chuyện tai nghe từ chủ đề Advertising."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'headphones' (/ˈhedfoʊnz/), 'advertisement' (/ˌædvərˈtaɪzmənt/ — nhấn âm 3), 'features' (/ˈfiːtʃərz/), 'purchase' (/ˈpɜːrtʃəs/) và 'fortunately' (/ˈfɔːrtʃənətli/).",
+          "Ngữ pháp: 'headphones' luôn ở số nhiều nên dùng đại từ 'them / they' ('I bought them', 'they were on sale', 'they worked quite well', tránh dùng 'it'); dùng V-ing sau 'after' ('after seeing', 'After checking').",
+          "Ngữ pháp: Nhớ giới từ 'in' trong 'became interested in the product', 'on' trong 'on sale' và 'with' trong 'happy with my purchase'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Nêu món đồ mua gần nhất)",
+                text: "The last thing I bought was a pair of headphones."
+              },
+              {
+                label: "R (Lý do mua - thấy quảng cáo TikTok + đang giảm giá)",
+                text: "Mua sau khi thấy quảng cáo trên TikTok; tai nghe trông rất đẹp và lúc đó đang giảm giá (on sale)."
+              },
+              {
+                label: "Kết quả (Luckily + happy with my purchase)",
+                text: "May mắn là chất lượng khá tốt nên rất hài lòng với món đồ đã mua."
+              }
+            ],
+            modelAnswer:
+              "The last thing I bought was a <strong>pair of headphones</strong>. I bought them <strong>after seeing an advertisement</strong> on TikTok. The headphones <strong>looked really nice</strong>, and they were <strong>on sale</strong> <strong>at that time</strong>. <strong>Luckily</strong>, the <strong>quality was quite good</strong>, so I was <strong>happy with my purchase</strong>.",
+            vocab: [
+              {
+                word: "pair of headphones",
+                ipa: "/per əv ˈhedfoʊnz/",
+                pos: "n. phr.",
+                meaning: "một chiếc tai nghe chụp tai",
+                example: "I bought a wireless <strong>pair of headphones</strong> for studying."
+              },
+              {
+                word: "after seeing an advertisement",
+                ipa: "/ˈæftər ˈsiːɪŋ ən ˌædvərˈtaɪzmənt/",
+                pos: "phr.",
+                meaning: "sau khi xem một quảng cáo",
+                example: "I clicked the link <strong>after seeing an advertisement</strong> online."
+              },
+              {
+                word: "looked really nice",
+                ipa: "/lʊkt ˈriːəli naɪs/",
+                pos: "v. phr.",
+                meaning: "trông rất đẹp",
+                example: "The design and colors <strong>looked really nice</strong> in the video."
+              },
+              {
+                word: "on sale",
+                ipa: "/ɒn seɪl/",
+                pos: "adj. phr.",
+                meaning: "đang được giảm giá",
+                example: "I ordered them immediately because they were <strong>on sale</strong>."
+              },
+              {
+                word: "at that time",
+                ipa: "/æt ðæt taɪm/",
+                pos: "adv. phr.",
+                meaning: "vào lúc đó",
+                example: "The shop offered a big voucher <strong>at that time</strong>."
+              },
+              {
+                word: "luckily",
+                ipa: "/ˈlʌkɪli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Luckily</strong>, the package arrived safely the next day."
+              },
+              {
+                word: "quality was quite good",
+                ipa: "/ˈkwɒləti wʌz kwaɪt ɡʊd/",
+                pos: "phr.",
+                meaning: "chất lượng khá tốt",
+                example: "Although the price was low, the <strong>quality was quite good</strong>."
+              },
+              {
+                word: "happy with my purchase",
+                ipa: "/ˈhæpi wɪð maɪ ˈpɜːrtʃəs/",
+                pos: "adj. phr.",
+                meaning: "hài lòng với món đồ đã mua",
+                example: "The sound is clear, so I am really <strong>happy with my purchase</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Nêu món đồ & nguồn tiếp cận trên TikTok)",
+                text: "Món đồ mua gần nhất là chiếc tai nghe sau khi xem quảng cáo trên TikTok."
+              },
+              {
+                label: "R (Điểm thuyết phục + Kiểm tra đánh giá khách hàng)",
+                text: "Quảng cáo giới thiệu tính năng (features) và ưu đãi giảm giá đặc biệt khiến mình hứng thú; sau khi xem vài đánh giá khách hàng (customer reviews) thì quyết định mua."
+              },
+              {
+                label: "Kết quả (Fortunately + didn't regret my decision)",
+                text: "May mắn là chúng hoạt động khá tốt nên không hối hận với quyết định của mình."
+              }
+            ],
+            modelAnswer:
+              "The last thing I bought was a pair of headphones. I <strong>decided to buy them</strong> after seeing an advertisement on TikTok. The advertisement showed some of their <strong>features</strong> and <strong>offered a special discount</strong>, so I <strong>became interested in</strong> the product. <strong>After checking a few customer reviews</strong>, I decided to buy them. <strong>Fortunately</strong>, they <strong>worked quite well</strong>, so I <strong>didn't regret my decision</strong>.",
+            vocab: [
+              {
+                word: "decided to buy them",
+                ipa: "/dɪˈsaɪdɪd tuː baɪ ðem/",
+                pos: "v. phr.",
+                meaning: "quyết định mua chúng",
+                example: "After comparing two models, I <strong>decided to buy them</strong>."
+              },
+              {
+                word: "features",
+                ipa: "/ˈfiːtʃərz/",
+                pos: "n.",
+                meaning: "các tính năng",
+                example: "The video highlighted useful <strong>features</strong> like noise reduction."
+              },
+              {
+                word: "offered a special discount",
+                ipa: "/ˈɔːfərd ə ˈspeʃl ˈdɪskaʊnt/",
+                pos: "v. phr.",
+                meaning: "đưa ra ưu đãi giảm giá đặc biệt",
+                example: "The brand <strong>offered a special discount</strong> during the livestream."
+              },
+              {
+                word: "became interested in",
+                ipa: "/bɪˈkeɪm ˈɪntrəstɪd ɪn/",
+                pos: "v. phr.",
+                meaning: "trở nên hứng thú với",
+                example: "I <strong>became interested in</strong> the product right after watching the demo."
+              },
+              {
+                word: "after checking a few customer reviews",
+                ipa: "/ˈæftər ˈtʃekɪŋ ə fjuː ˈkʌstəmər rɪˈvjuːz/",
+                pos: "phr.",
+                meaning: "sau khi xem qua vài đánh giá của khách hàng",
+                example: "<strong>After checking a few customer reviews</strong>, I felt confident ordering."
+              },
+              {
+                word: "fortunately",
+                ipa: "/ˈfɔːrtʃənətli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Fortunately</strong>, the battery life was even better than advertised."
+              },
+              {
+                word: "worked quite well",
+                ipa: "/wɜːrkt kwaɪt wel/",
+                pos: "v. phr.",
+                meaning: "hoạt động khá tốt",
+                example: "The wireless connection <strong>worked quite well</strong> with my laptop."
+              },
+              {
+                word: "didn't regret my decision",
+                ipa: "/ˈdɪdnt rɪˈɡret maɪ dɪˈsɪʒn/",
+                pos: "v. phr.",
+                meaning: "không hối hận về quyết định của mình",
+                example: "They are comfortable to wear, so I <strong>didn't regret my decision</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -5376,31 +5858,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Thời trang",
     description: "Luyện 3 câu hỏi về thương hiệu quần áo thường mặc, xu hướng thời trang và vai trò với người trẻ.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "fashion_q1",
         num: 1,
         prompt: "What clothing brands do you usually wear? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi thói quen kèm lý do ('What clothing brands do you usually wear? Why?'). Nêu thương hiệu quen thuộc (Uniqlo), kể lại lần đầu biết qua TikTok & xem đánh giá rồi chốt chất lượng hài lòng.",
+          tense: "Hiện tại đơn giới thiệu thói quen ('usually wear') + Quá khứ đơn kể trải nghiệm lần đầu mua ('heard', 'caught', 'saw', 'decided', 'turned out', 'didn't regret').",
+          length: "4 câu mạch lạc (B1 ~43 từ | B2 ~55 từ), tái sử dụng mượt khung kể chuyện xem review TikTok từ chủ đề Shopping."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết), 'stylish' (/ˈstaɪlɪʃ/ — vần /aɪ/), 'durable' (/ˈdʊrəbl/ — nhấn âm 1), 'several' (/ˈsevrəl/) và 'positive' (/ˈpɑːzətɪv/).",
+          "Ngữ pháp: Chú ý dùng mệnh đề quan hệ không xác định có dấu phẩy (', which is a pretty well-known clothing brand', ', which were mostly positive'); dùng 'turned out to be + adj' ('turned out to be stylish and durable').",
+          "Ngữ pháp: Sau 'a few' là danh từ đếm được số nhiều ('a few items', 'a few customer reviews'); giữ V-ing sau 'After' ('After reading / checking')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Thương hiệu thường mặc + Lý do)",
+                text: "I usually wear Uniqlo clothes because they're nice and comfortable."
+              },
+              {
+                label: "E (Lần đầu biết trên TikTok & đọc review)",
+                text: "Biết đến hãng này lần đầu trên TikTok, đọc vài đánh giá khách hàng rồi quyết định mua vài món."
+              },
+              {
+                label: "Kết quả (Luckily + happy with my purchase)",
+                text: "May mắn là chất lượng khá tốt nên rất hài lòng với món đồ đã mua."
+              }
+            ],
+            modelAnswer:
+              "I usually wear <strong>Uniqlo clothes</strong> because they're <strong>nice and comfortable</strong>. I <strong>first heard about</strong> this brand on TikTok. <strong>After reading some customer reviews</strong>, I decided to <strong>buy a few items</strong>. <strong>Luckily</strong>, the <strong>quality was quite good</strong>, so I was <strong>happy with my purchase</strong>.",
+            vocab: [
+              {
+                word: "Uniqlo clothes",
+                ipa: "/ˈjuːnɪkloʊ kloʊðz/",
+                pos: "n. phr.",
+                meaning: "quần áo của hãng Uniqlo",
+                example: "Many students love <strong>Uniqlo clothes</strong> for their simple style."
+              },
+              {
+                word: "nice and comfortable",
+                ipa: "/naɪs ænd ˈkʌmftəbl/",
+                pos: "adj. phr.",
+                meaning: "đẹp và thoải mái",
+                example: "Cotton T-shirts feel really <strong>nice and comfortable</strong> in summer."
+              },
+              {
+                word: "first heard about",
+                ipa: "/fɜːrst hɜːrd əˈbaʊt/",
+                pos: "v. phr.",
+                meaning: "lần đầu nghe nói / biết tới",
+                example: "I <strong>first heard about</strong> that local brand from a friend."
+              },
+              {
+                word: "after reading some customer reviews",
+                ipa: "/ˈæftər ˈriːdɪŋ sʌm ˈkʌstəmər rɪˈvjuːz/",
+                pos: "phr.",
+                meaning: "sau khi đọc một vài đánh giá của khách hàng",
+                example: "<strong>After reading some customer reviews</strong>, I trusted the shop."
+              },
+              {
+                word: "buy a few items",
+                ipa: "/baɪ ə fjuː ˈaɪtəmz/",
+                pos: "v. phr.",
+                meaning: "mua một vài món đồ",
+                example: "I went to the store to <strong>buy a few items</strong> for winter."
+              },
+              {
+                word: "luckily",
+                ipa: "/ˈlʌkɪli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Luckily</strong>, the size fit me perfectly on the first try."
+              },
+              {
+                word: "quality was quite good",
+                ipa: "/ˈkwɒləti wʌz kwaɪt ɡʊd/",
+                pos: "phr.",
+                meaning: "chất lượng khá tốt",
+                example: "Even after many washes, the <strong>quality was quite good</strong>."
+              },
+              {
+                word: "happy with my purchase",
+                ipa: "/ˈhæpi wɪð maɪ ˈpɜːrtʃəs/",
+                pos: "adj. phr.",
+                meaning: "hài lòng với món đồ đã mua",
+                example: "The fabric felt soft, so I was <strong>happy with my purchase</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Giới thiệu thương hiệu + mệnh đề quan hệ 'which')",
+                text: "Hay mặc quần áo của Uniqlo, một thương hiệu thời trang khá nổi tiếng (pretty well-known clothing brand)."
+              },
+              {
+                label: "E (Thu hút sự chú ý trên TikTok + kiểm tra đánh giá tích cực)",
+                text: "Thấy vài quảng cáo trên TikTok nên bị thu hút; kiểm tra đánh giá khách hàng thấy đa phần tích cực thì quyết định mua."
+              },
+              {
+                label: "Kết quả (turned out to be stylish and durable + didn't regret my decision)",
+                text: "May mắn là quần áo hóa ra rất thời trang và bền nên không hối hận chút nào."
+              }
+            ],
+            modelAnswer:
+              "I usually wear clothes from Uniqlo, which is a <strong>pretty well-known clothing brand</strong>. It <strong>caught my attention</strong> because I saw <strong>several advertisements</strong> on TikTok. After checking a few customer reviews, which were <strong>mostly positive</strong>, I decided to buy them. <strong>Fortunately</strong>, the clothes <strong>turned out to be</strong> <strong>stylish and durable</strong>, so I <strong>didn't regret my decision</strong>.",
+            vocab: [
+              {
+                word: "pretty well-known clothing brand",
+                ipa: "/ˈprɪti ˌwel ˈnoʊn ˈkloʊðɪŋ brænd/",
+                pos: "n. phr.",
+                meaning: "thương hiệu quần áo khá nổi tiếng",
+                example: "Uniqlo is a <strong>pretty well-known clothing brand</strong> in Vietnam."
+              },
+              {
+                word: "caught my attention",
+                ipa: "/kɔːt maɪ əˈtenʃn/",
+                pos: "v. phr.",
+                meaning: "thu hút sự chú ý của tôi",
+                example: "Their neat jacket designs immediately <strong>caught my attention</strong>."
+              },
+              {
+                word: "several advertisements",
+                ipa: "/ˈsevrəl ˌædvərˈtaɪzmənts/",
+                pos: "n. phr.",
+                meaning: "một vài quảng cáo",
+                example: "I saw <strong>several advertisements</strong> for the new collection online."
+              },
+              {
+                word: "mostly positive",
+                ipa: "/ˈmoʊstli ˈpɑːzətɪv/",
+                pos: "adj. phr.",
+                meaning: "phần lớn là tích cực",
+                example: "The comments under the product post were <strong>mostly positive</strong>."
+              },
+              {
+                word: "fortunately",
+                ipa: "/ˈfɔːrtʃənətli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Fortunately</strong>, the real shirt looked just like the pictures."
+              },
+              {
+                word: "turned out to be",
+                ipa: "/tɜːrnd aʊt tuː bi/",
+                pos: "phr. v.",
+                meaning: "hóa ra là, trở thành",
+                example: "The jeans <strong>turned out to be</strong> much softer than I expected."
+              },
+              {
+                word: "stylish and durable",
+                ipa: "/ˈstaɪlɪʃ ænd ˈdʊrəbl/",
+                pos: "adj. phr.",
+                meaning: "thời trang và bền chắc",
+                example: "I prefer clothes that are both <strong>stylish and durable</strong>."
+              },
+              {
+                word: "didn't regret my decision",
+                ipa: "/ˈdɪdnt rɪˈɡret maɪ dɪˈsɪʒn/",
+                pos: "v. phr.",
+                meaning: "không hối hận về quyết định của mình",
+                example: "I wear that jacket every week, so I <strong>didn't regret my decision</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "fashion_q2",
         num: 2,
         prompt: "Do you often follow fashion trends?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tần suất Yes/No ('Do you often follow fashion trends?'). Mở đầu tự nhiên bằng 'Not really', nêu gu ăn mặc đơn giản/thoải mái và điều kiện chỉ thử xu hướng nếu hợp phong cách cá nhân.",
+          tense: "Hiện tại đơn ('prefer', 'choose', 'are', 'see', 'only try', 'suit').",
+          length: "4 câu mạch lạc (B1 ~36 từ | B2 ~48 từ), tái sử dụng mượt lý do chọn Uniqlo từ câu 1."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'affordable' (/əˈfɔːrdəbl/ — nhấn âm 2), 'durable' (/ˈdʊrəbl/), 'trends' (/trendz/ — đủ âm cuối /dz/) và 'suit' (/suːt/ — KHÔNG đọc 'suýt').",
+          "Ngữ pháp: Sau 'prefer + V-ing ... rather than + V-ing' cả hai vế đều dùng V-ing ('prefer wearing ... rather than following every fashion trend'); sau 'every' dùng danh từ số ít ('every fashion trend').",
+          "Ngữ pháp: Chú ý động từ 'suit' không đi với giới từ ('if they suit my personal style', tránh 'suit with my style')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Trả lời tự nhiên - Not really + gu đơn giản)",
+                text: "Not really. I prefer simple and comfortable clothes."
+              },
+              {
+                label: "E (Thói quen mua Uniqlo - good quality & affordable)",
+                text: "Thường mua đồ Uniqlo vì chất lượng tốt và giá cả khá phải chăng."
+              },
+              {
+                label: "Chốt ý về xu hướng (see on TikTok, don't follow often)",
+                text: "Thỉnh thoảng thấy xu hướng thời trang mới trên TikTok nhưng không chạy theo thường xuyên."
+              }
+            ],
+            modelAnswer:
+              "<strong>Not really</strong>. I prefer <strong>simple and comfortable clothes</strong>. I usually buy clothes from Uniqlo because they're <strong>good quality</strong> and <strong>quite affordable</strong>. Sometimes, I see new <strong>fashion trends</strong> on TikTok, but I <strong>don't follow them</strong> <strong>very often</strong>.",
+            vocab: [
+              {
+                word: "not really",
+                ipa: "/nɒt ˈriːəli/",
+                pos: "phr.",
+                meaning: "không hẳn vậy, không thường lắm",
+                example: "<strong>Not really</strong>, I don't spend much time following new styles."
+              },
+              {
+                word: "simple and comfortable clothes",
+                ipa: "/ˈsɪmpl ænd ˈkʌmftəbl kloʊðz/",
+                pos: "n. phr.",
+                meaning: "quần áo đơn giản và thoải mái",
+                example: "For everyday wear, I prefer <strong>simple and comfortable clothes</strong>."
+              },
+              {
+                word: "good quality",
+                ipa: "/ɡʊd ˈkwɒləti/",
+                pos: "n. phr.",
+                meaning: "chất lượng tốt",
+                example: "I always check the fabric to make sure it is <strong>good quality</strong>."
+              },
+              {
+                word: "quite affordable",
+                ipa: "/kwaɪt əˈfɔːrdəbl/",
+                pos: "adj. phr.",
+                meaning: "giá khá phải chăng, vừa túi tiền",
+                example: "Basic T-shirts from that shop are <strong>quite affordable</strong> for students."
+              },
+              {
+                word: "fashion trends",
+                ipa: "/ˈfæʃn trendz/",
+                pos: "n. phr.",
+                meaning: "các xu hướng thời trang",
+                example: "New <strong>fashion trends</strong> change very quickly on social media."
+              },
+              {
+                word: "don't follow them",
+                ipa: "/doʊnt ˈfɑːloʊ ðem/",
+                pos: "v. phr.",
+                meaning: "không chạy theo chúng",
+                example: "I enjoy looking at trends, but I <strong>don't follow them</strong> blindly."
+              },
+              {
+                word: "very often",
+                ipa: "/ˈveri ˈɔːfn/",
+                pos: "adv. phr.",
+                meaning: "rất thường xuyên",
+                example: "I don't buy trendy outfits <strong>very often</strong>."
+              },
+              {
+                word: "usually buy",
+                ipa: "/ˈjuːʒuəli baɪ/",
+                pos: "v. phr.",
+                meaning: "thường mua",
+                example: "I <strong>usually buy</strong> basic items that never go out of style."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Not really + prefer wearing ... rather than following)",
+                text: "Thích mặc đồ đơn giản, thoải mái hơn là chạy theo từng xu hướng thời trang."
+              },
+              {
+                label: "E (well-known brands like Uniqlo + stylish, comfortable and durable)",
+                text: "Thường chọn thương hiệu nổi tiếng như Uniqlo vì quần áo vừa thời trang, thoải mái lại bền."
+              },
+              {
+                label: "Điều kiện thử xu hướng (suit my personal style)",
+                text: "Thỉnh thoảng thấy trend trên TikTok nhưng chỉ thử nếu hợp với phong cách cá nhân."
+              }
+            ],
+            modelAnswer:
+              "Not really. I prefer <strong>wearing simple and comfortable clothes</strong> <strong>rather than</strong> <strong>following every fashion trend</strong>. I usually choose <strong>well-known brands</strong> like Uniqlo because their clothes are <strong>stylish, comfortable and durable</strong>. I sometimes see fashion trends on TikTok, but I <strong>only try them</strong> if they <strong>suit my personal style</strong>.",
+            vocab: [
+              {
+                word: "wearing simple and comfortable clothes",
+                ipa: "/ˈwerɪŋ ˈsɪmpl ænd ˈkʌmftəbl kloʊðz/",
+                pos: "n. phr.",
+                meaning: "việc mặc quần áo đơn giản và thoải mái",
+                example: "I focus on <strong>wearing simple and comfortable clothes</strong> to class."
+              },
+              {
+                word: "rather than",
+                ipa: "/ˈræðər ðæn/",
+                pos: "conj.",
+                meaning: "hơn là, thay vì",
+                example: "I choose practical outfits <strong>rather than</strong> flashy ones."
+              },
+              {
+                word: "following every fashion trend",
+                ipa: "/ˈfɑːloʊɪŋ ˈevri ˈfæʃn trend/",
+                pos: "n. phr.",
+                meaning: "chạy theo từng xu hướng thời trang",
+                example: "<strong>Following every fashion trend</strong> can be quite expensive."
+              },
+              {
+                word: "well-known brands",
+                ipa: "/ˌwel ˈnoʊn brændz/",
+                pos: "n. phr.",
+                meaning: "các thương hiệu nổi tiếng",
+                example: "Many shoppers trust <strong>well-known brands</strong> for consistent quality."
+              },
+              {
+                word: "stylish, comfortable and durable",
+                ipa: "/ˈstaɪlɪʃ ˈkʌmftəbl ænd ˈdʊrəbl/",
+                pos: "adj. phr.",
+                meaning: "thời trang, thoải mái và bền chắc",
+                example: "Good everyday clothes should be <strong>stylish, comfortable and durable</strong>."
+              },
+              {
+                word: "only try them",
+                ipa: "/ˈoʊnli traɪ ðem/",
+                pos: "v. phr.",
+                meaning: "chỉ thử chúng",
+                example: "When new colors become popular, I <strong>only try them</strong> if I like them."
+              },
+              {
+                word: "suit my personal style",
+                ipa: "/suːt maɪ ˈpɜːrsənl staɪl/",
+                pos: "v. phr.",
+                meaning: "phù hợp với phong cách cá nhân của tôi",
+                example: "I prefer minimalist shirts because they <strong>suit my personal style</strong>."
+              },
+              {
+                word: "personal style",
+                ipa: "/ˈpɜːrsənl staɪl/",
+                pos: "n. phr.",
+                meaning: "phong cách cá nhân",
+                example: "Knowing your own <strong>personal style</strong> makes shopping easier."
+              }
+            ]
+          }
+        }
       },
       {
         id: "fashion_q3",
         num: 3,
         prompt: "Do you think fashion is important for young people? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think fashion is important... Why or why not?'). Khẳng định vai trò tích cực của ăn mặc gọn gàng, nêu ví dụ rồi cân bằng lại quan điểm về giá cả.",
+          tense: "Hiện tại đơn ('plays', 'helps', 'choose', 'are', 'don't think').",
+          length: "3–4 câu mạch lạc (B1 ~38 từ | B2 ~64 từ), tư duy cân bằng giữa chỉn chu và không cần đắt tiền."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'impression' (/ɪmˈpreʃn/ — nhấn âm 2), 'tidy' (/ˈtaɪdi/ — vần /aɪ/), 'confident' (/ˈkɒnfɪdənt/) và 'expensive' (/ɪkˈspensɪv/ — nhấn âm 2).",
+          "Ngữ pháp: Dùng cấu trúc 'help + O + V nguyên mẫu' nối chuỗi 3 động từ ('helps them look neat and tidy, feel more confident and make a good impression on others'); nhớ giới từ 'on' trong 'make a good impression on others'.",
+          "Ngữ pháp: Dùng V-ing làm chủ ngữ so sánh ('looking neat and tidy is more important than wearing expensive clothes' — chia động từ số ít 'is')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Khẳng định + lợi ích tự tin, ưa nhìn)",
+                text: "Yes, definitely. Fashion helps young people look good and feel more confident."
+              },
+              {
+                label: "E (Ví dụ mặc đồ đơn giản, thời trang từ Uniqlo)",
+                text: "Chẳng hạn họ có thể mặc quần áo đơn giản và thời trang từ các hãng như Uniqlo."
+              },
+              {
+                label: "Chốt quan điểm cân bằng (neat and tidy > expensive clothes)",
+                text: "Nhấn mạnh ăn mặc gọn gàng, ngăn nắp quan trọng hơn là mặc đồ đắt tiền."
+              }
+            ],
+            modelAnswer:
+              "<strong>Yes, definitely</strong>. Fashion helps <strong>young people</strong> <strong>look good</strong> and <strong>feel more confident</strong>. For example, they can wear <strong>simple and stylish clothes</strong> from brands like Uniqlo. I think <strong>looking neat and tidy</strong> is <strong>more important than</strong> wearing <strong>expensive clothes</strong>.",
+            vocab: [
+              {
+                word: "yes, definitely",
+                ipa: "/jes ˈdefɪnətli/",
+                pos: "phr.",
+                meaning: "vâng, chắc chắn rồi",
+                example: "<strong>Yes, definitely</strong>, dressing well matters a lot for students."
+              },
+              {
+                word: "young people",
+                ipa: "/jʌŋ ˈpiːpl/",
+                pos: "n. phr.",
+                meaning: "những người trẻ, giới trẻ",
+                example: "Fashion is a fun way for <strong>young people</strong> to express themselves."
+              },
+              {
+                word: "look good",
+                ipa: "/lʊk ɡʊd/",
+                pos: "v. phr.",
+                meaning: "trông đẹp, ưa nhìn",
+                example: "Well-fitting clothes help anyone <strong>look good</strong> effortlessly."
+              },
+              {
+                word: "feel more confident",
+                ipa: "/fiːl mɔːr ˈkɒnfɪdənt/",
+                pos: "v. phr.",
+                meaning: "cảm thấy tự tin hơn",
+                example: "Wearing a neat outfit makes me <strong>feel more confident</strong> in class."
+              },
+              {
+                word: "simple and stylish clothes",
+                ipa: "/ˈsɪmpl ænd ˈstaɪlɪʃ kloʊðz/",
+                pos: "n. phr.",
+                meaning: "quần áo đơn giản và thời trang",
+                example: "Students can easily find <strong>simple and stylish clothes</strong> today."
+              },
+              {
+                word: "looking neat and tidy",
+                ipa: "/ˈlʊkɪŋ niːt ænd ˈtaɪdi/",
+                pos: "n. phr.",
+                meaning: "việc trông gọn gàng và chỉnh tề",
+                example: "<strong>Looking neat and tidy</strong> creates a good feeling for others."
+              },
+              {
+                word: "more important than",
+                ipa: "/mɔːr ɪmˈpɔːrtnt ðæn/",
+                pos: "adj. phr.",
+                meaning: "quan trọng hơn là",
+                example: "Comfort is often <strong>more important than</strong> high prices."
+              },
+              {
+                word: "expensive clothes",
+                ipa: "/ɪkˈspensɪv kloʊðz/",
+                pos: "n. phr.",
+                meaning: "quần áo đắt tiền",
+                example: "You don't need <strong>expensive clothes</strong> to look nice."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (plays an important role + 3 lợi ích song song)",
+                text: "Thời trang đóng vai trò quan trọng vì giúp người trẻ trông gọn gàng, tự tin hơn và tạo ấn tượng tốt với người khác."
+              },
+              {
+                label: "E (Ví dụ chọn thương hiệu như Uniqlo)",
+                text: "Nhiều bạn trẻ chọn đồ từ các hãng nổi tiếng như Uniqlo vì thời trang, thoải mái và bền."
+              },
+              {
+                label: "Cân bằng quan điểm (However + don't have to wear expensive clothes)",
+                text: "Tuy nhiên không nhất thiết phải mặc đồ đắt tiền mới trông đẹp."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think fashion <strong>plays an important role</strong> in <strong>young people's lives</strong> because it helps them <strong>look neat and tidy</strong>, feel more confident and <strong>make a good impression on others</strong>. For example, many young people <strong>choose to wear</strong> clothes from <strong>well-known brands</strong> like Uniqlo because they're <strong>stylish, comfortable and durable</strong>. However, I don't think they <strong>have to wear expensive clothes</strong> to look good.",
+            vocab: [
+              {
+                word: "plays an important role",
+                ipa: "/pleɪz ən ɪmˈpɔːrtnt roʊl/",
+                pos: "v. phr.",
+                meaning: "đóng một vai trò quan trọng",
+                example: "Appearance often <strong>plays an important role</strong> at job interviews."
+              },
+              {
+                word: "young people's lives",
+                ipa: "/jʌŋ ˈpiːplz laɪvz/",
+                pos: "n. phr.",
+                meaning: "cuộc sống của giới trẻ",
+                example: "Social media and fashion have a big influence on <strong>young people's lives</strong>."
+              },
+              {
+                word: "look neat and tidy",
+                ipa: "/lʊk niːt ænd ˈtaɪdi/",
+                pos: "v. phr.",
+                meaning: "trông gọn gàng, ngăn nắp",
+                example: "Ironed shirts help students <strong>look neat and tidy</strong> at school."
+              },
+              {
+                word: "make a good impression on others",
+                ipa: "/meɪk ə ɡʊd ɪmˈpreʃn ɒn ˈʌðərz/",
+                pos: "v. phr.",
+                meaning: "tạo ấn tượng tốt với người khác",
+                example: "Dressing appropriately helps you <strong>make a good impression on others</strong>."
+              },
+              {
+                word: "choose to wear",
+                ipa: "/tʃuːz tuː wer/",
+                pos: "v. phr.",
+                meaning: "lựa chọn mặc",
+                example: "Many graduates <strong>choose to wear</strong> simple outfits to interviews."
+              },
+              {
+                word: "well-known brands",
+                ipa: "/ˌwel ˈnoʊn brændz/",
+                pos: "n. phr.",
+                meaning: "các thương hiệu nổi tiếng",
+                example: "Young shoppers often pick basic items from <strong>well-known brands</strong>."
+              },
+              {
+                word: "stylish, comfortable and durable",
+                ipa: "/ˈstaɪlɪʃ ˈkʌmftəbl ænd ˈdʊrəbl/",
+                pos: "adj. phr.",
+                meaning: "thời trang, thoải mái và bền chắc",
+                example: "Good everyday wear should be <strong>stylish, comfortable and durable</strong>."
+              },
+              {
+                word: "have to wear expensive clothes",
+                ipa: "/hæv tuː wer ɪkˈspensɪv kloʊðz/",
+                pos: "v. phr.",
+                meaning: "phải mặc quần áo đắt tiền",
+                example: "People don't <strong>have to wear expensive clothes</strong> to feel confident."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -6218,31 +7182,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Quần áo & Trang phục",
     description: "Luyện 3 câu hỏi về màu sắc trang phục yêu thích, quần áo mặc hằng ngày và mối liên hệ với tính cách.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "clothes_q1",
         num: 1,
         prompt: "Do you prefer wearing bright-colored or dark-colored clothes? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi lựa chọn ('Do you prefer wearing bright-colored or dark-colored clothes? Why?'). Chọn rõ đồ tối màu (đen, xám), nêu 2 lý do (dễ phối đồ tiết kiệm thời gian + trông gọn gàng tự tin).",
+          tense: "Hiện tại đơn ('prefer', 'are', 'don't have to', 'give', 'makes').",
+          length: "3–4 câu mạch lạc (B1 ~42 từ | B2 ~54 từ), câu chữ tự nhiên và dễ áp dụng ngay."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'colored' (/ˈkʌlərd/ — vần /ʌ/, 2 âm tiết), 'clothes' (/kloʊðz/ — chỉ 1 âm tiết, không đọc 'cờ-lâu-dơt'), 'outfit' (/ˈaʊtfɪt/) và 'especially' (/ɪˈspeʃəli/).",
+          "Ngữ pháp: Dùng V-ing sau 'prefer' và 'spend time' ('prefer wearing dark-colored clothes', 'spend too much time choosing what to wear', tránh 'spend time to choose').",
+          "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which + V số ít' cho cả vế trước (', which makes me feel comfortable and confident') và 'mix and match with other items' (phối đồ)."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Chọn đồ tối màu - đen và xám)",
+                text: "I prefer wearing dark-colored clothes, especially black and grey."
+              },
+              {
+                label: "R1 (Dễ phối đồ → tiết kiệm thời gian chọn trang phục)",
+                text: "Dễ phối với quần áo khác nên không tốn nhiều thời gian chọn đồ."
+              },
+              {
+                label: "R2 & Chốt (look simple and neat)",
+                text: "Trông đơn giản và gọn gàng, đó là lý do mặc chúng khá thường xuyên."
+              }
+            ],
+            modelAnswer:
+              "I prefer <strong>wearing dark-colored clothes</strong>, especially <strong>black and grey</strong>. They're <strong>easy to match</strong> with other clothes, so I don't have to <strong>spend much time</strong> <strong>choosing an outfit</strong>. I also think they <strong>look simple and neat</strong>. <strong>That's why</strong> I wear them <strong>quite often</strong>.",
+            vocab: [
+              {
+                word: "wearing dark-colored clothes",
+                ipa: "/ˈwerɪŋ ˈdɑːrk ˈkʌlərd kloʊðz/",
+                pos: "n. phr.",
+                meaning: "việc mặc quần áo tối màu",
+                example: "I prefer <strong>wearing dark-colored clothes</strong> to school every day."
+              },
+              {
+                word: "black and grey",
+                ipa: "/blæk ænd ɡreɪ/",
+                pos: "n. phr.",
+                meaning: "màu đen và màu xám",
+                example: "Most of my everyday shirts are <strong>black and grey</strong>."
+              },
+              {
+                word: "easy to match",
+                ipa: "/ˈiːzi tuː mætʃ/",
+                pos: "adj. phr.",
+                meaning: "dễ phối hợp",
+                example: "Dark jeans are very <strong>easy to match</strong> with any T-shirt."
+              },
+              {
+                word: "spend much time",
+                ipa: "/spend mʌtʃ taɪm/",
+                pos: "v. phr.",
+                meaning: "tốn nhiều thời gian",
+                example: "I don't like to <strong>spend much time</strong> getting dressed in the morning."
+              },
+              {
+                word: "choosing an outfit",
+                ipa: "/ˈtʃuːzɪŋ ən ˈaʊtfɪt/",
+                pos: "n. phr.",
+                meaning: "chọn một bộ trang phục",
+                example: "Simple colors save me minutes when <strong>choosing an outfit</strong>."
+              },
+              {
+                word: "look simple and neat",
+                ipa: "/lʊk ˈsɪmpl ænd niːt/",
+                pos: "v. phr.",
+                meaning: "trông đơn giản và gọn gàng",
+                example: "Dark polo shirts always <strong>look simple and neat</strong>."
+              },
+              {
+                word: "that's why",
+                ipa: "/ðæts waɪ/",
+                pos: "phr.",
+                meaning: "đó là lý do tại sao",
+                example: "<strong>That's why</strong> my wardrobe is full of dark colors."
+              },
+              {
+                word: "quite often",
+                ipa: "/kwaɪt ˈɔːfn/",
+                pos: "adv. phr.",
+                meaning: "khá thường xuyên",
+                example: "I wear grey hoodies <strong>quite often</strong> on cool days."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Chọn đồ tối màu - especially black and grey)",
+                text: "I prefer wearing dark-colored clothes, especially black and grey."
+              },
+              {
+                label: "R1 (One reason is that + mix and match with other items)",
+                text: "Dễ phối với các món đồ khác nên không phải tốn quá nhiều thời gian chọn xem mặc gì."
+              },
+              {
+                label: "R2 + Cảm xúc (Besides + neat and simple look + , which makes me...)",
+                text: "Ngoài ra còn tạo vẻ ngoài gọn gàng, tối giản giúp mình thấy thoải mái và tự tin."
+              }
+            ],
+            modelAnswer:
+              "I prefer wearing dark-colored clothes, especially black and grey. <strong>One reason is that</strong> they're easy to <strong>mix and match</strong> with <strong>other items</strong>, so I don't have to spend too much time <strong>choosing what to wear</strong>. <strong>Besides</strong>, I think dark-colored clothes give me a <strong>neat and simple look</strong>, <strong>which makes me</strong> feel <strong>comfortable and confident</strong>.",
+            vocab: [
+              {
+                word: "one reason is that",
+                ipa: "/wʌn ˈriːzn ɪz ðæt/",
+                pos: "phr.",
+                meaning: "một lý do là...",
+                example: "<strong>One reason is that</strong> dark fabrics don't show stains easily."
+              },
+              {
+                word: "mix and match",
+                ipa: "/mɪks ænd mætʃ/",
+                pos: "v. phr.",
+                meaning: "phối đồ linh hoạt",
+                example: "Basic colors are super easy to <strong>mix and match</strong> every day."
+              },
+              {
+                word: "other items",
+                ipa: "/ˈʌðər ˈaɪtəmz/",
+                pos: "n. phr.",
+                meaning: "những món đồ khác",
+                example: "A black jacket goes well with almost all <strong>other items</strong>."
+              },
+              {
+                word: "choosing what to wear",
+                ipa: "/ˈtʃuːzɪŋ wʌt tuː wer/",
+                pos: "n. phr.",
+                meaning: "chọn xem nên mặc gì",
+                example: "I hate wasting half an hour <strong>choosing what to wear</strong>."
+              },
+              {
+                word: "besides",
+                ipa: "/bɪˈsaɪdz/",
+                pos: "adv.",
+                meaning: "bên cạnh đó, ngoài ra",
+                example: "<strong>Besides</strong>, dark outfits fit both casual and formal events."
+              },
+              {
+                word: "neat and simple look",
+                ipa: "/niːt ænd ˈsɪmpl lʊk/",
+                pos: "n. phr.",
+                meaning: "vẻ ngoài gọn gàng và tối giản",
+                example: "Plain shirts always give me a <strong>neat and simple look</strong>."
+              },
+              {
+                word: "which makes me",
+                ipa: "/wɪtʃ meɪks miː/",
+                pos: "phr.",
+                meaning: "điều mà khiến tôi",
+                example: "They fit really well, <strong>which makes me</strong> feel relaxed all day."
+              },
+              {
+                word: "comfortable and confident",
+                ipa: "/ˈkʌmftəbl ænd ˈkɒnfɪdənt/",
+                pos: "adj. phr.",
+                meaning: "thoải mái và tự tin",
+                example: "Wearing clothes I like helps me feel <strong>comfortable and confident</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "clothes_q2",
         num: 2,
         prompt: "What kind of clothes do you usually wear every day?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi thói quen ('What kind of clothes do you usually wear every day?'). Mở đầu linh hoạt 'It depends on the situation' rồi chia 2 bối cảnh rõ rệt: ở nhà/đi chơi (đồ thường ngày) ↔ đi học/có hẹn (đồ lịch sự).",
+          tense: "Hiện tại đơn ('depends', 'wear', 'go for', 'tend to wear', 'helps').",
+          length: "3–4 câu mạch lạc (B1 ~49 từ | B2 ~74 từ), tương phản rõ bằng 'However'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'casual' (/ˈkæʒuəl/ — âm /ʒ/), 'trousers' (/ˈtraʊzərz/), 'appointment' (/əˈpɔɪntmənt/ — nhấn âm 2), 'formal' (/ˈfɔːrml/) và 'presentable' (/prɪˈzentəbl/ — nhấn âm 2).",
+          "Ngữ pháp: Nhớ dùng số nhiều với đồ mặc cặp ống ('shorts', 'jeans', 'trousers', không nói 'a trouser' hoặc 'short'); cấu trúc song song sau 'when I'm' ('at home or hanging out with my friends').",
+          "Ngữ pháp: Dùng 'usually go for + N' (thường chọn) và 'tend to + V' ('tend to wear something a bit more formal'); so sánh hơn của tính từ ngắn 'neat' là 'neater' ('look neater and more presentable')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Mở đầu linh hoạt - It depends on the situation)",
+                text: "It depends on the situation."
+              },
+              {
+                label: "Bối cảnh 1 (Ở nhà / Đi chơi → casual clothes)",
+                text: "Mặc đồ thoải mái như áo thun, áo polo, quần short vì rất dễ chịu."
+              },
+              {
+                label: "Bối cảnh 2 (However · Đi học / Gặp ai đó → shirts and trousers)",
+                text: "Thích mặc áo sơ mi và quần tây để trông gọn gàng, chỉnh tề (neat and tidy)."
+              }
+            ],
+            modelAnswer:
+              "<strong>It depends on the situation</strong>. When I'm <strong>at home</strong> or going out with my friends, I usually wear <strong>casual clothes</strong> like <strong>T-shirts, polo shirts and shorts</strong> because they're <strong>comfortable</strong>. <strong>However</strong>, when I go to school or meet someone, I prefer wearing <strong>shirts and trousers</strong> to <strong>look neat and tidy</strong>.",
+            vocab: [
+              {
+                word: "it depends on the situation",
+                ipa: "/ɪt dɪˈpendz ɒn ðə ˌsɪtʃuˈeɪʃn/",
+                pos: "phr.",
+                meaning: "còn tùy thuộc vào hoàn cảnh/tình huống",
+                example: "What I wear each morning really <strong>depends on the situation</strong>."
+              },
+              {
+                word: "at home",
+                ipa: "/æt hoʊm/",
+                pos: "adv. phr.",
+                meaning: "ở nhà",
+                example: "I always wear soft cotton clothes when I relax <strong>at home</strong>."
+              },
+              {
+                word: "casual clothes",
+                ipa: "/ˈkæʒuəl kloʊðz/",
+                pos: "n. phr.",
+                meaning: "trang phục thường ngày, thoải mái",
+                example: "Students usually wear <strong>casual clothes</strong> on weekends."
+              },
+              {
+                word: "T-shirts, polo shirts and shorts",
+                ipa: "/ˈtiːʃɜːrts ˈpoʊloʊ ʃɜːrts ænd ʃɔːrts/",
+                pos: "n. phr.",
+                meaning: "áo thun, áo polo và quần đùi",
+                example: "In hot weather, <strong>T-shirts, polo shirts and shorts</strong> are ideal."
+              },
+              {
+                word: "comfortable",
+                ipa: "/ˈkʌmftəbl/",
+                pos: "adj.",
+                meaning: "thoải mái, dễ chịu",
+                example: "Loose clothes are super <strong>comfortable</strong> for hanging out."
+              },
+              {
+                word: "however",
+                ipa: "/haʊˈevər/",
+                pos: "adv.",
+                meaning: "tuy nhiên",
+                example: "<strong>However</strong>, I dress more carefully for presentations."
+              },
+              {
+                word: "shirts and trousers",
+                ipa: "/ʃɜːrts ænd ˈtraʊzərz/",
+                pos: "n. phr.",
+                meaning: "áo sơ mi và quần tây",
+                example: "I wear clean <strong>shirts and trousers</strong> when meeting teachers."
+              },
+              {
+                word: "look neat and tidy",
+                ipa: "/lʊk niːt ænd ˈtaɪdi/",
+                pos: "v. phr.",
+                meaning: "trông gọn gàng, ngăn nắp",
+                example: "Ironing my shirt helps me <strong>look neat and tidy</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (I would say it depends on the situation)",
+                text: "I would say it depends on the situation."
+              },
+              {
+                label: "Bối cảnh 1 (usually go for casual clothes + easy to wear)",
+                text: "Khi ở nhà hoặc đi chơi với bạn, thường chọn đồ thoải mái như áo polo, quần short, quần jeans vì thoải mái và dễ mặc."
+              },
+              {
+                label: "Bối cảnh 2 & Chốt (have an appointment + tend to wear + more presentable)",
+                text: "Khi đi học hay có cuộc hẹn thì có xu hướng mặc trang trọng hơn chút như sơ mi, quần tây để trông gọn gàng và lịch sự hơn."
+              }
+            ],
+            modelAnswer:
+              "<strong>I would say</strong> it depends on the situation. When I'm at home or <strong>hanging out with my friends</strong>, I <strong>usually go for</strong> casual clothes, such as polo shirts, shorts or jeans, because they're comfortable and <strong>easy to wear</strong>. However, when I go to school or <strong>have an appointment</strong> with someone, I <strong>tend to wear</strong> <strong>something a bit more formal</strong>, like a shirt and trousers. I think this helps me look <strong>neater and more presentable</strong>.",
+            vocab: [
+              {
+                word: "I would say",
+                ipa: "/aɪ wʊd seɪ/",
+                pos: "phr.",
+                meaning: "theo tôi thì, tôi cho rằng",
+                example: "<strong>I would say</strong> comfort is my top priority at home."
+              },
+              {
+                word: "hanging out with my friends",
+                ipa: "/ˈhæŋɪŋ aʊt wɪð maɪ frendz/",
+                pos: "v. phr.",
+                meaning: "đi chơi, tụ tập cùng bạn bè",
+                example: "I wear jeans and sneakers when <strong>hanging out with my friends</strong>."
+              },
+              {
+                word: "usually go for",
+                ipa: "/ˈjuːʒuəli ɡoʊ fɔːr/",
+                pos: "phr. v.",
+                meaning: "thường lựa chọn",
+                example: "On busy mornings, I <strong>usually go for</strong> a simple polo shirt."
+              },
+              {
+                word: "easy to wear",
+                ipa: "/ˈiːzi tuː wer/",
+                pos: "adj. phr.",
+                meaning: "dễ mặc, không cầu kỳ",
+                example: "Cotton polo shirts are lightweight and <strong>easy to wear</strong>."
+              },
+              {
+                word: "have an appointment",
+                ipa: "/hæv ən əˈpɔɪntmənt/",
+                pos: "v. phr.",
+                meaning: "có một cuộc hẹn",
+                example: "I always check my outfit when I <strong>have an appointment</strong>."
+              },
+              {
+                word: "tend to wear",
+                ipa: "/tend tuː wer/",
+                pos: "v. phr.",
+                meaning: "có xu hướng mặc",
+                example: "For formal meetings, I <strong>tend to wear</strong> neutral colors."
+              },
+              {
+                word: "something a bit more formal",
+                ipa: "/ˈsʌmθɪŋ ə bɪt mɔːr ˈfɔːrml/",
+                pos: "n. phr.",
+                meaning: "trang phục trang trọng hơn một chút",
+                example: "I switch to <strong>something a bit more formal</strong> at university."
+              },
+              {
+                word: "neater and more presentable",
+                ipa: "/ˈniːtər ænd mɔːr prɪˈzentəbl/",
+                pos: "adj. phr.",
+                meaning: "gọn gàng và chỉnh tề, lịch sự hơn",
+                example: "A tucked-in shirt makes you look <strong>neater and more presentable</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "clothes_q3",
         num: 3,
         prompt: "Do you think the clothes people wear can show their personality? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think... Why?'). Đồng ý ở mức vừa phải ('somehow'), so sánh 2 kiểu ăn mặc (lịch sự ↔ thường ngày) rồi chốt góc nhìn khách quan không đánh giá hoàn toàn qua vẻ ngoài.",
+          tense: "Hiện tại đơn kết hợp động từ khuyết thiếu diễn đạt phỏng đoán mềm ('can reflect', 'might appear', 'may seem').",
+          length: "4–5 câu mạch lạc (B1 ~53 từ | B2 ~63 từ), dùng các từ giảm nhẹ (hedging) rất tự nhiên như 'somehow', 'might', 'may'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'personality' (/ˌpɜːrsəˈnæləti/ — nhấn âm 3), 'reflect' (/rɪˈflekt/ — nhấn âm 2), 'serious' (/ˈsɪriəs/), 'professional' (/prəˈfeʃənl/) và 'judge' (/dʒʌdʒ/).",
+          "Ngữ pháp: Chú ý hòa hợp động từ trong mệnh đề quan hệ với chủ ngữ số ít 'someone' ('someone who often wears... might appear') so với số nhiều 'people / those' ('people who frequently wear... may seem').",
+          "Ngữ pháp: Dùng cấu trúc 'appear to be + adj' ('might appear to be quite serious or professional') và 'judge someone's personality by + N' ('just by the way they dress')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Đồng tình mức vừa phải - somehow show)",
+                text: "Yes, I think so. I think clothes can somehow show a person's personality."
+              },
+              {
+                label: "E (So sánh 2 nhóm: sơ mi quần tây ↔ đồ thường ngày)",
+                text: "Người hay mặc sơ mi quần tây trông khá nghiêm túc; ngược lại người mặc đồ thường ngày trông thân thiện và dễ gần hơn."
+              },
+              {
+                label: "Cân bằng quan điểm (However + can't tell us everything)",
+                text: "Tuy nhiên quần áo không thể nói lên tất cả về một con người."
+              }
+            ],
+            modelAnswer:
+              "Yes, I think so. I think clothes can <strong>somehow</strong> <strong>show a person's personality</strong>. For example, people who often wear <strong>shirts and trousers</strong> may <strong>look quite serious</strong>. <strong>On the other hand</strong>, those who wear <strong>casual clothes</strong> may seem more <strong>friendly and easy-going</strong>. However, I don't think clothes can <strong>tell us everything</strong> about a person.",
+            vocab: [
+              {
+                word: "somehow",
+                ipa: "/ˈsʌmhaʊ/",
+                pos: "adv.",
+                meaning: "phần nào đó, theo một cách nào đó",
+                example: "Our daily choices can <strong>somehow</strong> show what we like."
+              },
+              {
+                word: "show a person's personality",
+                ipa: "/ʃoʊ ə ˈpɜːrsnz ˌpɜːrsəˈnæləti/",
+                pos: "v. phr.",
+                meaning: "thể hiện tính cách của một người",
+                example: "Colors and styles can <strong>show a person's personality</strong>."
+              },
+              {
+                word: "shirts and trousers",
+                ipa: "/ʃɜːrts ænd ˈtraʊzərz/",
+                pos: "n. phr.",
+                meaning: "áo sơ mi và quần tây",
+                example: "Office workers often wear <strong>shirts and trousers</strong>."
+              },
+              {
+                word: "look quite serious",
+                ipa: "/lʊk kwaɪt ˈsɪriəs/",
+                pos: "v. phr.",
+                meaning: "trông khá nghiêm túc",
+                example: "Formal dark suits can make someone <strong>look quite serious</strong>."
+              },
+              {
+                word: "on the other hand",
+                ipa: "/ɒn ði ˈʌðər hænd/",
+                pos: "phr.",
+                meaning: "mặt khác, ngược lại",
+                example: "<strong>On the other hand</strong>, bright colors often look cheerful."
+              },
+              {
+                word: "casual clothes",
+                ipa: "/ˈkæʒuəl kloʊðz/",
+                pos: "n. phr.",
+                meaning: "trang phục thường ngày",
+                example: "Students in <strong>casual clothes</strong> look relaxed and approachable."
+              },
+              {
+                word: "friendly and easy-going",
+                ipa: "/ˈfrendli ænd ˌiːzi ˈɡoʊɪŋ/",
+                pos: "adj. phr.",
+                meaning: "thân thiện và dễ gần, thoải mái",
+                example: "People in simple T-shirts often seem <strong>friendly and easy-going</strong>."
+              },
+              {
+                word: "tell us everything",
+                ipa: "/tel ʌs ˈevriθɪŋ/",
+                pos: "v. phr.",
+                meaning: "nói cho chúng ta biết mọi thứ",
+                example: "First impressions cannot <strong>tell us everything</strong> about someone."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Khẳng định mềm - somehow reflect their personality)",
+                text: "Tin rằng quần áo mọi người mặc phần nào có thể phản ánh tính cách của họ."
+              },
+              {
+                label: "E (So sánh 2 nhóm: serious or professional ↔ friendly and easy-going)",
+                text: "Người hay mặc sơ mi quần tây có vẻ nghiêm túc, chuyên nghiệp; mặt khác người hay mặc đồ thường ngày trông thân thiện, dễ gần hơn."
+              },
+              {
+                label: "Cân bằng quan điểm (However + judge someone's personality just by the way they dress)",
+                text: "Tuy nhiên không thể đánh giá tính cách một người chỉ qua cách họ ăn mặc."
+              }
+            ],
+            modelAnswer:
+              "Yes, I think so. I believe the clothes people wear can somehow <strong>reflect their personality</strong>. For example, someone who often wears shirts and trousers might <strong>appear to be</strong> quite <strong>serious or professional</strong>. On the other hand, people who <strong>frequently wear</strong> casual clothes <strong>may seem</strong> more friendly and easy-going. However, I don't think we can <strong>judge someone's personality</strong> <strong>just by</strong> <strong>the way they dress</strong>.",
+            vocab: [
+              {
+                word: "reflect their personality",
+                ipa: "/rɪˈflekt ðer ˌpɜːrsəˈnæləti/",
+                pos: "v. phr.",
+                meaning: "phản ánh tính cách của họ",
+                example: "People's clothing choices often <strong>reflect their personality</strong>."
+              },
+              {
+                word: "appear to be",
+                ipa: "/əˈpɪr tuː bi/",
+                pos: "v. phr.",
+                meaning: "có vẻ như là, trông có vẻ",
+                example: "Someone in a neat suit might <strong>appear to be</strong> very disciplined."
+              },
+              {
+                word: "serious or professional",
+                ipa: "/ˈsɪriəs ɔːr prəˈfeʃənl/",
+                pos: "adj. phr.",
+                meaning: "nghiêm túc hoặc chuyên nghiệp",
+                example: "Formal outfits help candidates look <strong>serious or professional</strong>."
+              },
+              {
+                word: "frequently wear",
+                ipa: "/ˈfriːkwəntli wer/",
+                pos: "v. phr.",
+                meaning: "thường xuyên mặc",
+                example: "Young people <strong>frequently wear</strong> sneakers and hoodies to class."
+              },
+              {
+                word: "may seem",
+                ipa: "/meɪ siːm/",
+                pos: "v. phr.",
+                meaning: "có thể trông có vẻ",
+                example: "Relaxed outfits <strong>may seem</strong> more welcoming to new friends."
+              },
+              {
+                word: "judge someone's personality",
+                ipa: "/dʒʌdʒ ˈsʌmwʌnz ˌpɜːrsəˈnæləti/",
+                pos: "v. phr.",
+                meaning: "đánh giá tính cách của ai đó",
+                example: "It is unfair to <strong>judge someone's personality</strong> too quickly."
+              },
+              {
+                word: "just by",
+                ipa: "/dʒʌst baɪ/",
+                pos: "phr.",
+                meaning: "chỉ dựa vào, chỉ qua",
+                example: "You cannot know a person well <strong>just by</strong> their appearance."
+              },
+              {
+                word: "the way they dress",
+                ipa: "/ðə weɪ ðeɪ dres/",
+                pos: "n. phr.",
+                meaning: "cách họ ăn mặc",
+                example: "A person's kindness matters much more than <strong>the way they dress</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -7403,7 +8849,7 @@ window.PART1_TOPIC_GROUPS = [
 })();
 
 // ============================================================================
-// CÂU CHUYỆN TIẾNG VIỆT ("II. CÁCH TRẢ LỜI") — NHÓM 01 & NHÓM 02 (10 CHỦ ĐỀ · 60 BÀI)
+// CÂU CHUYỆN TIẾNG VIỆT ("II. CÁCH TRẢ LỜI") — NHÓM 01, NHÓM 02 & NHÓM 03 (13 CHỦ ĐỀ · 78 BÀI)
 // ============================================================================
 window.PART1_VIETNAMESE_STORIES = {
   // 01. TRAVELLING
@@ -7825,6 +9271,133 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "trả lời · giả định", text: "Nếu tôi là một nhà phát minh, tôi rất muốn tạo ra một chatbot AI thông minh có thể giúp tôi giải quyết các vấn đề thường ngày và xử lý những công việc khó." },
       { tag: "ví dụ", text: "Chẳng hạn, khi tôi gặp khó khăn trong việc hiểu một cách diễn đạt tiếng Anh, tôi chỉ cần nhờ nó giải thích nghĩa và cho tôi vài ví dụ." },
       { tag: "kết luận & lý do", text: "Tôi nghĩ đó sẽ là một công cụ thật sự hữu ích vì nó có thể giúp tôi tiết kiệm rất nhiều thời gian và làm cuộc sống hằng ngày của tôi dễ dàng hơn nhiều." }
+    ]
+  },
+
+  // 12. SHOPPING
+  shopping_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thường đi mua sắm một hoặc hai lần mỗi tuần." },
+      { tag: "địa điểm & mục đích", text: "Tôi hay ghé siêu thị gần nhà để mua thức ăn và những thứ khác cần dùng cho cả tuần." },
+      { tag: "lợi ích", text: "Việc đó giúp tôi tiết kiệm rất nhiều thời gian và tiêu ít tiền hơn." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thường đi mua sắm một hoặc hai lần một tuần." },
+      { tag: "địa điểm & mục đích", text: "Tôi hay đi siêu thị gần nhà để mua đồ tạp hóa và thực phẩm cho trọn cả tuần." },
+      { tag: "lý do", text: "Tôi thích mua sắm gói gọn trong một hoặc hai lần đi vì điều đó giúp tôi tiết kiệm nhiều thời gian và quản lý ngân sách tốt hơn." },
+      { tag: "hệ quả", text: "Nhờ vậy, tôi có thể tránh mua những món đồ không cần thiết." }
+    ]
+  },
+  shopping_q2: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thích mua sắm trực tuyến hơn" },
+      { tag: "lý do", text: "vì nó tiện lợi hơn." },
+      { tag: "lợi ích 1", text: "Tôi có thể so sánh giá và dùng mã giảm giá để tiết kiệm tiền." },
+      { tag: "lợi ích 2", text: "Tôi cũng có thể mua sắm bất cứ lúc nào mà không cần ra khỏi nhà. Điều này giúp tôi tiết kiệm rất nhiều thời gian." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi chắc chắn thích mua sắm online hơn" },
+      { tag: "lý do", text: "vì nó tiện lợi hơn và giúp tôi tiết kiệm tiền." },
+      { tag: "lợi ích 1 · giá cả", text: "Tôi có thể dễ dàng so sánh giá giữa nhiều cửa hàng khác nhau và tận dụng giảm giá để có mức giá hời hơn." },
+      { tag: "lợi ích 2 · tiện lợi", text: "Một điểm nữa tôi thích là tôi có thể mua sắm mọi lúc mọi nơi mà không phải đi ra cửa hàng trực tiếp." },
+      { tag: "kết luận", text: "Điều này giúp tôi tiết kiệm rất nhiều thời gian và công sức." }
+    ]
+  },
+  shopping_q3: {
+    b1: [
+      { tag: "trả lời", text: "Món đồ gần nhất tôi mua là một chiếc tai nghe." },
+      { tag: "nguồn gốc", text: "Tôi đã mua nó sau khi thấy một quảng cáo trên TikTok." },
+      { tag: "lý do mua", text: "Chiếc tai nghe trông rất đẹp và lúc đó lại đang được giảm giá." },
+      { tag: "kết quả", text: "May mắn là chất lượng khá tốt, nên tôi rất hài lòng với món đồ đã mua." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Món đồ gần nhất tôi mua là một chiếc tai nghe. Tôi quyết định mua chúng sau khi thấy một quảng cáo trên TikTok." },
+      { tag: "lý do hứng thú", text: "Quảng cáo giới thiệu vài tính năng và có ưu đãi giảm giá đặc biệt, nên tôi trở nên hứng thú với sản phẩm đó." },
+      { tag: "kiểm chứng", text: "Sau khi xem qua vài đánh giá của khách hàng, tôi quyết định mua." },
+      { tag: "kết quả", text: "May mắn là chúng hoạt động khá tốt, nên tôi không hề hối hận về quyết định của mình." }
+    ]
+  },
+
+  // 15. FASHION
+  fashion_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thường mặc quần áo Uniqlo" },
+      { tag: "lý do", text: "vì chúng đẹp và thoải mái." },
+      { tag: "trải nghiệm lần đầu", text: "Tôi biết đến thương hiệu này lần đầu trên TikTok. Sau khi đọc vài đánh giá của khách hàng, tôi quyết định mua vài món." },
+      { tag: "kết quả", text: "May mắn là chất lượng khá tốt, nên tôi rất hài lòng với món đồ đã mua." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thường mặc quần áo của Uniqlo, một thương hiệu thời trang khá nổi tiếng." },
+      { tag: "nguồn biết đến", text: "Nó thu hút sự chú ý của tôi vì tôi thấy vài quảng cáo trên TikTok." },
+      { tag: "kiểm chứng", text: "Sau khi xem qua vài đánh giá khách hàng mà phần lớn đều tích cực, tôi quyết định mua thử." },
+      { tag: "kết quả", text: "May mắn là quần áo hóa ra vừa thời trang vừa bền, nên tôi không hề hối hận với quyết định của mình." }
+    ]
+  },
+  fashion_q2: {
+    b1: [
+      { tag: "trả lời", text: "Không hẳn vậy. Tôi thích quần áo đơn giản và thoải mái hơn." },
+      { tag: "thói quen", text: "Tôi thường mua đồ của Uniqlo vì chất lượng tốt và giá khá phải chăng." },
+      { tag: "về xu hướng", text: "Thỉnh thoảng tôi cũng thấy các xu hướng thời trang mới trên TikTok, nhưng tôi không chạy theo chúng thường xuyên lắm." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Không hẳn vậy. Tôi thích mặc đồ đơn giản và thoải mái hơn là chạy theo từng xu hướng thời trang." },
+      { tag: "thói quen", text: "Tôi thường chọn các thương hiệu nổi tiếng như Uniqlo vì quần áo của họ vừa thời trang, thoải mái lại bền." },
+      { tag: "điều kiện thử trend", text: "Thỉnh thoảng tôi có thấy các xu hướng thời trang trên TikTok, nhưng tôi chỉ thử nếu chúng phù hợp với phong cách cá nhân của mình." }
+    ]
+  },
+  fashion_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Thời trang giúp người trẻ trông ưa nhìn và tự tin hơn." },
+      { tag: "ví dụ", text: "Chẳng hạn, họ có thể mặc những bộ đồ đơn giản và thời trang từ các hãng như Uniqlo." },
+      { tag: "quan điểm cân bằng", text: "Tôi nghĩ trông gọn gàng, chỉnh tề quan trọng hơn là mặc quần áo đắt tiền." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ thời trang đóng vai trò quan trọng trong cuộc sống của giới trẻ" },
+      { tag: "lý do", text: "vì nó giúp họ trông gọn gàng, chỉnh tề, tự tin hơn và tạo ấn tượng tốt với người khác." },
+      { tag: "ví dụ", text: "Chẳng hạn, nhiều bạn trẻ chọn mặc quần áo từ các hãng nổi tiếng như Uniqlo vì chúng thời trang, thoải mái và bền." },
+      { tag: "quan điểm cân bằng", text: "Tuy nhiên, tôi không nghĩ họ phải mặc đồ đắt tiền mới trông đẹp." }
+    ]
+  },
+
+  // 25. CLOTHES
+  clothes_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thích mặc quần áo tối màu, đặc biệt là màu đen và xám." },
+      { tag: "lý do 1", text: "Chúng dễ phối với quần áo khác nên tôi không phải tốn nhiều thời gian chọn trang phục." },
+      { tag: "lý do 2", text: "Tôi cũng thấy chúng trông đơn giản và gọn gàng." },
+      { tag: "kết luận", text: "Đó là lý do tôi mặc chúng khá thường xuyên." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thích mặc quần áo tối màu, đặc biệt là màu đen và xám." },
+      { tag: "lý do 1", text: "Một lý do là chúng dễ phối với các món đồ khác, nên tôi không phải tốn quá nhiều thời gian nghĩ xem nên mặc gì." },
+      { tag: "lý do 2 & cảm nhận", text: "Bên cạnh đó, tôi nghĩ quần áo tối màu mang lại cho tôi vẻ ngoài gọn gàng và tối giản, điều này khiến tôi cảm thấy thoải mái và tự tin." }
+    ]
+  },
+  clothes_q2: {
+    b1: [
+      { tag: "trả lời", text: "Còn tùy vào từng tình huống nữa." },
+      { tag: "bối cảnh 1 · thoải mái", text: "Khi ở nhà hoặc đi chơi với bạn bè, tôi thường mặc đồ thường ngày như áo thun, áo polo và quần short vì chúng thoải mái." },
+      { tag: "bối cảnh 2 · lịch sự", text: "Tuy nhiên, khi đi học hoặc gặp ai đó, tôi thích mặc áo sơ mi và quần tây để trông gọn gàng và chỉnh tề." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Theo tôi thì còn tùy vào tình huống." },
+      { tag: "bối cảnh 1 · thoải mái", text: "Khi ở nhà hoặc tụ tập với bạn bè, tôi thường chọn đồ thường ngày như áo polo, quần short hoặc quần jeans vì chúng thoải mái và dễ mặc." },
+      { tag: "bối cảnh 2 · lịch sự", text: "Tuy nhiên, khi đi học hoặc có cuộc hẹn với ai đó, tôi có xu hướng mặc đồ trang trọng hơn một chút như áo sơ mi và quần tây." },
+      { tag: "kết luận", text: "Tôi nghĩ cách mặc này giúp tôi trông gọn gàng và lịch sự hơn." }
+    ]
+  },
+  clothes_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có, tôi nghĩ vậy. Tôi nghĩ quần áo phần nào có thể thể hiện tính cách của một người." },
+      { tag: "ví dụ 1", text: "Chẳng hạn, những người hay mặc áo sơ mi và quần tây trông có vẻ khá nghiêm túc." },
+      { tag: "tương phản · ví dụ 2", text: "Mặt khác, những người mặc đồ thường ngày lại có vẻ thân thiện và dễ gần hơn." },
+      { tag: "góc nhìn cân bằng", text: "Tuy nhiên, tôi không nghĩ quần áo có thể nói lên tất cả về một con người." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có, tôi nghĩ vậy. Tôi tin rằng trang phục mọi người mặc phần nào có thể phản ánh tính cách của họ." },
+      { tag: "ví dụ 1", text: "Chẳng hạn, ai đó thường mặc áo sơ mi và quần tây có thể trông khá nghiêm túc hoặc chuyên nghiệp." },
+      { tag: "tương phản · ví dụ 2", text: "Mặt khác, những người hay mặc trang phục thường ngày lại có vẻ thân thiện và dễ gần hơn." },
+      { tag: "góc nhìn cân bằng", text: "Tuy nhiên, tôi không nghĩ chúng ta có thể đánh giá tính cách của ai đó chỉ qua cách họ ăn mặc." }
     ]
   }
 };
