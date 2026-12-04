@@ -1,5 +1,5 @@
 // ==========================================================================
-// SPEAKING PART 1 — 40 STANDALONE TOPICS (11 CHỦ ĐỀ ĐẦY ĐỦ BÀI HỌC · 29 CHỦ ĐỀ ĐANG CẬP NHẬT BÀI MẪU)
+// SPEAKING PART 1 — 40 STANDALONE TOPICS (12 CHỦ ĐỀ ĐẦY ĐỦ BÀI HỌC · 28 CHỦ ĐỀ ĐANG CẬP NHẬT BÀI MẪU)
 // Áp dụng công thức A-R-E (Answer + Reason -> Example -> Feeling/Result)
 // Thiết kế ngắn gọn, dễ đọc cho học sinh yếu (B1: ~29–36 từ | B2: ~34–40 từ)
 // Mục V: 8 từ/cụm từ mở rộng có đầy đủ IPA & ví dụ cho mỗi Level
@@ -4858,31 +4858,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Những phát minh",
     description: "Luyện 3 câu hỏi về phát minh điện thoại di động, tác động đến cuộc sống và ý tưởng phát minh của bạn.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "inventions_q1",
         num: 1,
         prompt: "Do you think the mobile phone is a great invention? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think... Why?'). Khẳng định đồng tình, nêu 2 lợi ích chính (giữ liên lạc + học tập/làm việc/giải trí) rồi chốt tác động tới đời sống.",
+          tense: "Hiện tại đơn ('think', 'is', 'allows', 'can use') kết hợp Hiện tại hoàn thành nhấn mạnh thay đổi tích cực ('has made our daily lives much easier').",
+          length: "3–4 câu mạch lạc (B1 ~40 từ | B2 ~56 từ), tái sử dụng trực tiếp ý tưởng từ chủ đề Mobile phones."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'invention' (/ɪnˈvenʃn/ — nhấn âm 2), 'entertainment' (/ˌentərˈteɪnmənt/ — nhấn âm 3), 'convenient' (/kənˈviːniənt/ — nhấn âm 2) và 'lives' (/laɪvz/ — số nhiều của 'life', đọc vần /aɪvz/, KHÔNG đọc 'líp').",
+          "Ngữ pháp: Chú ý hòa hợp chủ - vị số ít ('the mobile phone is ... it allows ... It makes / has made'); sau 'one of the + so sánh nhất' phải dùng danh từ số nhiều ('one of the greatest inventions').",
+          "Ngữ pháp: Dùng cấu trúc 'allow + O + to V' ('allows people to stay in touch'); động từ 'entertain' cần tân ngữ đi kèm ('entertain ourselves') hoặc dùng danh từ sau 'for' ('for work, study and entertainment')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Khẳng định + lý do giữ liên lạc)",
+                text: "Yes, definitely. I think the mobile phone is a great invention because it allows us to stay in touch with family and friends."
+              },
+              {
+                label: "Mở rộng công dụng (use it to study, work and entertain ourselves)",
+                text: "Nêu thêm 3 công dụng thiết thực hằng ngày: học tập, làm việc và giải trí."
+              },
+              {
+                label: "Chốt tác động (makes our lives much easier)",
+                text: "Khẳng định điện thoại giúp cuộc sống của chúng ta dễ dàng hơn rất nhiều."
+              }
+            ],
+            modelAnswer:
+              "<strong>Yes, definitely</strong>. I think the mobile phone is a <strong>great invention</strong> because it <strong>allows us to</strong> <strong>stay in touch with</strong> <strong>family and friends</strong>. We can also <strong>use it to</strong> study, work and <strong>entertain ourselves</strong>. It <strong>makes our lives much easier</strong>.",
+            vocab: [
+              {
+                word: "yes, definitely",
+                ipa: "/jes ˈdefɪnətli/",
+                pos: "phr.",
+                meaning: "vâng, chắc chắn rồi",
+                example: "<strong>Yes, definitely</strong>, smartphones are essential nowadays."
+              },
+              {
+                word: "great invention",
+                ipa: "/ɡreɪt ɪnˈvenʃn/",
+                pos: "n. phr.",
+                meaning: "phát minh tuyệt vời",
+                example: "I think the mobile phone is a <strong>great invention</strong>."
+              },
+              {
+                word: "allows us to",
+                ipa: "/əˈlaʊz ʌs tuː/",
+                pos: "v. phr.",
+                meaning: "cho phép chúng ta làm gì",
+                example: "Technology <strong>allows us to</strong> connect quickly anywhere."
+              },
+              {
+                word: "stay in touch with",
+                ipa: "/steɪ ɪn tʌtʃ wɪð/",
+                pos: "v. phr.",
+                meaning: "giữ liên lạc với",
+                example: "Video calls help me <strong>stay in touch with</strong> my parents."
+              },
+              {
+                word: "family and friends",
+                ipa: "/ˈfæməli ænd frendz/",
+                pos: "n. phr.",
+                meaning: "gia đình và bạn bè",
+                example: "I message my <strong>family and friends</strong> every evening."
+              },
+              {
+                word: "use it to",
+                ipa: "/juːz ɪt tuː/",
+                pos: "v. phr.",
+                meaning: "dùng nó để làm gì",
+                example: "Students <strong>use it to</strong> look up new words in class."
+              },
+              {
+                word: "entertain ourselves",
+                ipa: "/ˌentərˈteɪn ˌaʊərˈselvz/",
+                pos: "v. phr.",
+                meaning: "tự giải trí",
+                example: "We can watch videos and <strong>entertain ourselves</strong> after work."
+              },
+              {
+                word: "makes our lives much easier",
+                ipa: "/meɪks aʊər laɪvz mʌtʃ ˈiːziər/",
+                pos: "v. phr.",
+                meaning: "làm cuộc sống của chúng ta dễ dàng hơn nhiều",
+                example: "Having a smartphone really <strong>makes our lives much easier</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (one of the greatest inventions + even when they live far away)",
+                text: "Điện thoại là một trong những phát minh vĩ đại nhất vì giúp mọi người giữ liên lạc kể cả khi sống xa nhau."
+              },
+              {
+                label: "Mở rộng bằng 'Not only that' (work, study and entertainment)",
+                text: "Bổ sung thêm công dụng đa năng cho công việc, học tập và giải trí."
+              },
+              {
+                label: "Chốt bằng Hiện tại hoàn thành (has made our daily lives much easier and more convenient)",
+                text: "Khẳng định điện thoại đã làm đời sống hằng ngày tiện lợi và dễ dàng hơn nhiều."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think the mobile phone is <strong>one of the greatest inventions</strong> because it <strong>allows people to</strong> stay in touch with their family and friends, <strong>even when they live far away</strong>. <strong>Not only that</strong>, we can also <strong>use it for</strong> <strong>work, study and entertainment</strong>. It <strong>has made our daily lives</strong> <strong>much easier and more convenient</strong>.",
+            vocab: [
+              {
+                word: "one of the greatest inventions",
+                ipa: "/wʌn əv ðə ˈɡreɪtɪst ɪnˈvenʃnz/",
+                pos: "n. phr.",
+                meaning: "một trong những phát minh vĩ đại nhất",
+                example: "The Internet is <strong>one of the greatest inventions</strong> in modern history."
+              },
+              {
+                word: "allows people to",
+                ipa: "/əˈlaʊz ˈpiːpl tuː/",
+                pos: "v. phr.",
+                meaning: "cho phép mọi người làm gì",
+                example: "A smartphone <strong>allows people to</strong> work from almost anywhere."
+              },
+              {
+                word: "even when they live far away",
+                ipa: "/ˈiːvn wen ðeɪ lɪv fɑːr əˈweɪ/",
+                pos: "phr.",
+                meaning: "ngay cả khi họ sống ở rất xa",
+                example: "Relatives can talk face to face <strong>even when they live far away</strong>."
+              },
+              {
+                word: "not only that",
+                ipa: "/nɒt ˈoʊnli ðæt/",
+                pos: "phr.",
+                meaning: "không chỉ vậy, hơn thế nữa",
+                example: "<strong>Not only that</strong>, mobile apps also help us manage our schedules."
+              },
+              {
+                word: "use it for",
+                ipa: "/juːz ɪt fɔːr/",
+                pos: "v. phr.",
+                meaning: "sử dụng nó cho mục đích gì",
+                example: "Many young people <strong>use it for</strong> online shopping and banking."
+              },
+              {
+                word: "work, study and entertainment",
+                ipa: "/wɜːrk ˈstʌdi ænd ˌentərˈteɪnmənt/",
+                pos: "n. phr.",
+                meaning: "công việc, học tập và giải trí",
+                example: "One compact device supports <strong>work, study and entertainment</strong>."
+              },
+              {
+                word: "has made our daily lives",
+                ipa: "/hæz meɪd aʊər ˈdeɪli laɪvz/",
+                pos: "v. phr.",
+                meaning: "đã làm cho cuộc sống hằng ngày của chúng ta",
+                example: "Modern technology <strong>has made our daily lives</strong> far smoother."
+              },
+              {
+                word: "much easier and more convenient",
+                ipa: "/mʌtʃ ˈiːziər ænd mɔːr kənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "dễ dàng và tiện lợi hơn nhiều",
+                example: "Mobile phones have made communication <strong>much easier and more convenient</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "inventions_q2",
         num: 2,
         prompt: "Has your mobile phone changed your life in any way? How?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi Yes/No kèm giải thích cách thức ('Has your mobile phone changed... How?'). Nêu tác động chung rồi đưa ví dụ cụ thể việc học tiếng Anh qua YouTube.",
+          tense: "Hiện tại hoàn thành ('has made my daily life...') kết hợp Hiện tại đơn nêu thói quen học tập ('often use it to watch...', 'helps me improve').",
+          length: "3 câu mạch lạc (B1 ~32 từ | B2 ~49 từ), tái sử dụng từ vựng học tiếng Anh rất tự nhiên."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'vocabulary' (/voʊˈkæbjəleri/ — nhấn âm 2), 'listening' (/ˈlɪsnɪŋ/ — âm 't' câm), 'improving' (/ɪmˈpruːvɪŋ/ — nhấn âm 2) và 'useful' (/ˈjuːsfl/ — âm /s/, không đọc /z/).",
+          "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which + V số ít' để chỉ cả mệnh đề phía trước (', which helps me improve my listening skills', tránh dùng ', that helps').",
+          "Ngữ pháp: Sau giới từ 'for' phải dùng V-ing ('a really useful tool for improving my English', tránh 'for improve'); sau 'help + O' dùng V nguyên mẫu ('helps me improve')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Khẳng định + tác động chung)",
+                text: "Yes, definitely. My phone makes my daily life much easier."
+              },
+              {
+                label: "E (Ví dụ học tiếng Anh trên YouTube)",
+                text: "Thường xem video tiếng Anh trên YouTube và học thêm từ vựng mới."
+              },
+              {
+                label: "Lợi ích thêm (improve my listening skills)",
+                text: "Bổ sung thêm lợi ích giúp cải thiện kỹ năng nghe."
+              }
+            ],
+            modelAnswer:
+              "<strong>Yes, definitely</strong>. My phone <strong>makes my daily life much easier</strong>. I often use it to <strong>watch English videos</strong> <strong>on YouTube</strong> and <strong>learn new vocabulary</strong>. It also <strong>helps me</strong> <strong>improve my listening skills</strong>.",
+            vocab: [
+              {
+                word: "yes, definitely",
+                ipa: "/jes ˈdefɪnətli/",
+                pos: "phr.",
+                meaning: "vâng, chắc chắn rồi",
+                example: "<strong>Yes, definitely</strong>, my phone helps me study every day."
+              },
+              {
+                word: "makes my daily life much easier",
+                ipa: "/meɪks maɪ ˈdeɪli laɪf mʌtʃ ˈiːziər/",
+                pos: "v. phr.",
+                meaning: "giúp cuộc sống hằng ngày của tôi dễ dàng hơn nhiều",
+                example: "Having fast internet on my phone <strong>makes my daily life much easier</strong>."
+              },
+              {
+                word: "watch English videos",
+                ipa: "/wɒtʃ ˈɪŋɡlɪʃ ˈvɪdioʊz/",
+                pos: "v. phr.",
+                meaning: "xem các video tiếng Anh",
+                example: "I like to <strong>watch English videos</strong> before going to sleep."
+              },
+              {
+                word: "on YouTube",
+                ipa: "/ɒn ˈjuːtuːb/",
+                pos: "adv. phr.",
+                meaning: "trên YouTube",
+                example: "There are many free English lessons <strong>on YouTube</strong>."
+              },
+              {
+                word: "learn new vocabulary",
+                ipa: "/lɜːrn nuː voʊˈkæbjəleri/",
+                pos: "v. phr.",
+                meaning: "học từ vựng mới",
+                example: "Short clips help me <strong>learn new vocabulary</strong> easily."
+              },
+              {
+                word: "helps me",
+                ipa: "/helps miː/",
+                pos: "v. phr.",
+                meaning: "giúp tôi",
+                example: "Practicing with audio <strong>helps me</strong> speak more clearly."
+              },
+              {
+                word: "improve my listening skills",
+                ipa: "/ɪmˈpruːv maɪ ˈlɪsnɪŋ skɪlz/",
+                pos: "v. phr.",
+                meaning: "cải thiện kỹ năng nghe của tôi",
+                example: "Watching daily podcasts can <strong>improve my listening skills</strong>."
+              },
+              {
+                word: "daily life",
+                ipa: "/ˈdeɪli laɪf/",
+                pos: "n. phr.",
+                meaning: "cuộc sống hằng ngày",
+                example: "A smartphone plays a big part in my <strong>daily life</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Hiện tại hoàn thành - has made my daily life much easier and more convenient)",
+                text: "Điện thoại đã làm cuộc sống hằng ngày dễ dàng và tiện lợi hơn nhiều."
+              },
+              {
+                label: "E + Mệnh đề quan hệ 'which' (English-learning videos on YouTube)",
+                text: "Ví dụ thường xem video học tiếng Anh trên YouTube, giúp vừa cải thiện kỹ năng nghe vừa học từ vựng mới."
+              },
+              {
+                label: "Chốt đánh giá (a really useful tool for improving my English)",
+                text: "Khẳng định đây là công cụ thực sự hữu ích để cải thiện tiếng Anh."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. My <strong>mobile phone</strong> <strong>has made my daily life</strong> <strong>much easier and more convenient</strong>. <strong>For example</strong>, I often use it to watch <strong>English-learning videos</strong> on YouTube, <strong>which helps me</strong> improve my listening skills and learn new vocabulary. I think it's a <strong>really useful tool</strong> <strong>for improving my English</strong>.",
+            vocab: [
+              {
+                word: "mobile phone",
+                ipa: "/ˈmoʊbl foʊn/",
+                pos: "n. phr.",
+                meaning: "điện thoại di động",
+                example: "My <strong>mobile phone</strong> is always within reach when I study."
+              },
+              {
+                word: "has made my daily life",
+                ipa: "/hæz meɪd maɪ ˈdeɪli laɪf/",
+                pos: "v. phr.",
+                meaning: "đã làm cho cuộc sống hằng ngày của tôi",
+                example: "Using learning apps <strong>has made my daily life</strong> more productive."
+              },
+              {
+                word: "much easier and more convenient",
+                ipa: "/mʌtʃ ˈiːziər ænd mɔːr kənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "dễ dàng và tiện lợi hơn nhiều",
+                example: "Self-studying has become <strong>much easier and more convenient</strong>."
+              },
+              {
+                word: "for example",
+                ipa: "/fɔːr ɪɡˈzæmpl/",
+                pos: "phr.",
+                meaning: "ví dụ như, chẳng hạn",
+                example: "<strong>For example</strong>, I review flashcards on my phone during breaks."
+              },
+              {
+                word: "English-learning videos",
+                ipa: "/ˈɪŋɡlɪʃ ˈlɜːrnɪŋ ˈvɪdioʊz/",
+                pos: "n. phr.",
+                meaning: "các video học tiếng Anh",
+                example: "I follow several channels that post <strong>English-learning videos</strong>."
+              },
+              {
+                word: "which helps me",
+                ipa: "/wɪtʃ helps miː/",
+                pos: "phr.",
+                meaning: "điều mà giúp tôi",
+                example: "I watch videos with subtitles, <strong>which helps me</strong> remember phrases."
+              },
+              {
+                word: "really useful tool",
+                ipa: "/ˈriːəli ˈjuːsfl tuːl/",
+                pos: "n. phr.",
+                meaning: "công cụ thực sự hữu ích",
+                example: "A smartphone can be a <strong>really useful tool</strong> if used wisely."
+              },
+              {
+                word: "for improving my English",
+                ipa: "/fɔːr ɪmˈpruːvɪŋ maɪ ˈɪŋɡlɪʃ/",
+                pos: "phr.",
+                meaning: "để cải thiện tiếng Anh của tôi",
+                example: "Listening to native speakers is great <strong>for improving my English</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "inventions_q3",
         num: 3,
         prompt: "If you were an inventor, what would you like to invent? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi giả định điều kiện loại 2 ('If you were an inventor, what would you like to invent? Why?'). Nêu phát minh mong muốn (chatbot AI), lấy ví dụ cụ thể giải nghĩa tiếng Anh rồi chốt lợi ích.",
+          tense: "Câu điều kiện loại 2 ('If I were..., I'd love to create...', 'that could help...', 'I could simply ask...', 'it would be...').",
+          length: "3 câu mạch lạc (B1 ~45 từ | B2 ~73 từ), tái sử dụng trực tiếp ý tưởng từ chủ đề AI tools."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'inventor' (/ɪnˈventər/ — nhấn âm 2), 'chatbot' (/ˈtʃætbɒt/), 'difficulty' (/ˈdɪfɪkəlti/ — nhấn âm 1), 'expression' (/ɪkˈspreʃn/ — nhấn âm 2) và 'explain' (/ɪkˈspleɪn/).",
+          "Ngữ pháp: Giữ đúng Câu điều kiện loại 2 cho tình huống giả định ở hiện tại ('If I were an inventor, I'd love to create...', 'it would be a really useful tool', tránh dùng 'will' ở vế chính).",
+          "Ngữ pháp: Dùng cấu trúc 'have difficulty + V-ing' ('have difficulty understanding an English expression', tránh 'difficulty to understand') và 'ask + O + to V' ('ask it to explain the meaning and give me some examples')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Nêu phát minh mong muốn - smart AI chatbot)",
+                text: "I'd like to invent a smart AI chatbot that could help me with my daily tasks."
+              },
+              {
+                label: "E (Ví dụ học tiếng Anh - explain the meaning & give examples)",
+                text: "Nếu không hiểu một cách diễn đạt tiếng Anh nào đó thì nhờ nó giải thích nghĩa và đưa vài ví dụ."
+              },
+              {
+                label: "Chốt đánh giá (would be very useful)",
+                text: "I think it would be very useful."
+              }
+            ],
+            modelAnswer:
+              "<strong>I'd like to invent</strong> a <strong>smart AI chatbot</strong> that could <strong>help me with</strong> my <strong>daily tasks</strong>. For example, if I don't understand an <strong>English expression</strong>, I can ask it to <strong>explain the meaning</strong> and <strong>give me some examples</strong>. I think it <strong>would be very useful</strong>.",
+            vocab: [
+              {
+                word: "I'd like to invent",
+                ipa: "/aɪd laɪk tuː ɪnˈvent/",
+                pos: "v. phr.",
+                meaning: "tôi muốn phát minh ra",
+                example: "<strong>I'd like to invent</strong> a helpful assistant for students."
+              },
+              {
+                word: "smart AI chatbot",
+                ipa: "/smɑːrt ˌeɪˈaɪ ˈtʃætbɒt/",
+                pos: "n. phr.",
+                meaning: "chatbot AI thông minh",
+                example: "A <strong>smart AI chatbot</strong> can answer study questions instantly."
+              },
+              {
+                word: "help me with",
+                ipa: "/help miː wɪð/",
+                pos: "v. phr.",
+                meaning: "giúp tôi với việc gì",
+                example: "Good digital tools can <strong>help me with</strong> my homework."
+              },
+              {
+                word: "daily tasks",
+                ipa: "/ˈdeɪli tæsks/",
+                pos: "n. phr.",
+                meaning: "các công việc hằng ngày",
+                example: "I want an app that organizes all my <strong>daily tasks</strong>."
+              },
+              {
+                word: "English expression",
+                ipa: "/ˈɪŋɡlɪʃ ɪkˈspreʃn/",
+                pos: "n. phr.",
+                meaning: "cách diễn đạt trong tiếng Anh",
+                example: "Whenever I see a new <strong>English expression</strong>, I write it down."
+              },
+              {
+                word: "explain the meaning",
+                ipa: "/ɪkˈspleɪn ðə ˈmiːnɪŋ/",
+                pos: "v. phr.",
+                meaning: "giải thích ý nghĩa",
+                example: "The chatbot can quickly <strong>explain the meaning</strong> of hard words."
+              },
+              {
+                word: "give me some examples",
+                ipa: "/ɡɪv miː sʌm ɪɡˈzæmplz/",
+                pos: "v. phr.",
+                meaning: "cho tôi một vài ví dụ",
+                example: "It can also <strong>give me some examples</strong> to practice in context."
+              },
+              {
+                word: "would be very useful",
+                ipa: "/wʊd bi ˈveri ˈjuːsfl/",
+                pos: "v. phr.",
+                meaning: "sẽ rất hữu ích",
+                example: "Such an invention <strong>would be very useful</strong> for learners."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Câu điều kiện loại 2 - If I were an inventor, I'd love to create...)",
+                text: "Tạo ra chatbot AI thông minh giúp giải quyết các vấn đề thường ngày và xử lý những công việc khó."
+              },
+              {
+                label: "E (Ví dụ cụ thể - have difficulty understanding an English expression)",
+                text: "Khi gặp khó khăn trong việc hiểu một cách diễn đạt tiếng Anh, chỉ cần nhờ nó giải thích nghĩa và cho vài ví dụ."
+              },
+              {
+                label: "Chốt lý do (save me a lot of time + make my daily life much easier)",
+                text: "Khẳng định đây sẽ là công cụ thực sự hữu ích vì giúp tiết kiệm nhiều thời gian và làm cuộc sống dễ dàng hơn nhiều."
+              }
+            ],
+            modelAnswer:
+              "<strong>If I were an inventor</strong>, <strong>I'd love to create</strong> a smart AI chatbot that could help me <strong>solve everyday problems</strong> and <strong>handle difficult tasks</strong>. For example, when I <strong>have difficulty understanding</strong> an English expression, I could <strong>simply ask it to</strong> explain the meaning and give me some examples. I think it would be a <strong>really useful tool</strong> because it could <strong>save me a lot of time</strong> and make my daily life much easier.",
+            vocab: [
+              {
+                word: "if I were an inventor",
+                ipa: "/ɪf aɪ wɜːr ən ɪnˈventər/",
+                pos: "phr.",
+                meaning: "nếu tôi là một nhà phát minh",
+                example: "<strong>If I were an inventor</strong>, I would design tools that save time."
+              },
+              {
+                word: "I'd love to create",
+                ipa: "/aɪd lʌv tuː kriˈeɪt/",
+                pos: "v. phr.",
+                meaning: "tôi rất muốn tạo ra",
+                example: "<strong>I'd love to create</strong> an app that makes learning fun."
+              },
+              {
+                word: "solve everyday problems",
+                ipa: "/sɒlv ˈevrideɪ ˈprɒbləmz/",
+                pos: "v. phr.",
+                meaning: "giải quyết các vấn đề thường ngày",
+                example: "Good inventions always help people <strong>solve everyday problems</strong>."
+              },
+              {
+                word: "handle difficult tasks",
+                ipa: "/ˈhændl ˈdɪfɪkəlt tæsks/",
+                pos: "v. phr.",
+                meaning: "xử lý những công việc khó khăn",
+                example: "AI tools can help workers <strong>handle difficult tasks</strong> faster."
+              },
+              {
+                word: "have difficulty understanding",
+                ipa: "/hæv ˈdɪfɪkəlti ˌʌndərˈstændɪŋ/",
+                pos: "v. phr.",
+                meaning: "gặp khó khăn trong việc hiểu",
+                example: "When I <strong>have difficulty understanding</strong> grammar, I ask AI."
+              },
+              {
+                word: "simply ask it to",
+                ipa: "/ˈsɪmpli æsk ɪt tuː/",
+                pos: "v. phr.",
+                meaning: "chỉ cần yêu cầu/nhờ nó làm gì",
+                example: "You can <strong>simply ask it to</strong> summarize a long article."
+              },
+              {
+                word: "really useful tool",
+                ipa: "/ˈriːəli ˈjuːsfl tuːl/",
+                pos: "n. phr.",
+                meaning: "công cụ thực sự hữu ích",
+                example: "That chatbot would be a <strong>really useful tool</strong> for busy students."
+              },
+              {
+                word: "save me a lot of time",
+                ipa: "/seɪv miː ə lɑːt əv taɪm/",
+                pos: "v. phr.",
+                meaning: "giúp tôi tiết kiệm rất nhiều thời gian",
+                example: "Getting instant explanations would <strong>save me a lot of time</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -6921,7 +7403,7 @@ window.PART1_TOPIC_GROUPS = [
 })();
 
 // ============================================================================
-// CÂU CHUYỆN TIẾNG VIỆT ("II. CÁCH TRẢ LỜI") — NHÓM 01 (6 CHỦ ĐỀ · 36 BÀI)
+// CÂU CHUYỆN TIẾNG VIỆT ("II. CÁCH TRẢ LỜI") — NHÓM 01 & NHÓM 02 (10 CHỦ ĐỀ · 60 BÀI)
 // ============================================================================
 window.PART1_VIETNAMESE_STORIES = {
   // 01. TRAVELLING
@@ -7182,6 +7664,167 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "tần suất 1 · hằng ngày", text: "Chẳng hạn, tôi có thói quen đi bộ vào mỗi buổi sáng và tôi duy trì việc đó đều đặn hằng ngày." },
       { tag: "tần suất 2 · cuối tuần", text: "Tôi cũng thích ra ngoài uống cà phê với vài người bạn thân, nhưng chúng tôi chỉ làm được điều đó vào cuối tuần" },
       { tag: "lý do", text: "vì trong tuần khá bận rộn." }
+    ]
+  },
+
+  // 05. AI TOOLS
+  ai_q1: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, tất nhiên rồi. Tôi dùng các ứng dụng AI như ChatGPT hầu như mỗi ngày." },
+      { tag: "cảm nhận", text: "Tôi thấy nó rất hữu ích và dễ sử dụng." },
+      { tag: "cách dùng", text: "Tôi dùng nó để hỏi bất kỳ điều gì mình muốn và hỗ trợ cho việc học." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi chủ yếu dùng ChatGPT" },
+      { tag: "lý do", text: "vì nó giúp tôi trong cả việc học lẫn các công việc hằng ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn, khi tôi gặp khó khăn trong việc hiểu một cách diễn đạt tiếng Anh, tôi có thể nhờ ChatGPT giải thích và cho vài ví dụ." },
+      { tag: "kết luận", text: "Nó giúp tôi tiết kiệm rất nhiều thời gian và khiến việc học tiện lợi hơn." }
+    ]
+  },
+  ai_q2: {
+    b1: [
+      { tag: "trả lời", text: "Tôi dùng chúng vì chúng hữu ích và dễ sử dụng." },
+      { tag: "cách dùng", text: "Tôi chỉ cần cài ứng dụng ChatGPT trên điện thoại rồi gõ bất cứ điều gì tôi muốn hỏi." }
+    ],
+    b2: [
+      { tag: "lý do 1", text: "Chà, lý do chính là chúng giúp tôi tiết kiệm rất nhiều thời gian." },
+      { tag: "so sánh", text: "Thay vì tốn hàng giờ tìm kiếm thông tin, tôi chỉ cần hỏi một chatbot AI và nhận câu trả lời gần như ngay lập tức." },
+      { tag: "lý do 2", text: "Một lý do khác là chúng khá hữu ích cho việc học những điều mới." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể luyện tập tiếng Anh khi giáo viên không có mặt." }
+    ]
+  },
+  ai_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, tất nhiên rồi. AI rất phổ biến ở nước tôi" },
+      { tag: "lý do", text: "vì nó quá tiện lợi." },
+      { tag: "cách dùng", text: "Mọi người dùng AI cho công việc, học tập và cả những vấn đề thường ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi thường dùng ChatGPT hoặc Gemini để giải thích bài học khó hoặc giúp làm bài tập về nhà." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, tôi cho là vậy. AI đã trở nên khá phổ biến ở Việt Nam, đặc biệt là trong giới trẻ." },
+      { tag: "nhóm 1 · học sinh", text: "Nhiều học sinh, sinh viên dùng các công cụ như ChatGPT để hỗ trợ việc học." },
+      { tag: "nhóm 2 · người đi làm", text: "Giáo viên và nhân viên văn phòng cũng dùng AI để tiết kiệm thời gian và nâng cao hiệu quả công việc." },
+      { tag: "kết luận", text: "Tôi nghĩ ngày càng nhiều người bắt đầu nhận ra công nghệ này hữu ích đến mức nào." }
+    ]
+  },
+
+  // 06. MOBILE PHONES
+  phone_q1: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, tất nhiên rồi. Tôi dùng điện thoại di động mỗi ngày" },
+      { tag: "lý do", text: "vì nó giúp tôi giữ liên lạc với gia đình và bạn bè." },
+      { tag: "thêm ý", text: "Tôi cũng có thể dùng nó để tra cứu thông tin, học tiếng Anh và thư giãn sau một ngày dài." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi dùng điện thoại di động hằng ngày vì nó đóng vai trò quan trọng trong cuộc sống của tôi." },
+      { tag: "lợi ích 1", text: "Nó giúp tôi giữ liên lạc với gia đình và bạn bè, ngay cả khi chúng tôi ở xa nhau." },
+      { tag: "thêm ý", text: "Không chỉ vậy, tôi còn có thể dùng nó cho việc học, công việc và giải trí," },
+      { tag: "cảm nhận", text: "nên tôi thấy nó thật sự rất tiện lợi." }
+    ]
+  },
+  phone_q2: {
+    b1: [
+      { tag: "trả lời", text: "Tôi chủ yếu dùng điện thoại để giải trí, đặc biệt là xem video trên YouTube và TikTok." },
+      { tag: "thời điểm", text: "Tôi thường làm vậy khi có chút thời gian rảnh hoặc thấy mệt sau giờ học." },
+      { tag: "cảm nhận", text: "Đó là một cách hay để tôi thư giãn." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Theo tôi thì tôi dùng nó chủ yếu cho việc học và giải trí." },
+      { tag: "ví dụ 1 · học tập", text: "Chẳng hạn, tôi thường xem các video học tiếng Anh trên YouTube để cải thiện kỹ năng nghe và học từ vựng mới." },
+      { tag: "ví dụ 2 · giải trí", text: "Còn khi thấy mệt, thỉnh thoảng tôi xem vài video hài hước trên TikTok để thư giãn." },
+      { tag: "kết luận", text: "Vì vậy, điện thoại vừa là công cụ học tập vừa là nguồn giải trí của tôi." }
+    ]
+  },
+  phone_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có, tôi nghĩ vậy. Nhiều người dành hàng giờ liền dùng điện thoại, đặc biệt là trên mạng xã hội." },
+      { tag: "hệ quả", text: "Kết quả là họ có ít thời gian hơn cho các hoạt động ngoài trời hoặc trò chuyện với gia đình." },
+      { tag: "lời khuyên", text: "Tôi nghĩ mọi người nên dùng điện thoại ít lại và dành nhiều thời gian hơn cho những việc khác." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có, ở một mức độ nào đó. Ngày nay, nhiều người dành vài tiếng mỗi ngày để lướt mạng xã hội hoặc xem video ngắn." },
+      { tag: "hệ quả", text: "Tôi nghĩ đây có thể là một vấn đề vì họ dễ lãng phí nhiều thời gian và ít chú ý đến những người xung quanh hơn." },
+      { tag: "góc nhìn cân bằng", text: "Tuy nhiên, tôi không cho rằng bản thân chiếc điện thoại là xấu." },
+      { tag: "kết luận", text: "Quan trọng hơn là cách mọi người sử dụng nó, nên tôi nghĩ chúng ta cần học cách kiểm soát thời gian dùng màn hình." }
+    ]
+  },
+
+  // 07. EMAIL
+  email_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thường kiểm tra email một hoặc hai lần mỗi ngày, đặc biệt là vào buổi sáng." },
+      { tag: "lý do", text: "Tôi muốn đảm bảo mình không bỏ lỡ bất kỳ tin nhắn quan trọng nào từ thầy cô hoặc người khác." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Theo tôi thì tôi kiểm tra email vài lần mỗi ngày, chủ yếu vào buổi sáng và buổi tối." },
+      { tag: "mục đích", text: "Tôi thường kiểm tra xem có tin nhắn mới nào về việc học hay công việc không. Tôi không muốn bỏ lỡ thông tin quan trọng, đặc biệt là hạn nộp bài hoặc thông báo từ thầy cô." },
+      { tag: "tương phản", text: "Tuy nhiên, tôi không kiểm tra quá thường xuyên vì tôi thích dùng ứng dụng nhắn tin để trò chuyện với bạn bè hơn." }
+    ]
+  },
+  email_q2: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thích các ứng dụng nhắn tin hơn" },
+      { tag: "lý do", text: "vì chúng nhanh hơn và dễ sử dụng hơn." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể gửi tin nhắn cho bạn bè và nhận được phản hồi ngay lập tức." },
+      { tag: "thêm ý", text: "Tôi cũng dùng các ứng dụng như Messenger và Zalo để giữ liên lạc với bạn bè." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi chắc chắn thích dùng ứng dụng nhắn tin hơn cho giao tiếp hằng ngày vì chúng nhanh và dễ dùng hơn." },
+      { tag: "ví dụ", text: "Tôi có thể nhắn tin, chia sẻ ảnh hoặc gọi video mà không tốn nhiều công sức." },
+      { tag: "tương phản · email", text: "Tuy nhiên, tôi nghĩ email phù hợp hơn cho giao tiếp trang trọng, chẳng hạn như liên hệ với thầy cô hoặc nộp đơn xin việc." },
+      { tag: "kết luận", text: "Vì vậy, tôi dùng cả hai, tùy vào từng tình huống." }
+    ]
+  },
+  email_q3: {
+    b1: [
+      { tag: "trả lời", text: "Tôi chủ yếu nhận được email về việc học và các dịch vụ trực tuyến." },
+      { tag: "ví dụ", text: "Chẳng hạn, thỉnh thoảng tôi nhận được email từ trường đại học về các thông báo quan trọng hoặc hoạt động của trường." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Hầu hết các email tôi nhận được đều liên quan đến việc học và các dịch vụ trực tuyến." },
+      { tag: "ví dụ 1 · học tập", text: "Chẳng hạn, tôi thường nhận thông báo về các hoạt động của trường, những ngày quan trọng hoặc thay đổi trong lịch học." },
+      { tag: "ví dụ 2 · dịch vụ", text: "Tôi cũng nhận được email xác nhận mỗi khi đăng ký tài khoản trực tuyến hoặc mua sắm online." }
+    ]
+  },
+
+  // 14. INVENTIONS
+  inventions_q1: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ điện thoại di động là một phát minh tuyệt vời" },
+      { tag: "lý do 1", text: "vì nó cho phép chúng ta giữ liên lạc với gia đình và bạn bè." },
+      { tag: "thêm ý", text: "Chúng ta cũng có thể dùng nó để học tập, làm việc và giải trí." },
+      { tag: "kết luận", text: "Nó giúp cuộc sống của chúng ta dễ dàng hơn rất nhiều." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ điện thoại di động là một trong những phát minh vĩ đại nhất" },
+      { tag: "lý do 1", text: "vì nó cho phép mọi người giữ liên lạc với gia đình và bạn bè, ngay cả khi họ sống ở rất xa." },
+      { tag: "thêm ý", text: "Không chỉ vậy, chúng ta còn có thể dùng nó cho công việc, học tập và giải trí." },
+      { tag: "kết luận", text: "Nó đã giúp cuộc sống hằng ngày của chúng ta trở nên dễ dàng và tiện lợi hơn rất nhiều." }
+    ]
+  },
+  inventions_q2: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Chiếc điện thoại giúp cuộc sống hằng ngày của tôi dễ dàng hơn nhiều." },
+      { tag: "ví dụ", text: "Tôi thường dùng nó để xem các video tiếng Anh trên YouTube và học từ vựng mới." },
+      { tag: "lợi ích thêm", text: "Nó cũng giúp tôi cải thiện kỹ năng nghe của mình." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Chiếc điện thoại đã giúp cuộc sống hằng ngày của tôi trở nên dễ dàng và tiện lợi hơn nhiều." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi thường dùng nó để xem các video học tiếng Anh trên YouTube," },
+      { tag: "lợi ích", text: "điều này giúp tôi cải thiện kỹ năng nghe và học thêm từ vựng mới." },
+      { tag: "kết luận", text: "Tôi nghĩ đó thật sự là một công cụ rất hữu ích để nâng cao tiếng Anh của mình." }
+    ]
+  },
+  inventions_q3: {
+    b1: [
+      { tag: "trả lời", text: "Tôi muốn phát minh ra một chatbot AI thông minh có thể giúp tôi xử lý các công việc hằng ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn, nếu tôi không hiểu một cách diễn đạt tiếng Anh nào đó, tôi có thể nhờ nó giải thích nghĩa và cho tôi vài ví dụ." },
+      { tag: "cảm nhận", text: "Tôi nghĩ nó sẽ rất hữu ích." }
+    ],
+    b2: [
+      { tag: "trả lời · giả định", text: "Nếu tôi là một nhà phát minh, tôi rất muốn tạo ra một chatbot AI thông minh có thể giúp tôi giải quyết các vấn đề thường ngày và xử lý những công việc khó." },
+      { tag: "ví dụ", text: "Chẳng hạn, khi tôi gặp khó khăn trong việc hiểu một cách diễn đạt tiếng Anh, tôi chỉ cần nhờ nó giải thích nghĩa và cho tôi vài ví dụ." },
+      { tag: "kết luận & lý do", text: "Tôi nghĩ đó sẽ là một công cụ thật sự hữu ích vì nó có thể giúp tôi tiết kiệm rất nhiều thời gian và làm cuộc sống hằng ngày của tôi dễ dàng hơn nhiều." }
     ]
   }
 };
