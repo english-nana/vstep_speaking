@@ -1,5 +1,5 @@
 // ==========================================================================
-// SPEAKING PART 1 — 9 STANDALONE TOPICS (TRAVELLING, TRIPS, SEASONS, WEATHER, AI TOOLS, MOBILE PHONES, EMAIL, ADVERTISING, YOUR BIGGEST ACHIEVEMENT)
+// SPEAKING PART 1 — 40 STANDALONE TOPICS (01–09 ĐẦY ĐỦ BÀI HỌC · 10–40 CÂU HỎI ĐANG CẬP NHẬT BÀI MẪU)
 // Áp dụng công thức A-R-E (Answer + Reason -> Example -> Feeling/Result)
 // Thiết kế ngắn gọn, dễ đọc cho học sinh yếu (B1: ~29–36 từ | B2: ~34–40 từ)
 // Mục V: 8 từ/cụm từ mở rộng có đầy đủ IPA & ví dụ cho mỗi Level
@@ -4702,5 +4702,1256 @@ window.SPEAKING_TOPICS = [
         }
       }
     ]
+  },
+
+  // ==========================================================================
+  // ĐỀ 10–40: CHỦ ĐỀ MỚI (CHỈ CẬP NHẬT TÊN CHỦ ĐỀ & CÂU HỎI — CHƯA CÓ BÀI MẪU)
+  // ==========================================================================
+  {
+    id: "topic-success",
+    number: "10",
+    title: "Success",
+    titleVi: "Sự thành công",
+    description: "Luyện 3 câu hỏi về trải nghiệm thành công, định nghĩa sự thành công và người thành công nhất bạn biết.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "success_q1",
+        num: 1,
+        prompt: "Have you ever been successful at something? Can you tell me about it?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "success_q2",
+        num: 2,
+        prompt: "What does success mean to you?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "success_q3",
+        num: 3,
+        prompt: "Who is the most successful person you know? Why do you think so?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-colors",
+    number: "11",
+    title: "Colors",
+    titleVi: "Màu sắc",
+    description: "Luyện 3 câu hỏi về màu sắc yêu thích, màu không thích và tác động của màu sắc đến tâm trạng.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "colors_q1",
+        num: 1,
+        prompt: "What is your favorite color? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "colors_q2",
+        num: 2,
+        prompt: "Are there any colors you don't like? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "colors_q3",
+        num: 3,
+        prompt: "Do colors affect your mood? How?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-shopping",
+    number: "12",
+    title: "Shopping",
+    titleVi: "Mua sắm",
+    description: "Luyện 3 câu hỏi về tần suất mua sắm, mua online hay tại cửa hàng và món đồ gần nhất bạn đã mua.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "shopping_q1",
+        num: 1,
+        prompt: "How often do you go shopping?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "shopping_q2",
+        num: 2,
+        prompt: "Do you prefer shopping online or in stores? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "shopping_q3",
+        num: 3,
+        prompt: "What was the last thing you bought? Why did you buy it?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-numbers",
+    number: "13",
+    title: "Numbers",
+    titleVi: "Những con số",
+    description: "Luyện 3 câu hỏi về khả năng ghi nhớ số, con số may mắn và việc sử dụng con số hằng ngày.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "numbers_q1",
+        num: 1,
+        prompt: "Are you good at remembering numbers? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "numbers_q2",
+        num: 2,
+        prompt: "Do you have a lucky number? Why is it special to you?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "numbers_q3",
+        num: 3,
+        prompt: "How often do you use numbers in your daily life?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-inventions",
+    number: "14",
+    title: "Inventions",
+    titleVi: "Những phát minh",
+    description: "Luyện 3 câu hỏi về phát minh điện thoại di động, tác động đến cuộc sống và ý tưởng phát minh của bạn.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "inventions_q1",
+        num: 1,
+        prompt: "Do you think the mobile phone is a great invention? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "inventions_q2",
+        num: 2,
+        prompt: "Has your mobile phone changed your life in any way? How?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "inventions_q3",
+        num: 3,
+        prompt: "If you were an inventor, what would you like to invent? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-fashion",
+    number: "15",
+    title: "Fashion",
+    titleVi: "Thời trang",
+    description: "Luyện 3 câu hỏi về thương hiệu quần áo thường mặc, xu hướng thời trang và vai trò với người trẻ.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "fashion_q1",
+        num: 1,
+        prompt: "What clothing brands do you usually wear? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "fashion_q2",
+        num: 2,
+        prompt: "Do you often follow fashion trends?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "fashion_q3",
+        num: 3,
+        prompt: "Do you think fashion is important for young people? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-competitions",
+    number: "16",
+    title: "Competitions",
+    titleVi: "Các cuộc thi",
+    description: "Luyện 3 câu hỏi về cuộc thi gần nhất bạn tham gia, cảm xúc khi thi và mức độ phổ biến ở địa phương.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "competitions_q1",
+        num: 1,
+        prompt: "When was the last time you took part in a competition?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "competitions_q2",
+        num: 2,
+        prompt: "What was the competition about, and how did you feel?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "competitions_q3",
+        num: 3,
+        prompt: "Are competitions popular in your area? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-happiness",
+    number: "17",
+    title: "Happiness",
+    titleVi: "Hạnh phúc & Tinh thần tích cực",
+    description: "Luyện 3 câu hỏi về sự vui vẻ trong cuộc sống, điều làm bạn hạnh phúc và tầm quan trọng của thái độ tích cực.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "happiness_q1",
+        num: 1,
+        prompt: "Do you think you are an easily happy person? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "happiness_q2",
+        num: 2,
+        prompt: "What usually makes you happy?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "happiness_q3",
+        num: 3,
+        prompt: "Do you think it is important to stay positive in life? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-foreign-languages",
+    number: "18",
+    title: "Foreign languages",
+    titleVi: "Ngoại ngữ",
+    description: "Luyện 3 câu hỏi về ngoại ngữ bạn biết nói, động lực học ngoại ngữ và ngôn ngữ muốn học trong tương lai.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "foreign_languages_q1",
+        num: 1,
+        prompt: "What foreign languages can you speak?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "foreign_languages_q2",
+        num: 2,
+        prompt: "Why do you want to learn a foreign language?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "foreign_languages_q3",
+        num: 3,
+        prompt: "Which foreign language would you like to learn in the future? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-breakfast",
+    number: "19",
+    title: "Breakfast",
+    titleVi: "Bữa sáng",
+    description: "Luyện 3 câu hỏi về món ăn sáng quen thuộc, ăn ở nhà hay bên ngoài và tầm quan trọng của bữa sáng.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "breakfast_q1",
+        num: 1,
+        prompt: "What do you usually have for breakfast?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "breakfast_q2",
+        num: 2,
+        prompt: "Do you prefer eating breakfast at home or outside? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "breakfast_q3",
+        num: 3,
+        prompt: "Do you think breakfast is the most important meal of the day? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-home-decoration",
+    number: "20",
+    title: "Home decoration",
+    titleVi: "Trang trí nhà cửa & Phòng ở",
+    description: "Luyện 3 câu hỏi về cách trang trí phòng, màu sắc yêu thích khi trang trí nhà và màu phổ biến ở nước bạn.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "home_decoration_q1",
+        num: 1,
+        prompt: "How do you like to decorate your room?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "home_decoration_q2",
+        num: 2,
+        prompt: "What is your favorite color for home decoration? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "home_decoration_q3",
+        num: 3,
+        prompt: "What colors are popular among people in your country? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-zoos",
+    number: "21",
+    title: "Zoos",
+    titleVi: "Sở thú",
+    description: "Luyện 3 câu hỏi về lần gần nhất đi sở thú, loài vật yêu thích và lợi ích của sở thú đối với trẻ em.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "zoos_q1",
+        num: 1,
+        prompt: "When was the last time you went to a zoo?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "zoos_q2",
+        num: 2,
+        prompt: "What is your favorite animal at the zoo? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "zoos_q3",
+        num: 3,
+        prompt: "Do you think zoos are good places for children to visit? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-walking",
+    number: "22",
+    title: "Walking",
+    titleVi: "Đi bộ",
+    description: "Luyện 3 câu hỏi về thói quen đi bộ, địa điểm thích đi bộ và xu hướng đi bộ ít hơn hiện nay.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "walking_q1",
+        num: 1,
+        prompt: "Do you often go for a walk? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "walking_q2",
+        num: 2,
+        prompt: "Where do you usually like to walk?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "walking_q3",
+        num: 3,
+        prompt: "Do you think people walk less nowadays than in the past? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-bags",
+    number: "23",
+    title: "Bags",
+    titleVi: "Túi xách & Túi tái sử dụng",
+    description: "Luyện 3 câu hỏi về loại túi mang hằng ngày, thói quen dùng túi ni-lông và sử dụng túi tái sử dụng.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "bags_q1",
+        num: 1,
+        prompt: "What kind of bag do you usually carry every day?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "bags_q2",
+        num: 2,
+        prompt: "Do you often use plastic bags when you go shopping?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "bags_q3",
+        num: 3,
+        prompt: "Do you think people should use reusable bags instead of plastic bags? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-farming-in-vietnam",
+    number: "24",
+    title: "Farming in Vietnam",
+    titleVi: "Nông nghiệp ở Việt Nam",
+    description: "Luyện 3 câu hỏi về vai trò của nông nghiệp, trải nghiệm làm nông và sự quan tâm của giới trẻ hiện nay.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "farming_q1",
+        num: 1,
+        prompt: "Is farming important in Vietnam? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "farming_q2",
+        num: 2,
+        prompt: "Have you ever done any farm work? What was it like?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "farming_q3",
+        num: 3,
+        prompt: "Do you think young people in Vietnam are interested in farming nowadays? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-clothes",
+    number: "25",
+    title: "Clothes",
+    titleVi: "Quần áo & Trang phục",
+    description: "Luyện 3 câu hỏi về màu sắc trang phục yêu thích, quần áo mặc hằng ngày và mối liên hệ với tính cách.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "clothes_q1",
+        num: 1,
+        prompt: "Do you prefer wearing bright-colored or dark-colored clothes? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "clothes_q2",
+        num: 2,
+        prompt: "What kind of clothes do you usually wear every day?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "clothes_q3",
+        num: 3,
+        prompt: "Do you think the clothes people wear can show their personality? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-saving-money",
+    number: "26",
+    title: "Saving money",
+    titleVi: "Tiết kiệm tiền",
+    description: "Luyện 3 câu hỏi về thói quen tiết kiệm tiền hồi nhỏ, mục đích tiết kiệm và giáo dục trẻ em tiết kiệm.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "saving_money_q1",
+        num: 1,
+        prompt: "Did you save money when you were a child?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "saving_money_q2",
+        num: 2,
+        prompt: "What did you usually save money for?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "saving_money_q3",
+        num: 3,
+        prompt: "Do you think children should learn to save money? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-difficulties-in-life",
+    number: "27",
+    title: "Difficulties in life",
+    titleVi: "Khó khăn trong cuộc sống",
+    description: "Luyện 3 câu hỏi về khó khăn lớn từng trải qua, cách vượt qua và người bạn thường tìm đến nhờ giúp đỡ.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "difficulties_q1",
+        num: 1,
+        prompt: "Have you ever faced any big difficulties in your life?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "difficulties_q2",
+        num: 2,
+        prompt: "How did you overcome those difficulties?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "difficulties_q3",
+        num: 3,
+        prompt: "Who do you usually ask for help when you have a problem? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-making-plans",
+    number: "28",
+    title: "Making plans",
+    titleVi: "Lập kế hoạch",
+    description: "Luyện 3 câu hỏi về thói quen lập kế hoạch hằng ngày, việc thay đổi kế hoạch phút chót và ích lợi của việc chuẩn bị trước.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "making_plans_q1",
+        num: 1,
+        prompt: "Do you often make plans for your daily life?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "making_plans_q2",
+        num: 2,
+        prompt: "Have you ever changed your plans at the last minute? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "making_plans_q3",
+        num: 3,
+        prompt: "Do you think it is important to plan ahead? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-outdoor-activities",
+    number: "29",
+    title: "Outdoor activities",
+    titleVi: "Hoạt động ngoài trời",
+    description: "Luyện 3 câu hỏi về các hoạt động ngoài trời yêu thích, chơi một mình hay cùng mọi người và tần suất tham gia.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "outdoor_activities_q1",
+        num: 1,
+        prompt: "What outdoor activities do you enjoy?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "outdoor_activities_q2",
+        num: 2,
+        prompt: "Do you prefer doing outdoor activities alone or with other people? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "outdoor_activities_q3",
+        num: 3,
+        prompt: "How often do you take part in outdoor activities?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-your-neighborhood",
+    number: "30",
+    title: "Your neighborhood",
+    titleVi: "Khu phố nơi bạn sống",
+    description: "Luyện 3 câu hỏi miêu tả khu phố đang sống, điểm bạn thích nhất và những thay đổi trong vài năm gần đây.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "neighborhood_q1",
+        num: 1,
+        prompt: "Can you describe the neighborhood where you live?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "neighborhood_q2",
+        num: 2,
+        prompt: "What do you like most about your neighborhood?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "neighborhood_q3",
+        num: 3,
+        prompt: "Has your neighborhood changed much in recent years? How?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-cartoons",
+    number: "31",
+    title: "Cartoons",
+    titleVi: "Phim hoạt hình",
+    description: "Luyện 3 câu hỏi về thói quen xem hoạt hình, thể loại yêu thích và cảm giác khi xem hoạt hình.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "cartoons_q1",
+        num: 1,
+        prompt: "Do you often watch cartoons?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "cartoons_q2",
+        num: 2,
+        prompt: "What kinds of cartoons do you like to watch?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "cartoons_q3",
+        num: 3,
+        prompt: "How do you feel when you watch cartoons? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-your-neighbors",
+    number: "32",
+    title: "Your neighbors",
+    titleVi: "Hàng xóm của bạn",
+    description: "Luyện 3 câu hỏi về mức độ quen biết hàng xóm, tần suất trò chuyện/giúp đỡ và tầm quan trọng của tình làng nghĩa xóm.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "neighbors_q1",
+        num: 1,
+        prompt: "How well do you know your neighbors?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "neighbors_q2",
+        num: 2,
+        prompt: "How often do you talk to or help your neighbors?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "neighbors_q3",
+        num: 3,
+        prompt: "Do you think it is important to have a good relationship with your neighbors? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-teamwork",
+    number: "33",
+    title: "Teamwork",
+    titleVi: "Làm việc nhóm",
+    description: "Luyện 3 câu hỏi về làm việc độc lập hay theo nhóm, khó khăn khi làm nhóm và tố chất của một thành viên tốt.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "teamwork_q1",
+        num: 1,
+        prompt: "Do you prefer working alone or working in a team? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "teamwork_q2",
+        num: 2,
+        prompt: "What problems do people often face when working in a group?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "teamwork_q3",
+        num: 3,
+        prompt: "In your opinion, what makes a good team member?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-balanced-diet",
+    number: "34",
+    title: "A balanced diet",
+    titleVi: "Chế độ ăn cân bằng",
+    description: "Luyện 3 câu hỏi về chế độ ăn hằng ngày và việc duy trì ăn uống lành mạnh của giới trẻ hiện nay.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "balanced_diet_q1",
+        num: 1,
+        prompt: "Do you think you have a balanced diet? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "balanced_diet_q2",
+        num: 2,
+        prompt: "What do you usually eat in a normal day?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "balanced_diet_q3",
+        num: 3,
+        prompt: "Is it easy for young people to keep a balanced diet these days? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-parties",
+    number: "35",
+    title: "Parties",
+    titleVi: "Các bữa tiệc",
+    description: "Luyện 3 câu hỏi về sở thích đi tiệc, bữa tiệc gần nhất bạn tham dự và tiệc lớn hay buổi tụ tập nhỏ.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "parties_q1",
+        num: 1,
+        prompt: "Do you like going to parties? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "parties_q2",
+        num: 2,
+        prompt: "What was the last party you went to like?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "parties_q3",
+        num: 3,
+        prompt: "Do you prefer big parties or small gatherings? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-recycling",
+    number: "36",
+    title: "Recycling",
+    titleVi: "Tái chế rác thải",
+    description: "Luyện 3 câu hỏi về thói quen tái chế hằng ngày, các vật dụng thường tái chế và cách khuyến khích mọi người tái chế.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "recycling_q1",
+        num: 1,
+        prompt: "Do you recycle things in your daily life?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "recycling_q2",
+        num: 2,
+        prompt: "What kinds of things do people in your area often recycle?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "recycling_q3",
+        num: 3,
+        prompt: "What can be done to encourage more people to recycle?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-your-friends",
+    number: "37",
+    title: "Your friends",
+    titleVi: "Bạn bè của bạn",
+    description: "Luyện 3 câu hỏi về những người bạn thân, hoạt động thường làm cùng nhau và phẩm chất của một người bạn tốt.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "friends_q1",
+        num: 1,
+        prompt: "Do you have many close friends? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "friends_q2",
+        num: 2,
+        prompt: "What do you usually do with your friends?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "friends_q3",
+        num: 3,
+        prompt: "What qualities do you think a good friend should have?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-your-memories",
+    number: "38",
+    title: "Your memories",
+    titleVi: "Kỷ niệm của bạn",
+    description: "Luyện 3 câu hỏi về ký ức tuổi thơ vui nhất, thói quen lưu giữ kỷ vật và ý nghĩa của việc nhớ về quá khứ.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "memories_q1",
+        num: 1,
+        prompt: "What is your happiest childhood memory?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "memories_q2",
+        num: 2,
+        prompt: "Do you often keep things that remind you of special memories? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "memories_q3",
+        num: 3,
+        prompt: "Do you think it is important to remember the past? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-public-places",
+    number: "39",
+    title: "Public places",
+    titleVi: "Địa điểm công cộng",
+    description: "Luyện 3 câu hỏi về nơi công cộng bạn hay đến, nơi bạn tránh đến và một trải nghiệm đáng nhớ.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "public_places_q1",
+        num: 1,
+        prompt: "What public place do you often go to? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "public_places_q2",
+        num: 2,
+        prompt: "Is there any public place that you try to avoid? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "public_places_q3",
+        num: 3,
+        prompt: "Can you tell me about a memorable experience you had in a public place?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
+  },
+
+  {
+    id: "topic-cooking",
+    number: "40",
+    title: "Cooking",
+    titleVi: "Nấu ăn",
+    description: "Luyện 3 câu hỏi về thói quen nấu ăn ở nhà, món ăn nấu ngon nhất và việc người trẻ nên học nấu ăn.",
+    questionsCount: 3,
+    contentPending: true,
+    questions: [
+      {
+        id: "cooking_q1",
+        num: 1,
+        prompt: "Do you often cook at home? Why or why not?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "cooking_q2",
+        num: 2,
+        prompt: "What dish can you cook best?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      },
+      {
+        id: "cooking_q3",
+        num: 3,
+        prompt: "Do you think young people should learn how to cook? Why?",
+        analysis: { questionType: "", tense: "", length: "" },
+        pitfalls: [],
+        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+      }
+    ]
   }
 ];
+
+// ============================================================================
+// NHÓM CHỦ ĐỀ SPEAKING PART 1 (8 CỤM — TÁI SỬ DỤNG CHUNG Ý TƯỞNG & TỪ VỰNG)
+// ============================================================================
+window.PART1_TOPIC_GROUPS = [
+  {
+    id: "travel-nature",
+    code: "Nhóm 01",
+    title: "Du lịch, Thiên nhiên & Thời tiết",
+    shortTitle: "Du lịch & Thiên nhiên",
+    description: "Tái sử dụng chung nhóm từ về chuyến đi, cảnh đẹp, thời tiết, thư giãn và hoạt động ngoài trời.",
+    topicIds: [
+      "topic-travelling",
+      "topic-trips",
+      "topic-seasons",
+      "topic-weather",
+      "topic-outdoor-activities",
+      "topic-zoos"
+    ]
+  },
+  {
+    id: "tech-comm",
+    code: "Nhóm 02",
+    title: "Công nghệ & Giao tiếp số",
+    shortTitle: "Công nghệ & Giao tiếp",
+    description: "Tái sử dụng chung nhóm từ về điện thoại, ứng dụng, AI, giao tiếp trực tuyến và phát minh hiện đại.",
+    topicIds: [
+      "topic-ai-tools",
+      "topic-mobile-phones",
+      "topic-email",
+      "topic-inventions"
+    ]
+  },
+  {
+    id: "shopping-fashion",
+    code: "Nhóm 03",
+    title: "Mua sắm, Thời trang & Tài chính",
+    shortTitle: "Mua sắm & Thời trang",
+    description: "Tái sử dụng chung nhóm từ về mua sắm online/cửa hàng, trang phục, quảng cáo, túi xách và tiết kiệm tiền.",
+    topicIds: [
+      "topic-advertising",
+      "topic-shopping",
+      "topic-fashion",
+      "topic-clothes",
+      "topic-bags",
+      "topic-saving-money"
+    ]
+  },
+  {
+    id: "food-health",
+    code: "Nhóm 04",
+    title: "Ẩm thực & Sức khỏe",
+    shortTitle: "Ẩm thực & Sức khỏe",
+    description: "Tái sử dụng chung nhóm từ về bữa ăn, nấu nướng, dinh dưỡng lành mạnh và vận động hằng ngày.",
+    topicIds: [
+      "topic-breakfast",
+      "topic-balanced-diet",
+      "topic-cooking",
+      "topic-walking"
+    ]
+  },
+  {
+    id: "self-growth",
+    code: "Nhóm 05",
+    title: "Bản thân, Thành tựu & Cảm xúc",
+    shortTitle: "Thành tựu & Cảm xúc",
+    description: "Tái sử dụng chung nhóm từ về mục tiêu, thành công, vượt khó, kỷ niệm, kế hoạch và tinh thần tích cực.",
+    topicIds: [
+      "topic-biggest-achievement",
+      "topic-success",
+      "topic-competitions",
+      "topic-difficulties-in-life",
+      "topic-happiness",
+      "topic-your-memories",
+      "topic-making-plans"
+    ]
+  },
+  {
+    id: "people-community",
+    code: "Nhóm 06",
+    title: "Quan hệ xã hội & Cộng đồng",
+    shortTitle: "Bạn bè & Cộng đồng",
+    description: "Tái sử dụng chung nhóm từ về bạn thân, hàng xóm, khu phố, tiệc tùng và làm việc nhóm.",
+    topicIds: [
+      "topic-your-friends",
+      "topic-your-neighbors",
+      "topic-your-neighborhood",
+      "topic-parties",
+      "topic-teamwork"
+    ]
+  },
+  {
+    id: "home-leisure",
+    code: "Nhóm 07",
+    title: "Không gian sống, Màu sắc & Giải trí",
+    shortTitle: "Không gian & Giải trí",
+    description: "Tái sử dụng chung nhóm từ về màu sắc, trang trí phòng, thư giãn và không gian sinh hoạt chung.",
+    topicIds: [
+      "topic-colors",
+      "topic-home-decoration",
+      "topic-cartoons",
+      "topic-public-places"
+    ]
+  },
+  {
+    id: "society-learning",
+    code: "Nhóm 08",
+    title: "Xã hội, Môi trường & Học tập",
+    shortTitle: "Xã hội & Học tập",
+    description: "Tái sử dụng chung nhóm từ về bảo vệ môi trường, tái chế, nông nghiệp, ngoại ngữ và đời sống hằng ngày.",
+    topicIds: [
+      "topic-recycling",
+      "topic-farming-in-vietnam",
+      "topic-foreign-languages",
+      "topic-numbers"
+    ]
+  }
+];
+
+(function attachPart1GroupIds() {
+  const map = {};
+  (window.PART1_TOPIC_GROUPS || []).forEach(g => {
+    (g.topicIds || []).forEach(tid => {
+      map[tid] = g.id;
+    });
+  });
+  (window.SPEAKING_TOPICS || []).forEach(t => {
+    if (!t.part || t.part === "part1") {
+      t.groupId = map[t.id] || "other";
+    }
+  });
+})();

@@ -4,6 +4,7 @@
 
 (function () {
   const TOPICS = window.SPEAKING_TOPICS || [];
+  const PART1_GROUPS = window.PART1_TOPIC_GROUPS || [];
   const CLOUD = window.SpeakingCloud;
   const escapeHtml = CLOUD.escapeHtml;
   const formatDuration = CLOUD.formatDuration;
@@ -62,6 +63,9 @@
     sbPart2Collapsed: true,
     sbPart3Collapsed: true,
     hubStatusFilter: "all", // "all" | "todo" | "in_progress" | "done"
+    part1GroupFilter: "all", // "all" | group.id
+    part1CollapsedGroups: {},
+    sbPart1OpenGroupId: "",
     historyPartFilter: "all", // "all" | "part1" | "part2" | "part3"
     p2OutlineOpen: true,
     p2SwapSituationIdx: 0,
@@ -2156,10 +2160,101 @@
     return { key, done, total };
   }
 
+  function buildPart1GroupedList(topicsList) {
+    if (!Array.isArray(PART1_GROUPS) || PART1_GROUPS.length === 0) {
+      return [];
+    }
+    const byId = {};
+    (topicsList || []).forEach(t => {
+      byId[t.id] = t;
+    });
+    const used = new Set();
+    const groups = [];
+    PART1_GROUPS.forEach(g => {
+      const items = [];
+      (g.topicIds || []).forEach(tid => {
+        if (byId[tid]) {
+          items.push(byId[tid]);
+          used.add(tid);
+        }
+      });
+      if (items.length > 0) {
+        groups.push({ group: g, topics: items });
+      }
+    });
+    const rest = (topicsList || []).filter(t => !used.has(t.id));
+    if (rest.length > 0) {
+      groups.push({
+        group: {
+          id: "other",
+          code: "Khác",
+          title: "Chủ đề khác",
+          shortTitle: "Khác",
+          description: "Các chủ đề bổ sung."
+        },
+        topics: rest
+      });
+    }
+    return groups;
+  }
+
   function renderSidebarPartCardHtml(partId, pillText, cardTitle, subdividerLabel, topicsList, isCollapsed, toggleBtnId) {
     const isActivePart =
       (state.view === "part-topics" && state.selectedPart === partId) ||
       (state.view === "practice" && (getCurrentTopic().part || "part1") === partId);
+
+    const renderTopicBtn = t => {
+      const prog = getTopicProgressState(t);
+      const isDone = prog.key === "done";
+      const isCurr = state.view === "practice" && state.currentTopicId === t.id;
+      return `
+        <button
+          type="button"
+          class="vs-sb-lesson-btn ${isDone ? "submitted" : ""} ${isCurr ? "active" : ""}"
+          data-open-topic="${escapeHtml(t.id)}"
+          title="${escapeHtml(t.number)}: ${escapeHtml(t.title)} (${escapeHtml(t.titleVi)})"
+        >
+          <span class="vs-sb-num">${escapeHtml(t.number)}</span>
+          <span class="vs-sb-topic-text">${escapeHtml(t.title)}</span>
+          ${
+            isDone
+              ? `<span class="vs-sb-mini-prog">✓</span>`
+              : prog.done > 0
+                ? `<span class="vs-sb-mini-prog">${prog.done}/${prog.total}</span>`
+                : ""
+          }
+        </button>
+      `;
+    };
+
+    const p1Grouped = partId === "part1" ? buildPart1GroupedList(topicsList) : [];
+    const listInnerHtml =
+      partId === "part1" && p1Grouped.length > 0
+        ? p1Grouped
+            .map(({ group, topics }) => {
+              const isOpen = state.sbPart1OpenGroupId === group.id;
+              const doneInGroup = topics.filter(t => getTopicProgressState(t).key === "done").length;
+              const hasActiveTopic =
+                state.view === "practice" && topics.some(t => t.id === state.currentTopicId);
+              return `
+                <div class="vs-sb-theme-group ${isOpen ? "is-open" : ""}">
+                  <button
+                    type="button"
+                    class="vs-sb-theme-head ${hasActiveTopic ? "has-active" : ""}"
+                    data-sb-p1-group="${escapeHtml(group.id)}"
+                    aria-expanded="${isOpen ? "true" : "false"}"
+                    title="${escapeHtml(group.code)}: ${escapeHtml(group.title)}"
+                  >
+                    <i class="fas fa-chevron-right vs-sb-theme-caret"></i>
+                    <span class="vs-sb-theme-name">${escapeHtml(group.shortTitle || group.title)}</span>
+                    <span class="vs-sb-theme-count">${doneInGroup > 0 ? `${doneInGroup}/${topics.length}` : topics.length}</span>
+                  </button>
+                  ${isOpen ? `<div class="vs-sb-theme-items">${topics.map(renderTopicBtn).join("")}</div>` : ""}
+                </div>
+              `;
+            })
+            .join("")
+        : topicsList.map(renderTopicBtn).join("");
 
     return `
       <div class="vs-sb-card ${isCollapsed ? "collapsed" : ""}">
@@ -2186,29 +2281,7 @@
 
         <div class="vs-sb-card-list">
           <div class="vs-sb-subdivider">${escapeHtml(subdividerLabel)}</div>
-          ${topicsList.map(t => {
-            const prog = getTopicProgressState(t);
-            const isDone = prog.key === "done";
-            const isCurr = state.view === "practice" && state.currentTopicId === t.id;
-            return `
-              <button
-                type="button"
-                class="vs-sb-lesson-btn ${isDone ? "submitted" : ""} ${isCurr ? "active" : ""}"
-                data-open-topic="${escapeHtml(t.id)}"
-                title="${escapeHtml(t.number)}: ${escapeHtml(t.title)} (${escapeHtml(t.titleVi)})"
-              >
-                <span class="vs-sb-num">${escapeHtml(t.number)}</span>
-                <span class="vs-sb-topic-text">${escapeHtml(t.title)}</span>
-                ${
-                  isDone
-                    ? `<span class="vs-sb-mini-prog">✓</span>`
-                    : prog.done > 0
-                      ? `<span class="vs-sb-mini-prog">${prog.done}/${prog.total}</span>`
-                      : ""
-                }
-              </button>
-            `;
-          }).join("")}
+          ${listInnerHtml}
         </div>
       </div>
     `;
@@ -2731,10 +2804,99 @@
     const todoAll = topicEntries.filter(e => e.prog.key === "todo").length;
 
     const filterKey = state.hubStatusFilter || "all";
-    const visibleEntries =
+    const isPart1 = !isPart2 && !isPart3;
+    const activeP1GroupFilter = isPart1 ? state.part1GroupFilter || "all" : "all";
+    const statusFilteredEntries =
       filterKey === "all" ? topicEntries : topicEntries.filter(e => e.prog.key === filterKey);
+    const visibleEntries =
+      isPart1 && activeP1GroupFilter !== "all"
+        ? statusFilteredEntries.filter(e => e.topic.groupId === activeP1GroupFilter)
+        : statusFilteredEntries;
 
-    const metaBits = [`${visibleEntries.length} ${isPart2 ? "dạng đề" : "chủ đề"}`];
+    const p1AllGroups = isPart1 ? buildPart1GroupedList(partTopics) : [];
+    const entryByTopicId = {};
+    statusFilteredEntries.forEach(e => {
+      entryByTopicId[e.topic.id] = e;
+    });
+    const visibleP1Groups = isPart1
+      ? p1AllGroups
+          .filter(g => activeP1GroupFilter === "all" || g.group.id === activeP1GroupFilter)
+          .map(({ group, topics }) => ({
+            group,
+            totalInGroup: topics.length,
+            doneInGroup: topics.filter(t => getTopicProgressState(t).key === "done").length,
+            entries: topics.map(t => entryByTopicId[t.id]).filter(Boolean)
+          }))
+          .filter(g => g.entries.length > 0)
+      : [];
+
+    const renderTopicCardHtml = ({ topic, prog }) => {
+      let statusHtml = `<span class="tej-status-pill is-todo">Chưa làm</span>`;
+      let ctaHtml = `<span>LÀM BÀI</span> <i class="fas fa-arrow-right"></i>`;
+      if (prog.key === "done") {
+        statusHtml = `<span class="tej-status-pill is-done">✓ ĐÃ LÀM</span>`;
+        ctaHtml = `<i class="fas fa-redo-alt" style="font-size:11px;"></i> <span>LÀM LẠI</span> <i class="fas fa-arrow-right"></i>`;
+      } else if (prog.key === "in_progress") {
+        statusHtml = `<span class="tej-status-pill is-draft">ĐANG LÀM DỞ (${prog.done}/${prog.total})</span>`;
+        ctaHtml = `<i class="fas fa-redo-alt" style="font-size:11px;"></i> <span>LÀM TIẾP</span> <i class="fas fa-arrow-right"></i>`;
+      }
+
+      return `
+        <article class="tej-lesson-card" data-open-topic="${escapeHtml(topic.id)}">
+          <div class="tej-card-top">
+            <span class="tej-card-icon-box">${escapeHtml(topic.number)}</span>
+            <span class="tej-card-type-pill">${
+              isPart2
+                ? `Part 2 · ${topic.questions.length} tình huống`
+                : isPart3
+                  ? `Part 3 · ${topic.questions.length} đề nói`
+                  : topic.contentPending
+                    ? `Part 1 · ${topic.questions.length} câu · Đang cập nhật bài mẫu`
+                    : `Part 1 · ${topic.questions.length} câu`
+            }</span>
+          </div>
+
+          <h3 class="tej-card-title">${escapeHtml(topic.title)}</h3>
+          <p class="tej-card-desc">${escapeHtml(topic.titleVi)}</p>
+
+          <ul class="tej-sp-q-preview">
+            ${topic.questions
+              .map((q, idx) => {
+                const qd = currentAccount.questionsData && currentAccount.questionsData[q.id];
+                const qDone = Boolean(qd && qd.submittedTakeId);
+                const labelText =
+                  (isPart2 || isPart3) && (q.topicStatement || q.situationTitle)
+                    ? q.topicStatement || q.situationTitle
+                    : q.prompt;
+                const prefixText = isPart2 ? `S${idx + 1}` : isPart3 ? `T${idx + 1}` : `Q${idx + 1}`;
+                return `
+                  <li
+                    class="tej-sp-q-row ${qDone ? "is-done" : ""}"
+                    data-open-topic="${escapeHtml(topic.id)}"
+                    data-open-qidx="${idx}"
+                  >
+                    <span class="tej-sp-q-idx">${prefixText}</span>
+                    <span class="tej-sp-q-text">${escapeHtml(labelText)}</span>
+                    ${qDone ? `<span class="tej-sp-q-check">✓</span>` : ""}
+                  </li>
+                `;
+              })
+              .join("")}
+          </ul>
+
+          <div class="tej-card-footer">
+            ${statusHtml}
+            <span class="tej-card-cta">${ctaHtml}</span>
+          </div>
+        </article>
+      `;
+    };
+
+    const metaBits = [
+      isPart1 && p1AllGroups.length > 0
+        ? `${visibleEntries.length} chủ đề · ${visibleP1Groups.length} nhóm`
+        : `${visibleEntries.length} ${isPart2 ? "dạng đề" : "chủ đề"}`
+    ];
     if (doneAll > 0) metaBits.push(`đã làm ${doneAll}`);
     if (draftAll > 0) metaBits.push(`đang làm ${draftAll}`);
 
@@ -2804,6 +2966,45 @@
           </button>
         </div>
 
+        ${
+          isPart1 && p1AllGroups.length > 0
+            ? `
+            <div class="p1-group-filter-bar" role="group" aria-label="Lọc theo cụm chủ đề Part 1">
+              <div class="p1-group-filter-label">
+                <i class="fas fa-layer-group"></i>
+                <span>Cụm chủ đề:</span>
+              </div>
+              <div class="p1-group-filter-pills">
+                <button
+                  type="button"
+                  class="p1-group-pill ${activeP1GroupFilter === "all" ? "active" : ""}"
+                  data-p1-group-filter="all"
+                >
+                  <span>Tất cả ${p1AllGroups.length} nhóm</span>
+                  <span class="p1-group-pill-count">${statusFilteredEntries.length}</span>
+                </button>
+                ${p1AllGroups
+                  .map(({ group, topics }) => {
+                    const matchCnt = topics.filter(t => Boolean(entryByTopicId[t.id])).length;
+                    return `
+                      <button
+                        type="button"
+                        class="p1-group-pill ${activeP1GroupFilter === group.id ? "active" : ""} ${matchCnt === 0 ? "is-muted" : ""}"
+                        data-p1-group-filter="${escapeHtml(group.id)}"
+                        title="${escapeHtml(group.code)}: ${escapeHtml(group.title)}"
+                      >
+                        <span>${escapeHtml(group.shortTitle || group.title)}</span>
+                        <span class="p1-group-pill-count">${matchCnt}</span>
+                      </button>
+                    `;
+                  })
+                  .join("")}
+              </div>
+            </div>
+          `
+            : ""
+        }
+
         <section>
           <div class="tej-section-head">
             <div class="tej-section-head-main">
@@ -2822,69 +3023,49 @@
                   Không có chủ đề nào khớp bộ lọc hiện tại. Hãy chọn <strong>Tất cả</strong> để xem toàn bộ ${totalAll} ${isPart2 ? "dạng đề" : "chủ đề"}.
                 </div>
               `
-              : `
-                <div class="tej-cards-grid">
-                  ${visibleEntries.map(({ topic, prog }) => {
-                    let statusHtml = `<span class="tej-status-pill is-todo">Chưa làm</span>`;
-                    let ctaHtml = `<span>LÀM BÀI</span> <i class="fas fa-arrow-right"></i>`;
-                    if (prog.key === "done") {
-                      statusHtml = `<span class="tej-status-pill is-done">✓ ĐÃ LÀM</span>`;
-                      ctaHtml = `<i class="fas fa-redo-alt" style="font-size:11px;"></i> <span>LÀM LẠI</span> <i class="fas fa-arrow-right"></i>`;
-                    } else if (prog.key === "in_progress") {
-                      statusHtml = `<span class="tej-status-pill is-draft">ĐANG LÀM DỞ (${prog.done}/${prog.total})</span>`;
-                      ctaHtml = `<i class="fas fa-redo-alt" style="font-size:11px;"></i> <span>LÀM TIẾP</span> <i class="fas fa-arrow-right"></i>`;
-                    }
-
-                    return `
-                      <article class="tej-lesson-card" data-open-topic="${escapeHtml(topic.id)}">
-                        <div class="tej-card-top">
-                          <span class="tej-card-icon-box">${escapeHtml(topic.number)}</span>
-                          <span class="tej-card-type-pill">${
-                            isPart2
-                              ? `Part 2 · ${topic.questions.length} tình huống`
-                              : isPart3
-                                ? `Part 3 · ${topic.questions.length} đề nói`
-                                : `Part 1 · ${topic.questions.length} câu`
-                          }</span>
-                        </div>
-
-                        <h3 class="tej-card-title">${escapeHtml(topic.title)}</h3>
-                        <p class="tej-card-desc">${escapeHtml(topic.titleVi)}</p>
-
-                        <ul class="tej-sp-q-preview">
-                          ${topic.questions
-                            .map((q, idx) => {
-                              const qd = currentAccount.questionsData && currentAccount.questionsData[q.id];
-                              const qDone = Boolean(qd && qd.submittedTakeId);
-                              const labelText =
-                                (isPart2 || isPart3) && (q.topicStatement || q.situationTitle)
-                                  ? q.topicStatement || q.situationTitle
-                                  : q.prompt;
-                              const prefixText = isPart2 ? `S${idx + 1}` : isPart3 ? `T${idx + 1}` : `Q${idx + 1}`;
-                              return `
-                                <li
-                                  class="tej-sp-q-row ${qDone ? "is-done" : ""}"
-                                  data-open-topic="${escapeHtml(topic.id)}"
-                                  data-open-qidx="${idx}"
-                                >
-                                  <span class="tej-sp-q-idx">${prefixText}</span>
-                                  <span class="tej-sp-q-text">${escapeHtml(labelText)}</span>
-                                  ${qDone ? `<span class="tej-sp-q-check">✓</span>` : ""}
-                                </li>
-                              `;
-                            })
-                            .join("")}
-                        </ul>
-
-                        <div class="tej-card-footer">
-                          ${statusHtml}
-                          <span class="tej-card-cta">${ctaHtml}</span>
-                        </div>
-                      </article>
-                    `;
-                  }).join("")}
-                </div>
-              `
+              : isPart1 && visibleP1Groups.length > 0
+                ? `
+                  <div class="p1-theme-groups-stack">
+                    ${visibleP1Groups
+                      .map(({ group, entries, totalInGroup, doneInGroup }) => {
+                        const isCollapsed =
+                          activeP1GroupFilter === "all" && Boolean(state.part1CollapsedGroups[group.id]);
+                        return `
+                          <div class="p1-theme-section ${isCollapsed ? "is-collapsed" : ""}">
+                            <button
+                              type="button"
+                              class="p1-theme-header"
+                              data-toggle-p1-group="${escapeHtml(group.id)}"
+                              aria-expanded="${isCollapsed ? "false" : "true"}"
+                            >
+                              <div class="p1-theme-header-left">
+                                <span class="p1-theme-code">${escapeHtml(group.code)}</span>
+                                <div class="p1-theme-titles">
+                                  <h3 class="p1-theme-title">${escapeHtml(group.title)}</h3>
+                                  <p class="p1-theme-desc">${escapeHtml(group.description)}</p>
+                                </div>
+                              </div>
+                              <div class="p1-theme-header-right">
+                                <span class="p1-theme-meta">${entries.length} chủ đề${doneInGroup > 0 ? ` · ✓ ${doneInGroup}/${totalInGroup}` : ""}</span>
+                                <span class="p1-theme-chevron"><i class="fas fa-chevron-down"></i></span>
+                              </div>
+                            </button>
+                            ${
+                              isCollapsed
+                                ? ""
+                                : `<div class="tej-cards-grid p1-theme-grid">${entries.map(renderTopicCardHtml).join("")}</div>`
+                            }
+                          </div>
+                        `;
+                      })
+                      .join("")}
+                  </div>
+                `
+                : `
+                  <div class="tej-cards-grid">
+                    ${visibleEntries.map(renderTopicCardHtml).join("")}
+                  </div>
+                `
           }
         </section>
       </main>
@@ -3504,6 +3685,44 @@
         <!-- RIGHT PANE: GỢI Ý DÀN BÀI (5 SECTIONS + CLICK-TO-HEAR VOCAB WITH IPA) -->
         <aside class="right-pane" aria-label="Gợi ý dàn bài">
           <div class="right-pane-inner">
+            ${(() => {
+              const hasAnalysis = Boolean(
+                question.analysis &&
+                  (question.analysis.questionType || question.analysis.tense || question.analysis.length)
+              );
+              const hasStrategy = Boolean(levelData && Array.isArray(levelData.strategy) && levelData.strategy.length > 0);
+              const hasModel = Boolean(levelData && String(levelData.modelAnswer || "").trim());
+              const hasPitfalls = Boolean(Array.isArray(question.pitfalls) && question.pitfalls.length > 0);
+              const hasVocab = Boolean(levelData && Array.isArray(levelData.vocab) && levelData.vocab.length > 0);
+              const hasPart23Guide = Boolean(
+                (isPart2 && ((levelData && levelData.optionGuide) || question.optionGuide)) ||
+                (isPart3 && Array.isArray((levelData && levelData.ideaGuide) || question.ideaGuide) && ((levelData && levelData.ideaGuide) || question.ideaGuide).length > 0)
+              );
+              const hasLessonContent = hasAnalysis || hasStrategy || hasModel || hasPitfalls || hasVocab || hasPart23Guide;
+
+              if (!hasLessonContent) {
+                return `
+                  <div class="guide-top-bar">
+                    <div class="guide-title">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                      <span>Gợi ý dàn bài</span>
+                    </div>
+                  </div>
+                  <section class="guide-section" style="margin-top:8px;">
+                    <div class="guide-section-header">
+                      <h2 class="guide-section-title">Nội dung bài học đang được cập nhật</h2>
+                    </div>
+                    <p style="margin:0;font-size:14px;line-height:1.65;color:#52525B;">
+                      Phần phân tích câu hỏi, cách trả lời, bài nói mẫu (Level B1 &amp; B2), lỗi cần tránh và bảng từ vựng cho chủ đề <strong>${escapeHtml(topic.title)}</strong> đang được biên soạn và sẽ cập nhật sớm.
+                    </p>
+                    <p style="margin:10px 0 0;font-size:13.5px;line-height:1.6;color:#71717A;">
+                      Trong lúc này, bạn vẫn có thể đọc câu hỏi ở khung bên trái, bấm <strong>Bắt đầu ghi âm</strong> để tự luyện phản xạ (2–3 câu theo mạch Trả lời → Lý do → Ví dụ) và nộp bài bình thường.
+                    </p>
+                  </section>
+                `;
+              }
+
+              return `
             <div class="guide-top-bar">
               <div class="guide-title">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
@@ -3759,6 +3978,8 @@
                 </table>
               </div>
             </section>
+              `;
+            })()}
           </div>
         </aside>
       </main>
@@ -4050,6 +4271,9 @@
     const targetPart = (targetTopic && targetTopic.part) || "part1";
     state.selectedPart = targetPart;
     syncSidebarAccordionForPart(targetPart);
+    if (targetPart === "part1" && targetTopic && targetTopic.groupId) {
+      state.sbPart1OpenGroupId = targetTopic.groupId;
+    }
     state.currentTopicId = topicId;
     state.currentQuestionIndex = Math.max(0, qIdx || 0);
     state.submitErrorMsg = "";
@@ -4453,6 +4677,7 @@
         else if (state.isPreparingMic) forceCleanupActiveRecordingResources();
         state.selectedPart = partId;
         state.hubStatusFilter = "all";
+        if (partId === "part1") state.part1GroupFilter = "all";
         state.view = "part-topics";
         state.prevDashboardView = "part-topics";
         syncSidebarAccordionForPart(partId);
@@ -4467,6 +4692,40 @@
     document.querySelectorAll("[data-hub-filter]").forEach(btn => {
       btn.onclick = () => {
         state.hubStatusFilter = btn.getAttribute("data-hub-filter") || "all";
+        renderApp();
+      };
+    });
+
+    document.querySelectorAll("[data-p1-group-filter]").forEach(btn => {
+      btn.onclick = () => {
+        const gid = btn.getAttribute("data-p1-group-filter") || "all";
+        state.part1GroupFilter = gid;
+        if (gid !== "all") {
+          state.part1CollapsedGroups[gid] = false;
+        }
+        renderApp();
+      };
+    });
+
+    document.querySelectorAll("[data-toggle-p1-group]").forEach(btn => {
+      btn.onclick = () => {
+        const gid = btn.getAttribute("data-toggle-p1-group");
+        if (!gid) return;
+        if (state.part1GroupFilter !== "all") {
+          state.part1GroupFilter = "all";
+          state.part1CollapsedGroups[gid] = false;
+        } else {
+          state.part1CollapsedGroups[gid] = !state.part1CollapsedGroups[gid];
+        }
+        renderApp();
+      };
+    });
+
+    document.querySelectorAll("[data-sb-p1-group]").forEach(btn => {
+      btn.onclick = e => {
+        e.stopPropagation();
+        const gid = btn.getAttribute("data-sb-p1-group") || "";
+        state.sbPart1OpenGroupId = state.sbPart1OpenGroupId === gid ? "" : gid;
         renderApp();
       };
     });
@@ -4854,7 +5113,9 @@
 
       const btnListenSample = document.getElementById("btn-listen-sample");
       if (btnListenSample) {
-        btnListenSample.onclick = () => speakEnglishText(levelData.modelAnswer);
+        btnListenSample.onclick = () => {
+          if (levelData && levelData.modelAnswer) speakEnglishText(levelData.modelAnswer);
+        };
       }
     }
 

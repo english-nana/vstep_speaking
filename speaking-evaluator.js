@@ -399,7 +399,7 @@
           question.id === "achievement_q1" ||
           question.id === "achievement_q2" ||
           question.id === "achievement_q3" ||
-          /\blast\s+trip|\blast\s+vacation|\blast\s+time|\bhave\s+you\s+(?:ever\s+)?(?:had|bought|made)\b|\bhave\s+you\s+ever\b|\bmemorable\s+trip|\bachievement|\bachieved\b|\bhelped\s+you\b|\bdid\s+you\b/i.test(promptText))
+          /\blast\s+trip|\blast\s+vacation|\blast\s+time|\blast\s+thing|\blast\s+party|\bhave\s+you\s+(?:ever\s+)?(?:had|bought|made|been|done|faced|changed)\b|\bhave\s+you\s+ever\b|\bmemorable\s+(?:trip|experience)|\bachievement|\bachieved\b|\bhelped\s+you\b|\bdid\s+you\b|\b(?:what|when)\s+was\s+the\b/i.test(promptText))
     );
     const hasPastCue =
       isPastPrompt ||
