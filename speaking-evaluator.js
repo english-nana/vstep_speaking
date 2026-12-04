@@ -36,6 +36,9 @@
     "attraction", "attractions", "swimming", "delta", "mekong", "sudden", "energy",
     "mood", "affect", "affects", "daily", "activity", "activities", "rain", "rains", "noon", "evening", "outdoors",
     "unpredictable", "soaked", "afterwards", "energetic", "annoying", "heavily", "impact", "wet", "sick",
+    "zoo", "zoos", "botanical", "garden", "animal", "animals", "monkey", "monkeys", "giraffe", "giraffes",
+    "elephant", "elephants", "wildlife", "species", "endangered", "educational", "observing", "feed",
+    "walk", "walks", "walking", "coffee", "habit", "pace", "routine", "explored",
     "ai", "app", "apps", "application", "applications", "tool", "tools", "chatgpt", "gemini", "chatbot", "technology",
     "smart", "grammar", "writing", "homework", "translate", "translation", "brainstorm", "summarize", "expression", "unavailable",
     "student", "students", "popular", "office", "tasks", "digital", "practise", "realise",
@@ -151,7 +154,8 @@
     "playing", "working", "talking", "watching", "reading", "eating",
     "getting", "helping", "learning", "studying", "visiting", "staying",
     "nothing", "everything", "enjoyed", "favorite", "favourite",
-    "beautiful", "beaches", "mountains", "spending", "enjoying", "outdoors"
+    "beautiful", "beaches", "mountains", "spending", "enjoying", "outdoors",
+    "walking", "animals", "monkeys", "elephants", "giraffes", "interesting", "children"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -191,6 +195,10 @@
     "all year round", "take part in", "find it easier to", "sudden rain", "great for sightseeing",
     "catches me off guard", "completely soaked", "has a big impact on", "feel more energetic",
     "annoying and inconvenient", "rains heavily", "change my plans", "much more enjoyable", "perfect for",
+    "have a habit of", "going on trips", "explored the city", "such a wonderful experience",
+    "when it comes to", "go at my own pace", "personal time", "rather than",
+    "rarely get to see", "really impressed by", "surprisingly huge and fascinating",
+    "have a positive impact on", "by observing", "nature and wildlife", "endangered",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",
@@ -1302,7 +1310,8 @@
     const hasAdvancedGrammar =
       /\b(would|could|might)\s+(?:be|have|help|allow|enable|make|prefer|choose|rather|say|love|enjoy)\b/i.test(lower) ||
       /\b(?:have|has|had)\s+(?:(?:finally|always|already|never|really|gradually)\s+)?(?:been|done|made|seen|tried|learned|learnt|worked|helped|changed|improved|visited|experienced|achieved|grown|become|gained|built|completed|graduated|paid|supported)\b/i.test(lower) ||
-      /\b(?:is|are|was|were)\s+(?:related|used|designed|connected|based|linked|interested)\s+(?:to|for|in|on|with)\b/i.test(lower) ||
+      /\b(?:is|are|was|were)\s+(?:related|used|designed|connected|based|linked|interested|impressed|endangered)\s*(?:to|for|in|on|with|by)?\b/i.test(lower) ||
+      /\bsuch\s+an?\s+[a-z]+\s+[a-z]+\b|\bhave\s+a\s+habit\s+of\s+[a-z]+ing\b|\bby\s+[a-z]+ing\b/i.test(lower) ||
       /\bnot\s+only\b|\bwhereas\b|\beven\s+though\b|\bdespite\b|\balthough\b/i.test(lower);
 
     const pronErrorCount = errors.filter(e =>
@@ -1685,7 +1694,7 @@
       usedRelative.length > 0 ||
       usedDiscourse.length > 0 ||
       (usedComplex.length >= 2 && hasAdvancedGrammar && sophCount >= 6) ||
-      (usedComplex.length >= 1 && hasAdvancedGrammar && richLexis1.length >= 3 && sophCount >= 7);
+      (usedComplex.length >= 1 && hasAdvancedGrammar && richLexis1.length >= 3 && (sophCount >= 7 || richLexis1.length >= 5));
     const hasC1Profile =
       errorTypeCount === 0 &&
       wordCount >= 52 &&

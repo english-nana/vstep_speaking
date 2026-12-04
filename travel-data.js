@@ -1,5 +1,5 @@
 // ==========================================================================
-// SPEAKING PART 1 — 40 STANDALONE TOPICS (01–09 ĐẦY ĐỦ BÀI HỌC · 10–40 CÂU HỎI ĐANG CẬP NHẬT BÀI MẪU)
+// SPEAKING PART 1 — 40 STANDALONE TOPICS (11 CHỦ ĐỀ ĐẦY ĐỦ BÀI HỌC · 29 CHỦ ĐỀ ĐANG CẬP NHẬT BÀI MẪU)
 // Áp dụng công thức A-R-E (Answer + Reason -> Example -> Feeling/Result)
 // Thiết kế ngắn gọn, dễ đọc cho học sinh yếu (B1: ~29–36 từ | B2: ~34–40 từ)
 // Mục V: 8 từ/cụm từ mở rộng có đầy đủ IPA & ví dụ cho mỗi Level
@@ -5110,31 +5110,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Sở thú",
     description: "Luyện 3 câu hỏi về lần gần nhất đi sở thú, loài vật yêu thích và lợi ích của sở thú đối với trẻ em.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "zoos_q1",
         num: 1,
         prompt: "When was the last time you went to a zoo?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi kể lại trải nghiệm quá khứ ('When was the last time...'). Nêu rõ thời điểm, địa điểm, người đi cùng, các loài vật đã thấy và cảm nhận về chuyến đi.",
+          tense: "Quá khứ đơn xuyên suốt ('went', 'was', 'saw', 'had') kết hợp Hiện tại đơn khi nói điều hiếm gặp ('rarely get to see in real life').",
+          length: "3 câu mạch lạc (B1 ~45 từ | B2 ~67 từ), lấy bối cảnh quen thuộc là Thảo Cầm Viên TP.HCM."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'botanical' (/bəˈtænɪkl/ — nhấn âm 2), 'giraffes' (/dʒəˈræfs/ — nhấn âm 2), 'elephants' (/ˈelɪfənts/), 'fortunately' (/ˈfɔːrtʃənətli/) và 'rarely' (/ˈrerli/).",
+          "Ngữ pháp: Câu hỏi ở Quá khứ đơn ('When was the last time...?') nên giữ toàn bộ động từ kể chuyện ở quá khứ ('went', 'was', 'saw', 'had a chance'); dùng đúng cấu trúc 'have fun + V-ing' ('had a lot of fun walking around').",
+          "Ngữ pháp: Nhớ thêm '-s' ở danh từ số nhiều sau 'many' và 'such as' ('many different kinds of animals', 'monkeys, giraffes and elephants')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Thời điểm + Địa điểm + Người đi cùng)",
+                text: "Actually, I went to the zoo and botanical garden in Ho Chi Minh City last month with my wife."
+              },
+              {
+                label: "E (Liệt kê loài vật đã thấy - such as)",
+                text: "Kể một vài loài vật thú vị đã thấy như khỉ, hươu cao cổ và voi (monkeys, giraffes and elephants)."
+              },
+              {
+                label: "Cảm xúc / Kết quả (had a lot of fun walking around)",
+                text: "Thời tiết nắng đẹp nên đi dạo quanh sở thú rất vui."
+              }
+            ],
+            modelAnswer:
+              "<strong>Actually</strong>, I went to the <strong>zoo and botanical garden</strong> in Ho Chi Minh City <strong>last month</strong> with my wife. I saw many <strong>interesting animals</strong>, <strong>such as</strong> <strong>monkeys, giraffes and elephants</strong>. The weather was sunny, so we <strong>had a lot of fun</strong> <strong>walking around</strong> the zoo.",
+            vocab: [
+              {
+                word: "actually",
+                ipa: "/ˈæktʃuəli/",
+                pos: "adv.",
+                meaning: "thật ra thì",
+                example: "<strong>Actually</strong>, I visited the city zoo with my family last month."
+              },
+              {
+                word: "zoo and botanical garden",
+                ipa: "/zuː ænd bəˈtænɪkl ˈɡɑːrdn/",
+                pos: "n. phr.",
+                meaning: "thảo cầm viên, sở thú và vườn bách thảo",
+                example: "The <strong>zoo and botanical garden</strong> in Ho Chi Minh City is very famous."
+              },
+              {
+                word: "last month",
+                ipa: "/læst mʌnθ/",
+                pos: "adv. phr.",
+                meaning: "tháng trước",
+                example: "We went on a short weekend trip <strong>last month</strong>."
+              },
+              {
+                word: "interesting animals",
+                ipa: "/ˈɪntrəstɪŋ ˈænɪmlz/",
+                pos: "n. phr.",
+                meaning: "những loài động vật thú vị",
+                example: "Children love seeing many <strong>interesting animals</strong> at the zoo."
+              },
+              {
+                word: "such as",
+                ipa: "/sʌtʃ æz/",
+                pos: "phr.",
+                meaning: "chẳng hạn như, ví dụ như",
+                example: "I saw wild animals, <strong>such as</strong> tigers, bears and zebras."
+              },
+              {
+                word: "monkeys, giraffes and elephants",
+                ipa: "/ˈmʌŋkiz dʒəˈræfs ænd ˈelɪfənts/",
+                pos: "n. phr.",
+                meaning: "khỉ, hươu cao cổ và voi",
+                example: "The zoo is home to <strong>monkeys, giraffes and elephants</strong>."
+              },
+              {
+                word: "had a lot of fun",
+                ipa: "/hæd ə lɑːt əv fʌn/",
+                pos: "v. phr.",
+                meaning: "đã có rất nhiều niềm vui",
+                example: "We <strong>had a lot of fun</strong> taking photos together there."
+              },
+              {
+                word: "walking around",
+                ipa: "/ˈwɔːkɪŋ əˈraʊnd/",
+                pos: "v. phr.",
+                meaning: "đi dạo xung quanh",
+                example: "We spent two hours <strong>walking around</strong> the shady park."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Mở đầu kể trải nghiệm gần đây)",
+                text: "Actually, I went to the zoo and botanical garden in Ho Chi Minh City last month with my wife."
+              },
+              {
+                label: "R + E (Lý do thú vị + Mệnh đề quan hệ 'that I rarely get to see')",
+                text: "Trải nghiệm rất thú vị vì có cơ hội tận mắt nhìn thấy nhiều loài động vật hiếm khi gặp ngoài đời thực (rarely get to see in real life)."
+              },
+              {
+                label: "Kết quả (Fortunately + dry and sunny)",
+                text: "May mắn là thời tiết khô ráo và có nắng nên cả hai đã có khoảng thời gian thật sự tuyệt vời."
+              }
+            ],
+            modelAnswer:
+              "Actually, I went to the zoo and botanical garden in Ho Chi Minh City last month with my wife. It was a <strong>really interesting experience</strong> because I <strong>had a chance to</strong> see <strong>many different kinds of animals</strong> that I <strong>rarely get to see</strong> <strong>in real life</strong>, such as monkeys, giraffes and elephants. <strong>Fortunately</strong>, the weather was <strong>dry and sunny</strong>, so we <strong>had a really great time</strong> there.",
+            vocab: [
+              {
+                word: "really interesting experience",
+                ipa: "/ˈriːəli ˈɪntrəstɪŋ ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "một trải nghiệm thực sự thú vị",
+                example: "Visiting the wildlife park was a <strong>really interesting experience</strong>."
+              },
+              {
+                word: "had a chance to",
+                ipa: "/hæd ə tʃæns tuː/",
+                pos: "v. phr.",
+                meaning: "đã có cơ hội làm gì",
+                example: "I <strong>had a chance to</strong> take close-up photos of the elephants."
+              },
+              {
+                word: "many different kinds of animals",
+                ipa: "/ˈmeni ˈdɪfrənt kaɪndz əv ˈænɪmlz/",
+                pos: "n. phr.",
+                meaning: "nhiều loài động vật khác nhau",
+                example: "The park cares for <strong>many different kinds of animals</strong>."
+              },
+              {
+                word: "rarely get to see",
+                ipa: "/ˈrerli ɡet tuː siː/",
+                pos: "v. phr.",
+                meaning: "hiếm khi có dịp nhìn thấy",
+                example: "City residents <strong>rarely get to see</strong> wild species up close."
+              },
+              {
+                word: "in real life",
+                ipa: "/ɪn rɪəl laɪf/",
+                pos: "adv. phr.",
+                meaning: "ngoài đời thực",
+                example: "Seeing a giraffe <strong>in real life</strong> is much more exciting than on TV."
+              },
+              {
+                word: "fortunately",
+                ipa: "/ˈfɔːrtʃənətli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Fortunately</strong>, it didn't rain during our afternoon walk."
+              },
+              {
+                word: "dry and sunny",
+                ipa: "/draɪ ænd ˈsʌni/",
+                pos: "adj. phr.",
+                meaning: "khô ráo và có nắng",
+                example: "Outdoor visits are much better when the weather is <strong>dry and sunny</strong>."
+              },
+              {
+                word: "had a really great time",
+                ipa: "/hæd ə ˈriːəli ɡreɪt taɪm/",
+                pos: "v. phr.",
+                meaning: "đã có khoảng thời gian thực sự tuyệt vời",
+                example: "My wife and I <strong>had a really great time</strong> exploring the garden."
+              }
+            ]
+          }
+        }
       },
       {
         id: "zoos_q2",
         num: 2,
         prompt: "What is your favorite animal at the zoo? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi sở thích kèm lý do ('What is your favorite animal... Why?'). Nêu rõ loài vật yêu thích, miêu tả ấn tượng kèm kỷ niệm cho ăn trực tiếp rồi chốt cảm nhận.",
+          tense: "Hiện tại đơn giới thiệu sở thích ('is', 'rarely see') + Quá khứ đơn kể kỷ niệm đi sở thú ('was impressed', 'visited', 'had a chance to feed') + Tương lai đơn ('I'll definitely remember').",
+          length: "4 câu mạch lạc (B1 ~40 từ | B2 ~65 từ), kết nối mượt với bối cảnh chuyến đi sở thú ở câu 1."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'giraffe' (/dʒəˈræf/ — nhấn âm 2, âm /dʒ/), 'impressed' (/ɪmˈprest/ — đuôi /t/), 'surprisingly' (/sərˈpraɪzɪŋli/), 'fascinating' (/ˈfæsɪneɪtɪŋ/) và 'huge' (/hjuːdʒ/ — có âm /j/).",
+          "Ngữ pháp: Phân biệt tính từ đuôi '-ed' cho cảm xúc người ('I was really impressed by it') với đuôi '-ing' cho đặc điểm sự vật ('they're surprisingly huge and fascinating').",
+          "Ngữ pháp: Dùng 'What's more,' để bổ sung ý cùng chiều ở B2 và dùng đại từ 'one' thay thế danh từ đã nhắc trước đó ('had a chance to feed one' = cho một con ăn) để tránh lặp từ."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Chọn hươu cao cổ + Lý do đơn giản)",
+                text: "My favourite animal is the giraffe because it's very big and friendly."
+              },
+              {
+                label: "E (Kỷ niệm cho hươu ăn cùng vợ)",
+                text: "Hiếm khi thấy hươu cao cổ ngoài đời thực; khi đi sở thú cùng vợ đã có cơ hội cho một con ăn (feed one)."
+              },
+              {
+                label: "Cảm nhận (Chốt câu)",
+                text: "It was a really wonderful experience."
+              }
+            ],
+            modelAnswer:
+              "My <strong>favourite animal</strong> is the <strong>giraffe</strong> because it's <strong>very big and friendly</strong>. I <strong>rarely see</strong> giraffes <strong>in real life</strong>. When I visited the zoo with my wife, we <strong>had a chance to</strong> <strong>feed one</strong>. It was a really <strong>wonderful experience</strong>.",
+            vocab: [
+              {
+                word: "favourite animal",
+                ipa: "/ˈfeɪvərɪt ˈænɪml/",
+                pos: "n. phr.",
+                meaning: "loài động vật yêu thích",
+                example: "My <strong>favourite animal</strong> at the zoo is definitely the giraffe."
+              },
+              {
+                word: "giraffe",
+                ipa: "/dʒəˈræf/",
+                pos: "n.",
+                meaning: "hươu cao cổ",
+                example: "A <strong>giraffe</strong> has a very long neck to reach high leaves."
+              },
+              {
+                word: "very big and friendly",
+                ipa: "/ˈveri bɪɡ ænd ˈfrendli/",
+                pos: "adj. phr.",
+                meaning: "rất to lớn và thân thiện",
+                example: "Elephants and giraffes look <strong>very big and friendly</strong>."
+              },
+              {
+                word: "rarely see",
+                ipa: "/ˈrerli siː/",
+                pos: "v. phr.",
+                meaning: "hiếm khi nhìn thấy",
+                example: "People living in big cities <strong>rarely see</strong> wild animals."
+              },
+              {
+                word: "in real life",
+                ipa: "/ɪn rɪəl laɪf/",
+                pos: "adv. phr.",
+                meaning: "ngoài đời thực",
+                example: "It was my first time seeing a giraffe <strong>in real life</strong>."
+              },
+              {
+                word: "had a chance to",
+                ipa: "/hæd ə tʃæns tuː/",
+                pos: "v. phr.",
+                meaning: "đã có cơ hội làm gì",
+                example: "During our visit, we <strong>had a chance to</strong> take lots of photos."
+              },
+              {
+                word: "feed one",
+                ipa: "/fiːd wʌn/",
+                pos: "v. phr.",
+                meaning: "cho một con ăn",
+                example: "I bought some carrots at the gate so I could <strong>feed one</strong>."
+              },
+              {
+                word: "wonderful experience",
+                ipa: "/ˈwʌndərfl ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "trải nghiệm tuyệt vời",
+                example: "Feeding giraffes up close was a really <strong>wonderful experience</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (I'd say + really impressed by + surprisingly huge and fascinating)",
+                text: "Ấn tượng mạnh với hươu cao cổ vì hiếm khi gặp ngoài đời thực và chúng to lớn, cuốn hút đến bất ngờ."
+              },
+              {
+                label: "E mở rộng (What's more + feed one during our visit)",
+                text: "Thêm nữa, hai vợ chồng còn có cơ hội cho hươu cao cổ ăn ngay trong chuyến tham quan."
+              },
+              {
+                label: "Chốt cảm xúc mạnh (such a wonderful experience + definitely remember it)",
+                text: "Đó là trải nghiệm tuyệt vời đến mức chắc chắn sẽ nhớ mãi trong thời gian dài."
+              }
+            ],
+            modelAnswer:
+              "<strong>I'd say</strong> the giraffe is my favourite animal. I was <strong>really impressed by</strong> it when I visited the zoo because I <strong>rarely get to see</strong> giraffes in real life, and they're <strong>surprisingly huge and fascinating</strong>. <strong>What's more</strong>, my wife and I had a chance to feed one <strong>during our visit</strong>. It was <strong>such a wonderful experience</strong>, and I'll <strong>definitely remember it</strong> for a long time.",
+            vocab: [
+              {
+                word: "I'd say",
+                ipa: "/aɪd seɪ/",
+                pos: "phr.",
+                meaning: "theo tôi thì, tôi cho rằng",
+                example: "<strong>I'd say</strong> the giraffe stands out the most at the zoo."
+              },
+              {
+                word: "really impressed by",
+                ipa: "/ˈriːəli ɪmˈprest baɪ/",
+                pos: "adj. phr.",
+                meaning: "thực sự ấn tượng bởi",
+                example: "I was <strong>really impressed by</strong> how tall and gentle they were."
+              },
+              {
+                word: "rarely get to see",
+                ipa: "/ˈrerli ɡet tuː siː/",
+                pos: "v. phr.",
+                meaning: "hiếm khi có dịp nhìn thấy",
+                example: "Most people <strong>rarely get to see</strong> African wildlife up close."
+              },
+              {
+                word: "surprisingly huge and fascinating",
+                ipa: "/sərˈpraɪzɪŋli hjuːdʒ ænd ˈfæsɪneɪtɪŋ/",
+                pos: "adj. phr.",
+                meaning: "to lớn và cuốn hút đến bất ngờ",
+                example: "Standing next to them, I realized they are <strong>surprisingly huge and fascinating</strong>."
+              },
+              {
+                word: "what's more",
+                ipa: "/wʌts mɔːr/",
+                pos: "phr.",
+                meaning: "hơn nữa, thêm vào đó",
+                example: "<strong>What's more</strong>, the zoo staff let visitors feed them safely."
+              },
+              {
+                word: "during our visit",
+                ipa: "/ˈdʊrɪŋ aʊər ˈvɪzɪt/",
+                pos: "adv. phr.",
+                meaning: "trong suốt chuyến tham quan của chúng tôi",
+                example: "We learned many fun facts <strong>during our visit</strong>."
+              },
+              {
+                word: "such a wonderful experience",
+                ipa: "/sʌtʃ ə ˈwʌndərfl ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "một trải nghiệm thật sự tuyệt vời",
+                example: "Interacting with gentle animals was <strong>such a wonderful experience</strong>."
+              },
+              {
+                word: "definitely remember it",
+                ipa: "/ˈdefɪnətli rɪˈmembər ɪt/",
+                pos: "v. phr.",
+                meaning: "chắc chắn sẽ nhớ mãi điều đó",
+                example: "That afternoon was so special that I'll <strong>definitely remember it</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "zoos_q3",
         num: 3,
         prompt: "Do you think zoos are good places for children to visit? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think... Why?'). Khẳng định đồng tình, nêu 2 lợi ích (tận mắt quan sát + học hỏi về thiên nhiên) rồi chốt lại.",
+          tense: "Hiện tại đơn ('think', 'give', 'rarely see', 'can learn', 'are endangered', 'is').",
+          length: "4–5 câu mạch lạc (B1 ~55 từ | B2 ~71 từ), nhấn mạnh giá trị vừa vui vừa mang tính giáo dục (educational)."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'observing' (/əbˈzɜːrvɪŋ/ — nhấn âm 2), 'wildlife' (/ˈwaɪldlaɪf/), 'species' (/ˈspiːʃiːz/ — số ít và số nhiều viết giống nhau), 'endangered' (/ɪnˈdeɪndʒərd/) và 'educational' (/ˌedʒuˈkeɪʃənl/).",
+          "Ngữ pháp: Sau giới từ 'By' phải dùng V-ing ('By observing these animals', tránh 'By observe'); giữ trật tự câu trần thuật trong mệnh đề danh ngữ ('what they eat', 'where they live', 'why some species are endangered' — không đảo ngữ).",
+          "Ngữ pháp: Chú ý 'children' đã là số nhiều (không thêm '-s'); dùng đúng cụm 'have a positive impact on + N' ('have a positive impact on children')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Khẳng định rõ quan điểm)",
+                text: "Yes, definitely. I think zoos are very good for children."
+              },
+              {
+                label: "R + E (2 lợi ích chính: tận mắt thấy + học thêm kiến thức)",
+                text: "Cho trẻ cơ hội thấy nhiều loài vật hiếm gặp ngoài đời thực và học thêm chúng ăn gì, sống ở đâu."
+              },
+              {
+                label: "Chốt đánh giá (both fun and educational)",
+                text: "Đi sở thú vừa vui vừa có tính giáo dục cho trẻ nhỏ."
+              }
+            ],
+            modelAnswer:
+              "<strong>Yes, definitely</strong>. I think zoos are <strong>very good for children</strong>. They <strong>give children a chance to</strong> see <strong>many different animals</strong> that they <strong>rarely see</strong> in real life. They can also <strong>learn more about</strong> animals, such as <strong>what they eat and where they live</strong>. I think visiting a zoo is <strong>both fun and educational</strong> for children.",
+            vocab: [
+              {
+                word: "yes, definitely",
+                ipa: "/jes ˈdefɪnətli/",
+                pos: "phr.",
+                meaning: "vâng, chắc chắn rồi",
+                example: "<strong>Yes, definitely</strong>, kids always love weekend trips to the zoo."
+              },
+              {
+                word: "very good for children",
+                ipa: "/ˈveri ɡʊd fɔːr ˈtʃɪldrən/",
+                pos: "adj. phr.",
+                meaning: "rất tốt cho trẻ em",
+                example: "Outdoor learning places are <strong>very good for children</strong>."
+              },
+              {
+                word: "give children a chance to",
+                ipa: "/ɡɪv ˈtʃɪldrən ə tʃæns tuː/",
+                pos: "v. phr.",
+                meaning: "cho trẻ em cơ hội làm gì",
+                example: "Zoos <strong>give children a chance to</strong> explore the natural world."
+              },
+              {
+                word: "many different animals",
+                ipa: "/ˈmeni ˈdɪfrənt ˈænɪmlz/",
+                pos: "n. phr.",
+                meaning: "nhiều loài động vật khác nhau",
+                example: "Kids get excited when they see <strong>many different animals</strong>."
+              },
+              {
+                word: "rarely see",
+                ipa: "/ˈrerli siː/",
+                pos: "v. phr.",
+                meaning: "hiếm khi nhìn thấy",
+                example: "Students can see animals that they <strong>rarely see</strong> in the city."
+              },
+              {
+                word: "learn more about",
+                ipa: "/lɜːrn mɔːr əˈbaʊt/",
+                pos: "v. phr.",
+                meaning: "học hỏi thêm về",
+                example: "School trips help kids <strong>learn more about</strong> nature."
+              },
+              {
+                word: "what they eat and where they live",
+                ipa: "/wʌt ðeɪ iːt ænd wer ðeɪ lɪv/",
+                pos: "phr.",
+                meaning: "chúng ăn gì và sống ở đâu",
+                example: "Information boards show <strong>what they eat and where they live</strong>."
+              },
+              {
+                word: "both fun and educational",
+                ipa: "/boʊθ fʌn ænd ˌedʒuˈkeɪʃənl/",
+                pos: "adj. phr.",
+                meaning: "vừa vui vừa mang tính giáo dục",
+                example: "Visiting a zoo is <strong>both fun and educational</strong> for young kids."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (have a positive impact on children + mệnh đề quan hệ)",
+                text: "Sở thú tạo tác động tích cực vì cho trẻ cơ hội tận mắt nhìn thấy nhiều loài động vật hiếm khi gặp ngoài đời thực."
+              },
+              {
+                label: "E mở rộng (By observing... + nature and wildlife + endangered species)",
+                text: "Qua việc quan sát, trẻ học thêm về thiên nhiên, động vật hoang dã và lý do một số loài đang có nguy cơ tuyệt chủng."
+              },
+              {
+                label: "Chốt đánh giá (interesting and educational experience)",
+                text: "Đó là một trải nghiệm vừa thú vị vừa giàu tính giáo dục cho trẻ em."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think zoos can <strong>have a positive impact on</strong> children because they give children a chance to see <strong>many different kinds of animals</strong> that they <strong>rarely get to see</strong> in real life. <strong>By observing these animals</strong>, they can learn more about <strong>nature and wildlife</strong>, such as <strong>how different animals live</strong>, what they eat and why <strong>some species are endangered</strong>. I think it's an <strong>interesting and educational experience</strong> for children.",
+            vocab: [
+              {
+                word: "have a positive impact on",
+                ipa: "/hæv ə ˈpɑːzətɪv ˈɪmpækt ɒn/",
+                pos: "v. phr.",
+                meaning: "tạo ra tác động tích cực đến",
+                example: "Real-life trips can <strong>have a positive impact on</strong> children's curiosity."
+              },
+              {
+                word: "many different kinds of animals",
+                ipa: "/ˈmeni ˈdɪfrənt kaɪndz əv ˈænɪmlz/",
+                pos: "n. phr.",
+                meaning: "nhiều loài động vật khác nhau",
+                example: "Children are amazed by <strong>many different kinds of animals</strong> at the zoo."
+              },
+              {
+                word: "rarely get to see",
+                ipa: "/ˈrerli ɡet tuː siː/",
+                pos: "v. phr.",
+                meaning: "hiếm khi có dịp nhìn thấy",
+                example: "Zoos showcase creatures that kids <strong>rarely get to see</strong> outside books."
+              },
+              {
+                word: "by observing these animals",
+                ipa: "/baɪ əbˈzɜːrvɪŋ ðiːz ˈænɪmlz/",
+                pos: "phr.",
+                meaning: "bằng cách quan sát những loài vật này",
+                example: "<strong>By observing these animals</strong>, children develop love for nature."
+              },
+              {
+                word: "nature and wildlife",
+                ipa: "/ˈneɪtʃər ænd ˈwaɪldlaɪf/",
+                pos: "n. phr.",
+                meaning: "thiên nhiên và động vật hoang dã",
+                example: "Early visits teach kids to care about <strong>nature and wildlife</strong>."
+              },
+              {
+                word: "how different animals live",
+                ipa: "/haʊ ˈdɪfrənt ˈænɪmlz lɪv/",
+                pos: "phr.",
+                meaning: "cách các loài động vật khác nhau sinh sống",
+                example: "Guides explain <strong>how different animals live</strong> in their habitats."
+              },
+              {
+                word: "some species are endangered",
+                ipa: "/sʌm ˈspiːʃiːz ɑːr ɪnˈdeɪndʒərd/",
+                pos: "phr.",
+                meaning: "một số loài đang có nguy cơ tuyệt chủng",
+                example: "Students learn why <strong>some species are endangered</strong> today."
+              },
+              {
+                word: "interesting and educational experience",
+                ipa: "/ˈɪntrəstɪŋ ænd ˌedʒuˈkeɪʃənl ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "một trải nghiệm thú vị và giàu tính giáo dục",
+                example: "A family trip to the zoo is an <strong>interesting and educational experience</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -5398,31 +5880,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Hoạt động ngoài trời",
     description: "Luyện 3 câu hỏi về các hoạt động ngoài trời yêu thích, chơi một mình hay cùng mọi người và tần suất tham gia.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "outdoor_activities_q1",
         num: 1,
         prompt: "What outdoor activities do you enjoy?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi sở thích ('What outdoor activities do you enjoy?'). Nêu hoạt động yêu thích (đi du lịch cùng bạn), giải thích lý do rồi kể ngắn 1 chuyến đi thực tế để minh họa.",
+          tense: "Hiện tại đơn nêu sở thích ('enjoy', 'helps') + Quá khứ đơn kể ví dụ chuyến đi Đà Lạt năm ngoái ('went', 'visited', 'tried', 'explored', 'made').",
+          length: "4 câu mạch lạc (B1 ~43 từ | B2 ~61 từ), tái sử dụng trực tiếp ý tưởng & từ vựng từ chủ đề Travelling và Trips."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'routine' (/ruːˈtiːn/ — nhấn âm 2), 'attractions' (/əˈtrækʃnz/ — nhấn âm 2), 'explored' (/ɪkˈsplɔːrd/ — âm cuối /d/) và 'memories' (/ˈmeməriz/).",
+          "Ngữ pháp: Sau 'enjoy' phải dùng V-ing ('enjoy travelling', 'enjoy going on trips', tránh 'enjoy to go'); giữ Quá khứ đơn đồng nhất trong câu kể chuyến đi năm ngoái ('went', 'visited', 'tried', 'explored', 'made').",
+          "Ngữ pháp: Phân biệt 'such a(n) + adj + danh từ đếm được số ít' ('such a wonderful experience') với 'so + adj' ('so wonderful')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Nêu hoạt động ngoài trời yêu thích)",
+                text: "I enjoy travelling with my friends."
+              },
+              {
+                label: "R (Lý do - thư giãn & tạm rời nhịp sống thường ngày)",
+                text: "Giúp thư giãn và nghỉ ngơi khỏi lịch trình hằng ngày (take a break from my daily routine)."
+              },
+              {
+                label: "E (Ví dụ chuyến đi Đà Lạt năm ngoái)",
+                text: "Kể ngắn hoạt động đã làm cùng bạn: tham quan nơi nổi tiếng, thử đồ ăn địa phương và tạo nhiều kỷ niệm đẹp."
+              }
+            ],
+            modelAnswer:
+              "I enjoy <strong>travelling with my friends</strong>. It helps me <strong>relax</strong> and <strong>take a break from</strong> my <strong>daily routine</strong>. Last year, I <strong>went to Da Lat</strong> with my friends. We visited some <strong>famous places</strong>, <strong>tried local food</strong> and <strong>made lots of great memories</strong> together.",
+            vocab: [
+              {
+                word: "travelling with my friends",
+                ipa: "/ˈtrævəlɪŋ wɪð maɪ frendz/",
+                pos: "n. phr.",
+                meaning: "đi du lịch cùng bạn bè",
+                example: "I enjoy <strong>travelling with my friends</strong> whenever we have free time."
+              },
+              {
+                word: "relax",
+                ipa: "/rɪˈlæks/",
+                pos: "v.",
+                meaning: "thư giãn, nghỉ ngơi",
+                example: "Spending time outdoors helps me <strong>relax</strong> after busy weeks."
+              },
+              {
+                word: "take a break from",
+                ipa: "/teɪk ə breɪk frʌm/",
+                pos: "v. phr.",
+                meaning: "tạm nghỉ ngơi khỏi",
+                example: "Weekend trips help students <strong>take a break from</strong> studying."
+              },
+              {
+                word: "daily routine",
+                ipa: "/ˈdeɪli ruːˈtiːn/",
+                pos: "n. phr.",
+                meaning: "nhịp sống / thói quen hằng ngày",
+                example: "Going on a trip gives me a break from my <strong>daily routine</strong>."
+              },
+              {
+                word: "went to Da Lat",
+                ipa: "/went tuː dɑː lɑːt/",
+                pos: "v. phr.",
+                meaning: "đã đi Đà Lạt",
+                example: "Last summer, my friends and I <strong>went to Da Lat</strong> for three days."
+              },
+              {
+                word: "famous places",
+                ipa: "/ˈfeɪməs ˈpleɪsɪz/",
+                pos: "n. phr.",
+                meaning: "những địa điểm nổi tiếng",
+                example: "We visited some <strong>famous places</strong> and took lots of photos."
+              },
+              {
+                word: "tried local food",
+                ipa: "/traɪd ˈloʊkl fuːd/",
+                pos: "v. phr.",
+                meaning: "đã thử các món ăn địa phương",
+                example: "At the night market, we <strong>tried local food</strong> together."
+              },
+              {
+                word: "made lots of great memories",
+                ipa: "/meɪd lɑːts əv ɡreɪt ˈmeməriz/",
+                pos: "v. phr.",
+                meaning: "đã tạo nên rất nhiều kỷ niệm đẹp",
+                example: "We laughed all day and <strong>made lots of great memories</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (going on trips + take a break from my daily routine)",
+                text: "Rất thích đi du lịch cùng bạn bè vì giúp tạm gác lại nhịp sống hằng ngày."
+              },
+              {
+                label: "E (Ví dụ chuyến đi Đà Lạt với nhóm bạn)",
+                text: "Cùng nhóm bạn (group of friends) ghé các điểm tham quan nổi tiếng (famous attractions), thử đặc sản và khám phá thành phố."
+              },
+              {
+                label: "Cảm nhận (such a wonderful experience + great memories)",
+                text: "Trải nghiệm thật sự tuyệt vời và cả nhóm đã có rất nhiều kỷ niệm đẹp bên nhau."
+              }
+            ],
+            modelAnswer:
+              "I really enjoy <strong>going on trips</strong> with my friends because it helps me <strong>take a break from my daily routine</strong>. <strong>For example</strong>, last year, I went to Da Lat with my <strong>group of friends</strong>. We visited some <strong>famous attractions</strong>, tried local food and <strong>explored the city</strong> together. It was <strong>such a wonderful experience</strong>, and we made lots of <strong>great memories</strong> together.",
+            vocab: [
+              {
+                word: "going on trips",
+                ipa: "/ˈɡoʊɪŋ ɒn trɪps/",
+                pos: "v. phr.",
+                meaning: "đi du lịch, đi chơi xa",
+                example: "I really enjoy <strong>going on trips</strong> to cooler mountain towns."
+              },
+              {
+                word: "take a break from my daily routine",
+                ipa: "/teɪk ə breɪk frʌm maɪ ˈdeɪli ruːˈtiːn/",
+                pos: "v. phr.",
+                meaning: "tạm nghỉ ngơi khỏi nhịp sống hằng ngày",
+                example: "Travelling lets me <strong>take a break from my daily routine</strong>."
+              },
+              {
+                word: "for example",
+                ipa: "/fɔːr ɪɡˈzæmpl/",
+                pos: "phr.",
+                meaning: "ví dụ như",
+                example: "<strong>For example</strong>, we planned a short holiday after final exams."
+              },
+              {
+                word: "group of friends",
+                ipa: "/ɡruːp əv frendz/",
+                pos: "n. phr.",
+                meaning: "nhóm bạn",
+                example: "Going with a close <strong>group of friends</strong> makes every trip livelier."
+              },
+              {
+                word: "famous attractions",
+                ipa: "/ˈfeɪməs əˈtrækʃnz/",
+                pos: "n. phr.",
+                meaning: "các điểm tham quan nổi tiếng",
+                example: "We spent the morning visiting <strong>famous attractions</strong> around town."
+              },
+              {
+                word: "explored the city",
+                ipa: "/ɪkˈsplɔːrd ðə ˈsɪti/",
+                pos: "v. phr.",
+                meaning: "đã khám phá thành phố",
+                example: "We rented motorbikes and <strong>explored the city</strong> together."
+              },
+              {
+                word: "such a wonderful experience",
+                ipa: "/sʌtʃ ə ˈwʌndərfl ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "một trải nghiệm thật sự tuyệt vời",
+                example: "Watching the sunrise in the hills was <strong>such a wonderful experience</strong>."
+              },
+              {
+                word: "great memories",
+                ipa: "/ɡreɪt ˈmeməriz/",
+                pos: "n. phr.",
+                meaning: "những kỷ niệm tuyệt đẹp",
+                example: "Outdoor trips always leave us with <strong>great memories</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "outdoor_activities_q2",
         num: 2,
         prompt: "Do you prefer doing outdoor activities alone or with other people? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi lựa chọn ('Do you prefer... alone or with other people?'). Áp dụng cách trả lời linh hoạt 'It depends on the activity' rồi chia 2 vế rõ ràng: đi du lịch cùng bạn ↔ đi bộ một mình.",
+          tense: "Hiện tại đơn ('depends', 'prefer', 'can visit', 'enjoy', 'like').",
+          length: "3–4 câu mạch lạc (B1 ~41 từ | B2 ~71 từ), tạo sự tương phản tự nhiên bằng 'However' / 'On the other hand'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'activity' (/ækˈtɪvəti/ — nhấn âm 2), 'rather' (/ˈræðər/ — âm /ð/), 'enjoyable' (/ɪnˈdʒɔɪəbl/), 'personal' (/ˈpɜːrsənl/) và 'pace' (/peɪs/ — âm cuối /s/).",
+          "Ngữ pháp: Chia động từ số ít 'It depends on the activity' (không quên '-s' và giới từ 'on'); dùng V-ing sau 'when it comes to', 'prefer', 'rather than' và 'enjoy' ('when it comes to travelling', 'prefer going on trips ... rather than travelling alone').",
+          "Ngữ pháp: Giữ cấu trúc song song sau 'like': 'like having some personal time and being able to go at my own pace' (cả hai vế đều dùng V-ing)."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Mở đầu linh hoạt - It depends on the activity)",
+                text: "It depends on the activity."
+              },
+              {
+                label: "Vế 1 (Đi du lịch cùng bạn bè)",
+                text: "Thích đi du lịch cùng bạn vì vui hơn, có thể tham quan nhiều nơi và chụp ảnh cùng nhau."
+              },
+              {
+                label: "Vế 2 đối lập (However + going for walks alone)",
+                text: "Tuy nhiên lại thích đi bộ một mình để tận hưởng khoảng thời gian yên tĩnh và thư giãn."
+              }
+            ],
+            modelAnswer:
+              "<strong>It depends on</strong> the activity. I prefer <strong>travelling with my friends</strong> because it's more fun, and we can <strong>visit different places</strong> and <strong>take photos together</strong>. <strong>However</strong>, I like <strong>going for walks alone</strong> because I can enjoy some <strong>quiet time</strong> and <strong>relax</strong>.",
+            vocab: [
+              {
+                word: "it depends on",
+                ipa: "/ɪt dɪˈpendz ɒn/",
+                pos: "v. phr.",
+                meaning: "còn tùy thuộc vào",
+                example: "<strong>It depends on</strong> my mood and the type of activity."
+              },
+              {
+                word: "travelling with my friends",
+                ipa: "/ˈtrævəlɪŋ wɪð maɪ frendz/",
+                pos: "n. phr.",
+                meaning: "đi du lịch cùng bạn bè",
+                example: "I prefer <strong>travelling with my friends</strong> because we share the fun."
+              },
+              {
+                word: "visit different places",
+                ipa: "/ˈvɪzɪt ˈdɪfrənt ˈpleɪsɪz/",
+                pos: "v. phr.",
+                meaning: "tham quan nhiều địa điểm khác nhau",
+                example: "During holidays, we love to <strong>visit different places</strong> together."
+              },
+              {
+                word: "take photos together",
+                ipa: "/teɪk ˈfoʊtoʊz təˈɡeðər/",
+                pos: "v. phr.",
+                meaning: "chụp ảnh cùng nhau",
+                example: "We always stop at nice views to <strong>take photos together</strong>."
+              },
+              {
+                word: "however",
+                ipa: "/haʊˈevər/",
+                pos: "adv.",
+                meaning: "tuy nhiên",
+                example: "<strong>However</strong>, sometimes I prefer spending a quiet evening alone."
+              },
+              {
+                word: "going for walks alone",
+                ipa: "/ˈɡoʊɪŋ fɔːr wɔːks əˈloʊn/",
+                pos: "n. phr.",
+                meaning: "việc đi bộ một mình",
+                example: "<strong>Going for walks alone</strong> in the morning clears my head."
+              },
+              {
+                word: "quiet time",
+                ipa: "/ˈkwaɪət taɪm/",
+                pos: "n. phr.",
+                meaning: "khoảng thời gian yên tĩnh",
+                example: "Walking in the park gives me some peaceful <strong>quiet time</strong>."
+              },
+              {
+                word: "relax",
+                ipa: "/rɪˈlæks/",
+                pos: "v.",
+                meaning: "thư giãn",
+                example: "Listening to soft music while walking helps me <strong>relax</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Mở đầu tự nhiên - I would say it depends on...)",
+                text: "I would say it depends on the activity."
+              },
+              {
+                label: "Vế 1 (When it comes to travelling + prefer ... rather than)",
+                text: "Với du lịch thì thích đi cùng bạn hơn đi một mình vì vui, thú vị, dễ chụp ảnh và tạo kỷ niệm đẹp."
+              },
+              {
+                label: "Vế 2 đối lập (On the other hand + personal time + go at my own pace)",
+                text: "Mặt khác, lại thích đi bộ một mình để có thời gian riêng tư và đi theo nhịp độ của riêng mình."
+              }
+            ],
+            modelAnswer:
+              "<strong>I would say</strong> it depends on the activity. For example, <strong>when it comes to</strong> travelling, I prefer going on trips with my friends <strong>rather than</strong> travelling alone because it's more <strong>fun and enjoyable</strong>. We can visit <strong>famous attractions</strong>, take photos together and <strong>create wonderful memories</strong>. <strong>On the other hand</strong>, I enjoy going for walks alone because I like having some personal time and being able to <strong>go at my own pace</strong>.",
+            vocab: [
+              {
+                word: "I would say",
+                ipa: "/aɪ wʊd seɪ/",
+                pos: "phr.",
+                meaning: "tôi cho rằng, theo tôi thì",
+                example: "<strong>I would say</strong> both solo and group activities have their own benefits."
+              },
+              {
+                word: "when it comes to",
+                ipa: "/wen ɪt kʌmz tuː/",
+                pos: "phr.",
+                meaning: "khi nhắc đến, đối với việc",
+                example: "<strong>When it comes to</strong> sightseeing, I always prefer going with friends."
+              },
+              {
+                word: "rather than",
+                ipa: "/ˈræðər ðæn/",
+                pos: "conj.",
+                meaning: "hơn là, thay vì",
+                example: "I prefer travelling with a group <strong>rather than</strong> going alone."
+              },
+              {
+                word: "fun and enjoyable",
+                ipa: "/fʌn ænd ɪnˈdʒɔɪəbl/",
+                pos: "adj. phr.",
+                meaning: "vui vẻ và thú vị",
+                example: "Sharing meals and stories makes the trip <strong>fun and enjoyable</strong>."
+              },
+              {
+                word: "famous attractions",
+                ipa: "/ˈfeɪməs əˈtrækʃnz/",
+                pos: "n. phr.",
+                meaning: "các điểm tham quan nổi tiếng",
+                example: "Tourists love visiting <strong>famous attractions</strong> in central Vietnam."
+              },
+              {
+                word: "create wonderful memories",
+                ipa: "/kriˈeɪt ˈwʌndərfl ˈmeməriz/",
+                pos: "v. phr.",
+                meaning: "tạo nên những kỷ niệm tuyệt đẹp",
+                example: "Outdoor adventures help friends <strong>create wonderful memories</strong>."
+              },
+              {
+                word: "on the other hand",
+                ipa: "/ɒn ði ˈʌðər hænd/",
+                pos: "phr.",
+                meaning: "mặt khác, ngược lại",
+                example: "<strong>On the other hand</strong>, jogging alone helps me recharge quietly."
+              },
+              {
+                word: "go at my own pace",
+                ipa: "/ɡoʊ æt maɪ oʊn peɪs/",
+                pos: "v. phr.",
+                meaning: "đi theo nhịp độ/tốc độ của riêng mình",
+                example: "Walking by myself lets me <strong>go at my own pace</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "outdoor_activities_q3",
         num: 3,
         prompt: "How often do you take part in outdoor activities?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tần suất ('How often...'). Tiếp tục áp dụng 'It depends on the activity' và tách 2 mức tần suất rõ rệt: hằng ngày (đi bộ buổi sáng) ↔ cuối tuần (uống cà phê với bạn thân).",
+          tense: "Hiện tại đơn ('depends', 'go', 'have', 'do', 'enjoy', 'are').",
+          length: "3 câu mạch lạc (B1 ~46 từ | B2 ~54 từ), cấu trúc rõ ràng, dễ nói trôi chảy."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'habit' (/ˈhæbɪt/ — nhấn âm 1), 'basis' (/ˈbeɪsɪs/ — âm cuối /s/), 'coffee' (/ˈkɔːfi/), 'busy' (/ˈbɪzi/ — vần /ɪ/, KHÔNG đọc 'bu-zi') và 'weekends' (/ˈwiːkendz/).",
+          "Ngữ pháp: Dùng V-ing sau 'have a habit of' và 'enjoy' ('have a habit of going for a walk', 'enjoy going out for coffee'); nhớ mạo từ 'a' trong 'go for a walk' và 'on a daily basis'.",
+          "Ngữ pháp: Phân biệt giới từ thời gian: 'every morning' (không dùng 'in/on'), 'at weekends' (Anh-Anh) / 'on weekends' (Anh-Mỹ), và 'during the week' (trong tuần)."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Mở đầu linh hoạt - It depends on the activity)",
+                text: "It depends on the activity."
+              },
+              {
+                label: "Tần suất hằng ngày (go for a walk every morning)",
+                text: "Ví dụ đi bộ mỗi sáng nên thực hiện hoạt động này mỗi ngày (every day)."
+              },
+              {
+                label: "Tần suất cuối tuần (go out for coffee at weekends)",
+                text: "Cũng hay đi uống cà phê với vài người bạn thân nhưng chỉ đi được vào cuối tuần vì trong tuần bận."
+              }
+            ],
+            modelAnswer:
+              "<strong>It depends on</strong> the activity. For example, I <strong>go for a walk</strong> <strong>every morning</strong>, so I do it <strong>every day</strong>. I also <strong>go out for coffee</strong> with some of my <strong>close friends</strong>, but we can only do that <strong>at weekends</strong> because we're <strong>busy during the week</strong>.",
+            vocab: [
+              {
+                word: "it depends on",
+                ipa: "/ɪt dɪˈpendz ɒn/",
+                pos: "v. phr.",
+                meaning: "còn tùy thuộc vào",
+                example: "<strong>It depends on</strong> how much free time I have each week."
+              },
+              {
+                word: "go for a walk",
+                ipa: "/ɡoʊ fɔːr ə wɔːk/",
+                pos: "v. phr.",
+                meaning: "đi dạo, đi bộ",
+                example: "I <strong>go for a walk</strong> around my neighborhood before breakfast."
+              },
+              {
+                word: "every morning",
+                ipa: "/ˈevri ˈmɔːrnɪŋ/",
+                pos: "adv. phr.",
+                meaning: "mỗi buổi sáng",
+                example: "I wake up early <strong>every morning</strong> to exercise."
+              },
+              {
+                word: "every day",
+                ipa: "/ˈevri deɪ/",
+                pos: "adv. phr.",
+                meaning: "mỗi ngày, hằng ngày",
+                example: "Getting fresh air <strong>every day</strong> keeps me healthy."
+              },
+              {
+                word: "go out for coffee",
+                ipa: "/ɡoʊ aʊt fɔːr ˈkɔːfi/",
+                pos: "v. phr.",
+                meaning: "ra ngoài uống cà phê",
+                example: "On Sunday mornings, we love to <strong>go out for coffee</strong>."
+              },
+              {
+                word: "close friends",
+                ipa: "/kloʊs frendz/",
+                pos: "n. phr.",
+                meaning: "những người bạn thân",
+                example: "Catching up with <strong>close friends</strong> always cheers me up."
+              },
+              {
+                word: "at weekends",
+                ipa: "/æt ˈwiːkendz/",
+                pos: "adv. phr.",
+                meaning: "vào dịp cuối tuần",
+                example: "I have more time for outdoor hobbies <strong>at weekends</strong>."
+              },
+              {
+                word: "busy during the week",
+                ipa: "/ˈbɪzi ˈdʊrɪŋ ðə wiːk/",
+                pos: "adj. phr.",
+                meaning: "bận rộn trong tuần",
+                example: "Most office workers are really <strong>busy during the week</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Mở đầu linh hoạt)",
+                text: "It depends on the activity."
+              },
+              {
+                label: "Tần suất hằng ngày nâng cấp (have a habit of + on a daily basis)",
+                text: "Có thói quen đi bộ mỗi sáng (have a habit of going for a walk) và duy trì đều đặn hằng ngày (on a daily basis)."
+              },
+              {
+                label: "Tần suất cuối tuần (enjoy going out for coffee + at weekends)",
+                text: "Cũng thích ra ngoài uống cà phê với vài người bạn thân, nhưng chỉ sắp xếp được vào cuối tuần vì trong tuần khá bận."
+              }
+            ],
+            modelAnswer:
+              "It depends on the activity. For example, I <strong>have a habit of</strong> <strong>going for a walk</strong> every morning, and I do that <strong>on a daily basis</strong>. I also <strong>enjoy going out for coffee</strong> with <strong>some of my close friends</strong>, but we can <strong>only do that</strong> at weekends because we're <strong>quite busy</strong> <strong>during the week</strong>.",
+            vocab: [
+              {
+                word: "have a habit of",
+                ipa: "/hæv ə ˈhæbɪt əv/",
+                pos: "v. phr.",
+                meaning: "có thói quen làm gì",
+                example: "I <strong>have a habit of</strong> stretching before my morning walk."
+              },
+              {
+                word: "going for a walk",
+                ipa: "/ˈɡoʊɪŋ fɔːr ə wɔːk/",
+                pos: "n. phr.",
+                meaning: "việc đi bộ, đi dạo",
+                example: "<strong>Going for a walk</strong> early in the day boosts my energy."
+              },
+              {
+                word: "on a daily basis",
+                ipa: "/ɒn ə ˈdeɪli ˈbeɪsɪs/",
+                pos: "adv. phr.",
+                meaning: "hằng ngày, đều đặn mỗi ngày",
+                example: "I try to stay active outdoors <strong>on a daily basis</strong>."
+              },
+              {
+                word: "enjoy going out for coffee",
+                ipa: "/ɪnˈdʒɔɪ ˈɡoʊɪŋ aʊt fɔːr ˈkɔːfi/",
+                pos: "v. phr.",
+                meaning: "thích ra ngoài uống cà phê",
+                example: "I <strong>enjoy going out for coffee</strong> to chat and unwind."
+              },
+              {
+                word: "some of my close friends",
+                ipa: "/sʌm əv maɪ kloʊs frendz/",
+                pos: "n. phr.",
+                meaning: "một vài người bạn thân của tôi",
+                example: "I usually meet <strong>some of my close friends</strong> on Saturday mornings."
+              },
+              {
+                word: "only do that",
+                ipa: "/ˈoʊnli duː ðæt/",
+                pos: "v. phr.",
+                meaning: "chỉ có thể làm điều đó",
+                example: "Because of work, we can <strong>only do that</strong> once or twice a week."
+              },
+              {
+                word: "quite busy",
+                ipa: "/kwaɪt ˈbɪzi/",
+                pos: "adj. phr.",
+                meaning: "khá bận rộn",
+                example: "My schedule is <strong>quite busy</strong> from Monday to Friday."
+              },
+              {
+                word: "during the week",
+                ipa: "/ˈdʊrɪŋ ðə wiːk/",
+                pos: "adv. phr.",
+                meaning: "trong các ngày trong tuần",
+                example: "I barely have time to hang out <strong>during the week</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -5953,5 +6917,283 @@ window.PART1_TOPIC_GROUPS = [
     if (!t.part || t.part === "part1") {
       t.groupId = map[t.id] || "other";
     }
+  });
+})();
+
+// ============================================================================
+// CÂU CHUYỆN TIẾNG VIỆT ("II. CÁCH TRẢ LỜI") — NHÓM 01 (6 CHỦ ĐỀ · 36 BÀI)
+// ============================================================================
+window.PART1_VIETNAMESE_STORIES = {
+  // 01. TRAVELLING
+  travelling_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thích đi du lịch cùng bạn bè hơn" },
+      { tag: "lý do", text: "vì nó vui và thú vị hơn." },
+      { tag: "hoạt động", text: "Chúng tôi có thể tham quan những địa điểm mới, thử các món ăn địa phương và chụp ảnh cùng nhau." },
+      { tag: "thêm ý", text: "Ngoài ra, nếu gặp bất kỳ vấn đề nào trong chuyến đi, chúng tôi có thể giúp đỡ lẫn nhau." },
+      { tag: "kết luận", text: "Vì vậy, tôi nghĩ đi du lịch với bạn bè là lựa chọn tốt hơn đối với tôi." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi chắc chắn thích đi du lịch cùng bạn bè hơn" },
+      { tag: "lý do 1", text: "vì tôi thích chia sẻ những trải nghiệm mới với những người mình quen biết." },
+      { tag: "ví dụ", text: "Chẳng hạn, chúng tôi có thể khám phá nhiều địa điểm mới, thử đủ loại món ăn địa phương và chụp thật nhiều ảnh cùng nhau." },
+      { tag: "lý do 2 · chi phí", text: "Một lý do nữa là chúng tôi có thể chia sẻ chi phí du lịch, chẳng hạn như tiền phòng khách sạn và phương tiện đi lại." },
+      { tag: "kết luận", text: "Đó là lý do tôi nghĩ đi du lịch cùng bạn bè là lựa chọn tốt hơn cho mình." }
+    ]
+  },
+  travelling_q2: {
+    b1: [
+      { tag: "trả lời", text: "Trước khi đi du lịch, tôi thường chuẩn bị quần áo, đồ dùng cá nhân và một ít thuốc cơ bản." },
+      { tag: "thêm ý", text: "Bên cạnh đó, tôi luôn đảm bảo điện thoại của mình được sạc đầy pin" },
+      { tag: "lý do", text: "vì tôi cần dùng nó để chụp ảnh và tìm đường." }
+    ],
+    b2: [
+      { tag: "mở đầu", text: "Chà, tôi thường lập một danh sách kiểm tra để đảm bảo mình không quên bất kỳ thứ gì quan trọng." },
+      { tag: "bước 1 · hành lý", text: "Đầu tiên, tôi xếp quần áo, đồ dùng vệ sinh cá nhân và giấy tờ tùy thân." },
+      { tag: "bước 2 · đặt trước", text: "Tôi cũng đặt trước khách sạn và lên kế hoạch vài địa điểm sẽ ghé thăm." },
+      { tag: "thêm ý", text: "Bên cạnh đó, tôi luôn đảm bảo điện thoại được sạc đầy pin" },
+      { tag: "lý do", text: "vì tôi cần dùng nó để chụp ảnh và tìm đường." }
+    ]
+  },
+  travelling_q3: {
+    b1: [
+      { tag: "trả lời", text: "Tôi nghĩ mùa khô là thời điểm tuyệt nhất để du lịch ở quê tôi." },
+      { tag: "khía cạnh thời tiết", text: "Thời tiết thường có nắng," },
+      { tag: "hệ quả", text: "nên việc tham quan nhiều địa điểm khác nhau và tận hưởng các hoạt động ngoài trời trở nên dễ dàng hơn." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Theo tôi thì mùa khô là thời điểm đẹp nhất để đến thăm quê tôi." },
+      { tag: "khía cạnh thời tiết", text: "Vào khoảng thời gian này, trời thường nắng và không mưa nhiều," },
+      { tag: "hệ quả", text: "nên việc đi tham quan nhiều nơi và tận hưởng các hoạt động ngoài trời dễ dàng hơn." },
+      { tag: "ví dụ", text: "Chẳng hạn, du khách có thể ghé thăm chợ nổi và thưởng thức món ăn địa phương mà không cần quá lo lắng về mưa lớn." }
+    ]
+  },
+
+  // 02. TRIPS
+  trips_q1: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi rất thích đi du lịch" },
+      { tag: "lý do", text: "vì tôi có thể tạm nghỉ ngơi khỏi nhịp sống hằng ngày và thư giãn." },
+      { tag: "hoạt động", text: "Tôi cũng có cơ hội khám phá những địa điểm mới, đi ngắm cảnh và dành thời gian bên bạn bè." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi thật sự rất mê đi du lịch" },
+      { tag: "lý do", text: "vì nó giúp tôi tạm rời khỏi nhịp sống hằng ngày và nạp lại năng lượng." },
+      { tag: "hoạt động", text: "Tôi thích khám phá những nơi mới mẻ, thử nhiều món ăn địa phương khác nhau và ghé thăm các điểm tham quan nổi tiếng." },
+      { tag: "thêm ý", text: "Bên cạnh đó, đi du lịch cùng bạn bè còn cho chúng tôi cơ hội tạo nên những kỷ niệm tuyệt đẹp bên nhau." }
+    ]
+  },
+  trips_q2: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ. Tôi đang dự định sẽ đi Đà Lạt với vài người bạn trong tương lai gần." },
+      { tag: "hoạt động dự kiến", text: "Chúng tôi muốn tận hưởng thời tiết mát mẻ, tham quan vài địa điểm đẹp và thử các món ăn địa phương." },
+      { tag: "cảm xúc", text: "Tôi thật sự rất mong chờ chuyến đi này." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Thật ra là có đấy. Tôi đang hy vọng sẽ có một chuyến đi Đà Lạt cùng vài người bạn thân vào khoảng năm tới." },
+      { tag: "kế hoạch dự kiến", text: "Chúng tôi vẫn chưa lên lịch trình chi tiết, nhưng chúng tôi rất muốn ghé thăm vài điểm du lịch nổi tiếng, tận hưởng không khí mát mẻ và thử đồ ăn địa phương." },
+      { tag: "cảm nhận", text: "Tôi nghĩ đó sẽ là một cơ hội tuyệt vời để chúng tôi thư giãn và có khoảng thời gian thật chất lượng bên nhau." }
+    ]
+  },
+  trips_q3: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thích những chuyến đi đến những nơi có phong cảnh thiên nhiên đẹp, đặc biệt là biển và núi." },
+      { tag: "hoạt động", text: "Tôi thích dành thời gian ở ngoài trời, chụp ảnh và hít thở bầu không khí trong lành." },
+      { tag: "lợi ích", text: "Những chuyến đi này giúp tôi thư giãn và tạm nghỉ ngơi sau việc học." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thích những chuyến đi đến các vùng có phong cảnh thiên nhiên tươi đẹp, đặc biệt là biển và núi." },
+      { tag: "lý do", text: "Tôi thích được hòa mình giữa khung cảnh tuyệt đẹp vì điều đó giúp tôi cảm thấy thư giãn và quên đi những căng thẳng hằng ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi rất thích đi bơi, chụp ảnh và khám phá các điểm tham quan địa phương." },
+      { tag: "kết luận", text: "Tôi nghĩ những chuyến đi như vậy là cách tuyệt vời để nạp lại năng lượng." }
+    ]
+  },
+
+  // 03. SEASONS
+  seasons_q1: {
+    b1: [
+      { tag: "trả lời", text: "Miền Bắc Việt Nam có bốn mùa, nhưng miền Nam chỉ có hai mùa thôi." },
+      { tag: "liệt kê", text: "Đó là mùa khô và mùa mưa." },
+      { tag: "liên hệ bản thân", text: "Vì tôi sống ở miền Nam nên tôi quen thuộc với hai mùa này hơn." }
+    ],
+    b2: [
+      { tag: "mở đầu", text: "Chà, còn tùy vào nơi bạn sống nữa." },
+      { tag: "miền Bắc", text: "Ở miền Bắc Việt Nam thì có bốn mùa, gồm xuân, hạ, thu và đông." },
+      { tag: "tương phản · miền Nam", text: "Tuy nhiên, ở miền Nam chúng tôi chủ yếu chỉ có hai mùa là mùa khô và mùa mưa." },
+      { tag: "đặc điểm thời tiết", text: "Thời tiết khá nóng quanh năm, nhưng vào mùa mưa thì trời mưa nhiều hơn." }
+    ]
+  },
+  seasons_q2: {
+    b1: [
+      { tag: "trả lời", text: "Mùa yêu thích của tôi là mùa khô" },
+      { tag: "lý do", text: "vì thời tiết đẹp và không mưa nhiều." },
+      { tag: "hoạt động", text: "Tôi có thể đi chơi với bạn bè hoặc đi du lịch đến nhiều nơi khác nhau." },
+      { tag: "thêm ý", text: "Tôi cũng không phải lo bị ướt mỗi khi ra ngoài." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Theo tôi thì mùa khô là mùa yêu thích nhất của tôi" },
+      { tag: "lý do", text: "vì tôi rất thích thời tiết có nắng." },
+      { tag: "hoạt động", text: "Trong khoảng thời gian này, tôi có thể ra ngoài thường xuyên hơn và tham gia các hoạt động ngoài trời." },
+      { tag: "thêm ý", text: "Ngoài ra, tôi cũng thấy dễ lên kế hoạch với bạn bè hơn vì không phải quá lo lắng về những cơn mưa bất chợt." }
+    ]
+  },
+  seasons_q3: {
+    b1: [
+      { tag: "trả lời", text: "Tôi nghĩ mùa khô là thời điểm tuyệt nhất để ghé thăm Việt Nam, đặc biệt là miền Nam." },
+      { tag: "khía cạnh thời tiết", text: "Thời tiết thường có nắng," },
+      { tag: "hệ quả", text: "nên du khách có thể tham quan nhiều nơi khác nhau và tận hưởng các hoạt động ngoài trời." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi nghĩ mùa khô là thời điểm lý tưởng nhất để đến thăm Việt Nam, đặc biệt là khu vực phía Nam." },
+      { tag: "khía cạnh thời tiết", text: "Thời tiết thường ấm áp và nhiều nắng, rất thích hợp cho việc ngắm cảnh." },
+      { tag: "ví dụ", text: "Chẳng hạn, du khách có thể ghé thăm Đồng bằng sông Cửu Long và tham gia nhiều hoạt động mà không cần quá lo lắng về mưa bất chợt." }
+    ]
+  },
+
+  // 04. WEATHER
+  weather_q1: {
+    b1: [
+      { tag: "trả lời", text: "Thời tiết khá thất thường và khó đoán." },
+      { tag: "ví dụ", text: "Trời có thể bất ngờ đổ mưa ngay cả khi đang nắng." },
+      { tag: "cảm nhận", text: "Tôi thật sự không thích kiểu thời tiết này" },
+      { tag: "lý do & hệ quả", text: "vì thỉnh thoảng tôi bị mắc mưa, bị ướt và cảm giác như mình có thể bị ốm sau đó." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Quê tôi nằm ở miền Nam Việt Nam, nên thời tiết khá thất thường." },
+      { tag: "ví dụ", text: "Chỗ tôi thường có những cơn mưa rào bất chợt, ngay cả khi chỉ vài phút trước đó trời vẫn còn nắng." },
+      { tag: "cảm nhận", text: "Thú thật, tôi rất ghét kiểu thời tiết này" },
+      { tag: "lý do", text: "vì những cơn mưa bất chợt hay khiến tôi trở tay không kịp." },
+      { tag: "hệ quả", text: "Đôi khi tôi bị ướt sũng hoàn toàn và cảm thấy như mình có thể bị ốm sau đó." }
+    ]
+  },
+  weather_q2: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thích thời tiết mát mẻ" },
+      { tag: "lý do", text: "vì nó thoải mái và không quá nóng." },
+      { tag: "thêm ý", text: "Kiểu thời tiết này cũng rất tuyệt cho các hoạt động ngoài trời." },
+      { tag: "ví dụ", text: "Tôi có thể đi chơi với bạn bè hoặc đi du lịch mà không phải lo trời mưa." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thích thời tiết mát mẻ và khô ráo nhất, đặc biệt là khi trời không mưa và cũng không quá nắng gắt." },
+      { tag: "lý do", text: "Tôi nghĩ kiểu thời tiết này thật sự hoàn hảo cho các hoạt động ngoài trời." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể đi chơi với bạn bè hoặc đi du lịch mà không lo mưa lớn." },
+      { tag: "cảm nhận", text: "Điều đó khiến các hoạt động ngoài trời trở nên thú vị hơn nhiều." }
+    ]
+  },
+  weather_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi." },
+      { tag: "trời đẹp", text: "Tôi rất thích thời tiết mát mẻ và khô ráo vì tôi có thể ra ngoài và làm nhiều hoạt động." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể đi chơi với bạn bè hoặc đi du lịch." },
+      { tag: "tương phản · trời mưa", text: "Tuy nhiên, tôi không thích mưa lớn vì rất khó để đi ra ngoài." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Chắc chắn rồi. Thời tiết có tác động lớn đến cả tâm trạng lẫn các hoạt động hằng ngày của tôi." },
+      { tag: "trời đẹp", text: "Khi trời mát mẻ và khô ráo, tôi cảm thấy tràn đầy năng lượng hơn và có thể tận hưởng các hoạt động ngoài trời." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể đi chơi với bạn bè hoặc đi du lịch mà không lo mưa lớn." },
+      { tag: "tương phản · trời mưa", text: "Tuy nhiên, khi trời mưa to, tôi thấy khá phiền phức và bất tiện vì tôi không thể ra ngoài và phải thay đổi kế hoạch." }
+    ]
+  },
+
+  // 21. ZOOS
+  zoos_q1: {
+    b1: [
+      { tag: "trả lời", text: "Thật ra, tháng trước tôi đã đến Thảo Cầm Viên ở TP. Hồ Chí Minh cùng vợ." },
+      { tag: "trải nghiệm", text: "Tôi đã nhìn thấy nhiều loài động vật thú vị," },
+      { tag: "ví dụ", text: "chẳng hạn như khỉ, hươu cao cổ và voi." },
+      { tag: "khía cạnh thời tiết", text: "Hôm đó trời có nắng, nên chúng tôi đã rất vui khi đi dạo quanh sở thú." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Thật ra, tháng trước tôi đã đến Thảo Cầm Viên ở TP. Hồ Chí Minh cùng vợ." },
+      { tag: "cảm nhận", text: "Đó là một trải nghiệm rất thú vị" },
+      { tag: "lý do", text: "vì tôi có cơ hội được tận mắt nhìn thấy nhiều loài động vật khác nhau mà hiếm khi có dịp thấy ngoài đời thực," },
+      { tag: "ví dụ", text: "chẳng hạn như khỉ, hươu cao cổ và voi." },
+      { tag: "khía cạnh thời tiết", text: "May mắn là hôm đó thời tiết khô ráo và có nắng, nên chúng tôi đã có một khoảng thời gian thật sự tuyệt vời ở đó." }
+    ]
+  },
+  zoos_q2: {
+    b1: [
+      { tag: "trả lời", text: "Loài vật yêu thích của tôi là hươu cao cổ" },
+      { tag: "lý do", text: "vì nó rất to lớn và thân thiện. Tôi cũng hiếm khi thấy hươu cao cổ ngoài đời thực." },
+      { tag: "kỷ niệm", text: "Khi đi sở thú cùng vợ, chúng tôi đã có cơ hội cho một con ăn." },
+      { tag: "cảm nhận", text: "Đó thật sự là một trải nghiệm tuyệt vời." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Theo tôi thì hươu cao cổ là loài động vật tôi thích nhất." },
+      { tag: "cảm nhận & lý do", text: "Tôi thật sự rất ấn tượng với chúng khi đi sở thú vì tôi hiếm khi có dịp nhìn thấy hươu cao cổ ngoài đời thực, và chúng to lớn, cuốn hút đến bất ngờ." },
+      { tag: "thêm ý · kỷ niệm", text: "Hơn nữa, vợ chồng tôi còn có cơ hội cho một con ăn trong chuyến tham quan đó." },
+      { tag: "kết luận", text: "Đó thật sự là một trải nghiệm quá tuyệt vời, và tôi chắc chắn sẽ nhớ mãi trong thời gian dài." }
+    ]
+  },
+  zoos_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ sở thú rất tốt cho trẻ em." },
+      { tag: "lợi ích 1", text: "Sở thú cho trẻ cơ hội nhìn thấy nhiều loài động vật khác nhau mà chúng hiếm khi thấy ngoài đời thực." },
+      { tag: "lợi ích 2", text: "Các em cũng có thể học thêm về động vật," },
+      { tag: "ví dụ", text: "chẳng hạn như chúng ăn gì và sống ở đâu." },
+      { tag: "kết luận", text: "Tôi nghĩ đi tham quan sở thú vừa vui vừa mang tính giáo dục cho trẻ nhỏ." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ sở thú có thể mang lại tác động tích cực cho trẻ em" },
+      { tag: "lý do", text: "vì nơi đây cho trẻ cơ hội nhìn thấy nhiều loài động vật khác nhau mà các em hiếm khi có dịp gặp ngoài đời thực." },
+      { tag: "lợi ích giáo dục", text: "Bằng cách quan sát những loài vật này, các em có thể hiểu thêm về thiên nhiên và động vật hoang dã," },
+      { tag: "ví dụ", text: "chẳng hạn như cách các loài sống ra sao, chúng ăn gì và vì sao một số loài đang có nguy cơ tuyệt chủng." },
+      { tag: "kết luận", text: "Tôi nghĩ đó là một trải nghiệm vừa thú vị vừa giàu tính giáo dục cho trẻ em." }
+    ]
+  },
+
+  // 29. OUTDOOR ACTIVITIES
+  outdoor_activities_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thích đi du lịch cùng bạn bè." },
+      { tag: "lý do", text: "Điều đó giúp tôi thư giãn và tạm nghỉ ngơi khỏi nhịp sống hằng ngày." },
+      { tag: "ví dụ", text: "Năm ngoái tôi đã đi Đà Lạt với bạn bè." },
+      { tag: "hoạt động", text: "Chúng tôi đã ghé thăm vài địa điểm nổi tiếng, thử các món ăn địa phương và tạo nên rất nhiều kỷ niệm đẹp cùng nhau." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thật sự rất thích đi du lịch cùng bạn bè" },
+      { tag: "lý do", text: "vì nó giúp tôi tạm gác lại nhịp sống hằng ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn, năm ngoái tôi đã đi Đà Lạt với nhóm bạn của mình." },
+      { tag: "hoạt động", text: "Chúng tôi đã tham quan vài điểm du lịch nổi tiếng, thưởng thức món ăn địa phương và cùng nhau khám phá thành phố." },
+      { tag: "cảm nhận", text: "Đó thật sự là một trải nghiệm tuyệt vời, và chúng tôi đã có rất nhiều kỷ niệm đẹp bên nhau." }
+    ]
+  },
+  outdoor_activities_q2: {
+    b1: [
+      { tag: "trả lời", text: "Còn tùy vào từng hoạt động nữa." },
+      { tag: "đi cùng bạn", text: "Tôi thích đi du lịch cùng bạn bè hơn vì vui hơn, và chúng tôi có thể tham quan nhiều nơi khác nhau rồi chụp ảnh cùng nhau." },
+      { tag: "tương phản · một mình", text: "Tuy nhiên, tôi lại thích đi bộ một mình vì tôi có thể tận hưởng chút thời gian yên tĩnh và thư giãn." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Theo tôi thì còn tùy vào hoạt động đó là gì." },
+      { tag: "ví dụ 1 · cùng bạn", text: "Chẳng hạn, khi nói đến du lịch, tôi thích đi cùng bạn bè hơn là đi một mình vì vui và thú vị hơn. Chúng tôi có thể ghé các điểm tham quan nổi tiếng, chụp ảnh cùng nhau và tạo nên những kỷ niệm tuyệt đẹp." },
+      { tag: "tương phản · một mình", text: "Mặt khác, tôi lại thích đi bộ một mình vì tôi thích có chút thời gian riêng tư và được đi theo nhịp độ của riêng mình." }
+    ]
+  },
+  outdoor_activities_q3: {
+    b1: [
+      { tag: "trả lời", text: "Còn tùy vào từng hoạt động." },
+      { tag: "tần suất 1 · hằng ngày", text: "Ví dụ, tôi đi bộ mỗi sáng nên tôi làm việc đó hằng ngày." },
+      { tag: "tần suất 2 · cuối tuần", text: "Tôi cũng hay đi uống cà phê với vài người bạn thân, nhưng chúng tôi chỉ đi được vào cuối tuần" },
+      { tag: "lý do", text: "vì trong tuần ai cũng bận." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Còn tùy vào từng hoạt động." },
+      { tag: "tần suất 1 · hằng ngày", text: "Chẳng hạn, tôi có thói quen đi bộ vào mỗi buổi sáng và tôi duy trì việc đó đều đặn hằng ngày." },
+      { tag: "tần suất 2 · cuối tuần", text: "Tôi cũng thích ra ngoài uống cà phê với vài người bạn thân, nhưng chúng tôi chỉ làm được điều đó vào cuối tuần" },
+      { tag: "lý do", text: "vì trong tuần khá bận rộn." }
+    ]
+  }
+};
+
+(function attachPart1VietnameseStories() {
+  const map = window.PART1_VIETNAMESE_STORIES || {};
+  (window.SPEAKING_TOPICS || []).forEach(t => {
+    (t.questions || []).forEach(q => {
+      const entry = map[q.id];
+      if (!entry || !q.levels) return;
+      if (q.levels.b1 && Array.isArray(entry.b1)) q.levels.b1.vietnameseStory = entry.b1;
+      if (q.levels.b2 && Array.isArray(entry.b2)) q.levels.b2.vietnameseStory = entry.b2;
+    });
   });
 })();

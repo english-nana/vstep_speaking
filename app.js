@@ -3643,7 +3643,11 @@
                 question.analysis &&
                   (question.analysis.questionType || question.analysis.tense || question.analysis.length)
               );
-              const hasStrategy = Boolean(levelData && Array.isArray(levelData.strategy) && levelData.strategy.length > 0);
+              const hasStrategy = Boolean(
+                levelData &&
+                  ((Array.isArray(levelData.vietnameseStory) && levelData.vietnameseStory.length > 0) ||
+                    (Array.isArray(levelData.strategy) && levelData.strategy.length > 0))
+              );
               const hasModel = Boolean(levelData && String(levelData.modelAnswer || "").trim());
               const hasPitfalls = Boolean(Array.isArray(question.pitfalls) && question.pitfalls.length > 0);
               const hasVocab = Boolean(levelData && Array.isArray(levelData.vocab) && levelData.vocab.length > 0);
@@ -3787,12 +3791,32 @@
                 <section class="guide-section">
                   <div class="guide-section-header">
                     <h2 class="guide-section-title">II. Cách trả lời</h2>
+                    ${
+                      Array.isArray(levelData.vietnameseStory) && levelData.vietnameseStory.length > 0
+                        ? `<span style="font-size:11.5px;color:#71717A;">Tập dịch câu chuyện sang tiếng Anh theo từng ý</span>`
+                        : ""
+                    }
                   </div>
-                  <ol class="guide-numbered">
-                    ${levelData.strategy
-                      .map(item => `<li><strong>${escapeHtml(item.label)}:</strong> ${escapeHtml(item.text)}</li>`)
-                      .join("")}
-                  </ol>
+                  ${
+                    Array.isArray(levelData.vietnameseStory) && levelData.vietnameseStory.length > 0
+                      ? `
+                        <p class="vi-story-paragraph">
+                          ${levelData.vietnameseStory
+                            .map(
+                              seg =>
+                                `${seg.tag ? `<span class="vi-story-tag">(${escapeHtml(seg.tag)})</span> ` : ""}${escapeHtml(seg.text)}`
+                            )
+                            .join(" ")}
+                        </p>
+                      `
+                      : `
+                        <ol class="guide-numbered">
+                          ${levelData.strategy
+                            .map(item => `<li><strong>${escapeHtml(item.label)}:</strong> ${escapeHtml(item.text)}</li>`)
+                            .join("")}
+                        </ol>
+                      `
+                  }
                 </section>
               `
                 : ""

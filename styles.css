@@ -6880,3 +6880,21 @@ button,
     justify-content: space-between;
   }
 }
+
+/* Vietnamese Story Strategy Paragraph ("II. Cách trả lời") */
+.vi-story-paragraph {
+  margin: 6px 0 0;
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  line-height: 2;
+  color: #18181B;
+}
+
+.vi-story-tag {
+  color: #DC2626;
+  font-size: 0.74em;
+  font-weight: 700;
+  vertical-align: 0.35em;
+  margin-right: 2px;
+  white-space: nowrap;
+}
