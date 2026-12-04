@@ -52,8 +52,9 @@
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
     "scholarship", "certificate", "result", "results", "score", "proud", "excited", "happy",
-    "relieved", "confidence", "confident", "support", "encouragement", "parents", "effort", "hard",
-    "celebrate", "celebrated",
+    "relieved", "confidence", "confident", "support", "supported", "encouragement", "parents", "effort", "hard",
+    "celebrate", "celebrated", "graduating", "grades", "academic", "bachelor", "bachelor's", "completed",
+    "covered", "throughout", "struggling", "difficulties", "subjects", "thankful", "grateful",
     "ranking", "tuition", "fees", "scholarship", "scholarships", "dormitory", "dorm",
     "campus", "facilities", "library", "libraries", "degree", "graduate", "graduates", "graduation",
     "cousin", "support", "pressure", "recruiter", "hire", "hiring", "employee", "employees",
@@ -189,6 +190,11 @@
     "all year round", "take part in", "find it easier to", "sudden rain", "great for sightseeing",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
+    "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",
+    "well-paid job", "build a successful career", "both relieved and proud", "completed my degree",
+    "after years of studying", "sense of achievement", "more confident about my future",
+    "played the biggest role", "covered my tuition fees", "throughout", "struggling with",
+    "really grateful to", "university journey",
     "considering the situation", "go for", "out of the three options",
     "the main reason is that", "on top of that", "as a result",
     "regarding the other two options", "wouldn't pick", "as for",
@@ -1292,7 +1298,7 @@
     );
     const hasAdvancedGrammar =
       /\b(would|could|might)\s+(?:be|have|help|allow|enable|make|prefer|choose|rather|say|love|enjoy)\b/i.test(lower) ||
-      /\b(?:have|has|had)\s+(?:been|done|made|seen|tried|learned|learnt|worked|helped|changed|improved|visited|experienced|achieved|grown|become|gained|built)\b/i.test(lower) ||
+      /\b(?:have|has|had)\s+(?:(?:finally|always|already|never|really|gradually)\s+)?(?:been|done|made|seen|tried|learned|learnt|worked|helped|changed|improved|visited|experienced|achieved|grown|become|gained|built|completed|graduated|paid|supported)\b/i.test(lower) ||
       /\b(?:is|are|was|were)\s+(?:related|used|designed|connected|based|linked|interested)\s+(?:to|for|in|on|with)\b/i.test(lower) ||
       /\bnot\s+only\b|\bwhereas\b|\beven\s+though\b|\bdespite\b|\balthough\b/i.test(lower);
 

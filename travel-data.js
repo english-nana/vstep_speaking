@@ -4199,165 +4199,165 @@ window.SPEAKING_TOPICS = [
         num: 1,
         prompt: "What is the biggest achievement you have made so far?",
         analysis: {
-          questionType: "Câu hỏi chia sẻ thành tựu cá nhân ('What is the biggest achievement...'). Áp dụng A-R-E (Achievement → Past effort example → Result/Feeling).",
-          tense: "Hiện tại đơn giới thiệu thành tựu + Quá khứ đơn kể quá trình cố gắng ('had to study', 'changed').",
-          length: "3 câu ngắn gọn (~36–39 từ), dùng mốc quen thuộc là thi đỗ đại học."
+          questionType: "Câu hỏi chia sẻ thành tựu cá nhân ('What is the biggest achievement...'). Nêu rõ thành tựu, cảm xúc cùng lý do nỗ lực rồi chia sẻ kỳ vọng tương lai.",
+          tense: "Hiện tại đơn giới thiệu thành tựu & cảm xúc + Quá khứ đơn / Hiện tại hoàn thành nói về nỗ lực ('worked hard', 'have finally paid off') + Tương lai đơn ('will help me...').",
+          length: "3 câu mạch lạc (B1 ~38 từ | B2 ~55 từ), chọn mốc gần gũi là tốt nghiệp đại học với kết quả tốt."
         },
         pitfalls: [
-          "Phát âm: Hay đọc sai từ 'achievement' (/əˈtʃiːvmənt/ — nhấn âm 2), 'entrance' (/ˈentrəns/ — nhấn âm 1), 'exam' (/ɪɡˈzæm/ — âm /ɡz/) và cụm phụ âm cuối /nθs/ ở 'months' (/mʌnθs/).",
-          "Ngữ pháp: Sau 'is' khi nói thành tựu là một hành động phải dùng V-ing ('My biggest achievement is passing / getting into...', tránh 'is pass'); dùng 'give up + V-ing' ('give up going out').",
-          "Ngữ pháp: Giữ thì Quá khứ đơn khi kể nỗ lực trước kỳ thi ('I had to study / handle', 'made my parents feel happy', 'was truly meaningful and changed my life')."
+          "Phát âm: Dễ đọc sai 'achievement' (/əˈtʃiːvmənt/ — nhấn âm 2), 'graduating' (/ˈɡrædʒueɪtɪŋ/ — âm /dʒ/), 'bachelor's' (/ˈbætʃələrz/ — 3 âm tiết), 'academic' (/ˌækəˈdemɪk/ — nhấn âm 3) và 'career' (/kəˈrɪr/ — nhấn âm 2).",
+          "Ngữ pháp: Sau 'My biggest achievement is...' khi nói về một hành động phải dùng V-ing ('is graduating from university', tránh 'is graduate'); giữ sở hữu cách ở 'my bachelor's degree'.",
+          "Ngữ pháp: Dùng 'help + O + V nguyên mẫu' ('help me find a well-paid job and build...', tránh 'help me finding') và chia 'all my hard work and effort have finally paid off' (chủ ngữ ghép nối bằng 'and' đi với 'have')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A (Thành tựu lớn nhất - thi đỗ đại học)",
-                text: "My biggest achievement so far is passing my university entrance exam."
+                label: "A (Nêu thẳng thành tựu lớn nhất)",
+                text: "My biggest achievement is graduating from university with good grades."
               },
               {
-                label: "E (Ví dụ sự cố gắng - tái sử dụng 'study hard', 'stay home')",
-                text: "I had to study hard every day and stay home on weekends to review."
+                label: "R (Cảm xúc tự hào + Lý do nỗ lực)",
+                text: "Nêu cảm xúc vui và tự hào về bản thân (happy and proud of myself) vì đã học tập, cố gắng rất nhiều (worked very hard for it)."
               },
               {
-                label: "Kết quả / Cảm xúc (Tái sử dụng 'feel very happy')",
-                text: "Getting into my dream school made my parents feel very happy."
+                label: "Kỳ vọng tương lai (I hope...)",
+                text: "Hy vọng tấm bằng đại học (my degree) sẽ giúp tìm được một công việc tốt trong tương lai."
               }
             ],
             modelAnswer:
-              "My <strong>biggest achievement</strong> so far is <strong>passing my university entrance exam</strong>. I had to <strong>study hard</strong> every day and <strong>stay home</strong> on weekends to review. Getting into my dream school made my parents <strong>feel very happy</strong>.",
+              "My <strong>biggest achievement</strong> is <strong>graduating from university</strong> with <strong>good grades</strong>. I'm really happy and <strong>proud of myself</strong> because I <strong>worked very hard</strong> for it. I hope my <strong>degree</strong> will help me <strong>find a good job</strong> <strong>in the future</strong>.",
             vocab: [
               {
                 word: "biggest achievement",
                 ipa: "/ˈbɪɡɪst əˈtʃiːvmənt/",
                 pos: "n. phr.",
                 meaning: "thành tựu lớn nhất",
-                example: "My <strong>biggest achievement</strong> so far is passing a big exam."
+                example: "My <strong>biggest achievement</strong> is graduating with good grades."
               },
               {
-                word: "passing my university entrance exam",
-                ipa: "/ˈpæsɪŋ maɪ ˌjuːnɪˈvɜːrsəti ˈentrəns ɪɡˈzæm/",
+                word: "graduating from university",
+                ipa: "/ˈɡrædʒueɪtɪŋ frʌm ˌjuːnɪˈvɜːrsəti/",
                 pos: "n. phr.",
-                meaning: "thi đỗ kỳ thi tuyển sinh đại học",
-                example: "<strong>Passing my university entrance exam</strong> made me proud."
+                meaning: "việc tốt nghiệp đại học",
+                example: "<strong>Graduating from university</strong> was a proud moment for my family."
               },
               {
-                word: "study hard",
-                ipa: "/ˈstʌdi hɑːrd/",
-                pos: "v. phr.",
-                meaning: "học tập chăm chỉ",
-                example: "I had to <strong>study hard</strong> for many months."
-              },
-              {
-                word: "stay home",
-                ipa: "/steɪ hoʊm/",
-                pos: "v. phr.",
-                meaning: "ở nhà",
-                example: "I chose to <strong>stay home</strong> on weekends to review lessons."
-              },
-              {
-                word: "feel very happy",
-                ipa: "/fiːl ˈveri ˈhæpi/",
-                pos: "v. phr.",
-                meaning: "cảm thấy rất vui",
-                example: "Good news made my parents <strong>feel very happy</strong>."
-              },
-              {
-                word: "dream school",
-                ipa: "/driːm skuːl/",
+                word: "good grades",
+                ipa: "/ɡʊd ɡreɪdz/",
                 pos: "n. phr.",
-                meaning: "ngôi trường mơ ước",
-                example: "I worked hard to get into my <strong>dream school</strong>."
+                meaning: "điểm số cao, kết quả tốt",
+                example: "She studied every night to get <strong>good grades</strong>."
               },
               {
-                word: "so far",
-                ipa: "/soʊ fɑːr/",
+                word: "proud of myself",
+                ipa: "/praʊd əv maɪˈself/",
+                pos: "adj. phr.",
+                meaning: "tự hào về bản thân",
+                example: "I'm really happy and <strong>proud of myself</strong> after finishing my studies."
+              },
+              {
+                word: "worked very hard",
+                ipa: "/wɜːrkt ˈveri hɑːrd/",
+                pos: "v. phr.",
+                meaning: "đã cố gắng, nỗ lực rất nhiều",
+                example: "I <strong>worked very hard</strong> for four years to earn my degree."
+              },
+              {
+                word: "degree",
+                ipa: "/dɪˈɡriː/",
+                pos: "n.",
+                meaning: "bằng cấp (đại học)",
+                example: "I hope my <strong>degree</strong> will open many doors for me."
+              },
+              {
+                word: "find a good job",
+                ipa: "/faɪnd ə ɡʊd dʒɑːb/",
+                pos: "v. phr.",
+                meaning: "tìm được một công việc tốt",
+                example: "Having good English skills helps students <strong>find a good job</strong>."
+              },
+              {
+                word: "in the future",
+                ipa: "/ɪn ðə ˈfjuːtʃər/",
                 pos: "adv. phr.",
-                meaning: "cho đến bây giờ",
-                example: "That is the best result I have got <strong>so far</strong>."
-              },
-              {
-                word: "get a certificate",
-                ipa: "/ɡet ə sərˈtɪfɪkət/",
-                pos: "v. phr.",
-                meaning: "đạt được một chứng chỉ",
-                example: "My next goal is to <strong>get a certificate</strong> in English."
+                meaning: "trong tương lai",
+                example: "I want to build a stable life <strong>in the future</strong>."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A (Mở đầu tự nhiên - I'd say + proudest achievement)",
-                text: "I'd say my proudest achievement so far is getting into my dream university."
+                label: "A (Mở đầu tự nhiên - I'd say + good academic results)",
+                text: "I'd say my biggest achievement so far is graduating from university with good academic results."
               },
               {
-                label: "E (Ví dụ sự hy sinh - tái sử dụng 'tight deadlines', 'close friends')",
-                text: "Phải xoay xở với hạn chót gấp và tạm gác việc đi chơi với bạn thân suốt nhiều tháng."
+                label: "R (Cảm xúc + Thành quả xứng đáng - finally paid off)",
+                text: "Cảm thấy rất vui và tự hào vì mọi công sức và nỗ lực (hard work and effort) cuối cùng đã được đền đáp xứng đáng (have finally paid off)."
               },
               {
-                label: "Kết quả / Ý nghĩa (Tái sử dụng 'meaningful')",
-                text: "Đỗ kỳ thi đó thực sự ý nghĩa (meaningful) và thay đổi cuộc sống của mình."
+                label: "Kỳ vọng nghề nghiệp (bachelor's degree + well-paid job + successful career)",
+                text: "Hy vọng bằng cử nhân (bachelor's degree) sẽ giúp tìm được việc lương cao và xây dựng sự nghiệp thành công trong tương lai."
               }
             ],
             modelAnswer:
-              "<strong>I'd say</strong> my <strong>proudest achievement</strong> so far is <strong>getting into my dream university</strong>. I had to handle <strong>tight deadlines</strong> and give up going out with <strong>close friends</strong> for months. Passing that exam was truly <strong>meaningful</strong> and changed my life.",
+              "<strong>I'd say</strong> my biggest achievement <strong>so far</strong> is graduating from university with <strong>good academic results</strong>. I feel really happy and proud of myself because all my <strong>hard work and effort</strong> have <strong>finally paid off</strong>. I hope that my <strong>bachelor's degree</strong> will help me find a <strong>well-paid job</strong> and <strong>build a successful career</strong> in the future.",
             vocab: [
               {
-                word: "proudest achievement",
-                ipa: "/ˈpraʊdɪst əˈtʃiːvmənt/",
+                word: "I'd say",
+                ipa: "/aɪd seɪ/",
+                pos: "phr.",
+                meaning: "theo tôi thì, tôi cho rằng (mở đầu tự nhiên)",
+                example: "<strong>I'd say</strong> finishing my university degree is my proudest milestone."
+              },
+              {
+                word: "so far",
+                ipa: "/soʊ fɑːr/",
+                pos: "adv. phr.",
+                meaning: "cho đến thời điểm hiện tại",
+                example: "That is the biggest goal I have achieved <strong>so far</strong>."
+              },
+              {
+                word: "good academic results",
+                ipa: "/ɡʊd ˌækəˈdemɪk rɪˈzʌlts/",
                 pos: "n. phr.",
-                meaning: "thành tựu đáng tự hào nhất",
-                example: "Graduating with honors is my <strong>proudest achievement</strong>."
+                meaning: "kết quả học tập tốt",
+                example: "She graduated from university with <strong>good academic results</strong>."
               },
               {
-                word: "getting into my dream university",
-                ipa: "/ˈɡetɪŋ ˈɪntuː maɪ driːm ˌjuːnɪˈvɜːrsəti/",
+                word: "hard work and effort",
+                ipa: "/hɑːrd wɜːrk ænd ˈefərt/",
                 pos: "n. phr.",
-                meaning: "trúng tuyển vào trường đại học mơ ước",
-                example: "<strong>Getting into my dream university</strong> took real effort."
+                meaning: "sự chăm chỉ và công sức nỗ lực",
+                example: "All my <strong>hard work and effort</strong> brought a great outcome."
               },
               {
-                word: "tight deadlines",
-                ipa: "/taɪt ˈdedlaɪnz/",
-                pos: "n. phr.",
-                meaning: "những hạn chót gấp gáp",
-                example: "Students often handle <strong>tight deadlines</strong> before exams."
-              },
-              {
-                word: "close friends",
-                ipa: "/kloʊs frendz/",
-                pos: "n. phr.",
-                meaning: "những người bạn thân",
-                example: "I had less time to hang out with <strong>close friends</strong>."
-              },
-              {
-                word: "meaningful",
-                ipa: "/ˈmiːnɪŋfl/",
-                pos: "adj.",
-                meaning: "đầy ý nghĩa",
-                example: "Receiving that scholarship was a <strong>meaningful</strong> moment."
-              },
-              {
-                word: "pay off",
-                ipa: "/peɪ ɒf/",
+                word: "finally paid off",
+                ipa: "/ˈfaɪnəli peɪd ɔːf/",
                 pos: "phr. v.",
-                meaning: "được đền đáp xứng đáng",
-                example: "All my late nights finally <strong>paid off</strong>."
+                meaning: "cuối cùng đã được đền đáp xứng đáng",
+                example: "Years of late-night studying have <strong>finally paid off</strong>."
               },
               {
-                word: "overcome challenges",
-                ipa: "/ˌoʊvərˈkʌm ˈtʃælɪndʒɪz/",
-                pos: "v. phr.",
-                meaning: "vượt qua các thử thách",
-                example: "Working hard taught me how to <strong>overcome challenges</strong>."
-              },
-              {
-                word: "turning point",
-                ipa: "/ˈtɜːrnɪŋ pɔɪnt/",
+                word: "bachelor's degree",
+                ipa: "/ˈbætʃələrz dɪˈɡriː/",
                 pos: "n. phr.",
-                meaning: "bước ngoặt quan trọng",
-                example: "Entering university was a big <strong>turning point</strong> for me."
+                meaning: "bằng cử nhân đại học",
+                example: "Earning my <strong>bachelor's degree</strong> took four years of dedication."
+              },
+              {
+                word: "well-paid job",
+                ipa: "/ˌwel ˈpeɪd dʒɑːb/",
+                pos: "n. phr.",
+                meaning: "công việc có mức lương cao",
+                example: "Most graduates hope to find a <strong>well-paid job</strong> after college."
+              },
+              {
+                word: "build a successful career",
+                ipa: "/bɪld ə səkˈsesfl kəˈrɪr/",
+                pos: "v. phr.",
+                meaning: "xây dựng một sự nghiệp thành công",
+                example: "Good qualifications help young people <strong>build a successful career</strong>."
               }
             ]
           }
@@ -4368,165 +4368,165 @@ window.SPEAKING_TOPICS = [
         num: 2,
         prompt: "How did you feel when you achieved it?",
         analysis: {
-          questionType: "Câu hỏi cảm xúc trong quá khứ ('How did you feel...'). Áp dụng A-R-E (Immediate feeling → Celebration example → Lasting result).",
-          tense: "Quá khứ đơn xuyên suốt ('saw', 'felt', 'called', 'had', 'disappeared', 'gave').",
-          length: "3 câu ngắn gọn (~35–39 từ), dùng cảm xúc tự nhiên và bữa ăn mừng cùng gia đình."
+          questionType: "Câu hỏi cảm xúc trong quá khứ ('How did you feel...'). Nêu hai cảm xúc chính (nhẹ nhõm & tự hào), giải thích lý do rồi chốt lại ý nghĩa lâu dài.",
+          tense: "Quá khứ đơn ('felt', 'was', 'got', 'knew', 'gave', 'made') kết hợp Quá khứ hoàn thành ('had finally completed', 'had paid off').",
+          length: "3–4 câu mạch lạc (B1 ~37 từ | B2 ~61 từ), giải thích rõ vì sao vừa nhẹ nhõm vừa tự hào khi nhận bằng tốt nghiệp."
         },
         pitfalls: [
-          "Phát âm: Chú ý 3 cách đọc đuôi '-ed' trong bài mẫu: 'excited / boosted' (/ɪd/), 'relaxed' (/t/), 'called / disappeared / relieved' (/d/); đọc đúng 'relieved' (/rɪˈliːvd/) và 'pressure' (/ˈpreʃər/ — âm /ʃ/).",
-          "Ngữ pháp: Câu hỏi ở Quá khứ đơn ('How did you feel...?') nên toàn bộ động từ phải chia quá khứ ('saw', 'felt', 'called', 'had', 'came out', 'gave', 'boosted', tránh trộn Hiện tại đơn 'see / feel').",
-          "Ngữ pháp: Dùng tính từ 'proud' sau 'felt' ('felt really proud', tránh dùng danh từ 'pride'); 'celebrate' không ghép với 'a party' ('had tasty food together to celebrate')."
+          "Phát âm: Chú ý đuôi '-ed' của 'relieved' (/rɪˈliːvd/ — âm /d/), 'completed' và 'graduated' (/ɪd/); đọc rõ 'confident' (/ˈkɒnfɪdənt/ — nhấn âm 1) và 'achievement' (/əˈtʃiːvmənt/ — nhấn âm 2).",
+          "Ngữ pháp: Câu hỏi ở Quá khứ đơn ('How did you feel...?') nên toàn bộ động từ cảm xúc và tường thuật phải chia quá khứ ('felt', 'was', 'got', 'knew', 'gave', 'made', tránh trộn Hiện tại đơn).",
+          "Ngữ pháp: Dùng tính từ sau 'feel/be' và 'make + O' ('felt relieved and proud', 'made me more confident', tránh dùng danh từ 'pride / confidence'); nhớ giới từ 'confident about my future'."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A (Cảm xúc đầu tiên khi xem điểm)",
-                text: "When I saw my score, I felt really proud and excited."
+                label: "A (Cảm xúc đầu tiên - happy & proud)",
+                text: "I felt really happy and proud of myself."
               },
               {
-                label: "E (Ví dụ ăn mừng - tái sử dụng 'tasty food')",
-                text: "Gọi điện cho bố mẹ và cùng ăn món ngon: I called my parents right away, and we had tasty food together to celebrate."
+                label: "R (Lý do thấy nhẹ nhõm - relieved)",
+                text: "Cảm thấy nhẹ nhõm (relieved) vì cuối cùng đã nhận được bằng cử nhân (bachelor's degree) với điểm số tốt."
               },
               {
-                label: "Kết quả cảm xúc (Tái sử dụng 'feel relaxed' ở quá khứ)",
-                text: "Lo lắng tan biến và cuối cùng thấy nhẹ nhõm: All my worry disappeared, and I finally felt relaxed."
+                label: "Cảm nhận kết thúc (had paid off + great feeling)",
+                text: "Biết rằng mọi công sức đã được đền đáp (had paid off), nên đó là một cảm giác tuyệt vời."
               }
             ],
             modelAnswer:
-              "When I saw my score, I felt <strong>really proud</strong> and excited. I called my parents right away, and we had <strong>tasty food</strong> together to celebrate. All my worry disappeared, and I finally <strong>felt relaxed</strong>.",
+              "I felt <strong>really happy</strong> and <strong>proud of myself</strong>. I was <strong>relieved</strong> because I finally got my <strong>bachelor's degree</strong> with <strong>good grades</strong>. I knew that all my <strong>hard work</strong> had <strong>paid off</strong>, so it was a <strong>great feeling</strong>.",
             vocab: [
               {
-                word: "really proud",
-                ipa: "/ˈriːəli praʊd/",
+                word: "really happy",
+                ipa: "/ˈriːəli ˈhæpi/",
                 pos: "adj. phr.",
-                meaning: "thực sự tự hào",
-                example: "When I saw my exam score, I felt <strong>really proud</strong>."
+                meaning: "thực sự vui mừng",
+                example: "I felt <strong>really happy</strong> on my graduation day."
               },
               {
-                word: "tasty food",
-                ipa: "/ˈteɪsti fuːd/",
-                pos: "n. phr.",
-                meaning: "đồ ăn ngon",
-                example: "My family had <strong>tasty food</strong> together to celebrate."
-              },
-              {
-                word: "felt relaxed",
-                ipa: "/felt rɪˈlækst/",
-                pos: "v. phr.",
-                meaning: "đã cảm thấy thư giãn, nhẹ nhõm",
-                example: "After the exam ended, I finally <strong>felt relaxed</strong>."
-              },
-              {
-                word: "excited",
-                ipa: "/ɪkˈsaɪtɪd/",
-                pos: "adj.",
-                meaning: "phấn khích, hào hứng",
-                example: "My classmates were super <strong>excited</strong> about the results."
-              },
-              {
-                word: "right away",
-                ipa: "/raɪt əˈweɪ/",
-                pos: "adv. phr.",
-                meaning: "ngay lập tức",
-                example: "I texted my best friend <strong>right away</strong>."
-              },
-              {
-                word: "celebrate",
-                ipa: "/ˈselɪbreɪt/",
-                pos: "v.",
-                meaning: "ăn mừng, kỷ niệm",
-                example: "We went out for dinner to <strong>celebrate</strong>."
-              },
-              {
-                word: "good score",
-                ipa: "/ɡʊd skɔːr/",
-                pos: "n. phr.",
-                meaning: "điểm số cao / tốt",
-                example: "Studying every evening brought me a <strong>good score</strong>."
-              },
-              {
-                word: "smile a lot",
-                ipa: "/smaɪl ə lɒt/",
-                pos: "v. phr.",
-                meaning: "cười rất nhiều",
-                example: "My mom started to <strong>smile a lot</strong> when I told her."
-              }
-            ]
-          },
-          b2: {
-            strategy: [
-              {
-                label: "A (Mở đầu tự nhiên - Honestly + over the moon + deeply relieved)",
-                text: "Cảm thấy sung sướng tột độ (over the moon) và nhẹ nhõm sâu sắc (deeply relieved) khi có kết quả."
-              },
-              {
-                label: "E (Ví dụ ăn mừng - tái sử dụng 'a little reward')",
-                text: "Sau nhiều tháng áp lực, ăn mừng cùng gia đình giống như một phần thưởng nhỏ (a little reward)."
-              },
-              {
-                label: "Kết quả (Tái sử dụng 'peace of mind' + boosted my confidence)",
-                text: "Mang lại sự an tâm thực sự và tăng thêm tự tin (boosted my confidence)."
-              }
-            ],
-            modelAnswer:
-              "<strong>Honestly,</strong> I felt <strong>over the moon</strong> and deeply <strong>relieved</strong> when the result came out. After months of pressure, celebrating with my family felt like <strong>a little reward</strong>. It gave me real <strong>peace of mind</strong> and <strong>boosted my confidence</strong>.",
-            vocab: [
-              {
-                word: "over the moon",
-                ipa: "/ˈoʊvər ðə muːn/",
-                pos: "idiom",
-                meaning: "vui sướng tột độ",
-                example: "I was <strong>over the moon</strong> when I saw my acceptance letter."
+                word: "proud of myself",
+                ipa: "/praʊd əv maɪˈself/",
+                pos: "adj. phr.",
+                meaning: "tự hào về bản thân",
+                example: "Finishing all my courses made me feel <strong>proud of myself</strong>."
               },
               {
                 word: "relieved",
                 ipa: "/rɪˈliːvd/",
                 pos: "adj.",
                 meaning: "nhẹ nhõm, trút bỏ được lo âu",
-                example: "Everyone felt deeply <strong>relieved</strong> after the final score came out."
+                example: "I was <strong>relieved</strong> after passing my final exams."
               },
               {
-                word: "a little reward",
-                ipa: "/ə ˈlɪtl rɪˈwɔːrd/",
+                word: "bachelor's degree",
+                ipa: "/ˈbætʃələrz dɪˈɡriː/",
                 pos: "n. phr.",
-                meaning: "một phần thưởng nhỏ xứng đáng",
-                example: "A cozy family dinner felt like <strong>a little reward</strong>."
+                meaning: "bằng cử nhân đại học",
+                example: "I finally got my <strong>bachelor's degree</strong> last summer."
               },
               {
-                word: "peace of mind",
-                ipa: "/piːs əv maɪnd/",
+                word: "good grades",
+                ipa: "/ɡʊd ɡreɪdz/",
                 pos: "n. phr.",
-                meaning: "sự bình yên, nhẹ nhõm trong tâm trí",
-                example: "Knowing I passed gave me real <strong>peace of mind</strong>."
+                meaning: "điểm số cao, kết quả tốt",
+                example: "Getting <strong>good grades</strong> made all my effort worthwhile."
               },
               {
-                word: "boosted my confidence",
-                ipa: "/ˈbuːstɪd maɪ ˈkɒnfɪdəns/",
-                pos: "v. phr.",
-                meaning: "làm tăng sự tự tin của tôi",
-                example: "Reaching that goal <strong>boosted my confidence</strong> a lot."
-              },
-              {
-                word: "months of pressure",
-                ipa: "/mʌnθs əv ˈpreʃər/",
+                word: "hard work",
+                ipa: "/hɑːrd wɜːrk/",
                 pos: "n. phr.",
-                meaning: "nhiều tháng chịu áp lực",
-                example: "After <strong>months of pressure</strong>, I could finally rest."
+                meaning: "sự chăm chỉ, công sức nỗ lực",
+                example: "My <strong>hard work</strong> helped me finish university on time."
               },
               {
-                word: "unforgettable moment",
-                ipa: "/ˌʌnfərˈɡetəbl ˈmoʊmənt/",
+                word: "paid off",
+                ipa: "/peɪd ɔːf/",
+                pos: "phr. v.",
+                meaning: "đã được đền đáp xứng đáng",
+                example: "I knew that all my late nights had <strong>paid off</strong>."
+              },
+              {
+                word: "great feeling",
+                ipa: "/ɡreɪt ˈfiːlɪŋ/",
                 pos: "n. phr.",
-                meaning: "khoảnh khắc khó quên",
-                example: "Hearing my mom cheer was an <strong>unforgettable moment</strong>."
+                meaning: "một cảm giác tuyệt vời",
+                example: "Holding my diploma for the first time was a <strong>great feeling</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Chốt cặp cảm xúc - both relieved and proud)",
+                text: "I felt both relieved and proud of myself."
               },
               {
-                word: "worth the effort",
-                ipa: "/wɜːrθ ði ˈefərt/",
+                label: "R (Giải thích tách bạch 2 cảm xúc: relieved → proud)",
+                text: "Nhẹ nhõm vì đã hoàn thành bằng cấp với kết quả học tập tốt sau nhiều năm học; tự hào vì mọi công sức và nỗ lực cuối cùng đã được đền đáp."
+              },
+              {
+                label: "Tác động lâu dài (sense of achievement + more confident)",
+                text: "Mang lại cảm giác thành tựu lớn (a great sense of achievement) và giúp tự tin hơn về tương lai."
+              }
+            ],
+            modelAnswer:
+              "I felt <strong>both relieved and proud</strong> of myself. I was relieved because I had finally <strong>completed my degree</strong> and graduated with <strong>good academic results</strong> <strong>after years of studying</strong>. I also felt proud because I knew all my <strong>hard work and effort</strong> had <strong>finally paid off</strong>. It gave me a great <strong>sense of achievement</strong> and made me <strong>more confident about my future</strong>.",
+            vocab: [
+              {
+                word: "both relieved and proud",
+                ipa: "/boʊθ rɪˈliːvd ænd praʊd/",
                 pos: "adj. phr.",
-                meaning: "xứng đáng với công sức bỏ ra",
-                example: "Seeing the good result made everything <strong>worth the effort</strong>."
+                meaning: "vừa nhẹ nhõm vừa tự hào",
+                example: "When I graduated, I felt <strong>both relieved and proud</strong> of myself."
+              },
+              {
+                word: "completed my degree",
+                ipa: "/kəmˈpliːtɪd maɪ dɪˈɡriː/",
+                pos: "v. phr.",
+                meaning: "đã hoàn thành chương trình/tấm bằng đại học",
+                example: "I was glad because I had finally <strong>completed my degree</strong>."
+              },
+              {
+                word: "good academic results",
+                ipa: "/ɡʊd ˌækəˈdemɪk rɪˈzʌlts/",
+                pos: "n. phr.",
+                meaning: "kết quả học tập tốt",
+                example: "Graduating with <strong>good academic results</strong> took consistent focus."
+              },
+              {
+                word: "after years of studying",
+                ipa: "/ˈæftər jɪrz əv ˈstʌdiɪŋ/",
+                pos: "adv. phr.",
+                meaning: "sau nhiều năm học tập",
+                example: "I felt deeply satisfied <strong>after years of studying</strong>."
+              },
+              {
+                word: "hard work and effort",
+                ipa: "/hɑːrd wɜːrk ænd ˈefərt/",
+                pos: "n. phr.",
+                meaning: "sự chăm chỉ và công sức nỗ lực",
+                example: "All my <strong>hard work and effort</strong> led to this proud day."
+              },
+              {
+                word: "finally paid off",
+                ipa: "/ˈfaɪnəli peɪd ɔːf/",
+                pos: "phr. v.",
+                meaning: "cuối cùng đã được đền đáp xứng đáng",
+                example: "I knew all my preparation had <strong>finally paid off</strong>."
+              },
+              {
+                word: "sense of achievement",
+                ipa: "/sens əv əˈtʃiːvmənt/",
+                pos: "n. phr.",
+                meaning: "cảm giác đạt được thành tựu",
+                example: "Reaching that milestone gave me a strong <strong>sense of achievement</strong>."
+              },
+              {
+                word: "more confident about my future",
+                ipa: "/mɔːr ˈkɒnfɪdənt əˈbaʊt maɪ ˈfjuːtʃər/",
+                pos: "adj. phr.",
+                meaning: "tự tin hơn về tương lai của mình",
+                example: "Graduating well made me feel <strong>more confident about my future</strong>."
               }
             ]
           }
@@ -4537,165 +4537,165 @@ window.SPEAKING_TOPICS = [
         num: 3,
         prompt: "Who or what helped you to reach that achievement?",
         analysis: {
-          questionType: "Câu hỏi về người/yếu tố hỗ trợ trong quá khứ ('Who or what helped you...'). Áp dụng A-R-E (Key people → Specific actions example → Feeling/Result).",
-          tense: "Quá khứ đơn ('helped', 'cooked', 'studied', 'made', 'guided', 'cheered').",
-          length: "3 câu ngắn gọn (~34–39 từ), nhắc đến cha mẹ, thầy cô và bạn thân."
+          questionType: "Câu hỏi về người/yếu tố hỗ trợ trong quá khứ ('Who or what helped you...'). Nêu rõ bố mẹ và bạn bè, kể cụ thể cách mỗi bên giúp đỡ rồi bày tỏ lòng biết ơn.",
+          tense: "Quá khứ đơn ('helped', 'paid', 'played', 'covered', 'made') kết hợp Hiện tại hoàn thành ('have always supported') và Quá khứ tiếp diễn ('was struggling').",
+          length: "3–4 câu mạch lạc (B1 ~37 từ | B2 ~58 từ), tách rõ sự hỗ trợ tài chính/tinh thần của gia đình và đồng hành học tập của bạn bè."
         },
         pitfalls: [
-          "Phát âm: Dễ đọc sai từ 'owe' (/oʊ/ — đọc giống chữ 'O'), 'tough' (/tʌf/ — vần /ʌf/, không đọc 'thao'), 'encouragement' (/ɪnˈkɜːrɪdʒmənt/ — nhấn âm 2) và phân biệt đuôi '-ed': 'helped / cooked' (/t/), 'guided' (/ɪd/), 'studied / cheered' (/d/).",
-          "Ngữ pháp: Giữ đúng cấu trúc 'helped me (to) reach my goal' và 'made me feel confident / at ease' (sau 'make + O' là V nguyên mẫu, không thêm 'to').",
-          "Ngữ pháp: Chia đúng Quá khứ đơn của các động từ bất quy tắc và quy tắc ('made', 'studied', 'cooked', 'guided', 'cheered me up')."
+          "Phát âm: Dễ đọc sai 'tuition' (/tuˈɪʃn/ — nhấn âm 2), 'throughout' (/θruːˈaʊt/ — âm /θ/), 'struggling' (/ˈstrʌɡlɪŋ/), 'grateful' (/ˈɡreɪtfl/) và 'journey' (/ˈdʒɜːrni/).",
+          "Ngữ pháp: Dùng đúng giới từ 'thankful/grateful to someone for something' ('thankful to them for their support', 'grateful to all of them') và 'have difficulties with' / 'struggle with' + danh từ.",
+          "Ngữ pháp: Chú ý thì Quá khứ tiếp diễn sau 'when' để tả bối cảnh đang gặp khó khăn ('especially when I was struggling with some subjects') và cấu trúc 'make + O + adj' ('made my university journey much easier')."
         ],
         levels: {
           b1: {
             strategy: [
               {
-                label: "A (Người giúp đỡ nhiều nhất)",
-                text: "My parents and teachers helped me the most to reach my goal."
+                label: "A (Nêu trực tiếp người giúp đỡ)",
+                text: "My parents and friends helped me a lot."
               },
               {
-                label: "E (Ví dụ cụ thể của mẹ và bạn bè - For example)",
-                text: "Mẹ nấu ăn ngon mỗi ngày, bạn bè cùng ôn bài trước kỳ thi: For example, my mom cooked healthy meals every day, and my friends studied with me before the exam."
+                label: "E (Ví dụ cụ thể: bố mẹ đóng học phí + bạn bè hỗ trợ môn học)",
+                text: "Bố mẹ trả học phí suốt 4 năm (paid my tuition fees), còn bạn bè giúp khi gặp khó khăn với vài môn học (had difficulties with some subjects)."
               },
               {
-                label: "Cảm xúc / Kết quả",
-                text: "Sự ủng hộ của họ giúp mình tự tin: Their support made me feel confident."
+                label: "Cảm xúc biết ơn (thankful to ... for their support)",
+                text: "I'm really thankful to them for their support."
               }
             ],
             modelAnswer:
-              "My <strong>parents and teachers</strong> helped me the most to <strong>reach my goal</strong>. For example, my mom cooked healthy meals every day, and my friends studied with me before the exam. Their <strong>support</strong> made me feel confident.",
+              "My <strong>parents and friends</strong> <strong>helped me a lot</strong>. My parents <strong>paid my tuition fees</strong> for <strong>four years</strong>, and my friends helped me when I <strong>had difficulties with</strong> some <strong>subjects</strong>. I'm <strong>really thankful to</strong> them for their <strong>support</strong>.",
             vocab: [
               {
-                word: "parents and teachers",
-                ipa: "/ˈperənts ænd ˈtiːtʃərz/",
+                word: "parents and friends",
+                ipa: "/ˈperənts ænd frendz/",
                 pos: "n. phr.",
-                meaning: "cha mẹ và thầy cô giáo",
-                example: "My <strong>parents and teachers</strong> always believed in me."
+                meaning: "bố mẹ và bạn bè",
+                example: "My <strong>parents and friends</strong> always stood by my side."
               },
               {
-                word: "reach my goal",
-                ipa: "/riːtʃ maɪ ɡoʊl/",
+                word: "helped me a lot",
+                ipa: "/helpt miː ə lɑːt/",
                 pos: "v. phr.",
-                meaning: "đạt được mục tiêu của tôi",
-                example: "Good advice helped me <strong>reach my goal</strong>."
+                meaning: "đã giúp đỡ tôi rất nhiều",
+                example: "Good study partners <strong>helped me a lot</strong> before final exams."
+              },
+              {
+                word: "paid my tuition fees",
+                ipa: "/peɪd maɪ tuˈɪʃn fiːz/",
+                pos: "v. phr.",
+                meaning: "đã đóng học phí cho tôi",
+                example: "My parents worked hard and <strong>paid my tuition fees</strong>."
+              },
+              {
+                word: "four years",
+                ipa: "/fɔːr jɪrz/",
+                pos: "n. phr.",
+                meaning: "bốn năm",
+                example: "I spent <strong>four years</strong> studying at university."
+              },
+              {
+                word: "had difficulties with",
+                ipa: "/hæd ˈdɪfɪkəltiz wɪð/",
+                pos: "v. phr.",
+                meaning: "đã gặp khó khăn với",
+                example: "My classmates explained lessons whenever I <strong>had difficulties with</strong> homework."
+              },
+              {
+                word: "subjects",
+                ipa: "/ˈsʌbdʒekts/",
+                pos: "n.",
+                meaning: "các môn học",
+                example: "Some university <strong>subjects</strong> were quite challenging at first."
+              },
+              {
+                word: "really thankful to",
+                ipa: "/ˈriːəli ˈθæŋkfl tuː/",
+                pos: "adj. phr.",
+                meaning: "thực sự biết ơn ai",
+                example: "I'm <strong>really thankful to</strong> my family for everything."
               },
               {
                 word: "support",
                 ipa: "/səˈpɔːrt/",
                 pos: "n.",
                 meaning: "sự ủng hộ, hỗ trợ",
-                example: "Their warm <strong>support</strong> made me feel confident."
-              },
-              {
-                word: "healthy meals",
-                ipa: "/ˈhelθi miːlz/",
-                pos: "n. phr.",
-                meaning: "những bữa ăn lành mạnh, đủ chất",
-                example: "My mom cooked <strong>healthy meals</strong> for me every evening."
-              },
-              {
-                word: "study together",
-                ipa: "/ˈstʌdi təˈɡeðər/",
-                pos: "v. phr.",
-                meaning: "học bài cùng nhau",
-                example: "My friends and I used to <strong>study together</strong> at school."
-              },
-              {
-                word: "feel confident",
-                ipa: "/fiːl ˈkɒnfɪdənt/",
-                pos: "v. phr.",
-                meaning: "cảm thấy tự tin",
-                example: "Practicing with a teacher helped me <strong>feel confident</strong>."
-              },
-              {
-                word: "kind words",
-                ipa: "/kaɪnd wɜːrdz/",
-                pos: "n. phr.",
-                meaning: "những lời động viên tử tế",
-                example: "A few <strong>kind words</strong> from family meant a lot to me."
-              },
-              {
-                word: "never give up",
-                ipa: "/ˈnevər ɡɪv ʌp/",
-                pos: "v. phr.",
-                meaning: "không bao giờ bỏ cuộc",
-                example: "My father always told me to <strong>never give up</strong>."
+                example: "Their warm <strong>support</strong> gave me strength to finish my degree."
               }
             ]
           },
           b2: {
             strategy: [
               {
-                label: "A (Mở đầu tự nhiên - To be honest + owe it to + close friends)",
-                text: "Thú thật mình có được thành công đó nhờ (owe it to) cha mẹ và những người bạn thân (close friends)."
+                label: "A (Mở đầu tự nhiên - I'd say + played the biggest role)",
+                text: "I'd say my parents and friends played the biggest role."
               },
               {
-                label: "E (Ví dụ song song với 'while' - tái sử dụng 'feel at ease')",
-                text: "Mẹ luôn giúp mình thấy nhẹ nhõm (feel at ease), trong khi thầy cô hướng dẫn từng bước (guided me step by step)."
+                label: "E (Phân tách 2 ý: bố mẹ hỗ trợ tài chính/tinh thần + bạn bè đồng hành học tập)",
+                text: "Bố mẹ luôn ủng hộ và chi trả học phí suốt 4 năm đại học (covered my tuition fees throughout...); bạn bè giúp nhiều nhất là khi chật vật với vài môn học (was struggling with...)."
               },
               {
-                label: "Cảm xúc (Tái sử dụng 'cheered me up')",
-                text: "Sự động viên (encouragement) của họ luôn làm mình phấn chấn (cheered me up) vào những ngày khó khăn."
+                label: "Cảm xúc & Kết quả (really grateful to + university journey much easier)",
+                text: "Vô cùng biết ơn tất cả mọi người vì sự ủng hộ của họ giúp hành trình đại học dễ dàng hơn nhiều."
               }
             ],
             modelAnswer:
-              "<strong>To be honest,</strong> I <strong>owe it to</strong> my parents and <strong>close friends</strong>. My mom always made me <strong>feel at ease</strong>, <strong>while</strong> my teachers <strong>guided me step by step</strong>. Their <strong>encouragement</strong> always <strong>cheered me up</strong> on tough days.",
+              "<strong>I'd say</strong> my parents and friends <strong>played the biggest role</strong>. My parents have <strong>always supported me</strong> and <strong>covered my tuition fees</strong> <strong>throughout</strong> all four years of university. My friends also helped me a lot, especially when I was <strong>struggling with</strong> some subjects. I'm <strong>really grateful to</strong> all of them because their support made my <strong>university journey</strong> <strong>much easier</strong>.",
             vocab: [
               {
-                word: "owe it to",
-                ipa: "/oʊ ɪt tuː/",
+                word: "played the biggest role",
+                ipa: "/pleɪd ðə ˈbɪɡɪst roʊl/",
                 pos: "v. phr.",
-                meaning: "có được điều gì là nhờ vào ai",
-                example: "I <strong>owe it to</strong> my family for supporting me every day."
+                meaning: "đóng vai trò lớn nhất",
+                example: "My family <strong>played the biggest role</strong> in my success."
               },
               {
-                word: "close friends",
-                ipa: "/kloʊs frendz/",
+                word: "always supported me",
+                ipa: "/ˈɔːlweɪz səˈpɔːrtɪd miː/",
+                pos: "v. phr.",
+                meaning: "luôn ủng hộ, hỗ trợ tôi",
+                example: "My parents have <strong>always supported me</strong> through tough times."
+              },
+              {
+                word: "covered my tuition fees",
+                ipa: "/ˈkʌvərd maɪ tuˈɪʃn fiːz/",
+                pos: "v. phr.",
+                meaning: "chi trả học phí cho tôi",
+                example: "They <strong>covered my tuition fees</strong> so I could focus on studying."
+              },
+              {
+                word: "throughout",
+                ipa: "/θruːˈaʊt/",
+                pos: "prep.",
+                meaning: "trong suốt (khoảng thời gian)",
+                example: "She stayed motivated <strong>throughout</strong> all four years of college."
+              },
+              {
+                word: "struggling with",
+                ipa: "/ˈstrʌɡlɪŋ wɪð/",
+                pos: "v. phr.",
+                meaning: "đang chật vật, gặp khó khăn với",
+                example: "My friends stayed after class when I was <strong>struggling with</strong> math."
+              },
+              {
+                word: "really grateful to",
+                ipa: "/ˈriːəli ˈɡreɪtfl tuː/",
+                pos: "adj. phr.",
+                meaning: "vô cùng biết ơn ai",
+                example: "I'm <strong>really grateful to</strong> everyone who encouraged me."
+              },
+              {
+                word: "university journey",
+                ipa: "/ˌjuːnɪˈvɜːrsəti ˈdʒɜːrni/",
                 pos: "n. phr.",
-                meaning: "những người bạn thân",
-                example: "My <strong>close friends</strong> reviewed practice tests with me."
+                meaning: "hành trình đại học",
+                example: "Having close friends made my <strong>university journey</strong> unforgettable."
               },
               {
-                word: "feel at ease",
-                ipa: "/fiːl æt iːz/",
-                pos: "v. phr.",
-                meaning: "cảm thấy thoải mái, bớt lo âu",
-                example: "My mom always made me <strong>feel at ease</strong> before exams."
-              },
-              {
-                word: "step by step",
-                ipa: "/step baɪ step/",
-                pos: "adv. phr.",
-                meaning: "từng bước một",
-                example: "My teachers guided me <strong>step by step</strong> through hard topics."
-              },
-              {
-                word: "encouragement",
-                ipa: "/ɪnˈkɜːrɪdʒmənt/",
-                pos: "n.",
-                meaning: "sự động viên, khích lệ",
-                example: "Their <strong>encouragement</strong> gave me strength to keep trying."
-              },
-              {
-                word: "cheered me up",
-                ipa: "/tʃɪrd miː ʌp/",
-                pos: "phr. v.",
-                meaning: "đã làm tôi vui lên, phấn chấn hơn",
-                example: "Funny jokes from friends <strong>cheered me up</strong> on tough days."
-              },
-              {
-                word: "tough days",
-                ipa: "/tʌf deɪz/",
-                pos: "n. phr.",
-                meaning: "những ngày khó khăn, mệt mỏi",
-                example: "Good study partners help you get through <strong>tough days</strong>."
-              },
-              {
-                word: "stay motivated",
-                ipa: "/steɪ ˈmoʊtɪveɪtɪd/",
-                pos: "v. phr.",
-                meaning: "giữ vững động lực",
-                example: "Having clear study habits helped me <strong>stay motivated</strong>."
+                word: "much easier",
+                ipa: "/mʌtʃ ˈiːziər/",
+                pos: "adj. phr.",
+                meaning: "dễ dàng hơn nhiều",
+                example: "Their encouragement made difficult semesters <strong>much easier</strong>."
               }
             ]
           }
