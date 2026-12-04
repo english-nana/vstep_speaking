@@ -57,6 +57,8 @@
     "fashion", "trends", "trend", "brand", "brands", "uniqlo", "stylish", "durable", "tidy",
     "dark-colored", "bright-colored", "outfit", "casual", "polo", "shorts", "jeans", "trousers",
     "shirt", "shirts", "appointment", "presentable", "personality", "reflect", "easy-going", "judge", "dress",
+    "backpack", "spacious", "stationery", "lightweight", "vendors", "sellers", "cashiers", "cardboard",
+    "box", "reusable", "environmentally", "pocket", "spending", "part-time", "afford", "financial", "responsible", "benefit",
     "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
@@ -125,7 +127,8 @@
     "from my perspective", "in my opinion", "to be fair", "in contrast",
     "all in all", "to sum up", "ultimately", "generally speaking",
     "apart from that", "to some extent", "not only that", "another reason is that",
-    "that way", "another thing i like is that", "one reason is that", "besides"
+    "that way", "another thing i like is that", "one reason is that", "besides",
+    "most of the time", "more importantly", "besides that", "eventually"
   ];
   const GENERAL_HIGHER_LEXIS = [
     "in the long run", "from my perspective", "as far as i'm concerned",
@@ -162,7 +165,8 @@
     "nothing", "everything", "enjoyed", "favorite", "favourite",
     "beautiful", "beaches", "mountains", "spending", "enjoying", "outdoors",
     "walking", "animals", "monkeys", "elephants", "giraffes", "interesting", "children",
-    "wearing", "looking", "expensive", "important", "comfortable", "trousers", "friendly", "serious", "clothes", "confident", "situation", "someone"
+    "wearing", "looking", "expensive", "important", "comfortable", "trousers", "friendly", "serious", "clothes", "confident", "situation", "someone",
+    "shopping", "throwing"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -215,6 +219,12 @@
     "stylish and durable", "suit my personal style", "make a good impression on others",
     "mix and match", "neat and simple look", "have an appointment", "more presentable",
     "reflect their personality", "appear to be", "judge someone's personality",
+    "spacious enough", "what i really like about it is that", "simple and neat design",
+    "the vendors", "have my purchases packed", "easier to carry around",
+    "environmentally friendly", "unlike plastic bags", "hold plenty of groceries",
+    "aware of the importance of", "manage my own spending", "personal expenses",
+    "save as much money as possible", "able to afford", "put some money aside",
+    "from an early age", "develop good financial habits", "avoid unnecessary spending", "more responsible with money",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",
@@ -1330,7 +1340,7 @@
       /\b(would|could|might)\s+(?:be|have|help|allow|enable|make|prefer|choose|rather|say|love|enjoy)\b/i.test(lower) ||
       /\b(?:have|has|had)\s+(?:(?:finally|always|already|never|really|gradually)\s+)?(?:been|done|made|seen|tried|learned|learnt|worked|helped|changed|improved|visited|experienced|achieved|grown|become|gained|built|completed|graduated|paid|supported)\b/i.test(lower) ||
       /\b(?:is|are|was|were)\s+(?:related|used|designed|connected|based|linked|interested|impressed|endangered)\s*(?:to|for|in|on|with|by)?\b/i.test(lower) ||
-      /\bsuch\s+an?\s+[a-z]+\s+[a-z]+\b|\bhave\s+a\s+habit\s+of\s+[a-z]+ing\b|\bby\s+[a-z]+ing\b|\bavoid\s+[a-z]+ing\b/i.test(lower) ||
+      /\bsuch\s+an?\s+[a-z]+\s+[a-z]+\b|\bhave\s+a\s+habit\s+of\s+[a-z]+ing\b|\bby\s+[a-z]+ing\b|\bavoid\s+[a-z]+ing\b|\bit\s+(?:wasn't|was\s+not)\s+until\b|\baware\s+of\b|\bhave\s+my\s+[a-z]+\s+[a-z]+ed\b/i.test(lower) ||
       /\bnot\s+only\b|\bwhereas\b|\beven\s+though\b|\bdespite\b|\balthough\b/i.test(lower);
 
     const pronErrorCount = errors.filter(e =>

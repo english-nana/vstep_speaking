@@ -1,5 +1,5 @@
 // ==========================================================================
-// SPEAKING PART 1 — 40 STANDALONE TOPICS (15 CHỦ ĐỀ ĐẦY ĐỦ BÀI HỌC · 25 CHỦ ĐỀ ĐANG CẬP NHẬT BÀI MẪU)
+// SPEAKING PART 1 — 40 STANDALONE TOPICS (17 CHỦ ĐỀ ĐẦY ĐỦ BÀI HỌC · 23 CHỦ ĐỀ ĐANG CẬP NHẬT BÀI MẪU)
 // Áp dụng công thức A-R-E (Answer + Reason -> Example -> Feeling/Result)
 // Thiết kế ngắn gọn, dễ đọc cho học sinh yếu (B1: ~29–36 từ | B2: ~34–40 từ)
 // Mục V: 8 từ/cụm từ mở rộng có đầy đủ IPA & ví dụ cho mỗi Level
@@ -7110,31 +7110,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Túi xách & Túi tái sử dụng",
     description: "Luyện 3 câu hỏi về loại túi mang hằng ngày, thói quen dùng túi ni-lông và sử dụng túi tái sử dụng.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "bags_q1",
         num: 1,
         prompt: "What kind of bag do you usually carry every day?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi thói quen ('What kind of bag do you usually carry every day?'). Nêu loại túi (ba lô), liệt kê đồ mang theo hằng ngày, giới thiệu thương hiệu (Uniqlo) rồi nêu ưu điểm nổi bật.",
+          tense: "Hiện tại đơn ('carry', 'is', 'like') kết hợp Hiện tại hoàn thành tiếp diễn ('I've been using it for a while').",
+          length: "4 câu mạch lạc (B1 ~45 từ | B2 ~69 từ), liên kết mượt với thương hiệu Uniqlo trong Nhóm 03."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'spacious' (/ˈspeɪʃəs/ — nhấn âm 1, âm /ʃ/), 'stationery' (/ˈsteɪʃəneri/ — văn phòng phẩm), 'lightweight' (/ˈlaɪtweɪt/), 'durable' (/ˈdʊrəbl/) và 'design' (/dɪˈzaɪn/ — âm /z/).",
+          "Ngữ pháp: Chú ý 'stationery' là danh từ không đếm được (không thêm '-s'); cấu trúc 'adj + enough + to V' ('spacious enough to hold everything I need', tránh 'enough spacious').",
+          "Ngữ pháp: Cấu trúc nhấn mạnh 'What I really like about it is that...' đi với động từ số ít 'is', và Hiện tại hoàn thành tiếp diễn 'I've been using it for a while' cho hành động kéo dài từ quá khứ đến hiện tại."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + E (Loại túi + đồ mang bên trong)",
+                text: "Thường đeo ba lô vì đựng được mọi thứ cần thiết như laptop, sạc, văn phòng phẩm và tài liệu."
+              },
+              {
+                label: "Thương hiệu & Ưu điểm (Uniqlo · lightweight, simple and durable)",
+                text: "Ba lô của hãng Uniqlo nổi tiếng; rất thích vì nhẹ, đơn giản và bền."
+              },
+              {
+                label: "Chốt cảm nhận (very useful for my daily activities)",
+                text: "Nó rất hữu ích cho các hoạt động hằng ngày của tôi."
+              }
+            ],
+            modelAnswer:
+              "I usually <strong>carry a backpack</strong> because I can <strong>put everything I need inside</strong>, such as my <strong>laptop, chargers, stationery and documents</strong>. It's from Uniqlo, a <strong>famous fashion brand</strong>. I really like it because it's <strong>lightweight, simple and durable</strong>. It's <strong>very useful</strong> for my <strong>daily activities</strong>.",
+            vocab: [
+              {
+                word: "carry a backpack",
+                ipa: "/ˈkæri ə ˈbækpæk/",
+                pos: "v. phr.",
+                meaning: "đeo / mang theo một chiếc ba lô",
+                example: "Most university students <strong>carry a backpack</strong> to class."
+              },
+              {
+                word: "put everything I need inside",
+                ipa: "/pʊt ˈevriθɪŋ aɪ niːd ˌɪnˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "bỏ mọi thứ tôi cần vào bên trong",
+                example: "My bag is big enough so I can <strong>put everything I need inside</strong>."
+              },
+              {
+                word: "laptop, chargers, stationery and documents",
+                ipa: "/ˈlæptɑːp ˈtʃɑːrdʒərz ˈsteɪʃəneri ænd ˈdɑːkjumənts/",
+                pos: "n. phr.",
+                meaning: "laptop, bộ sạc, văn phòng phẩm và tài liệu",
+                example: "Every morning I pack my <strong>laptop, chargers, stationery and documents</strong>."
+              },
+              {
+                word: "famous fashion brand",
+                ipa: "/ˈfeɪməs ˈfæʃn brænd/",
+                pos: "n. phr.",
+                meaning: "thương hiệu thời trang nổi tiếng",
+                example: "Uniqlo is a <strong>famous fashion brand</strong> loved by young people."
+              },
+              {
+                word: "lightweight, simple and durable",
+                ipa: "/ˈlaɪtweɪt ˈsɪmpl ænd ˈdʊrəbl/",
+                pos: "adj. phr.",
+                meaning: "nhẹ, đơn giản và bền chắc",
+                example: "A good school bag should be <strong>lightweight, simple and durable</strong>."
+              },
+              {
+                word: "very useful",
+                ipa: "/ˈveri ˈjuːsfl/",
+                pos: "adj. phr.",
+                meaning: "rất hữu ích",
+                example: "Having extra side pockets is <strong>very useful</strong> for a water bottle."
+              },
+              {
+                word: "daily activities",
+                ipa: "/ˈdeɪli ækˈtɪvətiz/",
+                pos: "n. phr.",
+                meaning: "các hoạt động hằng ngày",
+                example: "A sturdy backpack supports all of my <strong>daily activities</strong>."
+              },
+              {
+                word: "stationery",
+                ipa: "/ˈsteɪʃəneri/",
+                pos: "n.",
+                meaning: "văn phòng phẩm (bút, sổ, thước...)",
+                example: "I keep my pens and <strong>stationery</strong> in a small pouch."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + E (spacious enough to hold everything I need)",
+                text: "Thường mang ba lô vì đủ rộng để chứa mọi thứ cho hoạt động hằng ngày như laptop, sạc, văn phòng phẩm và tài liệu quan trọng."
+              },
+              {
+                label: "Mệnh đề nhấn mạnh (What I really like about it is that...)",
+                text: "Ba lô hãng Uniqlo; điểm thích nhất là nhẹ, thiết kế gọn gàng đơn giản và khá bền."
+              },
+              {
+                label: "Trải nghiệm thực tế (I've been using it for a while)",
+                text: "Đã dùng một thời gian rồi và thật sự rất hài lòng với nó."
+              }
+            ],
+            modelAnswer:
+              "I usually carry a backpack because it's <strong>spacious enough to hold</strong> everything I need for my daily activities, such as my laptop, chargers, stationery and <strong>important documents</strong>. My backpack is from Uniqlo, a <strong>well-known fashion brand</strong>. <strong>What I really like about it is that</strong> it's lightweight, has a <strong>simple and neat design</strong>, and is <strong>quite durable</strong>. <strong>I've been using it for a while</strong>, and I'm <strong>really happy with it</strong>.",
+            vocab: [
+              {
+                word: "spacious enough to hold",
+                ipa: "/ˈspeɪʃəs ɪˈnʌf tuː hoʊld/",
+                pos: "adj. phr.",
+                meaning: "đủ rộng rãi để chứa đựng",
+                example: "I chose a backpack that is <strong>spacious enough to hold</strong> my laptop."
+              },
+              {
+                word: "important documents",
+                ipa: "/ɪmˈpɔːrtnt ˈdɑːkjumənts/",
+                pos: "n. phr.",
+                meaning: "những tài liệu quan trọng",
+                example: "I keep my ID card and <strong>important documents</strong> in an inner zip pocket."
+              },
+              {
+                word: "well-known fashion brand",
+                ipa: "/ˌwel ˈnoʊn ˈfæʃn brænd/",
+                pos: "n. phr.",
+                meaning: "thương hiệu thời trang nổi tiếng",
+                example: "I bought this backpack from a <strong>well-known fashion brand</strong>."
+              },
+              {
+                word: "what I really like about it is that",
+                ipa: "/wʌt aɪ ˈriːəli laɪk əˈbaʊt ɪt ɪz ðæt/",
+                pos: "phr.",
+                meaning: "điều tôi thật sự thích ở nó là...",
+                example: "<strong>What I really like about it is that</strong> it protects my laptop from rain."
+              },
+              {
+                word: "simple and neat design",
+                ipa: "/ˈsɪmpl ænd niːt dɪˈzaɪn/",
+                pos: "n. phr.",
+                meaning: "thiết kế đơn giản và gọn gàng",
+                example: "Its <strong>simple and neat design</strong> matches any outfit I wear."
+              },
+              {
+                word: "quite durable",
+                ipa: "/kwaɪt ˈdʊrəbl/",
+                pos: "adj. phr.",
+                meaning: "khá bền chắc",
+                example: "The fabric feels thick and <strong>quite durable</strong> even with heavy books."
+              },
+              {
+                word: "I've been using it for a while",
+                ipa: "/aɪv bɪn ˈjuːzɪŋ ɪt fɔːr ə waɪl/",
+                pos: "phr.",
+                meaning: "tôi đã sử dụng nó được một thời gian rồi",
+                example: "<strong>I've been using it for a while</strong>, and it still looks brand new."
+              },
+              {
+                word: "really happy with it",
+                ipa: "/ˈriːəli ˈhæpi wɪð ɪt/",
+                pos: "adj. phr.",
+                meaning: "thật sự rất hài lòng với nó",
+                example: "It was affordable and practical, so I'm <strong>really happy with it</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "bags_q2",
         num: 2,
         prompt: "Do you often use plastic bags when you go shopping?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tần suất Yes/No ('Do you often use plastic bags...'). Trả lời chân thực (có, khá thường xuyên), nêu 2 tình huống thực tế quen thuộc (chợ truyền thống & siêu thị) rồi giải thích lý do tiện lợi.",
+          tense: "Hiện tại đơn ('go', 'put', 'ask', 'choose', 'are').",
+          length: "4 câu mạch lạc (B1 ~48 từ | B2 ~66 từ), mô tả cực sát thực tế đi chợ và siêu thị ở Việt Nam."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'vendors' (/ˈvendərz/), 'cashiers' (/kæˈʃɪrz/ — nhấn âm 2, âm /ʃ/), 'whether' (/ˈweðər/ — đọc giống 'weather'), 'purchases' (/ˈpɜːrtʃəsɪz/) và 'cardboard' (/ˈkɑːrdbɔːrd/).",
+          "Ngữ pháp: Chú ý câu bị động nhờ vả / dịch vụ 'have + O + V3' ('have my purchases packed in plastic bags'); giữ trật tự câu trần thuật sau 'whether' ('ask whether I'd like...', không đảo ngữ).",
+          "Ngữ pháp: Dùng giới từ 'into' cho hành động bỏ đồ vào túi ('put the things I buy into plastic bags') và 'in' cho trạng thái đóng gói ('packed in plastic bags')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Trả lời thẳng - Yes, I do)",
+                text: "Yes, I do."
+              },
+              {
+                label: "E (2 tình huống thực tế: đi chợ & đi siêu thị)",
+                text: "Ở chợ người bán thường bỏ đồ vào túi ni-lông; ở siêu thị thu ngân hỏi muốn lấy túi ni-lông hay thùng giấy."
+              },
+              {
+                label: "Lý do chọn (convenient and easy to carry)",
+                text: "Thường chọn túi ni-lông vì chúng tiện lợi và dễ xách."
+              }
+            ],
+            modelAnswer:
+              "Yes, I do. When I go to the <strong>local market</strong>, <strong>sellers</strong> usually <strong>put the things I buy into</strong> <strong>plastic bags</strong>. At supermarkets, <strong>cashiers</strong> often <strong>ask me whether</strong> I want a plastic bag or a <strong>cardboard box</strong>. I usually choose plastic bags because they're <strong>convenient and easy to carry</strong>.",
+            vocab: [
+              {
+                word: "local market",
+                ipa: "/ˈloʊkl ˈmɑːrkɪt/",
+                pos: "n. phr.",
+                meaning: "chợ địa phương, chợ truyền thống",
+                example: "My mom buys fresh vegetables at the <strong>local market</strong> every morning."
+              },
+              {
+                word: "sellers",
+                ipa: "/ˈselərz/",
+                pos: "n.",
+                meaning: "những người bán hàng",
+                example: "Market <strong>sellers</strong> usually pack fruit in small plastic bags."
+              },
+              {
+                word: "put the things I buy into",
+                ipa: "/pʊt ðə θɪŋz aɪ baɪ ˈɪntuː/",
+                pos: "v. phr.",
+                meaning: "bỏ những thứ tôi mua vào trong",
+                example: "They quickly <strong>put the things I buy into</strong> separate bags."
+              },
+              {
+                word: "plastic bags",
+                ipa: "/ˈplæstɪk bæɡz/",
+                pos: "n. phr.",
+                meaning: "túi ni-lông, túi nhựa",
+                example: "Many shoppers still receive free <strong>plastic bags</strong> at checkout."
+              },
+              {
+                word: "cashiers",
+                ipa: "/kæˈʃɪrz/",
+                pos: "n.",
+                meaning: "nhân viên thu ngân",
+                example: "Supermarket <strong>cashiers</strong> scan items and pack them quickly."
+              },
+              {
+                word: "ask me whether",
+                ipa: "/æsk miː ˈweðər/",
+                pos: "v. phr.",
+                meaning: "hỏi tôi xem liệu...",
+                example: "Staff often <strong>ask me whether</strong> I brought my own shopping bag."
+              },
+              {
+                word: "cardboard box",
+                ipa: "/ˈkɑːrdbɔːrd bɒks/",
+                pos: "n. phr.",
+                meaning: "thùng giấy các-tông",
+                example: "For heavy drinks, a <strong>cardboard box</strong> is safer than a bag."
+              },
+              {
+                word: "convenient and easy to carry",
+                ipa: "/kənˈviːniənt ænd ˈiːzi tuː ˈkæri/",
+                pos: "adj. phr.",
+                meaning: "tiện lợi và dễ mang xách",
+                example: "Light bags are <strong>convenient and easy to carry</strong> on a motorbike."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Trả lời tự nhiên - Yes, quite often)",
+                text: "Yes, quite often."
+              },
+              {
+                label: "E (Đi chợ với 'vendors' & Đi siêu thị/trung tâm thương mại với 'have my purchases packed')",
+                text: "Ở chợ tiểu thương bỏ sẵn vào túi ni-lông; ở siêu thị hoặc TTTM thu ngân hỏi muốn đóng gói bằng túi ni-lông hay thùng các-tông."
+              },
+              {
+                label: "Lý do (Most of the time + easier to carry around)",
+                text: "Phần lớn thời gian chọn túi ni-lông vì tiện lợi hơn và dễ mang theo xung quanh hơn."
+              }
+            ],
+            modelAnswer:
+              "Yes, <strong>quite often</strong>. When I go to the local market, <strong>the vendors</strong> usually put the things I buy into plastic bags. When I go to a supermarket or <strong>shopping mall</strong>, the cashiers often ask whether I'd like to <strong>have my purchases packed in</strong> plastic bags or a cardboard box. <strong>Most of the time</strong>, I choose plastic bags because they're <strong>more convenient</strong> and <strong>easier to carry around</strong>.",
+            vocab: [
+              {
+                word: "quite often",
+                ipa: "/kwaɪt ˈɔːfn/",
+                pos: "adv. phr.",
+                meaning: "khá thường xuyên",
+                example: "I end up using single-use bags <strong>quite often</strong> when buying street food."
+              },
+              {
+                word: "the vendors",
+                ipa: "/ðə ˈvendərz/",
+                pos: "n. phr.",
+                meaning: "các tiểu thương, người bán hàng (ở chợ/lề đường)",
+                example: "<strong>The vendors</strong> at the morning market are always very friendly."
+              },
+              {
+                word: "shopping mall",
+                ipa: "/ˈʃɒpɪŋ mɔːl/",
+                pos: "n. phr.",
+                meaning: "trung tâm thương mại",
+                example: "We went to a large <strong>shopping mall</strong> on Sunday afternoon."
+              },
+              {
+                word: "have my purchases packed in",
+                ipa: "/hæv maɪ ˈpɜːrtʃəsɪz pækt ɪn/",
+                pos: "v. phr.",
+                meaning: "nhờ đóng gói đồ đã mua vào trong",
+                example: "I usually ask to <strong>have my purchases packed in</strong> one big bag."
+              },
+              {
+                word: "most of the time",
+                ipa: "/moʊst əv ðə taɪm/",
+                pos: "adv. phr.",
+                meaning: "phần lớn thời gian, hầu hết mọi lúc",
+                example: "<strong>Most of the time</strong>, I forget to bring a cloth bag with me."
+              },
+              {
+                word: "more convenient",
+                ipa: "/mɔːr kənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "tiện lợi hơn",
+                example: "Plastic bags feel <strong>more convenient</strong> when I ride a motorbike."
+              },
+              {
+                word: "easier to carry around",
+                ipa: "/ˈiːziər tuː ˈkæri əˈraʊnd/",
+                pos: "adj. phr.",
+                meaning: "dễ dàng xách/mang đi xung quanh hơn",
+                example: "Compared to a bulky box, bags are much <strong>easier to carry around</strong>."
+              },
+              {
+                word: "cardboard box",
+                ipa: "/ˈkɑːrdbɔːrd bɒks/",
+                pos: "n. phr.",
+                meaning: "thùng giấy các-tông",
+                example: "Supermarkets provide a free <strong>cardboard box</strong> for large orders."
+              }
+            ]
+          }
+        }
       },
       {
         id: "bags_q3",
         num: 3,
         prompt: "Do you think people should use reusable bags instead of plastic bags? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think people should... Why?'). Khẳng định đồng tình, nêu 3 lợi ích rõ ràng (thân thiện môi trường + dùng nhiều lần + bền đựng nhiều đồ).",
+          tense: "Hiện tại đơn kết hợp động từ khuyết thiếu ('should use', 'can be used', 'don't have to throw', 'can hold').",
+          length: "3 câu mạch lạc (B1 ~41 từ | B2 ~57 từ), kết nối trực tiếp sang chủ đề Recycling ở Nhóm 08."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'reusable' (/ˌriːˈjuːzəbl/ — âm /z/), 'environmentally' (/ɪnˌvaɪrənˈmentəli/), 'waste' (/weɪst/ — âm cuối /st/), 'throw' (/θroʊ/ — âm /θ/) và 'groceries' (/ˈɡroʊsəriz/).",
+          "Ngữ pháp: Dùng đại từ thay thế 'ones' để tránh lặp từ 'bags' ('instead of plastic ones', 'reusable ones can be used many times'); sau 'instead of' phải dùng V-ing ('instead of throwing them away').",
+          "Ngữ pháp: Chú ý bị động với động từ khuyết thiếu ('can be used many times') và cụm động từ 'throw + đại từ + away' (đặt 'them' ở giữa: 'throw them away', không nói 'throw away them')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R1 (Khẳng định + bảo vệ môi trường & giảm rác nhựa)",
+                text: "Đồng tình vì túi tái sử dụng tốt cho môi trường hơn và giúp giảm rác thải nhựa."
+              },
+              {
+                label: "R2 (Dùng nhiều lần thay vì vứt bỏ)",
+                text: "Có thể dùng nhiều lần thay vì vứt đi ngay sau khi mua sắm."
+              },
+              {
+                label: "R3 (Bền và đựng được nhiều thực phẩm)",
+                text: "Chúng cũng bền và đựng được rất nhiều đồ tạp hóa (a lot of groceries)."
+              }
+            ],
+            modelAnswer:
+              "<strong>Yes, definitely</strong>. People should use <strong>reusable bags</strong> because they're <strong>better for the environment</strong> and help <strong>reduce plastic waste</strong>. We can <strong>use them many times</strong> <strong>instead of</strong> <strong>throwing them away</strong> after shopping. They're also durable and can carry <strong>a lot of groceries</strong>.",
+            vocab: [
+              {
+                word: "yes, definitely",
+                ipa: "/jes ˈdefɪnətli/",
+                pos: "phr.",
+                meaning: "vâng, chắc chắn rồi",
+                example: "<strong>Yes, definitely</strong>, switching to cloth bags is a smart habit."
+              },
+              {
+                word: "reusable bags",
+                ipa: "/ˌriːˈjuːzəbl bæɡz/",
+                pos: "n. phr.",
+                meaning: "túi có thể tái sử dụng nhiều lần",
+                example: "More shoppers are bringing <strong>reusable bags</strong> to supermarkets."
+              },
+              {
+                word: "better for the environment",
+                ipa: "/ˈbetər fɔːr ði ɪnˈvaɪrənmənt/",
+                pos: "adj. phr.",
+                meaning: "tốt hơn cho môi trường",
+                example: "Using cloth totes is much <strong>better for the environment</strong>."
+              },
+              {
+                word: "reduce plastic waste",
+                ipa: "/rɪˈduːs ˈplæstɪk weɪst/",
+                pos: "v. phr.",
+                meaning: "giảm thiểu rác thải nhựa",
+                example: "Small daily choices can help <strong>reduce plastic waste</strong>."
+              },
+              {
+                word: "use them many times",
+                ipa: "/juːz ðem ˈmeni taɪmz/",
+                pos: "v. phr.",
+                meaning: "sử dụng chúng nhiều lần",
+                example: "Canvas bags are washable so we can <strong>use them many times</strong>."
+              },
+              {
+                word: "instead of",
+                ipa: "/ɪnˈsted ʌv/",
+                pos: "prep.",
+                meaning: "thay vì",
+                example: "I carry a tote bag <strong>instead of</strong> asking for plastic bags."
+              },
+              {
+                word: "throwing them away",
+                ipa: "/ˈθroʊɪŋ ðem əˈweɪ/",
+                pos: "phr. v.",
+                meaning: "vứt bỏ chúng đi",
+                example: "We should reuse shopping bags instead of <strong>throwing them away</strong>."
+              },
+              {
+                word: "a lot of groceries",
+                ipa: "/ə lɑːt əv ˈɡroʊsəriz/",
+                pos: "n. phr.",
+                meaning: "rất nhiều đồ tạp hóa / thực phẩm",
+                example: "Strong fabric bags easily hold <strong>a lot of groceries</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (instead of plastic ones + environmentally friendly)",
+                text: "Nên dùng túi tái sử dụng thay vì túi nhựa vì thân thiện với môi trường hơn và giảm rác thải nhựa."
+              },
+              {
+                label: "R2 (Unlike plastic bags + bị động 'can be used many times')",
+                text: "Khác với túi nhựa, túi tái sử dụng dùng được nhiều lần nên không phải vứt đi sau mỗi lần đi mua sắm."
+              },
+              {
+                label: "R3 (Not only that + durable + hold plenty of groceries)",
+                text: "Không chỉ vậy, chúng còn khá bền và đựng được rất nhiều thực phẩm."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think people should use reusable bags <strong>instead of plastic ones</strong> because they're more <strong>environmentally friendly</strong> and help reduce plastic waste. <strong>Unlike plastic bags</strong>, <strong>reusable ones</strong> <strong>can be used many times</strong>, so we don't have to throw them away <strong>after every shopping trip</strong>. <strong>Not only that</strong>, they're quite durable and can <strong>hold plenty of groceries</strong>.",
+            vocab: [
+              {
+                word: "instead of plastic ones",
+                ipa: "/ɪnˈsted ʌv ˈplæstɪk wʌnz/",
+                pos: "phr.",
+                meaning: "thay vì những chiếc túi nhựa",
+                example: "I try to bring cloth bags <strong>instead of plastic ones</strong>."
+              },
+              {
+                word: "environmentally friendly",
+                ipa: "/ɪnˌvaɪrənˈmentəli ˈfrendli/",
+                pos: "adj. phr.",
+                meaning: "thân thiện với môi trường",
+                example: "Choosing <strong>environmentally friendly</strong> products protects nature."
+              },
+              {
+                word: "unlike plastic bags",
+                ipa: "/ˌʌnˈlaɪk ˈplæstɪk bæɡz/",
+                pos: "phr.",
+                meaning: "không giống như túi ni-lông",
+                example: "<strong>Unlike plastic bags</strong>, canvas bags rarely tear easily."
+              },
+              {
+                word: "reusable ones",
+                ipa: "/ˌriːˈjuːzəbl wʌnz/",
+                pos: "n. phr.",
+                meaning: "những chiếc túi tái sử dụng",
+                example: "I keep two <strong>reusable ones</strong> inside my motorbike trunk."
+              },
+              {
+                word: "can be used many times",
+                ipa: "/kæn bi juːzd ˈmeni taɪmz/",
+                pos: "v. phr.",
+                meaning: "có thể được sử dụng nhiều lần",
+                example: "Quality shopping totes <strong>can be used many times</strong> over the years."
+              },
+              {
+                word: "after every shopping trip",
+                ipa: "/ˈæftər ˈevri ˈʃɒpɪŋ trɪp/",
+                pos: "adv. phr.",
+                meaning: "sau mỗi chuyến đi mua sắm",
+                example: "We stop throwing away bags <strong>after every shopping trip</strong>."
+              },
+              {
+                word: "not only that",
+                ipa: "/nɒt ˈoʊnli ðæt/",
+                pos: "phr.",
+                meaning: "không chỉ vậy, hơn thế nữa",
+                example: "<strong>Not only that</strong>, reusable bags look much neater to carry."
+              },
+              {
+                word: "hold plenty of groceries",
+                ipa: "/hoʊld ˈplenti əv ˈɡroʊsəriz/",
+                pos: "v. phr.",
+                meaning: "chứa được rất nhiều đồ tạp hóa",
+                example: "One large tote can <strong>hold plenty of groceries</strong> comfortably."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -7700,31 +8182,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Tiết kiệm tiền",
     description: "Luyện 3 câu hỏi về thói quen tiết kiệm tiền hồi nhỏ, mục đích tiết kiệm và giáo dục trẻ em tiết kiệm.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "saving_money_q1",
         num: 1,
         prompt: "Did you save money when you were a child?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi quá khứ Yes/No ('Did you save money when you were a child?'). Mở đầu tự nhiên bằng 'No, not really', giải thích bối cảnh hồi nhỏ chỉ nhận tiền ăn sáng rồi chốt cột mốc bắt đầu tiết kiệm từ khi vào đại học.",
+          tense: "Quá khứ đơn xuyên suốt ('was', 'gave', 'didn't let', 'wasn't aware', 'started', 'began', 'entered').",
+          length: "4 câu mạch lạc (B1 ~44 từ | B2 ~68 từ), dùng cấu trúc nhấn mạnh 'It wasn't until ... that ...' rất ấn tượng ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'amount' (/əˈmaʊnt/ — nhấn âm 2), 'pocket' (/ˈpɒkɪt/), 'aware' (/əˈwer/ — nhấn âm 2), 'importance' (/ɪmˈpɔːrtns/) và 'university' (/ˌjuːnɪˈvɜːrsəti/).",
+          "Ngữ pháp: Câu hỏi ở Quá khứ đơn ('Did you save...?') nên giữ đúng thì quá khứ ('gave', 'didn't know', 'wasn't aware', 'started', 'began'); dùng 'let + O + V nguyên mẫu' ('let me manage my own money', tránh 'let me to manage').",
+          "Ngữ pháp: Dùng 'aware of + N/V-ing' ('aware of the importance of managing money or saving...') và cấu trúc chẻ 'It wasn't until + mệnh đề quá khứ + that + mệnh đề quá khứ' ('It wasn't until I started university that I began to save money')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Trả lời thẳng - No, not really)",
+                text: "No, not really."
+              },
+              {
+                label: "R (Bối cảnh hồi nhỏ - a little pocket money)",
+                text: "Hồi nhỏ bố mẹ chỉ cho ít tiền tiêu vặt để mua đồ ăn sáng trước khi đi học, lúc đó chưa biết cách quản lý hay tiết kiệm tiền."
+              },
+              {
+                label: "Cột mốc thay đổi (entered university)",
+                text: "Chỉ bắt đầu tiết kiệm tiền khi vào đại học."
+              }
+            ],
+            modelAnswer:
+              "<strong>No, not really</strong>. When I was a child, my parents only gave me <strong>a little pocket money</strong> to <strong>buy breakfast before school</strong>. I didn't really know how to <strong>manage or save money</strong> <strong>at that time</strong>. I only <strong>started saving money</strong> when I <strong>entered university</strong>.",
+            vocab: [
+              {
+                word: "no, not really",
+                ipa: "/noʊ nɒt ˈriːəli/",
+                pos: "phr.",
+                meaning: "không, không hẳn vậy",
+                example: "<strong>No, not really</strong>, I rarely saved money as a kid."
+              },
+              {
+                word: "a little pocket money",
+                ipa: "/ə ˈlɪtl ˈpɒkɪt ˈmʌni/",
+                pos: "n. phr.",
+                meaning: "một ít tiền tiêu vặt",
+                example: "My parents gave me <strong>a little pocket money</strong> each morning."
+              },
+              {
+                word: "buy breakfast before school",
+                ipa: "/baɪ ˈbrekfəst bɪˈfɔːr skuːl/",
+                pos: "v. phr.",
+                meaning: "mua đồ ăn sáng trước khi đi học",
+                example: "I used that money to <strong>buy breakfast before school</strong>."
+              },
+              {
+                word: "manage or save money",
+                ipa: "/ˈmænɪdʒ ɔːr seɪv ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "quản lý hay tiết kiệm tiền",
+                example: "Young kids often don't know how to <strong>manage or save money</strong>."
+              },
+              {
+                word: "at that time",
+                ipa: "/æt ðæt taɪm/",
+                pos: "adv. phr.",
+                meaning: "vào thời điểm đó",
+                example: "I only cared about snacks and toys <strong>at that time</strong>."
+              },
+              {
+                word: "started saving money",
+                ipa: "/ˈstɑːrtɪd ˈseɪvɪŋ ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "bắt đầu tiết kiệm tiền",
+                example: "I <strong>started saving money</strong> when I lived away from home."
+              },
+              {
+                word: "entered university",
+                ipa: "/ˈentərd ˌjuːnɪˈvɜːrsəti/",
+                pos: "v. phr.",
+                meaning: "bắt đầu vào đại học",
+                example: "Life became more independent after I <strong>entered university</strong>."
+              },
+              {
+                word: "when I was a child",
+                ipa: "/wen aɪ wʌz ə tʃaɪld/",
+                pos: "phr.",
+                meaning: "khi tôi còn là một đứa trẻ",
+                example: "<strong>When I was a child</strong>, my mom bought everything for me."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (No, not really + didn't let me manage my own money)",
+                text: "Hồi nhỏ bố mẹ không để tự quản lý tiền, chỉ cho một khoản tiền tiêu vặt nhỏ mua đồ ăn sáng."
+              },
+              {
+                label: "R2 (At that age + wasn't really aware of the importance of...)",
+                text: "Ở tuổi đó chưa thật sự nhận thức được tầm quan trọng của việc quản lý tiền hay tiết kiệm cho tương lai."
+              },
+              {
+                label: "Cột mốc nâng cao (It wasn't until I started university that...)",
+                text: "Mãi đến khi vào đại học mới bắt đầu tiết kiệm và tự quản lý chi tiêu của mình."
+              }
+            ],
+            modelAnswer:
+              "No, not really. When I was a child, my parents didn't really let me <strong>manage my own money</strong>. They only gave me a <strong>small amount of pocket money</strong> to buy breakfast before school. <strong>At that age</strong>, I wasn't really <strong>aware of the importance of</strong> managing money or <strong>saving for the future</strong>. <strong>It wasn't until</strong> I started university <strong>that</strong> I began to save money and <strong>manage my own spending</strong>.",
+            vocab: [
+              {
+                word: "manage my own money",
+                ipa: "/ˈmænɪdʒ maɪ oʊn ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "tự quản lý tiền của bản thân",
+                example: "Moving to the city taught me how to <strong>manage my own money</strong>."
+              },
+              {
+                word: "small amount of pocket money",
+                ipa: "/smɔːl əˈmaʊnt əv ˈpɒkɪt ˈmʌni/",
+                pos: "n. phr.",
+                meaning: "một khoản tiền tiêu vặt nhỏ",
+                example: "I received a <strong>small amount of pocket money</strong> every week."
+              },
+              {
+                word: "at that age",
+                ipa: "/æt ðæt eɪdʒ/",
+                pos: "adv. phr.",
+                meaning: "ở độ tuổi đó",
+                example: "<strong>At that age</strong>, most kids prefer spending money on snacks."
+              },
+              {
+                word: "aware of the importance of",
+                ipa: "/əˈwer əv ði ɪmˈpɔːrtns ʌv/",
+                pos: "adj. phr.",
+                meaning: "nhận thức được tầm quan trọng của",
+                example: "As a teenager, I wasn't <strong>aware of the importance of</strong> budgeting."
+              },
+              {
+                word: "saving for the future",
+                ipa: "/ˈseɪvɪŋ fɔːr ðə ˈfjuːtʃər/",
+                pos: "n. phr.",
+                meaning: "việc tiết kiệm cho tương lai",
+                example: "<strong>Saving for the future</strong> gives adults real peace of mind."
+              },
+              {
+                word: "it wasn't until ... that",
+                ipa: "/ɪt ˈwʌznt ənˈtɪl ... ðæt/",
+                pos: "phr.",
+                meaning: "mãi cho đến khi ... thì mới ...",
+                example: "<strong>It wasn't until</strong> college <strong>that</strong> I tracked my monthly bills."
+              },
+              {
+                word: "manage my own spending",
+                ipa: "/ˈmænɪdʒ maɪ oʊn ˈspendɪŋ/",
+                pos: "v. phr.",
+                meaning: "tự quản lý chi tiêu của mình",
+                example: "Living in a dorm forced me to <strong>manage my own spending</strong>."
+              },
+              {
+                word: "began to save money",
+                ipa: "/bɪˈɡæn tuː seɪv ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "đã bắt đầu tiết kiệm tiền",
+                example: "After getting my first part-time job, I <strong>began to save money</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "saving_money_q2",
         num: 2,
         prompt: "What did you usually save money for?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi về mục đích trong quá khứ ('What did you usually save money for?'). Nêu mục đích chung (chi tiêu cá nhân / đồ muốn mua), kể ví dụ cụ thể mua điện thoại năm ngoái rồi bổ sung thói quen dự phòng hiện tại.",
+          tense: "Quá khứ đơn kể mục đích & ví dụ năm ngoái ('saved', 'wanted', 'tried', 'took', 'was able to afford') + Hiện tại đơn nói thói quen hiện nay ('also try to put some money aside').",
+          length: "4 câu mạch lạc (B1 ~55 từ | B2 ~75 từ), câu chuyện làm thêm mua điện thoại cực kỳ gần gũi với sinh viên."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'expenses' (/ɪkˈspensɪz/ — nhấn âm 2), 'eventually' (/ɪˈventʃuəli/ — nhấn âm 2), 'afford' (/əˈfɔːrd/ — nhấn âm 2) và 'aside' (/əˈsaɪd/).",
+          "Ngữ pháp: Chú ý cụm 'as much + danh từ không đếm được + as possible' ('save as much money as possible', tránh 'as many money'); dùng đúng 'be able to afford + N' ('was able to afford the phone').",
+          "Ngữ pháp: Sau 'in case' dùng thì Hiện tại đơn khi nói phòng ngừa tương lai ('in case I need it in the future', tránh 'in case I will need it')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Mục đích chung)",
+                text: "I usually saved money to buy things I wanted."
+              },
+              {
+                label: "E (Ví dụ năm ngoái làm thêm mua điện thoại mới)",
+                text: "Năm ngoái muốn mua smartphone mới nên tiết kiệm và đi làm thêm kiếm thêm tiền; cuối cùng cũng đủ tiền mua chiếc mình thích."
+              },
+              {
+                label: "Thói quen hiện tại (in case I need it)",
+                text: "Cũng tiết kiệm một ít tiền cho tương lai phòng khi cần đến."
+              }
+            ],
+            modelAnswer:
+              "I usually <strong>saved money</strong> to <strong>buy things I wanted</strong>. For example, last year, I wanted a <strong>new smartphone</strong>, so I saved money and <strong>took a part-time job</strong> to <strong>earn extra money</strong>. Finally, I <strong>had enough money</strong> to buy the phone I liked. I also save some money <strong>for the future</strong> <strong>in case I need it</strong>.",
+            vocab: [
+              {
+                word: "saved money",
+                ipa: "/seɪvd ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "đã tiết kiệm tiền",
+                example: "I <strong>saved money</strong> for months to buy a good laptop."
+              },
+              {
+                word: "buy things I wanted",
+                ipa: "/baɪ θɪŋz aɪ ˈwɒntɪd/",
+                pos: "v. phr.",
+                meaning: "mua những món đồ tôi muốn",
+                example: "Saving monthly allowed me to <strong>buy things I wanted</strong> without debt."
+              },
+              {
+                word: "new smartphone",
+                ipa: "/nuː ˈsmɑːrtfoʊn/",
+                pos: "n. phr.",
+                meaning: "chiếc điện thoại thông minh mới",
+                example: "My goal last year was to buy a <strong>new smartphone</strong>."
+              },
+              {
+                word: "took a part-time job",
+                ipa: "/tʊk ə ˌpɑːrt ˈtaɪm dʒɑːb/",
+                pos: "v. phr.",
+                meaning: "đã nhận một công việc làm thêm bán thời gian",
+                example: "I <strong>took a part-time job</strong> at a cafe after my classes."
+              },
+              {
+                word: "earn extra money",
+                ipa: "/ɜːrn ˈekstrə ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "kiếm thêm tiền",
+                example: "Tutoring younger students helped me <strong>earn extra money</strong>."
+              },
+              {
+                word: "had enough money",
+                ipa: "/hæd ɪˈnʌf ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "đã có đủ tiền",
+                example: "After six months, I finally <strong>had enough money</strong> for the trip."
+              },
+              {
+                word: "for the future",
+                ipa: "/fɔːr ðə ˈfjuːtʃər/",
+                pos: "adv. phr.",
+                meaning: "cho tương lai",
+                example: "It is wise to keep some savings <strong>for the future</strong>."
+              },
+              {
+                word: "in case I need it",
+                ipa: "/ɪn keɪs aɪ niːd ɪt/",
+                pos: "phr.",
+                meaning: "phòng trường hợp tôi cần đến nó",
+                example: "I always keep an emergency fund <strong>in case I need it</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Mục đích chung - personal expenses)",
+                text: "Thường tiết kiệm cho các chi phí cá nhân (personal expenses) hoặc những món muốn mua."
+              },
+              {
+                label: "E (Ví dụ năm ngoái: save as much money as possible + afford the phone)",
+                text: "Muốn mua smartphone mới nên cố tiết kiệm nhiều nhất có thể, thậm chí đi làm thêm; cuối cùng đủ khả năng mua chiếc mình thích."
+              },
+              {
+                label: "Mở rộng hiện tại (Besides that + put some money aside)",
+                text: "Bên cạnh đó, cũng cố gắng để dành một khoản tiền phòng khi cần trong tương lai."
+              }
+            ],
+            modelAnswer:
+              "I usually saved money for <strong>personal expenses</strong> or things I wanted to buy. For example, last year, I really wanted to get a new smartphone, so I tried to <strong>save as much money as possible</strong> and even took a part-time job to <strong>earn some extra money</strong>. <strong>Eventually</strong>, I was <strong>able to afford</strong> the phone I really liked. <strong>Besides that</strong>, I also try to <strong>put some money aside</strong> <strong>in case I need it in the future</strong>.",
+            vocab: [
+              {
+                word: "personal expenses",
+                ipa: "/ˈpɜːrsənl ɪkˈspensɪz/",
+                pos: "n. phr.",
+                meaning: "các chi phí cá nhân",
+                example: "My part-time income covers most of my <strong>personal expenses</strong>."
+              },
+              {
+                word: "save as much money as possible",
+                ipa: "/seɪv æz mʌtʃ ˈmʌni æz ˈpɒsəbl/",
+                pos: "v. phr.",
+                meaning: "tiết kiệm nhiều tiền nhất có thể",
+                example: "I cooked at home to <strong>save as much money as possible</strong>."
+              },
+              {
+                word: "earn some extra money",
+                ipa: "/ɜːrn sʌm ˈekstrə ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "kiếm thêm một khoản tiền phụ",
+                example: "Many students work on weekends to <strong>earn some extra money</strong>."
+              },
+              {
+                word: "eventually",
+                ipa: "/ɪˈventʃuəli/",
+                pos: "adv.",
+                meaning: "cuối cùng thì, rốt cuộc",
+                example: "<strong>Eventually</strong>, all my careful budgeting paid off."
+              },
+              {
+                word: "able to afford",
+                ipa: "/ˈeɪbl tuː əˈfɔːrd/",
+                pos: "adj. phr.",
+                meaning: "có đủ khả năng chi trả",
+                example: "After working all summer, I was <strong>able to afford</strong> a new phone."
+              },
+              {
+                word: "besides that",
+                ipa: "/bɪˈsaɪdz ðæt/",
+                pos: "phr.",
+                meaning: "bên cạnh đó, ngoài ra",
+                example: "<strong>Besides that</strong>, saving money makes me feel more independent."
+              },
+              {
+                word: "put some money aside",
+                ipa: "/pʊt sʌm ˈmʌni əˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "để dành, cất riêng một khoản tiền",
+                example: "Every month, I try to <strong>put some money aside</strong> for emergencies."
+              },
+              {
+                word: "in case I need it in the future",
+                ipa: "/ɪn keɪs aɪ niːd ɪt ɪn ðə ˈfjuːtʃər/",
+                pos: "phr.",
+                meaning: "phòng khi tôi cần đến nó trong tương lai",
+                example: "I keep part of my savings untouched <strong>in case I need it in the future</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "saving_money_q3",
         num: 3,
         prompt: "Do you think children should learn to save money? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think children should... Why or why not?'). Khẳng định đồng tình, nêu các kỹ năng tài chính thực tế trẻ học được rồi chốt giá trị lâu dài về tinh thần trách nhiệm.",
+          tense: "Hiện tại đơn kết hợp động từ khuyết thiếu ('should learn', 'helps', 'can learn', 'teaches', 'will benefit').",
+          length: "3–4 câu mạch lạc (B1 ~46 từ | B2 ~62 từ), cấu trúc rõ ràng với 'More importantly,' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'financial' (/faɪˈnænʃl/ — nhấn âm 2), 'unnecessary' (/ʌnˈnesəseri/), 'responsible' (/rɪˈspɒnsəbl/ — nhấn âm 2) và 'benefit' (/ˈbenɪfɪt/ — nhấn âm 1).",
+          "Ngữ pháp: Dùng V-ing sau 'avoid' ('avoid buying unnecessary things', tránh 'avoid to buy'); dùng giới từ 'with' sau 'responsible' ('responsible with money') và 'for' sau 'save up' ('save up for things they really want').",
+          "Ngữ pháp: Dùng động từ nguyên mẫu sau 'help + O' ('helps them develop good financial habits') và 'to V' sau 'teach + O' ('teaches them to be more responsible')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Khẳng định đồng tình)",
+                text: "Yes, definitely. Children should learn to save money when they're young."
+              },
+              {
+                label: "R (Lợi ích cụ thể: quản lý tiền, tránh mua đồ thừa, để dành mua thứ thích)",
+                text: "Giúp quản lý tiền, tránh mua thứ không cần thiết và để dành mua món đồ thật sự muốn."
+              },
+              {
+                label: "Chốt giá trị lâu dài (a good habit that will benefit them)",
+                text: "Đó là một thói quen tốt sẽ mang lại lợi ích cho các em trong tương lai."
+              }
+            ],
+            modelAnswer:
+              "<strong>Yes, definitely</strong>. Children should <strong>learn to save money</strong> <strong>when they're young</strong>. It helps them <strong>manage their money</strong> and <strong>avoid buying unnecessary things</strong>. They can also <strong>save up for</strong> things they really want. I think this is a <strong>good habit</strong> that will <strong>benefit them in the future</strong>.",
+            vocab: [
+              {
+                word: "yes, definitely",
+                ipa: "/jes ˈdefɪnətli/",
+                pos: "phr.",
+                meaning: "vâng, chắc chắn rồi",
+                example: "<strong>Yes, definitely</strong>, saving is an essential life skill."
+              },
+              {
+                word: "learn to save money",
+                ipa: "/lɜːrn tuː seɪv ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "học cách tiết kiệm tiền",
+                example: "Parents should help kids <strong>learn to save money</strong> step by step."
+              },
+              {
+                word: "when they're young",
+                ipa: "/wen ðer jʌŋ/",
+                pos: "phr.",
+                meaning: "khi các em còn nhỏ",
+                example: "Good habits are easier to build <strong>when they're young</strong>."
+              },
+              {
+                word: "manage their money",
+                ipa: "/ˈmænɪdʒ ðer ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "quản lý tiền bạc của mình",
+                example: "Having a piggy bank teaches kids how to <strong>manage their money</strong>."
+              },
+              {
+                word: "avoid buying unnecessary things",
+                ipa: "/əˈvɔɪd ˈbaɪɪŋ ʌnˈnesəseri θɪŋz/",
+                pos: "v. phr.",
+                meaning: "tránh mua những thứ không cần thiết",
+                example: "Thinking before spending helps kids <strong>avoid buying unnecessary things</strong>."
+              },
+              {
+                word: "save up for",
+                ipa: "/seɪv ʌp fɔːr/",
+                pos: "phr. v.",
+                meaning: "tiết kiệm dần để mua",
+                example: "Children feel proud when they <strong>save up for</strong> a new bicycle."
+              },
+              {
+                word: "good habit",
+                ipa: "/ɡʊd ˈhæbɪt/",
+                pos: "n. phr.",
+                meaning: "một thói quen tốt",
+                example: "Putting aside pocket money every week is a <strong>good habit</strong>."
+              },
+              {
+                word: "benefit them in the future",
+                ipa: "/ˈbenɪfɪt ðem ɪn ðə ˈfjuːtʃər/",
+                pos: "v. phr.",
+                meaning: "mang lại lợi ích cho họ trong tương lai",
+                example: "Learning patience early will <strong>benefit them in the future</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (from an early age + develop good financial habits)",
+                text: "Trẻ em nên học cách tiết kiệm từ sớm vì điều đó giúp hình thành thói quen tài chính tốt."
+              },
+              {
+                label: "R2 (3 kỹ năng cụ thể: manage money, avoid unnecessary spending, save up)",
+                text: "Các em học được cách quản lý tiền, tránh chi tiêu không cần thiết và để dành cho những thứ thật sự muốn."
+              },
+              {
+                label: "Chốt nâng cao (More importantly + responsible with money)",
+                text: "Quan trọng hơn, điều này dạy trẻ có trách nhiệm hơn với tiền bạc và hiểu tầm quan trọng của việc tiết kiệm cho tương lai."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think children should learn how to save money <strong>from an early age</strong> because it helps them <strong>develop good financial habits</strong>. They can learn how to manage their money, <strong>avoid unnecessary spending</strong> and <strong>save up for</strong> things they really want. <strong>More importantly</strong>, this teaches them to be <strong>more responsible with money</strong> and <strong>understand the importance of</strong> <strong>saving for the future</strong>.",
+            vocab: [
+              {
+                word: "from an early age",
+                ipa: "/frʌm ən ˈɜːrli eɪdʒ/",
+                pos: "adv. phr.",
+                meaning: "từ khi còn nhỏ, từ độ tuổi rất sớm",
+                example: "Kids should learn basic money skills <strong>from an early age</strong>."
+              },
+              {
+                word: "develop good financial habits",
+                ipa: "/dɪˈveləp ɡʊd faɪˈnænʃl ˈhæbɪts/",
+                pos: "v. phr.",
+                meaning: "hình thành các thói quen tài chính tốt",
+                example: "Tracking pocket money helps children <strong>develop good financial habits</strong>."
+              },
+              {
+                word: "avoid unnecessary spending",
+                ipa: "/əˈvɔɪd ʌnˈnesəseri ˈspendɪŋ/",
+                pos: "v. phr.",
+                meaning: "tránh chi tiêu không cần thiết",
+                example: "Setting a weekly limit helps everyone <strong>avoid unnecessary spending</strong>."
+              },
+              {
+                word: "save up for",
+                ipa: "/seɪv ʌp fɔːr/",
+                pos: "phr. v.",
+                meaning: "dành dụm, tích góp để mua",
+                example: "Learning to <strong>save up for</strong> big goals builds patience."
+              },
+              {
+                word: "more importantly",
+                ipa: "/mɔːr ɪmˈpɔːrtntli/",
+                pos: "adv. phr.",
+                meaning: "quan trọng hơn là",
+                example: "<strong>More importantly</strong>, children learn to appreciate their parents' hard work."
+              },
+              {
+                word: "more responsible with money",
+                ipa: "/mɔːr rɪˈspɒnsəbl wɪð ˈmʌni/",
+                pos: "adj. phr.",
+                meaning: "có trách nhiệm hơn với tiền bạc",
+                example: "Managing a small allowance makes teenagers <strong>more responsible with money</strong>."
+              },
+              {
+                word: "understand the importance of",
+                ipa: "/ˌʌndərˈstænd ði ɪmˈpɔːrtns ʌv/",
+                pos: "v. phr.",
+                meaning: "hiểu được tầm quan trọng của",
+                example: "Early lessons help kids <strong>understand the importance of</strong> planning ahead."
+              },
+              {
+                word: "saving for the future",
+                ipa: "/ˈseɪvɪŋ fɔːr ðə ˈfjuːtʃər/",
+                pos: "n. phr.",
+                meaning: "việc tiết kiệm cho tương lai",
+                example: "<strong>Saving for the future</strong> prepares young people for adulthood."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -8849,7 +9813,7 @@ window.PART1_TOPIC_GROUPS = [
 })();
 
 // ============================================================================
-// CÂU CHUYỆN TIẾNG VIỆT ("II. CÁCH TRẢ LỜI") — NHÓM 01, NHÓM 02 & NHÓM 03 (13 CHỦ ĐỀ · 78 BÀI)
+// CÂU CHUYỆN TIẾNG VIỆT ("II. CÁCH TRẢ LỜI") — TRỌN BỘ NHÓM 01, NHÓM 02 & NHÓM 03 (16 CHỦ ĐỀ · 96 BÀI)
 // ============================================================================
 window.PART1_VIETNAMESE_STORIES = {
   // 01. TRAVELLING
@@ -9274,6 +10238,44 @@ window.PART1_VIETNAMESE_STORIES = {
     ]
   },
 
+  // 08. ADVERTISING
+  ads_q1: {
+    b1: [
+      { tag: "trả lời", text: "Có, khá thường xuyên. Tôi thấy quảng cáo hầu như mỗi ngày, đặc biệt là khi dùng mạng xã hội hoặc xem video trực tuyến." },
+      { tag: "cảm nhận", text: "Một vài quảng cáo khá thú vị, nhưng nhiều cái khác lại gây khó chịu vì chúng xuất hiện quá thường xuyên." },
+      { tag: "cách xử lý", text: "Đôi khi tôi chỉ bấm bỏ qua chúng." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi bắt gặp quảng cáo ở hầu khắp mọi nơi, đặc biệt là trên các nền tảng mạng xã hội như Facebook, TikTok và YouTube." },
+      { tag: "mặt tích cực", text: "Một vài quảng cáo thu hút sự chú ý của tôi vì chúng giới thiệu những sản phẩm thú vị hoặc ưu đãi giảm giá đặc biệt." },
+      { tag: "tương phản", text: "Tuy nhiên, đôi khi tôi thấy chúng khá phiền phức vì chúng làm gián đoạn các video tôi đang xem." }
+    ]
+  },
+  ads_q2: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thường thấy quảng cáo trên mạng xã hội, đặc biệt là Facebook và TikTok." },
+      { tag: "thêm ý", text: "Tôi cũng thấy chúng khi xem video trên YouTube hoặc khi đi dạo quanh các trung tâm thương mại." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi chủ yếu thấy quảng cáo trên các nền tảng mạng xã hội và trang web." },
+      { tag: "ví dụ · online", text: "Chẳng hạn, khi xem video YouTube hoặc lướt TikTok, tôi thường thấy quảng cáo quần áo, đồ ăn và các sản phẩm điện tử." },
+      { tag: "thêm ý · ngoài trời", text: "Ngoài ra, thỉnh thoảng tôi cũng thấy những biển quảng cáo lớn dọc theo các con phố hoặc quảng cáo trong trung tâm thương mại." }
+    ]
+  },
+  ads_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ. Tôi nhớ mình từng mua một đôi giày sau khi thấy một quảng cáo trên Facebook." },
+      { tag: "lý do mua", text: "Đôi giày trông rất đẹp và lúc đó lại đang được giảm giá." },
+      { tag: "kết quả", text: "May mắn là chất lượng khá tốt, nên tôi rất hài lòng với món đồ đã mua." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ. Đã có lần tôi mua một chiếc tai nghe sau khi thấy một quảng cáo trên Facebook." },
+      { tag: "lý do hứng thú", text: "Quảng cáo giới thiệu vài tính năng của chúng và đưa ra ưu đãi giảm giá đặc biệt, nên tôi trở nên hứng thú với sản phẩm." },
+      { tag: "kiểm chứng", text: "Sau khi xem qua vài đánh giá của khách hàng, tôi quyết định mua chúng." },
+      { tag: "kết quả", text: "May mắn là chúng hoạt động khá tốt, nên tôi không hề hối hận về quyết định của mình." }
+    ]
+  },
+
   // 12. SHOPPING
   shopping_q1: {
     b1: [
@@ -9398,6 +10400,92 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "ví dụ 1", text: "Chẳng hạn, ai đó thường mặc áo sơ mi và quần tây có thể trông khá nghiêm túc hoặc chuyên nghiệp." },
       { tag: "tương phản · ví dụ 2", text: "Mặt khác, những người hay mặc trang phục thường ngày lại có vẻ thân thiện và dễ gần hơn." },
       { tag: "góc nhìn cân bằng", text: "Tuy nhiên, tôi không nghĩ chúng ta có thể đánh giá tính cách của ai đó chỉ qua cách họ ăn mặc." }
+    ]
+  },
+
+  // 23. BAGS
+  bags_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thường mang một chiếc ba lô vì tôi có thể bỏ mọi thứ mình cần vào bên trong," },
+      { tag: "ví dụ", text: "chẳng hạn như laptop, sạc, văn phòng phẩm và tài liệu." },
+      { tag: "thương hiệu & ưu điểm", text: "Nó là của Uniqlo, một thương hiệu thời trang nổi tiếng. Tôi rất thích nó vì nó nhẹ, đơn giản và bền." },
+      { tag: "kết luận", text: "Nó rất hữu ích cho các hoạt động hằng ngày của tôi." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thường mang một chiếc ba lô vì nó đủ rộng để chứa mọi thứ tôi cần cho các hoạt động hằng ngày," },
+      { tag: "ví dụ", text: "chẳng hạn như laptop, bộ sạc, văn phòng phẩm và các tài liệu quan trọng." },
+      { tag: "thương hiệu", text: "Chiếc ba lô của tôi là của Uniqlo, một hãng thời trang nổi tiếng." },
+      { tag: "điểm thích nhất", text: "Điều tôi thật sự thích ở nó là nó nhẹ, có thiết kế đơn giản, gọn gàng và khá bền." },
+      { tag: "cảm nhận", text: "Tôi đã dùng nó được một thời gian rồi và thật sự rất hài lòng với nó." }
+    ]
+  },
+  bags_q2: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ." },
+      { tag: "tình huống 1 · đi chợ", text: "Khi tôi đi chợ địa phương, người bán thường bỏ đồ tôi mua vào túi ni-lông." },
+      { tag: "tình huống 2 · siêu thị", text: "Ở siêu thị, thu ngân hay hỏi tôi muốn lấy túi ni-lông hay thùng giấy các-tông." },
+      { tag: "lý do chọn", text: "Tôi thường chọn túi ni-lông vì chúng tiện lợi và dễ xách." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có, khá thường xuyên." },
+      { tag: "tình huống 1 · đi chợ", text: "Khi tôi đi chợ địa phương, các tiểu thương thường bỏ những thứ tôi mua vào túi ni-lông." },
+      { tag: "tình huống 2 · siêu thị", text: "Khi tôi đi siêu thị hoặc trung tâm thương mại, thu ngân hay hỏi liệu tôi có muốn đóng gói đồ đã mua vào túi ni-lông hay thùng các-tông không." },
+      { tag: "lý do chọn", text: "Phần lớn thời gian tôi chọn túi ni-lông vì chúng tiện lợi hơn và dễ mang đi xung quanh hơn." }
+    ]
+  },
+  bags_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Mọi người nên dùng túi tái sử dụng" },
+      { tag: "lý do 1 · môi trường", text: "vì chúng tốt hơn cho môi trường và giúp giảm rác thải nhựa." },
+      { tag: "lý do 2 · tái sử dụng", text: "Chúng ta có thể dùng chúng nhiều lần thay vì vứt đi sau khi mua sắm." },
+      { tag: "thêm ý", text: "Chúng cũng rất bền và có thể đựng được nhiều đồ tạp hóa." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ mọi người nên dùng túi tái sử dụng thay vì túi nhựa" },
+      { tag: "lý do 1 · môi trường", text: "vì chúng thân thiện với môi trường hơn và giúp giảm rác thải nhựa." },
+      { tag: "so sánh", text: "Khác với túi ni-lông, túi tái sử dụng có thể được dùng nhiều lần, nên chúng ta không phải vứt chúng đi sau mỗi lần đi mua sắm." },
+      { tag: "thêm ý", text: "Không chỉ vậy, chúng còn khá bền và có thể chứa được rất nhiều đồ tạp hóa." }
+    ]
+  },
+
+  // 26. SAVING MONEY
+  saving_money_q1: {
+    b1: [
+      { tag: "trả lời", text: "Không, không hẳn vậy." },
+      { tag: "bối cảnh hồi nhỏ", text: "Khi còn nhỏ, bố mẹ chỉ cho tôi một ít tiền tiêu vặt để mua đồ ăn sáng trước khi đi học. Lúc đó tôi chưa thật sự biết cách quản lý hay tiết kiệm tiền." },
+      { tag: "cột mốc thay đổi", text: "Tôi chỉ bắt đầu tiết kiệm tiền khi vào đại học." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Không, không hẳn vậy. Khi còn nhỏ, bố mẹ không thật sự để tôi tự quản lý tiền của mình." },
+      { tag: "chi tiết hồi nhỏ", text: "Họ chỉ cho tôi một khoản tiền tiêu vặt nhỏ để mua đồ ăn sáng trước giờ học. Ở độ tuổi đó, tôi chưa thật sự nhận thức được tầm quan trọng của việc quản lý tiền hay tiết kiệm cho tương lai." },
+      { tag: "cột mốc thay đổi", text: "Mãi cho đến khi bắt đầu học đại học, tôi mới bắt đầu tiết kiệm tiền và tự quản lý chi tiêu của mình." }
+    ]
+  },
+  saving_money_q2: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thường tiết kiệm tiền để mua những thứ mình muốn." },
+      { tag: "ví dụ năm ngoái", text: "Chẳng hạn, năm ngoái tôi muốn mua một chiếc smartphone mới, nên tôi đã tiết kiệm tiền và nhận một công việc làm thêm để kiếm thêm thu nhập. Cuối cùng tôi đã có đủ tiền mua chiếc điện thoại mình thích." },
+      { tag: "thêm ý hiện tại", text: "Tôi cũng tiết kiệm một ít tiền cho tương lai phòng khi cần đến." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thường tiết kiệm tiền cho các chi phí cá nhân hoặc những món đồ mình muốn mua." },
+      { tag: "ví dụ năm ngoái", text: "Chẳng hạn, năm ngoái tôi rất muốn mua một chiếc smartphone mới, nên tôi đã cố tiết kiệm nhiều tiền nhất có thể và thậm chí đi làm thêm để kiếm thêm tiền." },
+      { tag: "kết quả", text: "Cuối cùng thì tôi cũng có đủ khả năng mua chiếc điện thoại mình thật sự thích." },
+      { tag: "thêm ý hiện tại", text: "Bên cạnh đó, tôi cũng cố gắng để dành riêng một khoản tiền phòng khi cần trong tương lai." }
+    ]
+  },
+  saving_money_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Trẻ em nên học cách tiết kiệm tiền từ khi còn nhỏ." },
+      { tag: "lợi ích 1", text: "Điều đó giúp các em biết quản lý tiền và tránh mua những thứ không cần thiết." },
+      { tag: "lợi ích 2", text: "Các em cũng có thể để dành tiền cho những món mình thật sự muốn." },
+      { tag: "kết luận", text: "Tôi nghĩ đây là một thói quen tốt sẽ mang lại lợi ích cho các em trong tương lai." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ trẻ em nên học cách tiết kiệm tiền từ nhỏ" },
+      { tag: "lý do chính", text: "vì điều đó giúp các em hình thành những thói quen tài chính tốt." },
+      { tag: "kỹ năng cụ thể", text: "Các em có thể học cách quản lý tiền bạc, tránh chi tiêu không cần thiết và tích góp cho những thứ mình thật sự muốn." },
+      { tag: "kết luận", text: "Quan trọng hơn, điều này dạy các em có trách nhiệm hơn với tiền bạc và hiểu được tầm quan trọng của việc tiết kiệm cho tương lai." }
     ]
   }
 };
