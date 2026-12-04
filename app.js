@@ -3790,10 +3790,10 @@
                 ? `
                 <section class="guide-section">
                   <div class="guide-section-header">
-                    <h2 class="guide-section-title">II. Cách trả lời</h2>
+                    <h2 class="guide-section-title">II. Gợi ý lập luận</h2>
                     ${
                       Array.isArray(levelData.vietnameseStory) && levelData.vietnameseStory.length > 0
-                        ? `<span style="font-size:11.5px;color:#71717A;">Tập dịch câu chuyện sang tiếng Anh theo từng ý</span>`
+                        ? `<span style="font-size:11.5px;color:#71717A;">Câu chuyện của em là gì?</span>`
                         : ""
                     }
                   </div>
