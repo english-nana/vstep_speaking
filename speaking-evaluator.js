@@ -63,6 +63,8 @@
     "minutes", "preparing", "skip", "concentrate", "concentrating", "miss", "classes", "studies", "cup", "outside",
     "balanced", "diet", "fruit", "vegetables", "healthy", "takeaway", "home-cooked", "proper", "teenagers",
     "maintain", "maintaining", "nutrition", "adults", "challenge", "altogether", "improve", "eating", "dinner",
+    "cook", "cooking", "cooked", "dish", "fried", "eggs", "egg", "ingredients", "oil", "frying", "pan", "crack",
+    "fry", "heat", "medium", "taste", "tastes", "rice", "skill", "healthily", "rely", "health",
     "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
@@ -170,7 +172,7 @@
     "beautiful", "beaches", "mountains", "spending", "enjoying", "outdoors",
     "walking", "animals", "monkeys", "elephants", "giraffes", "interesting", "children",
     "wearing", "looking", "expensive", "important", "comfortable", "trousers", "friendly", "serious", "clothes", "confident", "situation", "someone",
-    "shopping", "throwing", "healthy", "difficult", "university", "teenagers", "they're"
+    "shopping", "throwing", "healthy", "difficult", "university", "teenagers", "they're", "cooking", "themselves"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -236,6 +238,8 @@
     "skip breakfast altogether", "buy some takeaway food", "enjoy a proper meal",
     "living situation", "maintain a balanced diet", "care about their nutrition", "live independently",
     "too busy to prepare", "a real challenge",
+    "prepare home-cooked meals", "all i have to do is", "heat a little cooking oil", "over medium heat",
+    "essential life skill", "rely on takeaway food", "look after my health", "maintain a healthy lifestyle",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",

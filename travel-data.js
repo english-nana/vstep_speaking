@@ -2112,7 +2112,7 @@ window.SPEAKING_TOPICS = [
         prompt: "Do you use any AI applications?",
         analysis: {
           questionType: "Câu hỏi Yes/No về thói quen sử dụng ('Do you use any...'). Khẳng định rõ ràng rồi nêu ứng dụng cụ thể, lý do và ví dụ cách dùng.",
-          tense: "Hiện tại đơn ('Yes, of course. I use...' hoặc 'Yes, definitely. I mainly use...').",
+          tense: "Hiện tại đơn ('Yes, definitely. I use...' hoặc 'Yes, definitely. I mainly use...').",
           length: "3–4 câu ngắn gọn (B1 ~36 từ | B2 ~50 từ), gắn với tình huống học tiếng Anh và công việc hằng ngày."
         },
         pitfalls: [
@@ -2125,7 +2125,7 @@ window.SPEAKING_TOPICS = [
             strategy: [
               {
                 label: "A (Khẳng định + Ứng dụng quen thuộc)",
-                text: "Mở đầu tự nhiên và nêu tần suất dùng ChatGPT: Yes, of course. I use AI applications like ChatGPT almost every day."
+                text: "Mở đầu tự nhiên và nêu tần suất dùng ChatGPT: Yes, definitely. I use AI applications like ChatGPT almost every day."
               },
               {
                 label: "R (Đánh giá chung)",
@@ -2137,7 +2137,7 @@ window.SPEAKING_TOPICS = [
               }
             ],
             modelAnswer:
-              "Yes, of course. I use <strong>AI applications</strong> like ChatGPT <strong>almost every day</strong>. I think it is very <strong>useful</strong> and <strong>easy to use</strong>. I use it to ask anything I want and <strong>help me with my study</strong>.",
+              "Yes, definitely. I use <strong>AI applications</strong> like ChatGPT <strong>almost every day</strong>. I think it is very <strong>useful</strong> and <strong>easy to use</strong>. I use it to ask anything I want and <strong>help me with my study</strong>.",
             vocab: [
               {
                 word: "AI applications",
@@ -2182,11 +2182,11 @@ window.SPEAKING_TOPICS = [
                 example: "You can <strong>ask anything</strong> you want and get a quick reply."
               },
               {
-                word: "yes, of course",
-                ipa: "/jes əv kɔːrs/",
+                word: "yes, definitely",
+                ipa: "/jes ˈdefɪnətli/",
                 pos: "phr.",
-                meaning: "vâng, tất nhiên rồi",
-                example: "<strong>Yes, of course</strong>, I use helpful study apps every day."
+                meaning: "vâng, chắc chắn rồi",
+                example: "<strong>Yes, definitely</strong>, I use helpful study apps every day."
               },
               {
                 word: "like ChatGPT",
@@ -2463,7 +2463,7 @@ window.SPEAKING_TOPICS = [
             strategy: [
               {
                 label: "A + R (Khẳng định + Lý do tiện lợi)",
-                text: "Yes, of course. AI is very popular in my country because it is so convenient."
+                text: "Yes, definitely. AI is very popular in my country because it is so convenient."
               },
               {
                 label: "Mở rộng phạm vi sử dụng",
@@ -2475,7 +2475,7 @@ window.SPEAKING_TOPICS = [
               }
             ],
             modelAnswer:
-              "Yes, of course. AI is <strong>very popular</strong> in my country because it is <strong>so convenient</strong>. People use AI for their work, study and even <strong>daily problems</strong>. For example, I often use ChatGPT or Gemini to <strong>explain difficult lessons</strong> or help me <strong>do homework</strong>.",
+              "Yes, definitely. AI is <strong>very popular</strong> in my country because it is <strong>so convenient</strong>. People use AI for their work, study and even <strong>daily problems</strong>. For example, I often use ChatGPT or Gemini to <strong>explain difficult lessons</strong> or help me <strong>do homework</strong>.",
             vocab: [
               {
                 word: "very popular",
@@ -2634,7 +2634,7 @@ window.SPEAKING_TOPICS = [
         prompt: "Do you use a mobile phone? Why?",
         analysis: {
           questionType: "Câu hỏi Yes/No kèm lý do ('Do you use... Why?'). Khẳng định tần suất sử dụng mỗi ngày rồi nêu các công dụng chính.",
-          tense: "Hiện tại đơn ('Yes, of course. I use...' hoặc 'Yes, definitely. I use... on a daily basis').",
+          tense: "Hiện tại đơn ('Yes, definitely. I use...' hoặc 'Yes, definitely. I use... on a daily basis').",
           length: "2–4 câu mạch lạc (B1 ~39 từ | B2 ~58 từ), nêu đủ lợi ích liên lạc, học tập và giải trí."
         },
         pitfalls: [
@@ -2647,7 +2647,7 @@ window.SPEAKING_TOPICS = [
             strategy: [
               {
                 label: "A + R (Khẳng định + Giữ liên lạc)",
-                text: "Yes, of course. I use my mobile phone every day because it helps me stay in touch with my family and friends."
+                text: "Yes, definitely. I use my mobile phone every day because it helps me stay in touch with my family and friends."
               },
               {
                 label: "Mở rộng công dụng (tìm thông tin, học tiếng Anh)",
@@ -2659,7 +2659,7 @@ window.SPEAKING_TOPICS = [
               }
             ],
             modelAnswer:
-              "Yes, of course. I use my mobile phone <strong>every day</strong> because it helps me <strong>stay in touch</strong> with my family and friends. I can also use it to <strong>search for information</strong>, <strong>study English</strong>, and <strong>relax after a long day</strong>.",
+              "Yes, definitely. I use my mobile phone <strong>every day</strong> because it helps me <strong>stay in touch</strong> with my family and friends. I can also use it to <strong>search for information</strong>, <strong>study English</strong>, and <strong>relax after a long day</strong>.",
             vocab: [
               {
                 word: "stay in touch",
@@ -10614,31 +10614,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Nấu ăn",
     description: "Luyện 3 câu hỏi về thói quen nấu ăn ở nhà, món ăn nấu ngon nhất và việc người trẻ nên học nấu ăn.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "cooking_q1",
         num: 1,
         prompt: "Do you often cook at home? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tần suất Yes/No kèm lý do ('Do you often cook at home? Why or why not?'). Trả lời thực tế 'Yes, but not very often', giải thích do bận học nên hay ăn ngoài/mua đồ mang về, rồi chốt cố gắng nấu khi có thời gian rảnh.",
+          tense: "Hiện tại đơn diễn tả thói quen hằng ngày ('eat out', 'buy', 'don't have', 'try to cook / prepare').",
+          length: "3–4 câu mạch lạc (B1 ~45 từ | B2 ~49 từ), tái sử dụng mượt chuỗi cụm từ chủ đề Chế độ ăn cân bằng ('busy with my studies', 'eat out with my friends', 'takeaway food', 'home-cooked meals')."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'often' (/ˈɔːfn/ — âm 't' thường câm), 'studies' (/ˈstʌdiz/), 'takeaway' (/ˈteɪkəweɪ/), 'prepare' (/prɪˈper/ — nhấn âm 2) và 'whenever' (/wenˈevər/).",
+          "Ngữ pháp: 'time' là danh từ không đếm được nên dùng 'don't have much time to + V' (tránh 'many time'); 'takeaway food' cũng không đếm được nên dùng 'buy takeaway food / buy some takeaway food' (không dùng 'a takeaway food').",
+          "Ngữ pháp: Dùng 'try to + V nguyên mẫu' ('try to cook at home', 'try to prepare my own meals') và giữ Hiện tại đơn sau 'when / whenever'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Trả lời thực tế - Yes, but not very often)",
+                text: "Yes, but not very often."
+              },
+              {
+                label: "R (busy with studies → eat out / buy takeaway food, don't have much time)",
+                text: "Thường bận học nên hay đi ăn ngoài với bạn hoặc mua đồ ăn mang về, không có nhiều thời gian nấu ở nhà."
+              },
+              {
+                label: "Ngoại lệ tích cực (However, when I have more free time → prepare my own meals)",
+                text: "Tuy nhiên, khi có nhiều thời gian rảnh hơn thì vẫn cố gắng tự chuẩn bị bữa ăn."
+              }
+            ],
+            modelAnswer:
+              "Yes, but <strong>not very often</strong>. I'm usually <strong>busy with my studies</strong>, so I often <strong>eat out with my friends</strong> or <strong>buy takeaway food</strong>. I don't have <strong>much time</strong> to <strong>cook at home</strong>. However, when I have <strong>more free time</strong>, I try to <strong>prepare my own meals</strong>.",
+            vocab: [
+              {
+                word: "not very often",
+                ipa: "/nɒt ˈveri ˈɔːfn/",
+                pos: "adv. phr.",
+                meaning: "không thường xuyên lắm",
+                example: "I know how to cook, but <strong>not very often</strong> during exam week."
+              },
+              {
+                word: "busy with my studies",
+                ipa: "/ˈbɪzi wɪð maɪ ˈstʌdiz/",
+                pos: "adj. phr.",
+                meaning: "bận rộn với việc học",
+                example: "I'm usually <strong>busy with my studies</strong> from Monday to Friday."
+              },
+              {
+                word: "eat out with my friends",
+                ipa: "/iːt aʊt wɪð maɪ frendz/",
+                pos: "v. phr.",
+                meaning: "đi ăn ngoài cùng bạn bè",
+                example: "After class, I often <strong>eat out with my friends</strong> near school."
+              },
+              {
+                word: "buy takeaway food",
+                ipa: "/baɪ ˈteɪkəweɪ fuːd/",
+                pos: "v. phr.",
+                meaning: "mua đồ ăn mang về",
+                example: "When I feel tired, I just <strong>buy takeaway food</strong> on my way home."
+              },
+              {
+                word: "much time",
+                ipa: "/mʌtʃ taɪm/",
+                pos: "n. phr.",
+                meaning: "nhiều thời gian",
+                example: "Students don't have <strong>much time</strong> to go to the market every day."
+              },
+              {
+                word: "cook at home",
+                ipa: "/kʊk æt hoʊm/",
+                pos: "v. phr.",
+                meaning: "nấu ăn ở nhà",
+                example: "My parents prefer to <strong>cook at home</strong> to save money."
+              },
+              {
+                word: "more free time",
+                ipa: "/mɔːr friː taɪm/",
+                pos: "n. phr.",
+                meaning: "nhiều thời gian rảnh hơn",
+                example: "At weekends, I have <strong>more free time</strong> to try new recipes."
+              },
+              {
+                word: "prepare my own meals",
+                ipa: "/prɪˈper maɪ oʊn miːlz/",
+                pos: "v. phr.",
+                meaning: "tự chuẩn bị các bữa ăn của mình",
+                example: "I like to <strong>prepare my own meals</strong> because it feels healthier."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Yes, but not very often)",
+                text: "Có nấu nhưng không thường xuyên lắm."
+              },
+              {
+                label: "R (Most of the time + eat out / takeaway food + busy with studies + home-cooked meals)",
+                text: "Phần lớn thời gian hay ăn ngoài cùng bạn hoặc mua đồ mang về vì thường khá bận học và không có nhiều thời gian nấu cơm nhà."
+              },
+              {
+                label: "Ngoại lệ (However, whenever I have free time → try to cook at home)",
+                text: "Tuy nhiên, bất cứ khi nào có thời gian rảnh thì vẫn cố gắng tự nấu ăn ở nhà."
+              }
+            ],
+            modelAnswer:
+              "Yes, but not very often. <strong>Most of the time</strong>, I eat out with my friends or <strong>buy some takeaway food</strong> because I'm usually <strong>quite busy with my studies</strong> and don't have <strong>much time to prepare</strong> <strong>home-cooked meals</strong>. However, <strong>whenever I have free time</strong>, I <strong>try to cook at home</strong>.",
+            vocab: [
+              {
+                word: "most of the time",
+                ipa: "/moʊst əv ðə taɪm/",
+                pos: "adv. phr.",
+                meaning: "phần lớn thời gian, hầu hết các ngày",
+                example: "<strong>Most of the time</strong>, I grab a quick meal between classes."
+              },
+              {
+                word: "buy some takeaway food",
+                ipa: "/baɪ sʌm ˈteɪkəweɪ fuːd/",
+                pos: "v. phr.",
+                meaning: "mua ít đồ ăn mang về",
+                example: "It's convenient to <strong>buy some takeaway food</strong> after a late class."
+              },
+              {
+                word: "quite busy with my studies",
+                ipa: "/kwaɪt ˈbɪzi wɪð maɪ ˈstʌdiz/",
+                pos: "adj. phr.",
+                meaning: "khá bận rộn với việc học",
+                example: "I'm usually <strong>quite busy with my studies</strong> during exam season."
+              },
+              {
+                word: "much time to prepare",
+                ipa: "/mʌtʃ taɪm tuː prɪˈper/",
+                pos: "n. phr.",
+                meaning: "nhiều thời gian để chuẩn bị",
+                example: "On weekdays, I don't have <strong>much time to prepare</strong> dinner."
+              },
+              {
+                word: "prepare home-cooked meals",
+                ipa: "/prɪˈper ˌhoʊm kʊkt miːlz/",
+                pos: "v. phr.",
+                meaning: "chuẩn bị những bữa cơm nhà",
+                example: "On Sundays, I enjoy going to the market to <strong>prepare home-cooked meals</strong>."
+              },
+              {
+                word: "home-cooked meals",
+                ipa: "/ˌhoʊm kʊkt miːlz/",
+                pos: "n. phr.",
+                meaning: "những bữa cơm nhà tự nấu",
+                example: "I miss my mom's warm <strong>home-cooked meals</strong> when I study far away."
+              },
+              {
+                word: "whenever I have free time",
+                ipa: "/wenˈevər aɪ hæv friː taɪm/",
+                pos: "phr.",
+                meaning: "bất cứ khi nào tôi có thời gian rảnh",
+                example: "<strong>Whenever I have free time</strong>, I practice cooking simple Vietnamese dishes."
+              },
+              {
+                word: "try to cook at home",
+                ipa: "/traɪ tuː kʊk æt hoʊm/",
+                pos: "v. phr.",
+                meaning: "cố gắng nấu ăn ở nhà",
+                example: "To save money and eat better, I always <strong>try to cook at home</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "cooking_q2",
         num: 2,
         prompt: "What dish can you cook best?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi mô tả món ăn sở trường ('What dish can you cook best?'). Chọn ngay món đơn giản, ai cũng mô tả được (trứng chiên - fried eggs), nêu lý do dễ làm, mô tả 3 bước chế biến ngắn gọn rồi chốt hương vị thơm ngon.",
+          tense: "Hiện tại đơn diễn tả quy trình nấu ăn và cảm nhận chung ('are', 'put / heat', 'crack', 'fry', 'tastes').",
+          length: "3–4 câu mạch lạc (B1 ~48 từ | B2 ~55 từ), cấu trúc 'All I have to do is + V' và cụm bếp núc tự nhiên ('heat a little cooking oil', 'over medium heat') ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'fried' (/fraɪd/ — đuôi /d/), 'ingredients' (/ɪnˈɡriːdiənts/ — nhấn âm 2), 'heat' (/hiːt/ — nguyên âm dài /iː/, tránh nhầm 'hit') và 'delicious' (/dɪˈlɪʃəs/).",
+          "Ngữ pháp: Sau 'Although' KHÔNG dùng thêm 'but' trong cùng câu ('Although it's a very simple dish, it tastes really good', tránh 'Although..., but...').",
+          "Ngữ pháp: Chú ý hòa hợp số ít/số nhiều ('fried eggs ... they're easy to make', 'an egg ... fry it until it's cooked', 'it tastes really good') và dùng 'a little' trước danh từ không đếm được 'cooking oil'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (I'd say fried eggs + very easy to make)",
+                text: "I'd say fried eggs because they're very easy to make."
+              },
+              {
+                label: "Cách làm 3 bước (put oil → crack an egg → fry until cooked)",
+                text: "Chỉ cần cho ít dầu ăn vào chảo, đập trứng vào rồi chiên cho đến khi chín."
+              },
+              {
+                label: "Hương vị & cách ăn (Although simple → delicious, have with rice)",
+                text: "Dù đơn giản nhưng ăn rất ngon, thường ăn kèm với cơm."
+              }
+            ],
+            modelAnswer:
+              "I'd say <strong>fried eggs</strong> because they're <strong>very easy to make</strong>. I just put some <strong>cooking oil</strong> in a <strong>frying pan</strong>, <strong>crack an egg</strong> into it and fry it <strong>until it's cooked</strong>. Although they're <strong>simple to make</strong>, they <strong>taste really delicious</strong>. I often have them with rice.",
+            vocab: [
+              {
+                word: "fried eggs",
+                ipa: "/fraɪd eɡz/",
+                pos: "n. phr.",
+                meaning: "trứng chiên / trứng ốp la",
+                example: "<strong>Fried eggs</strong> are one of the quickest dishes for students."
+              },
+              {
+                word: "very easy to make",
+                ipa: "/ˈveri ˈiːzi tuː meɪk/",
+                pos: "adj. phr.",
+                meaning: "rất dễ làm",
+                example: "Omelettes and boiled vegetables are <strong>very easy to make</strong>."
+              },
+              {
+                word: "cooking oil",
+                ipa: "/ˈkʊkɪŋ ɔɪl/",
+                pos: "n. phr.",
+                meaning: "dầu ăn",
+                example: "Don't pour too much <strong>cooking oil</strong> into the pan."
+              },
+              {
+                word: "frying pan",
+                ipa: "/ˈfraɪɪŋ pæn/",
+                pos: "n. phr.",
+                meaning: "chảo chiên / chảo rán",
+                example: "Every student dorm room needs a small <strong>frying pan</strong>."
+              },
+              {
+                word: "crack an egg",
+                ipa: "/kræk ən eɡ/",
+                pos: "v. phr.",
+                meaning: "đập một quả trứng",
+                example: "Carefully <strong>crack an egg</strong> into the pan once the oil is warm."
+              },
+              {
+                word: "until it's cooked",
+                ipa: "/ənˈtɪl ɪts kʊkt/",
+                pos: "phr.",
+                meaning: "cho đến khi nó chín",
+                example: "Stir the meat for a few minutes <strong>until it's cooked</strong>."
+              },
+              {
+                word: "simple to make",
+                ipa: "/ˈsɪmpl tuː meɪk/",
+                pos: "adj. phr.",
+                meaning: "đơn giản để làm",
+                example: "Noodle soup is <strong>simple to make</strong> when you're hungry at night."
+              },
+              {
+                word: "taste really delicious",
+                ipa: "/teɪst ˈriːəli dɪˈlɪʃəs/",
+                pos: "v. phr.",
+                meaning: "có vị rất ngon",
+                example: "Freshly fried eggs with soy sauce <strong>taste really delicious</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (fried eggs + really easy to make + don't need many ingredients)",
+                text: "Chọn trứng chiên vì rất dễ làm và không cần nhiều nguyên liệu."
+              },
+              {
+                label: "Quy trình (All I have to do is heat oil → crack an egg → fry over medium heat)",
+                text: "Chỉ cần đun nóng ít dầu ăn trong chảo, đập trứng vào rồi chiên lửa vừa đến khi chín."
+              },
+              {
+                label: "Cảm nhận (Although it's a very simple dish, it tastes really good)",
+                text: "Dù là món rất đơn giản nhưng hương vị thật sự rất ngon."
+              }
+            ],
+            modelAnswer:
+              "I'd say fried eggs because they're <strong>really easy to make</strong>, and you <strong>don't need many ingredients</strong>. <strong>All I have to do is</strong> <strong>heat a little cooking oil</strong> in a frying pan, crack an egg into it and fry it <strong>over medium heat</strong> until it's cooked. Although it's a very <strong>simple dish</strong>, it <strong>tastes really good</strong>.",
+            vocab: [
+              {
+                word: "really easy to make",
+                ipa: "/ˈriːəli ˈiːzi tuː meɪk/",
+                pos: "adj. phr.",
+                meaning: "thật sự rất dễ làm",
+                example: "Stir-fried noodles are <strong>really easy to make</strong> in ten minutes."
+              },
+              {
+                word: "don't need many ingredients",
+                ipa: "/doʊnt niːd ˈmeni ɪnˈɡriːdiənts/",
+                pos: "v. phr.",
+                meaning: "không cần nhiều nguyên liệu",
+                example: "I love quick recipes when you <strong>don't need many ingredients</strong>."
+              },
+              {
+                word: "ingredients",
+                ipa: "/ɪnˈɡriːdiənts/",
+                pos: "n.",
+                meaning: "nguyên liệu nấu ăn",
+                example: "You only need a few basic <strong>ingredients</strong> to cook this meal."
+              },
+              {
+                word: "all I have to do is",
+                ipa: "/ɔːl aɪ hæv tuː duː ɪz/",
+                pos: "phr.",
+                meaning: "tất cả những gì tôi phải làm là",
+                example: "<strong>All I have to do is</strong> wash the vegetables and boil some water."
+              },
+              {
+                word: "heat a little cooking oil",
+                ipa: "/hiːt ə ˈlɪtl ˈkʊkɪŋ ɔɪl/",
+                pos: "v. phr.",
+                meaning: "làm nóng một chút dầu ăn",
+                example: "First, <strong>heat a little cooking oil</strong> before adding the garlic."
+              },
+              {
+                word: "over medium heat",
+                ipa: "/ˈoʊvər ˈmiːdiəm hiːt/",
+                pos: "adv. phr.",
+                meaning: "trên lửa vừa",
+                example: "Fry the fish <strong>over medium heat</strong> so it doesn't burn."
+              },
+              {
+                word: "simple dish",
+                ipa: "/ˈsɪmpl dɪʃ/",
+                pos: "n. phr.",
+                meaning: "món ăn đơn giản",
+                example: "Tomato egg soup is a <strong>simple dish</strong> that everyone loves."
+              },
+              {
+                word: "tastes really good",
+                ipa: "/teɪsts ˈriːəli ɡʊd/",
+                pos: "v. phr.",
+                meaning: "ăn rất ngon / vị rất tuyệt",
+                example: "Even with just a little salt, it <strong>tastes really good</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "cooking_q3",
         num: 3,
         prompt: "Do you think young people should learn how to cook? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think young people should learn how to cook? Why?'). Đồng tình dứt khoát ('Yes, definitely'), nhấn mạnh đây là kỹ năng sống thiết yếu khi sống tự lập, rồi lấy ví dụ bản thân là sinh viên đại học.",
+          tense: "Hiện tại đơn kết hợp câu điều kiện loại 1 ('If you know how to cook, you can...') để trình bày lợi ích thực tế.",
+          length: "4–5 câu mạch lạc (B1 ~48 từ | B2 ~85 từ), tái sử dụng mượt cụm từ 'live independently', 'university student', 'takeaway food' từ chủ đề Chế độ ăn cân bằng."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'essential' (/ɪˈsenʃl/ — nhấn âm 2), 'independently' (/ˌɪndɪˈpendəntli/), 'healthily' (/ˈhelθɪli/) và 'lifestyle' (/ˈlaɪfstaɪl/).",
+          "Ngữ pháp: Phân biệt 'allow + O + to V' ('allows me to prepare my own meals', có 'to') với 'help + O + V nguyên mẫu' ('helps young people take care of themselves'); dùng trạng từ 'healthily' sau động từ 'eat' ('eat more healthily').",
+          "Ngữ pháp: Nhớ giới từ 'on' sau 'rely' ('rely on takeaway food all the time') và giới từ 'after' trong 'look after my health'; dùng đại từ phản thân khớp chủ ngữ ('young people → themselves', 'you → yourself')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R1 (Yes, definitely + important life skill)",
+                text: "Yes, definitely. Nấu ăn là một kỹ năng sống quan trọng."
+              },
+              {
+                label: "R2 (take care of themselves + live independently)",
+                text: "Giúp người trẻ tự chăm sóc bản thân, đặc biệt là khi sống tự lập."
+              },
+              {
+                label: "E + Kết quả (university student + simple dishes → eat more healthily)",
+                text: "Ví dụ bản thân là sinh viên biết nấu vài món đơn giản nên tự chuẩn bị bữa ăn và ăn uống lành mạnh hơn."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think cooking is an <strong>important life skill</strong>. It helps young people <strong>take care of themselves</strong>, especially when they <strong>live independently</strong>. For example, I'm a <strong>university student</strong>, and I can cook some <strong>simple dishes</strong>. This <strong>allows me to</strong> <strong>prepare my own meals</strong> and <strong>eat more healthily</strong>.",
+            vocab: [
+              {
+                word: "important life skill",
+                ipa: "/ɪmˈpɔːrtnt laɪf skɪl/",
+                pos: "n. phr.",
+                meaning: "kỹ năng sống quan trọng",
+                example: "Learning to cook is an <strong>important life skill</strong> for every teenager."
+              },
+              {
+                word: "take care of themselves",
+                ipa: "/teɪk ker əv ðəmˈselvz/",
+                pos: "v. phr.",
+                meaning: "tự chăm sóc bản thân họ",
+                example: "Basic cooking helps students <strong>take care of themselves</strong> away from home."
+              },
+              {
+                word: "live independently",
+                ipa: "/lɪv ˌɪndɪˈpendəntli/",
+                pos: "v. phr.",
+                meaning: "sống tự lập",
+                example: "Many students start to <strong>live independently</strong> at the age of eighteen."
+              },
+              {
+                word: "university student",
+                ipa: "/ˌjuːnɪˈvɜːrsəti ˈstuːdnt/",
+                pos: "n. phr.",
+                meaning: "sinh viên đại học",
+                example: "As a <strong>university student</strong>, cooking saves me a lot of money."
+              },
+              {
+                word: "simple dishes",
+                ipa: "/ˈsɪmpl ˈdɪʃɪz/",
+                pos: "n. phr.",
+                meaning: "những món ăn đơn giản",
+                example: "I learned to make a few <strong>simple dishes</strong> from my mother."
+              },
+              {
+                word: "allows me to",
+                ipa: "/əˈlaʊz miː tuː/",
+                pos: "v. phr.",
+                meaning: "cho phép tôi làm gì",
+                example: "Knowing how to cook <strong>allows me to</strong> choose fresh ingredients."
+              },
+              {
+                word: "prepare my own meals",
+                ipa: "/prɪˈper maɪ oʊn miːlz/",
+                pos: "v. phr.",
+                meaning: "tự chuẩn bị các bữa ăn của mình",
+                example: "I prefer to <strong>prepare my own meals</strong> rather than eat fast food."
+              },
+              {
+                word: "eat more healthily",
+                ipa: "/iːt mɔːr ˈhelθɪli/",
+                pos: "v. phr.",
+                meaning: "ăn uống lành mạnh hơn",
+                example: "Cooking at home helps young people <strong>eat more healthily</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (Yes, definitely + essential life skill + take care of yourself & loved ones)",
+                text: "Người trẻ nên học nấu ăn vì đây là kỹ năng sống thiết yếu giúp tự chăm sóc bản thân và người thân yêu."
+              },
+              {
+                label: "R2 (especially useful when live independently → don't rely on takeaway food)",
+                text: "Đặc biệt hữu ích khi sống tự lập vì không phải phụ thuộc vào đồ ăn mang về suốt."
+              },
+              {
+                label: "E + Kết quả (as a university student + simple dishes → As a result, look after health & healthy lifestyle)",
+                text: "Ví dụ bản thân là sinh viên biết nấu vài món đơn giản nên có thể chăm sóc sức khỏe và duy trì lối sống lành mạnh."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think young people should learn how to cook because it's an <strong>essential life skill</strong>. If you know how to cook, you can <strong>take care of yourself</strong> and the people you love. It's <strong>especially useful</strong> when you live independently because you don't have to <strong>rely on takeaway food</strong> <strong>all the time</strong>. For example, as a university student, I know how to <strong>prepare some simple dishes</strong>. As a result, I can <strong>look after my health</strong> and <strong>maintain a healthy lifestyle</strong>.",
+            vocab: [
+              {
+                word: "essential life skill",
+                ipa: "/ɪˈsenʃl laɪf skɪl/",
+                pos: "n. phr.",
+                meaning: "kỹ năng sống thiết yếu",
+                example: "Cooking is an <strong>essential life skill</strong> that everyone needs as an adult."
+              },
+              {
+                word: "take care of yourself",
+                ipa: "/teɪk ker əv jʊrˈself/",
+                pos: "v. phr.",
+                meaning: "tự chăm sóc bản thân bạn",
+                example: "Once you move to a new city, you have to <strong>take care of yourself</strong>."
+              },
+              {
+                word: "especially useful",
+                ipa: "/ɪˈspeʃəli ˈjuːsfl/",
+                pos: "adj. phr.",
+                meaning: "đặc biệt hữu ích",
+                example: "Cooking skills are <strong>especially useful</strong> when you study abroad."
+              },
+              {
+                word: "rely on takeaway food",
+                ipa: "/rɪˈlaɪ ɒn ˈteɪkəweɪ fuːd/",
+                pos: "v. phr.",
+                meaning: "phụ thuộc vào đồ ăn mang về",
+                example: "If you can cook, you won't have to <strong>rely on takeaway food</strong> every day."
+              },
+              {
+                word: "all the time",
+                ipa: "/ɔːl ðə taɪm/",
+                pos: "adv. phr.",
+                meaning: "suốt, lúc nào cũng vậy",
+                example: "Eating out <strong>all the time</strong> can be quite expensive for students."
+              },
+              {
+                word: "prepare some simple dishes",
+                ipa: "/prɪˈper sʌm ˈsɪmpl ˈdɪʃɪz/",
+                pos: "v. phr.",
+                meaning: "chế biến vài món ăn đơn giản",
+                example: "Even beginners can quickly learn to <strong>prepare some simple dishes</strong>."
+              },
+              {
+                word: "look after my health",
+                ipa: "/lʊk ˈæftər maɪ helθ/",
+                pos: "v. phr.",
+                meaning: "chăm sóc sức khỏe của mình",
+                example: "Cooking fresh meals helps me <strong>look after my health</strong> much better."
+              },
+              {
+                word: "maintain a healthy lifestyle",
+                ipa: "/meɪnˈteɪn ə ˈhelθi ˈlaɪfstaɪl/",
+                pos: "v. phr.",
+                meaning: "duy trì một lối sống lành mạnh",
+                example: "Regular exercise and home cooking help me <strong>maintain a healthy lifestyle</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   }
@@ -11044,7 +11526,7 @@ window.PART1_VIETNAMESE_STORIES = {
   // 05. AI TOOLS
   ai_q1: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, tất nhiên rồi. Tôi dùng các ứng dụng AI như ChatGPT hầu như mỗi ngày." },
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi dùng các ứng dụng AI như ChatGPT hầu như mỗi ngày." },
       { tag: "cảm nhận", text: "Tôi thấy nó rất hữu ích và dễ sử dụng." },
       { tag: "cách dùng", text: "Tôi dùng nó để hỏi bất kỳ điều gì mình muốn và hỗ trợ cho việc học." }
     ],
@@ -11069,7 +11551,7 @@ window.PART1_VIETNAMESE_STORIES = {
   },
   ai_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, tất nhiên rồi. AI rất phổ biến ở nước tôi" },
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. AI rất phổ biến ở nước tôi" },
       { tag: "lý do", text: "vì nó quá tiện lợi." },
       { tag: "cách dùng", text: "Mọi người dùng AI cho công việc, học tập và cả những vấn đề thường ngày." },
       { tag: "ví dụ", text: "Chẳng hạn, tôi thường dùng ChatGPT hoặc Gemini để giải thích bài học khó hoặc giúp làm bài tập về nhà." }
@@ -11085,7 +11567,7 @@ window.PART1_VIETNAMESE_STORIES = {
   // 06. MOBILE PHONES
   phone_q1: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, tất nhiên rồi. Tôi dùng điện thoại di động mỗi ngày" },
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi dùng điện thoại di động mỗi ngày" },
       { tag: "lý do", text: "vì nó giúp tôi giữ liên lạc với gia đình và bạn bè." },
       { tag: "thêm ý", text: "Tôi cũng có thể dùng nó để tra cứu thông tin, học tiếng Anh và thư giãn sau một ngày dài." }
     ],
@@ -11537,6 +12019,48 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "nhóm 2 · sống tự lập", text: "Tuy nhiên, với những người trẻ sống tự lập như sinh viên đại học hay người trẻ mới đi làm thì điều đó khá khó khăn." },
       { tag: "kết luận", text: "Họ thường quá bận để chuẩn bị bữa ăn lành mạnh, nên việc duy trì một chế độ ăn cân bằng thật sự là một thử thách." }
     ]
+  },
+
+  // 40. COOKING
+  cooking_q1: {
+    b1: [
+      { tag: "trả lời", text: "Có, nhưng không thường xuyên lắm." },
+      { tag: "lý do & thói quen", text: "Tôi thường bận rộn với việc học, nên hay đi ăn ngoài cùng bạn bè hoặc mua đồ ăn mang về." },
+      { tag: "hạn chế thời gian", text: "Tôi không có nhiều thời gian để nấu ăn ở nhà." },
+      { tag: "ngoại lệ", text: "Tuy nhiên, khi có nhiều thời gian rảnh hơn, tôi vẫn cố gắng tự chuẩn bị các bữa ăn cho mình." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có, nhưng không thường xuyên lắm." },
+      { tag: "lý do & thói quen", text: "Phần lớn thời gian tôi ăn ngoài với bạn bè hoặc mua ít đồ ăn mang về vì tôi thường khá bận học và không có nhiều thời gian chuẩn bị cơm nhà." },
+      { tag: "ngoại lệ", text: "Tuy nhiên, bất cứ khi nào có thời gian rảnh, tôi đều cố gắng nấu ăn ở nhà." }
+    ]
+  },
+  cooking_q2: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Tôi sẽ chọn món trứng chiên vì nó rất dễ làm." },
+      { tag: "cách làm", text: "Tôi chỉ cần cho ít dầu ăn vào chảo, đập một quả trứng vào và chiên cho đến khi chín." },
+      { tag: "hương vị", text: "Mặc dù đơn giản nhưng món này ăn rất ngon." },
+      { tag: "cách ăn", text: "Tôi thường ăn trứng chiên cùng với cơm." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Tôi sẽ chọn trứng chiên vì món này thật sự rất dễ làm và bạn không cần nhiều nguyên liệu." },
+      { tag: "cách làm", text: "Tất cả những gì tôi cần làm là làm nóng một chút dầu ăn trong chảo, đập một quả trứng vào rồi chiên trên lửa vừa cho đến khi chín." },
+      { tag: "cảm nhận", text: "Mặc dù là một món ăn rất đơn giản, nó lại có hương vị thật sự rất ngon." }
+    ]
+  },
+  cooking_q3: {
+    b1: [
+      { tag: "trả lời & lý do 1", text: "Có chứ, chắc chắn rồi. Tôi nghĩ nấu ăn là một kỹ năng sống quan trọng." },
+      { tag: "lý do 2", text: "Nó giúp người trẻ tự chăm sóc bản thân, đặc biệt là khi họ sống tự lập." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi là một sinh viên đại học và tôi có thể nấu vài món đơn giản." },
+      { tag: "kết quả", text: "Điều này giúp tôi tự chuẩn bị bữa ăn của mình và ăn uống lành mạnh hơn." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do 1", text: "Có chứ, chắc chắn rồi. Tôi nghĩ người trẻ nên học nấu ăn vì đó là một kỹ năng sống thiết yếu." },
+      { tag: "lợi ích 1", text: "Nếu bạn biết nấu ăn, bạn có thể chăm sóc bản thân và những người mình yêu thương." },
+      { tag: "lợi ích 2", text: "Kỹ năng này đặc biệt hữu ích khi bạn sống tự lập vì bạn không phải phụ thuộc vào đồ ăn mang về suốt." },
+      { tag: "ví dụ & kết quả", text: "Chẳng hạn, là một sinh viên đại học, tôi biết chế biến vài món đơn giản. Nhờ vậy, tôi có thể chăm sóc sức khỏe và duy trì lối sống lành mạnh." }
+    ]
   }
 };
 
@@ -11553,7 +12077,7 @@ window.PART1_VIETNAMESE_STORIES = {
 })();
 
 // ============================================================================
-// LỖI CẦN TRÁNH TÁCH RIÊNG THEO LEVEL B1 & B2 (57 CÂU · 19 CHỦ ĐỀ HOÀN THIỆN)
+// LỖI CẦN TRÁNH TÁCH RIÊNG THEO LEVEL B1 & B2 (60 CÂU · 20 CHỦ ĐỀ HOÀN THIỆN)
 // ============================================================================
 window.PART1_LEVEL_PITFALLS = {
   // 01. TRAVELLING
@@ -12275,6 +12799,44 @@ window.PART1_LEVEL_PITFALLS = {
       "Phát âm: Dễ đọc sai 'maintain' (/meɪnˈteɪn/ — nhấn âm 2), 'nutrition' (/nuˈtrɪʃn/ — nhấn âm 2), 'independently' (/ˌɪndɪˈpendəntli/) và 'challenge' (/ˈtʃælɪndʒ/).",
       "Ngữ pháp: Dùng cấu trúc 'it's + adj + for + O + to V' ('it's usually easier for them to maintain a balanced diet') và giới từ 'about' sau 'care' ('care about their nutrition').",
       "Ngữ pháp: Dùng 'too + adj + to V' ('too busy to prepare healthy meals') và cụm V-ing làm chủ ngữ ('maintaining a balanced diet can be a real challenge')."
+    ]
+  },
+
+  // 40. COOKING
+  cooking_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'often' (/ˈɔːfn/ — âm 't' thường câm), 'studies' (/ˈstʌdiz/), 'takeaway' (/ˈteɪkəweɪ/) và 'prepare' (/prɪˈper/ — nhấn âm 2).",
+      "Ngữ pháp: Dùng 'much' trước danh từ không đếm được 'time' ('don't have much time to cook at home', tránh 'many time') và giữ 'takeaway food' không đếm được.",
+      "Ngữ pháp: Dùng 'try to + V nguyên mẫu' ('try to prepare my own meals') và giữ giới từ 'with' trong 'busy with my studies'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'often' (/ˈɔːfn/), 'takeaway' (/ˈteɪkəweɪ/), 'prepare' (/prɪˈper/), 'home-cooked' (/ˌhoʊm kʊkt/ — đuôi /t/) và 'whenever' (/wenˈevər/).",
+      "Ngữ pháp: Dùng 'some' trước danh từ không đếm được 'takeaway food' ('buy some takeaway food') và 'much' trước 'time' ('don't have much time to prepare home-cooked meals').",
+      "Ngữ pháp: Giữ Hiện tại đơn sau 'whenever' ('whenever I have free time, I try to cook at home') và dùng 'Most of the time,' làm trạng ngữ mở đầu tự nhiên."
+    ]
+  },
+  cooking_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'fried' (/fraɪd/ — đuôi /d/), 'cooking oil' (/ˈkʊkɪŋ ɔɪl/), 'crack' (/kræk/), 'cooked' (/kʊkt/ — đuôi /t/) và 'delicious' (/dɪˈlɪʃəs/).",
+      "Ngữ pháp: Sau 'Although' KHÔNG thêm 'but' trong cùng câu ('Although they're simple to make, they taste really delicious', tránh 'Although..., but...').",
+      "Ngữ pháp: Giữ hòa hợp số nhiều cho 'fried eggs' ('they're very easy to make', 'have them with rice') và số ít cho 'an egg' ('crack an egg into it and fry it until it's cooked')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'ingredients' (/ɪnˈɡriːdiənts/ — nhấn âm 2), 'heat' (/hiːt/ — nguyên âm dài /iː/, tránh nhầm 'hit'), 'medium' (/ˈmiːdiəm/) và 'cooked' (/kʊkt/).",
+      "Ngữ pháp: Dùng cấu trúc nhấn mạnh 'All I have to do is + V nguyên mẫu' ('All I have to do is heat a little cooking oil...') và dùng 'a little' trước danh từ không đếm được 'cooking oil'.",
+      "Ngữ pháp: Dùng giới từ 'over' trong 'over medium heat', không thêm 'but' sau 'Although' và chia động từ số ít 'it tastes really good'."
+    ]
+  },
+  cooking_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'themselves' (/ðəmˈselvz/), 'especially' (/ɪˈspeʃəli/), 'independently' (/ˌɪndɪˈpendəntli/) và 'healthily' (/ˈhelθɪli/).",
+      "Ngữ pháp: Dùng 'allow + O + to V' ('allows me to prepare my own meals', có 'to') khác với 'help + O + V nguyên mẫu' ('helps young people take care of themselves').",
+      "Ngữ pháp: Dùng trạng từ 'healthily' sau động từ 'eat' ('eat more healthily', tránh dùng tính từ 'eat more healthy') và đại từ phản thân số nhiều 'themselves'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'essential' (/ɪˈsenʃl/ — nhấn âm 2), 'independently' (/ˌɪndɪˈpendəntli/), 'rely' (/rɪˈlaɪ/ — nhấn âm 2), 'maintain' (/meɪnˈteɪn/) và 'lifestyle' (/ˈlaɪfstaɪl/).",
+      "Ngữ pháp: Nhớ giới từ 'on' sau 'rely' ('rely on takeaway food all the time') và 'after' trong 'look after my health'; dùng câu điều kiện loại 1 ('If you know how to cook, you can...').",
+      "Ngữ pháp: Dùng 'know how to + V nguyên mẫu' ('know how to prepare some simple dishes') và giữ đại từ phản thân 'yourself' khớp với chủ ngữ 'you'."
     ]
   }
 };
