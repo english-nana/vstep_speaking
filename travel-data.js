@@ -6484,31 +6484,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Bữa sáng",
     description: "Luyện 3 câu hỏi về món ăn sáng quen thuộc, ăn ở nhà hay bên ngoài và tầm quan trọng của bữa sáng.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "breakfast_q1",
         num: 1,
         prompt: "What do you usually have for breakfast?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi về thói quen hằng ngày ('What do you usually have for breakfast?'). Nêu ngay đặc điểm bữa sáng nhanh gọn vì giờ học sớm, kể món quen thuộc (bánh mì + cà phê) rồi giải thích lý do yêu thích từng món.",
+          tense: "Hiện tại đơn diễn tả thói quen buổi sáng ('usually have / grab', 'start', 'eat', 'drink', 'enjoy', 'helps').",
+          length: "3–4 câu mạch lạc (B1 ~42 từ | B2 ~64 từ), gắn liền với thói quen đi học lúc 7:30 sáng rất quen thuộc với sinh viên Việt Nam."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'breakfast' (/ˈbrekfəst/ — vần /e/, KHÔNG đọc 'brếch-phát'), 'affordable' (/əˈfɔːrdəbl/ — nhấn âm 2), 'delicious' (/dɪˈlɪʃəs/ — nhấn âm 2) và 'focused' (/ˈfoʊkəst/ — đuôi /t/).",
+          "Ngữ pháp: Dùng giới từ 'at' trước giờ cụ thể ('start at 7:30 a.m.' / 'start at 7:30 in the morning') và giữ động từ nguyên mẫu sau 'helps me' ('helps me stay focused', 'helps me stay awake and focused').",
+          "Ngữ pháp: Chú ý trật tự tính từ đứng SAU đại từ bất định 'something' ('something quick', 'something quick to eat', tránh nói 'quick something')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Thói quen nhanh gọn + lý do học sớm)",
+                text: "I usually have something quick for breakfast because my classes start at 7:30 a.m."
+              },
+              {
+                label: "E (Món cụ thể - bánh mì & cà phê)",
+                text: "Thường ăn một ổ bánh mì và uống một ly cà phê."
+              },
+              {
+                label: "Lý do từng món (affordable & delicious + stay focused)",
+                text: "Bánh mì giá phải chăng và ngon, còn cà phê giúp giữ sự tập trung suốt buổi sáng."
+              }
+            ],
+            modelAnswer:
+              "I usually have <strong>something quick</strong> for breakfast because my <strong>classes start at</strong> 7:30 a.m. I usually eat a <strong>bánh mì</strong> and drink <strong>a cup of coffee</strong>. Bánh mì is <strong>affordable</strong> and <strong>delicious</strong>, and coffee helps me <strong>stay focused</strong> <strong>during the morning</strong>.",
+            vocab: [
+              {
+                word: "something quick",
+                ipa: "/ˈsʌmθɪŋ kwɪk/",
+                pos: "n. phr.",
+                meaning: "món gì đó nhanh gọn",
+                example: "On busy mornings, I usually have <strong>something quick</strong> before class."
+              },
+              {
+                word: "classes start at",
+                ipa: "/ˈklæsɪz stɑːrt æt/",
+                pos: "v. phr.",
+                meaning: "tiết học bắt đầu lúc",
+                example: "My morning <strong>classes start at</strong> 7:30, so I wake up early."
+              },
+              {
+                word: "bánh mì",
+                ipa: "/ˈbɑːn miː/",
+                pos: "n.",
+                meaning: "bánh mì Việt Nam",
+                example: "A warm <strong>bánh mì</strong> is a very popular breakfast in Vietnam."
+              },
+              {
+                word: "a cup of coffee",
+                ipa: "/ə kʌp əv ˈkɔːfi/",
+                pos: "n. phr.",
+                meaning: "một ly cà phê",
+                example: "I always drink <strong>a cup of coffee</strong> before starting my workday."
+              },
+              {
+                word: "affordable",
+                ipa: "/əˈfɔːrdəbl/",
+                pos: "adj.",
+                meaning: "giá cả phải chăng",
+                example: "Street food near my university is tasty and very <strong>affordable</strong>."
+              },
+              {
+                word: "delicious",
+                ipa: "/dɪˈlɪʃəs/",
+                pos: "adj.",
+                meaning: "thơm ngon",
+                example: "The bakery near my house makes <strong>delicious</strong> sandwiches every morning."
+              },
+              {
+                word: "stay focused",
+                ipa: "/steɪ ˈfoʊkəst/",
+                pos: "v. phr.",
+                meaning: "giữ sự tập trung",
+                example: "A good breakfast helps students <strong>stay focused</strong> during long lectures."
+              },
+              {
+                word: "during the morning",
+                ipa: "/ˈdʊrɪŋ ðə ˈmɔːrnɪŋ/",
+                pos: "adv. phr.",
+                meaning: "trong suốt buổi sáng",
+                example: "Coffee gives me enough energy to study well <strong>during the morning</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (grab something quick to eat + 7:30 in the morning)",
+                text: "Thường mua vội món gì đó ăn nhanh vì lớp học bắt đầu lúc 7:30 sáng."
+              },
+              {
+                label: "E (Most of the time + bánh mì & coffee)",
+                text: "Phần lớn thời gian ăn bánh mì và uống một ly cà phê cho bữa sáng."
+              },
+              {
+                label: "Mở rộng từng món (easy to grab on my way to school + As for coffee)",
+                text: "Thích bánh mì vì rẻ, ngon, dễ mua trên đường đến trường; còn cà phê giúp tỉnh táo và tập trung suốt buổi sáng."
+              }
+            ],
+            modelAnswer:
+              "I usually <strong>grab something quick to eat</strong> because my classes start at 7:30 in the morning. <strong>Most of the time</strong>, I have a bánh mì and a cup of coffee for breakfast. I <strong>really enjoy</strong> bánh mì because it's affordable, delicious and <strong>easy to grab</strong> <strong>on my way to school</strong>. <strong>As for</strong> coffee, it helps me <strong>stay awake and focused</strong> <strong>throughout the morning</strong>.",
+            vocab: [
+              {
+                word: "grab something quick to eat",
+                ipa: "/ɡræb ˈsʌmθɪŋ kwɪk tuː iːt/",
+                pos: "v. phr.",
+                meaning: "mua/ăn vội món gì đó nhanh gọn",
+                example: "When I wake up late, I just <strong>grab something quick to eat</strong>."
+              },
+              {
+                word: "most of the time",
+                ipa: "/moʊst əv ðə taɪm/",
+                pos: "adv. phr.",
+                meaning: "phần lớn thời gian, hầu hết các ngày",
+                example: "<strong>Most of the time</strong>, I eat breakfast before leaving home."
+              },
+              {
+                word: "really enjoy",
+                ipa: "/ˈriːəli ɪnˈdʒɔɪ/",
+                pos: "v. phr.",
+                meaning: "thật sự rất thích",
+                example: "I <strong>really enjoy</strong> Vietnamese iced coffee in the morning."
+              },
+              {
+                word: "easy to grab",
+                ipa: "/ˈiːzi tuː ɡræb/",
+                pos: "adj. phr.",
+                meaning: "dễ mua nhanh / tiện cầm đi",
+                example: "Sticky rice and bánh mì are <strong>easy to grab</strong> before work."
+              },
+              {
+                word: "on my way to school",
+                ipa: "/ɒn maɪ weɪ tuː skuːl/",
+                pos: "adv. phr.",
+                meaning: "trên đường tôi đến trường",
+                example: "I often buy a bottle of water <strong>on my way to school</strong>."
+              },
+              {
+                word: "as for",
+                ipa: "/æz fɔːr/",
+                pos: "phr.",
+                meaning: "còn về phần...",
+                example: "<strong>As for</strong> drinks, I prefer black coffee without sugar."
+              },
+              {
+                word: "stay awake and focused",
+                ipa: "/steɪ əˈweɪk ænd ˈfoʊkəst/",
+                pos: "v. phr.",
+                meaning: "giữ tỉnh táo và tập trung",
+                example: "Drinking coffee helps me <strong>stay awake and focused</strong> in early classes."
+              },
+              {
+                word: "throughout the morning",
+                ipa: "/θruːˈaʊt ðə ˈmɔːrnɪŋ/",
+                pos: "adv. phr.",
+                meaning: "xuyên suốt cả buổi sáng",
+                example: "A light meal keeps me energetic <strong>throughout the morning</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "breakfast_q2",
         num: 2,
         prompt: "Do you prefer eating breakfast at home or outside? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi lựa chọn sở thích kèm lý do ('Do you prefer ... or ...? Why?'). Chốt rõ chọn ăn bên ngoài vì tiện và tiết kiệm thời gian, dẫn ví dụ mua bánh mì + cà phê chỉ mất 4 phút rồi liên hệ lịch học bận rộn.",
+          tense: "Hiện tại đơn diễn tả sở thích và thói quen hằng ngày ('prefer', 'buy / grab', 'takes', 'saves', 'don't have to').",
+          length: "4 câu mạch lạc (B1 ~50 từ | B2 ~77 từ), dùng cấu trúc 'It takes me no more than...' + mệnh đề quan hệ ', which is perfect for...' rất tự nhiên ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'prefer' (/prɪˈfɜːr/ — nhấn âm 2), 'convenient' (/kənˈviːniənt/ — nhấn âm 2), 'minutes' (/ˈmɪnɪts/ — vần /ɪ/, KHÔNG đọc 'mai-nút') và 'hectic schedule' (/ˈhektɪk ˈskedʒuːl/).",
+          "Ngữ pháp: Dùng V-ing sau 'prefer' và 'spend time' ('prefer having breakfast outside', 'spend time preparing food at home', tránh 'spend time to prepare').",
+          "Ngữ pháp: Chú ý chia động từ số ít 'takes' và 'saves' sau 'it' ('It only takes about four minutes', 'it's much more convenient and saves me a lot of time')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Chọn ăn ngoài + lý do tiện lợi)",
+                text: "I prefer having breakfast outside because it's more convenient."
+              },
+              {
+                label: "E (Ví dụ mua bánh mì, cà phê chỉ mất ~4 phút)",
+                text: "Mỗi sáng thường mua một ổ bánh mì và một ly cà phê, chỉ mất khoảng bốn phút nên tiết kiệm nhiều thời gian."
+              },
+              {
+                label: "Kết nối bản thân (perfect for me + busy with my studies)",
+                text: "Điều này rất hợp với mình vì mình khá bận rộn với việc học."
+              }
+            ],
+            modelAnswer:
+              "I <strong>prefer having breakfast outside</strong> because it's <strong>more convenient</strong>. <strong>For example</strong>, I usually buy a bánh mì and a cup of coffee <strong>every morning</strong>. It <strong>only takes about</strong> four minutes, so I can <strong>save a lot of time</strong>. This is <strong>perfect for me</strong> because I'm <strong>quite busy with my studies</strong>.",
+            vocab: [
+              {
+                word: "prefer having breakfast outside",
+                ipa: "/prɪˈfɜːr ˈhævɪŋ ˈbrekfəst ˌaʊtˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "thích ăn sáng bên ngoài hơn",
+                example: "Many students <strong>prefer having breakfast outside</strong> on weekdays."
+              },
+              {
+                word: "more convenient",
+                ipa: "/mɔːr kənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "tiện lợi hơn",
+                example: "Buying breakfast near the school gate is much <strong>more convenient</strong>."
+              },
+              {
+                word: "for example",
+                ipa: "/fɔːr ɪɡˈzæmpl/",
+                pos: "phr.",
+                meaning: "ví dụ như",
+                example: "<strong>For example</strong>, I can pick up a sandwich in just a few minutes."
+              },
+              {
+                word: "every morning",
+                ipa: "/ˈevri ˈmɔːrnɪŋ/",
+                pos: "adv. phr.",
+                meaning: "mỗi buổi sáng",
+                example: "The coffee stall opens at 6 a.m. <strong>every morning</strong>."
+              },
+              {
+                word: "only takes about",
+                ipa: "/ˈoʊnli teɪks əˈbaʊt/",
+                pos: "v. phr.",
+                meaning: "chỉ mất khoảng",
+                example: "Walking from my room to the food stall <strong>only takes about</strong> three minutes."
+              },
+              {
+                word: "save a lot of time",
+                ipa: "/seɪv ə lɒt əv taɪm/",
+                pos: "v. phr.",
+                meaning: "tiết kiệm nhiều thời gian",
+                example: "Eating out in the morning helps me <strong>save a lot of time</strong>."
+              },
+              {
+                word: "perfect for me",
+                ipa: "/ˈpɜːrfɪkt fɔːr miː/",
+                pos: "adj. phr.",
+                meaning: "hoàn toàn phù hợp với tôi",
+                example: "A quick and cheap breakfast is <strong>perfect for me</strong>."
+              },
+              {
+                word: "quite busy with my studies",
+                ipa: "/kwaɪt ˈbɪzi wɪð maɪ ˈstʌdiz/",
+                pos: "adj. phr.",
+                meaning: "khá bận rộn với việc học",
+                example: "This semester, I'm <strong>quite busy with my studies</strong> and exams."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (much more convenient + saves me a lot of time)",
+                text: "Thích ăn sáng bên ngoài hơn vì tiện lợi hơn nhiều và tiết kiệm rất nhiều thời gian."
+              },
+              {
+                label: "E (nearby food stall + no more than four minutes + hectic schedule)",
+                text: "Mỗi sáng mua bánh mì và cà phê ở quầy đồ ăn gần đó chỉ mất không quá 4 phút, rất hợp với người có lịch trình bận rộn."
+              },
+              {
+                label: "F (don't have to spend time preparing food → get to school on time)",
+                text: "Không phải tốn thời gian nấu nướng ở nhà nên có thể đến trường đúng giờ."
+              }
+            ],
+            modelAnswer:
+              "I prefer having breakfast outside because it's <strong>much more convenient</strong> and <strong>saves me a lot of time</strong>. For example, I usually grab a bánh mì and a cup of coffee from a <strong>nearby food stall</strong> every morning. It takes me <strong>no more than</strong> four minutes to get my breakfast, which is <strong>perfect for</strong> someone with a <strong>hectic schedule</strong> like me. I don't have to <strong>spend time preparing food</strong> at home, so I can <strong>get to school on time</strong>.",
+            vocab: [
+              {
+                word: "much more convenient",
+                ipa: "/mʌtʃ mɔːr kənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "tiện lợi hơn nhiều",
+                example: "Grabbing breakfast near campus is <strong>much more convenient</strong> than cooking."
+              },
+              {
+                word: "saves me a lot of time",
+                ipa: "/seɪvz miː ə lɒt əv taɪm/",
+                pos: "v. phr.",
+                meaning: "giúp tôi tiết kiệm rất nhiều thời gian",
+                example: "Not having to wash dishes in the morning <strong>saves me a lot of time</strong>."
+              },
+              {
+                word: "nearby food stall",
+                ipa: "/ˌnɪrˈbaɪ fuːd stɔːl/",
+                pos: "n. phr.",
+                meaning: "quầy đồ ăn gần đó",
+                example: "I always buy warm bánh mì from a <strong>nearby food stall</strong>."
+              },
+              {
+                word: "no more than",
+                ipa: "/noʊ mɔːr ðæn/",
+                pos: "phr.",
+                meaning: "không quá, nhiều nhất là",
+                example: "It takes <strong>no more than</strong> five minutes to order my breakfast."
+              },
+              {
+                word: "perfect for",
+                ipa: "/ˈpɜːrfɪkt fɔːr/",
+                pos: "adj. phr.",
+                meaning: "hoàn toàn phù hợp cho",
+                example: "A quick takeaway meal is <strong>perfect for</strong> busy university students."
+              },
+              {
+                word: "hectic schedule",
+                ipa: "/ˈhektɪk ˈskedʒuːl/",
+                pos: "n. phr.",
+                meaning: "lịch trình bận rộn, dày đặc",
+                example: "With my <strong>hectic schedule</strong>, I rarely have time to cook at home."
+              },
+              {
+                word: "spend time preparing food",
+                ipa: "/spend taɪm prɪˈperɪŋ fuːd/",
+                pos: "v. phr.",
+                meaning: "tốn thời gian chuẩn bị đồ ăn",
+                example: "I don't want to <strong>spend time preparing food</strong> early in the morning."
+              },
+              {
+                word: "get to school on time",
+                ipa: "/ɡet tuː skuːl ɒn taɪm/",
+                pos: "v. phr.",
+                meaning: "đến trường đúng giờ",
+                example: "Leaving early helps me avoid traffic and <strong>get to school on time</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "breakfast_q3",
         num: 3,
         prompt: "Do you think breakfast is the most important meal of the day? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think ...? Why?'). Đồng ý dứt khoát ('Yes, definitely'), nêu 2 lợi ích chính (năng lượng + tập trung), lấy ví dụ cá nhân mỗi khi bỏ bữa rồi chốt thói quen cố gắng không bỏ bữa sáng.",
+          tense: "Hiện tại đơn diễn tả chân lý chung và trải nghiệm lặp lại ('gives', 'helps', 'skip', 'feel', 'tend to', 'try not to').",
+          length: "4 câu mạch lạc (B1 ~51 từ | B2 ~61 từ), đối chiếu cấu trúc B1 ('find it difficult to concentrate') với B2 ('tend to feel tired and have difficulty concentrating')."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/ — nhấn âm 1), 'energy' (/ˈenərdʒi/ — nhấn âm 1), 'concentrate' (/ˈkɑːnsntreɪt/ — nhấn âm 1) và 'difficulty' (/ˈdɪfɪkəlti/).",
+          "Ngữ pháp: Chú ý sự khác biệt giữa 'find it difficult to + V nguyên mẫu' ('find it difficult to concentrate') ở B1 và 'have difficulty + V-ing' ('have difficulty concentrating') ở B2.",
+          "Ngữ pháp: Dùng dạng phủ định 'try not to + V nguyên mẫu' ('try not to skip / miss this meal', tránh nói 'try to not skip' hay 'try not skipping')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Yes, definitely + energy & focus better)",
+                text: "Yes, definitely. Bữa sáng rất quan trọng vì cung cấp năng lượng bắt đầu ngày mới và giúp tập trung tốt hơn vào công việc hay việc học."
+              },
+              {
+                label: "E (whenever I skip breakfast → tired & difficult to concentrate)",
+                text: "Ví dụ, mỗi khi bỏ bữa sáng thì thường thấy mệt và khó tập trung."
+              },
+              {
+                label: "Kết luận (So, I try not to skip this meal)",
+                text: "Vì vậy mình luôn cố gắng không bỏ bữa ăn này."
+              }
+            ],
+            modelAnswer:
+              "<strong>Yes, definitely</strong>. I think breakfast is very important because it <strong>gives us energy</strong> to <strong>start the day</strong> and helps us <strong>focus better</strong> on our <strong>work or studies</strong>. For example, whenever I <strong>skip breakfast</strong>, I often <strong>feel tired</strong> and <strong>find it difficult to concentrate</strong>. So, I try not to skip this meal.",
+            vocab: [
+              {
+                word: "yes, definitely",
+                ipa: "/jes ˈdefɪnətli/",
+                pos: "phr.",
+                meaning: "vâng, chắc chắn rồi",
+                example: "<strong>Yes, definitely</strong>, having breakfast makes my morning much better."
+              },
+              {
+                word: "gives us energy",
+                ipa: "/ɡɪvz ʌs ˈenərdʒi/",
+                pos: "v. phr.",
+                meaning: "cung cấp năng lượng cho chúng ta",
+                example: "Healthy food in the morning <strong>gives us energy</strong> for the whole day."
+              },
+              {
+                word: "start the day",
+                ipa: "/stɑːrt ðə deɪ/",
+                pos: "v. phr.",
+                meaning: "bắt đầu ngày mới",
+                example: "Eating a light meal is a great way to <strong>start the day</strong>."
+              },
+              {
+                word: "focus better",
+                ipa: "/ˈfoʊkəs ˈbetər/",
+                pos: "v. phr.",
+                meaning: "tập trung tốt hơn",
+                example: "When I eat breakfast, I can <strong>focus better</strong> in class."
+              },
+              {
+                word: "work or studies",
+                ipa: "/wɜːrk ɔːr ˈstʌdiz/",
+                pos: "n. phr.",
+                meaning: "công việc hay việc học",
+                example: "Good habits help people perform well in their <strong>work or studies</strong>."
+              },
+              {
+                word: "skip breakfast",
+                ipa: "/skɪp ˈbrekfəst/",
+                pos: "v. phr.",
+                meaning: "bỏ bữa sáng",
+                example: "Many busy students <strong>skip breakfast</strong> when they wake up late."
+              },
+              {
+                word: "feel tired",
+                ipa: "/fiːl ˈtaɪərd/",
+                pos: "v. phr.",
+                meaning: "cảm thấy mệt mỏi",
+                example: "If I don't eat in the morning, I quickly <strong>feel tired</strong>."
+              },
+              {
+                word: "find it difficult to concentrate",
+                ipa: "/faɪnd ɪt ˈdɪfɪkəlt tuː ˈkɑːnsntreɪt/",
+                pos: "v. phr.",
+                meaning: "thấy khó tập trung",
+                example: "When I'm hungry, I <strong>find it difficult to concentrate</strong> on lessons."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (Yes, definitely + very important meal + energy we need)",
+                text: "Chắc chắn rồi. Bữa sáng là bữa ăn rất quan trọng vì cung cấp nguồn năng lượng cần thiết để bắt đầu ngày mới."
+              },
+              {
+                label: "R2 (stay focused & concentrate better on work or studies)",
+                text: "Nó cũng giúp duy trì sự tập trung và tập trung hiệu quả hơn vào công việc hay việc học."
+              },
+              {
+                label: "E + Kết luận (whenever I skip breakfast + have difficulty concentrating → That's why)",
+                text: "Mỗi khi bỏ bữa sáng thường có xu hướng mệt mỏi và khó tập trung, nên luôn cố gắng không bỏ lỡ bữa này."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think breakfast is a <strong>very important meal</strong> because it <strong>gives us the energy we need</strong> to start the day. It also helps us <strong>stay focused</strong> and <strong>concentrate better</strong> on our work or studies. For example, <strong>whenever I skip breakfast</strong>, I <strong>tend to feel tired</strong> and <strong>have difficulty concentrating</strong>. That's why I <strong>try not to miss</strong> this meal.",
+            vocab: [
+              {
+                word: "very important meal",
+                ipa: "/ˈveri ɪmˈpɔːrtnt miːl/",
+                pos: "n. phr.",
+                meaning: "một bữa ăn rất quan trọng",
+                example: "Doctors often say breakfast is a <strong>very important meal</strong> for students."
+              },
+              {
+                word: "gives us the energy we need",
+                ipa: "/ɡɪvz ʌs ði ˈenərdʒi wiː niːd/",
+                pos: "v. phr.",
+                meaning: "cung cấp nguồn năng lượng ta cần",
+                example: "A balanced breakfast <strong>gives us the energy we need</strong> to stay active."
+              },
+              {
+                word: "stay focused",
+                ipa: "/steɪ ˈfoʊkəst/",
+                pos: "v. phr.",
+                meaning: "duy trì sự tập trung",
+                example: "Eating on time helps me <strong>stay focused</strong> during morning meetings."
+              },
+              {
+                word: "concentrate better",
+                ipa: "/ˈkɑːnsntreɪt ˈbetər/",
+                pos: "v. phr.",
+                meaning: "tập trung hiệu quả hơn",
+                example: "Students who eat breakfast usually <strong>concentrate better</strong> in exams."
+              },
+              {
+                word: "whenever I skip breakfast",
+                ipa: "/wenˈevər aɪ skɪp ˈbrekfəst/",
+                pos: "phr.",
+                meaning: "bất cứ khi nào tôi bỏ bữa sáng",
+                example: "<strong>Whenever I skip breakfast</strong>, my stomach starts hurting by 10 a.m."
+              },
+              {
+                word: "tend to feel tired",
+                ipa: "/tend tuː fiːl ˈtaɪərd/",
+                pos: "v. phr.",
+                meaning: "có xu hướng cảm thấy mệt mỏi",
+                example: "Without enough food or sleep, I <strong>tend to feel tired</strong> very quickly."
+              },
+              {
+                word: "have difficulty concentrating",
+                ipa: "/hæv ˈdɪfɪkəlti ˈkɑːnsntreɪtɪŋ/",
+                pos: "v. phr.",
+                meaning: "gặp khó khăn trong việc tập trung",
+                example: "Many learners <strong>have difficulty concentrating</strong> when they study hungry."
+              },
+              {
+                word: "try not to miss",
+                ipa: "/traɪ nɒt tuː mɪs/",
+                pos: "v. phr.",
+                meaning: "cố gắng không bỏ lỡ",
+                example: "Even on busy weekdays, I <strong>try not to miss</strong> my morning meal."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -9434,31 +9916,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Chế độ ăn cân bằng",
     description: "Luyện 3 câu hỏi về chế độ ăn hằng ngày và việc duy trì ăn uống lành mạnh của giới trẻ hiện nay.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "balanced_diet_q1",
         num: 1,
         prompt: "Do you think you have a balanced diet? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tự đánh giá Yes/No kèm lý do ('Do you think you have a balanced diet? Why or why not?'). Trả lời thẳng thắn chưa cân bằng vì bận học, hay bỏ bữa sáng/ăn ngoài và ít ăn rau quả, rồi chốt nỗ lực cải thiện tích cực.",
+          tense: "Hiện tại đơn nói thói quen hiện tại ('don't think', 'skip', 'eat out', 'don't eat') + Hiện tại tiếp diễn nêu nỗ lực đang thực hiện ('I'm trying to improve / change...').",
+          length: "4–5 câu mạch lạc (B1 ~46 từ | B2 ~65 từ), tái sử dụng mượt nhóm từ chủ đề Bữa sáng ('busy with my studies', 'skip breakfast', 'more convenient')."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'balanced' (/ˈbælənst/ — đuôi /t/), 'diet' (/ˈdaɪət/ — 2 âm tiết), 'vegetables' (/ˈvedʒtəblz/ — chỉ 3 âm tiết, KHÔNG đọc 've-ge-tây-bồ') và 'fruit' (/fruːt/ — KHÔNG đọc 'phờ-ruýt').",
+          "Ngữ pháp: 'fruit' thường dùng ở dạng không đếm được khi nói chung, đi cùng 'vegetables' số nhiều ('don't eat enough fruit and vegetables'); đặt 'enough' đứng TRƯỚC danh từ.",
+          "Ngữ pháp: Dùng Hiện tại tiếp diễn 'I'm trying to + V nguyên mẫu' để diễn tả sự thay đổi đang cố gắng thực hiện ('trying to improve my eating habits', 'trying to change my diet for the better')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R1 (No, not really + busy with my studies)",
+                text: "No, not really. Vì khá bận với việc học nên thường bỏ bữa sáng hoặc ăn ngoài cho tiện."
+              },
+              {
+                label: "R2 (don't eat enough fruit and vegetables)",
+                text: "Cũng không ăn đủ trái cây và rau củ."
+              },
+              {
+                label: "Hướng cải thiện (trying to improve my eating habits)",
+                text: "Biết thói quen này không lành mạnh nên đang cố gắng cải thiện thói quen ăn uống."
+              }
+            ],
+            modelAnswer:
+              "<strong>No, not really</strong>. I'm quite <strong>busy with my studies</strong>, so I often <strong>skip breakfast</strong> or <strong>eat out</strong> because it's <strong>more convenient</strong>. I also don't eat enough <strong>fruit and vegetables</strong>. I know this is <strong>not healthy</strong>, so I'm trying to <strong>improve my eating habits</strong>.",
+            vocab: [
+              {
+                word: "no, not really",
+                ipa: "/noʊ nɒt ˈriːəli/",
+                pos: "phr.",
+                meaning: "không, không hẳn vậy",
+                example: "<strong>No, not really</strong>, my daily meals are still quite irregular."
+              },
+              {
+                word: "busy with my studies",
+                ipa: "/ˈbɪzi wɪð maɪ ˈstʌdiz/",
+                pos: "adj. phr.",
+                meaning: "bận rộn với việc học",
+                example: "When I'm <strong>busy with my studies</strong>, I rarely cook at home."
+              },
+              {
+                word: "skip breakfast",
+                ipa: "/skɪp ˈbrekfəst/",
+                pos: "v. phr.",
+                meaning: "bỏ bữa sáng",
+                example: "Students often <strong>skip breakfast</strong> when they wake up late."
+              },
+              {
+                word: "eat out",
+                ipa: "/iːt aʊt/",
+                pos: "phr. v.",
+                meaning: "ăn ở ngoài (quán/nhà hàng)",
+                example: "I usually <strong>eat out</strong> near my campus on weekdays."
+              },
+              {
+                word: "more convenient",
+                ipa: "/mɔːr kənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "tiện lợi hơn",
+                example: "Ordering food online is much <strong>more convenient</strong> during exam week."
+              },
+              {
+                word: "fruit and vegetables",
+                ipa: "/fruːt ænd ˈvedʒtəblz/",
+                pos: "n. phr.",
+                meaning: "trái cây và rau củ",
+                example: "Doctors advise us to eat fresh <strong>fruit and vegetables</strong> every day."
+              },
+              {
+                word: "not healthy",
+                ipa: "/nɒt ˈhelθi/",
+                pos: "adj. phr.",
+                meaning: "không lành mạnh, không tốt cho sức khỏe",
+                example: "Eating fast food every night is <strong>not healthy</strong> at all."
+              },
+              {
+                word: "improve my eating habits",
+                ipa: "/ɪmˈpruːv maɪ ˈiːtɪŋ ˈhæbɪts/",
+                pos: "v. phr.",
+                meaning: "cải thiện thói quen ăn uống",
+                example: "I'm cooking more at home to <strong>improve my eating habits</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (Not really + balanced diet at the moment + busy with studies)",
+                text: "Chưa thật sự cân bằng ở thời điểm hiện tại vì khá bận với việc học."
+              },
+              {
+                label: "R2 (Most of the time + skip breakfast & eat out + Besides, fruit and vegetables)",
+                text: "Phần lớn thời gian hay bỏ bữa sáng và ăn ngoài cho tiện; ngoài ra cũng không ăn đủ trái cây và rau củ."
+              },
+              {
+                label: "Hướng cải thiện (not a healthy eating habit → change my diet for the better)",
+                text: "Biết đây không phải thói quen ăn uống lành mạnh nên đang cố gắng thay đổi chế độ ăn theo hướng tốt hơn."
+              }
+            ],
+            modelAnswer:
+              "<strong>Not really</strong>. I don't think I have a very <strong>balanced diet</strong> <strong>at the moment</strong> because I'm quite busy with my studies. <strong>Most of the time</strong>, I skip breakfast and eat out because it's more convenient. <strong>Besides</strong>, I don't eat <strong>enough fruit and vegetables</strong>. I know this is not a <strong>healthy eating habit</strong>, so I'm trying to <strong>change my diet for the better</strong>.",
+            vocab: [
+              {
+                word: "not really",
+                ipa: "/nɒt ˈriːəli/",
+                pos: "phr.",
+                meaning: "không hẳn vậy",
+                example: "<strong>Not really</strong>, I still eat too much fast food on busy days."
+              },
+              {
+                word: "balanced diet",
+                ipa: "/ˈbælənst ˈdaɪət/",
+                pos: "n. phr.",
+                meaning: "chế độ ăn cân bằng",
+                example: "A <strong>balanced diet</strong> includes protein, carbs, fruit, and vegetables."
+              },
+              {
+                word: "at the moment",
+                ipa: "/æt ðə ˈmoʊmənt/",
+                pos: "adv. phr.",
+                meaning: "ở thời điểm hiện tại",
+                example: "I have a very packed schedule <strong>at the moment</strong>."
+              },
+              {
+                word: "most of the time",
+                ipa: "/moʊst əv ðə taɪm/",
+                pos: "adv. phr.",
+                meaning: "phần lớn thời gian, hầu hết các ngày",
+                example: "<strong>Most of the time</strong>, I buy lunch from a shop near school."
+              },
+              {
+                word: "besides",
+                ipa: "/bɪˈsaɪdz/",
+                pos: "adv.",
+                meaning: "bên cạnh đó, ngoài ra",
+                example: "<strong>Besides</strong>, I also need to drink more water every day."
+              },
+              {
+                word: "enough fruit and vegetables",
+                ipa: "/ɪˈnʌf fruːt ænd ˈvedʒtəblz/",
+                pos: "n. phr.",
+                meaning: "đủ trái cây và rau củ",
+                example: "Busy students rarely eat <strong>enough fruit and vegetables</strong>."
+              },
+              {
+                word: "healthy eating habit",
+                ipa: "/ˈhelθi ˈiːtɪŋ ˈhæbɪt/",
+                pos: "n. phr.",
+                meaning: "thói quen ăn uống lành mạnh",
+                example: "Having breakfast regularly is a <strong>healthy eating habit</strong>."
+              },
+              {
+                word: "change my diet for the better",
+                ipa: "/tʃeɪndʒ maɪ ˈdaɪət fɔːr ðə ˈbetər/",
+                pos: "v. phr.",
+                meaning: "thay đổi chế độ ăn theo hướng tốt hơn",
+                example: "I'm eating less fried food to <strong>change my diet for the better</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "balanced_diet_q2",
         num: 2,
         prompt: "What do you usually eat in a normal day?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi liệt kê thói quen theo trình tự thời gian ('What do you usually eat in a normal day?'). Triển khai cực kỳ rõ ràng theo 3 bữa: Sáng (For breakfast) → Trưa (For lunch) → Tối (For dinner / As for dinner) rồi chốt lý do thích ăn tối ở nhà.",
+          tense: "Hiện tại đơn diễn tả lịch trình ăn uống hằng ngày ('have / grab', 'skip', 'eat out', 'buy', 'prefer').",
+          length: "5 câu mạch lạc (B1 ~52 từ | B2 ~77 từ), tái sử dụng gần như toàn bộ ý của chủ đề Bữa sáng (bánh mì + cà phê + nearby food stall)."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'breakfast' (/ˈbrekfəst/), 'altogether' (/ˌɔːltəˈɡeðər/ — nhấn âm 3), 'takeaway' (/ˈteɪkəweɪ/), 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết) và 'proper' (/ˈprɑːpər/).",
+          "Ngữ pháp: Không dùng mạo từ 'a/the' trước tên bữa ăn trong cụm 'For breakfast / For lunch / For dinner' (tránh 'For the breakfast').",
+          "Ngữ pháp: Dùng V-ing sau 'prefer' ('I prefer eating at home', tránh 'prefer eat'); 'takeaway food' là danh từ không đếm được nên dùng 'some takeaway food' (không dùng 'a takeaway food')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "Bữa sáng (For breakfast + bánh mì & coffee / skip if too busy)",
+                text: "Bữa sáng thường ăn bánh mì và uống cà phê; thỉnh thoảng bỏ bữa nếu quá bận."
+              },
+              {
+                label: "Bữa trưa (For lunch + eat out or buy takeaway food)",
+                text: "Bữa trưa thường đi ăn ngoài với bạn bè hoặc mua đồ ăn mang về."
+              },
+              {
+                label: "Bữa tối & lý do (For dinner + home-cooked meals + more comfortable)",
+                text: "Bữa tối thường ăn cơm nhà; thích ăn ở nhà vì thoải mái hơn."
+              }
+            ],
+            modelAnswer:
+              "<strong>For breakfast</strong>, I usually have a bánh mì and <strong>a cup of coffee</strong>. Sometimes, I skip breakfast if I'm <strong>too busy</strong>. <strong>For lunch</strong>, I often <strong>eat out with my friends</strong> or buy <strong>takeaway food</strong>. For dinner, I usually have <strong>home-cooked meals</strong>. I prefer eating at home because it's <strong>more comfortable</strong>.",
+            vocab: [
+              {
+                word: "for breakfast",
+                ipa: "/fɔːr ˈbrekfəst/",
+                pos: "phr.",
+                meaning: "cho bữa sáng, vào bữa sáng",
+                example: "<strong>For breakfast</strong>, I usually eat something light and quick."
+              },
+              {
+                word: "a cup of coffee",
+                ipa: "/ə kʌp əv ˈkɔːfi/",
+                pos: "n. phr.",
+                meaning: "một ly cà phê",
+                example: "My father starts every morning with <strong>a cup of coffee</strong>."
+              },
+              {
+                word: "too busy",
+                ipa: "/tuː ˈbɪzi/",
+                pos: "adj. phr.",
+                meaning: "quá bận rộn",
+                example: "I order delivery whenever I'm <strong>too busy</strong> to cook."
+              },
+              {
+                word: "for lunch",
+                ipa: "/fɔːr lʌntʃ/",
+                pos: "phr.",
+                meaning: "cho bữa trưa, vào bữa trưa",
+                example: "<strong>For lunch</strong>, students often eat rice or noodles near campus."
+              },
+              {
+                word: "eat out with my friends",
+                ipa: "/iːt aʊt wɪð maɪ frendz/",
+                pos: "v. phr.",
+                meaning: "đi ăn ngoài cùng bạn bè",
+                example: "After morning classes, I like to <strong>eat out with my friends</strong>."
+              },
+              {
+                word: "takeaway food",
+                ipa: "/ˈteɪkəweɪ fuːd/",
+                pos: "n. phr.",
+                meaning: "đồ ăn mua mang về",
+                example: "Buying <strong>takeaway food</strong> saves a lot of time at noon."
+              },
+              {
+                word: "home-cooked meals",
+                ipa: "/ˌhoʊm kʊkt miːlz/",
+                pos: "n. phr.",
+                meaning: "những bữa cơm nhà tự nấu",
+                example: "Nothing feels better than warm <strong>home-cooked meals</strong> after school."
+              },
+              {
+                word: "more comfortable",
+                ipa: "/mɔːr ˈkʌmftəbl/",
+                pos: "adj. phr.",
+                meaning: "thoải mái hơn",
+                example: "Having dinner with family at home feels much <strong>more comfortable</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "Bữa sáng (nearby food stall + skip breakfast altogether)",
+                text: "Bữa sáng thường ghé quầy đồ ăn gần đó mua bánh mì và cà phê; đôi khi còn bỏ hẳn bữa sáng nếu quá bận."
+              },
+              {
+                label: "Bữa trưa (eat out with friends / buy some takeaway food + convenient)",
+                text: "Bữa trưa hay ăn ngoài cùng bạn hoặc mua đồ mang về vì tiện lợi hơn."
+              },
+              {
+                label: "Bữa tối (As for dinner + home-cooked meals + enjoy a proper meal)",
+                text: "Còn bữa tối thường ăn cơm nhà vì buổi tối rảnh hơn và có thể thưởng thức một bữa ăn đàng hoàng."
+              }
+            ],
+            modelAnswer:
+              "For breakfast, I usually grab a bánh mì and a cup of coffee from a <strong>nearby food stall</strong>. Sometimes, I even <strong>skip breakfast altogether</strong> if I'm too busy. For lunch, I often eat out with my friends or <strong>buy some takeaway food</strong> because it's more convenient. <strong>As for</strong> dinner, I usually have home-cooked meals. I <strong>prefer eating at home</strong> <strong>in the evening</strong> because I have <strong>more free time</strong> and I can <strong>enjoy a proper meal</strong>.",
+            vocab: [
+              {
+                word: "nearby food stall",
+                ipa: "/ˌnɪrˈbaɪ fuːd stɔːl/",
+                pos: "n. phr.",
+                meaning: "quầy đồ ăn gần đó",
+                example: "I stop by a <strong>nearby food stall</strong> every weekday morning."
+              },
+              {
+                word: "skip breakfast altogether",
+                ipa: "/skɪp ˈbrekfəst ˌɔːltəˈɡeðər/",
+                pos: "v. phr.",
+                meaning: "bỏ hẳn bữa sáng luôn",
+                example: "When I oversleep, I sometimes <strong>skip breakfast altogether</strong>."
+              },
+              {
+                word: "buy some takeaway food",
+                ipa: "/baɪ sʌm ˈteɪkəweɪ fuːd/",
+                pos: "v. phr.",
+                meaning: "mua ít đồ ăn mang về",
+                example: "If the canteen is crowded, I just <strong>buy some takeaway food</strong>."
+              },
+              {
+                word: "as for",
+                ipa: "/æz fɔːr/",
+                pos: "phr.",
+                meaning: "còn về phần...",
+                example: "<strong>As for</strong> dinner, my family always tries to eat together."
+              },
+              {
+                word: "prefer eating at home",
+                ipa: "/prɪˈfɜːr ˈiːtɪŋ æt hoʊm/",
+                pos: "v. phr.",
+                meaning: "thích ăn ở nhà hơn",
+                example: "After a tiring day, I <strong>prefer eating at home</strong> instead of going out."
+              },
+              {
+                word: "in the evening",
+                ipa: "/ɪn ði ˈiːvnɪŋ/",
+                pos: "adv. phr.",
+                meaning: "vào buổi tối",
+                example: "I have time to cook fresh soup and rice <strong>in the evening</strong>."
+              },
+              {
+                word: "more free time",
+                ipa: "/mɔːr friː taɪm/",
+                pos: "n. phr.",
+                meaning: "nhiều thời gian rảnh hơn",
+                example: "On weekends, I have <strong>more free time</strong> to prepare healthy dishes."
+              },
+              {
+                word: "enjoy a proper meal",
+                ipa: "/ɪnˈdʒɔɪ ə ˈprɑːpər miːl/",
+                pos: "v. phr.",
+                meaning: "thưởng thức một bữa ăn đàng hoàng, tử tế",
+                example: "Dinner is the only time I can sit down and <strong>enjoy a proper meal</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "balanced_diet_q3",
         num: 3,
         prompt: "Is it easy for young people to keep a balanced diet these days? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm có điều kiện ('Is it easy for young people to keep a balanced diet these days? Why?'). Dùng chiến lược phân chia 2 nhóm đối tượng ('It depends on...') rất thông minh: thiếu niên sống cùng bố mẹ (dễ hơn) ↔ sinh viên/người trẻ đi làm ở riêng (khó hơn).",
+          tense: "Hiện tại đơn nêu thực tế xã hội hiện nay ('depends', 'live', 'cook / prepare', 'care', 'may find', 'can be').",
+          length: "3–4 câu mạch lạc (B1 ~48 từ | B2 ~76 từ), đối chiếu 2 nhóm bằng 'However' và cấu trúc 'too busy to + V'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'situation' (/ˌsɪtʃuˈeɪʃn/ — nhấn âm 3), 'maintain' (/meɪnˈteɪn/ — nhấn âm 2), 'nutrition' (/nuˈtrɪʃn/ — nhấn âm 2), 'independently' (/ˌɪndɪˈpendəntli/) và 'challenge' (/ˈtʃælɪndʒ/).",
+          "Ngữ pháp: Chia động từ số ít 'it depends on' (không quên '-s' và giới từ 'on'); dùng cấu trúc 'too + adj + to V' ('too busy to cook / prepare healthy meals', tránh 'too busy for cooking').",
+          "Ngữ pháp: Dùng mệnh đề quan hệ 'who' cho người ('Teenagers who live with their parents', 'young people who live independently') và giữ danh từ đếm được có mạo từ 'a' trong 'a real challenge'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Trả lời linh hoạt - It depends on the situation)",
+                text: "I think it depends on the situation."
+              },
+              {
+                label: "Nhóm 1 (Teenagers live with parents → more balanced diet)",
+                text: "Thiếu niên sống cùng bố mẹ thường có chế độ ăn cân bằng hơn vì bố mẹ nấu cho ăn."
+              },
+              {
+                label: "Nhóm 2 đối lập (However, university students & young working adults)",
+                text: "Tuy nhiên sinh viên và người trẻ đi làm có thể thấy khó vì thường quá bận để nấu bữa ăn lành mạnh ở nhà."
+              }
+            ],
+            modelAnswer:
+              "I think it <strong>depends on the situation</strong>. Teenagers who <strong>live with their parents</strong> usually have a <strong>more balanced diet</strong> because their parents <strong>cook for them</strong>. However, <strong>university students</strong> and <strong>young working adults</strong> may <strong>find it difficult</strong> because they're often too busy to cook <strong>healthy meals</strong> at home.",
+            vocab: [
+              {
+                word: "depends on the situation",
+                ipa: "/dɪˈpendz ɒn ðə ˌsɪtʃuˈeɪʃn/",
+                pos: "v. phr.",
+                meaning: "tùy thuộc vào hoàn cảnh/tình huống",
+                example: "Whether eating healthy is easy or not really <strong>depends on the situation</strong>."
+              },
+              {
+                word: "live with their parents",
+                ipa: "/lɪv wɪð ðer ˈperənts/",
+                pos: "v. phr.",
+                meaning: "sống cùng bố mẹ",
+                example: "High school students who <strong>live with their parents</strong> usually eat on time."
+              },
+              {
+                word: "more balanced diet",
+                ipa: "/mɔːr ˈbælənst ˈdaɪət/",
+                pos: "n. phr.",
+                meaning: "chế độ ăn cân bằng hơn",
+                example: "Cooking at home helps people keep a <strong>more balanced diet</strong>."
+              },
+              {
+                word: "cook for them",
+                ipa: "/kʊk fɔːr ðem/",
+                pos: "v. phr.",
+                meaning: "nấu ăn cho họ",
+                example: "Young teenagers are lucky because their parents <strong>cook for them</strong>."
+              },
+              {
+                word: "university students",
+                ipa: "/ˌjuːnɪˈvɜːrsəti ˈstuːdnts/",
+                pos: "n. phr.",
+                meaning: "sinh viên đại học",
+                example: "Many <strong>university students</strong> live far from home and eat instant noodles."
+              },
+              {
+                word: "young working adults",
+                ipa: "/jʌŋ ˈwɜːrkɪŋ əˈdʌlts/",
+                pos: "n. phr.",
+                meaning: "người trẻ đã đi làm",
+                example: "<strong>Young working adults</strong> often work late and order fast food."
+              },
+              {
+                word: "find it difficult",
+                ipa: "/faɪnd ɪt ˈdɪfɪkəlt/",
+                pos: "v. phr.",
+                meaning: "cảm thấy khó khăn",
+                example: "Busy office workers often <strong>find it difficult</strong> to eat regularly."
+              },
+              {
+                word: "healthy meals",
+                ipa: "/ˈhelθi miːlz/",
+                pos: "n. phr.",
+                meaning: "những bữa ăn lành mạnh",
+                example: "Preparing <strong>healthy meals</strong> takes both time and planning."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (It depends on their living situation)",
+                text: "Tùy thuộc vào hoàn cảnh sống của từng bạn trẻ."
+              },
+              {
+                label: "Nhóm 1 (live with parents → easier to maintain a balanced diet + nutrition)",
+                text: "Thiếu niên sống với bố mẹ dễ duy trì chế độ ăn cân bằng hơn vì bố mẹ nấu ăn và quan tâm đến dinh dưỡng."
+              },
+              {
+                label: "Nhóm 2 đối lập (However, live independently → too busy to prepare → a real challenge)",
+                text: "Còn người trẻ sống tự lập (sinh viên, người đi làm) thường quá bận để chuẩn bị bữa lành mạnh nên duy trì chế độ ăn cân bằng là thử thách thật sự."
+              }
+            ],
+            modelAnswer:
+              "I think it depends on their <strong>living situation</strong>. For example, if teenagers live with their parents, it's usually easier for them to <strong>maintain a balanced diet</strong> because their parents <strong>prepare meals</strong> for them and <strong>care about their nutrition</strong>. However, for young people who <strong>live independently</strong>, such as university students or young working adults, it can be <strong>quite difficult</strong>. They're often <strong>too busy to prepare</strong> healthy meals, so maintaining a balanced diet can be <strong>a real challenge</strong>.",
+            vocab: [
+              {
+                word: "living situation",
+                ipa: "/ˈlɪvɪŋ ˌsɪtʃuˈeɪʃn/",
+                pos: "n. phr.",
+                meaning: "hoàn cảnh sống",
+                example: "A student's eating habits depend a lot on their <strong>living situation</strong>."
+              },
+              {
+                word: "maintain a balanced diet",
+                ipa: "/meɪnˈteɪn ə ˈbælənst ˈdaɪət/",
+                pos: "v. phr.",
+                meaning: "duy trì chế độ ăn cân bằng",
+                example: "It takes discipline to <strong>maintain a balanced diet</strong> every week."
+              },
+              {
+                word: "prepare meals",
+                ipa: "/prɪˈper miːlz/",
+                pos: "v. phr.",
+                meaning: "chuẩn bị các bữa ăn",
+                example: "My mom wakes up early to <strong>prepare meals</strong> for the whole family."
+              },
+              {
+                word: "care about their nutrition",
+                ipa: "/ker əˈbaʊt ðer nuˈtrɪʃn/",
+                pos: "v. phr.",
+                meaning: "quan tâm đến dinh dưỡng của họ",
+                example: "Parents always <strong>care about their nutrition</strong> and buy fresh food."
+              },
+              {
+                word: "live independently",
+                ipa: "/lɪv ˌɪndɪˈpendəntli/",
+                pos: "v. phr.",
+                meaning: "sống tự lập / ở riêng",
+                example: "Students who <strong>live independently</strong> have to manage both studies and cooking."
+              },
+              {
+                word: "quite difficult",
+                ipa: "/kwaɪt ˈdɪfɪkəlt/",
+                pos: "adj. phr.",
+                meaning: "khá khó khăn",
+                example: "Cooking every day after work can be <strong>quite difficult</strong>."
+              },
+              {
+                word: "too busy to prepare",
+                ipa: "/tuː ˈbɪzi tuː prɪˈper/",
+                pos: "adj. phr.",
+                meaning: "quá bận để chuẩn bị",
+                example: "Many young employees are <strong>too busy to prepare</strong> lunch for work."
+              },
+              {
+                word: "a real challenge",
+                ipa: "/ə rɪəl ˈtʃælɪndʒ/",
+                pos: "n. phr.",
+                meaning: "một thử thách thật sự",
+                example: "Eating well on a tight budget can be <strong>a real challenge</strong> for students."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -10487,6 +11451,92 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "kỹ năng cụ thể", text: "Các em có thể học cách quản lý tiền bạc, tránh chi tiêu không cần thiết và tích góp cho những thứ mình thật sự muốn." },
       { tag: "kết luận", text: "Quan trọng hơn, điều này dạy các em có trách nhiệm hơn với tiền bạc và hiểu được tầm quan trọng của việc tiết kiệm cho tương lai." }
     ]
+  },
+
+  // 19. BREAKFAST
+  breakfast_q1: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Tôi thường ăn món gì đó nhanh gọn vào bữa sáng vì các tiết học của tôi bắt đầu lúc 7:30 sáng." },
+      { tag: "món cụ thể", text: "Tôi thường ăn một ổ bánh mì và uống một ly cà phê." },
+      { tag: "lý do thích", text: "Bánh mì vừa rẻ vừa ngon, còn cà phê giúp tôi giữ được sự tập trung trong suốt buổi sáng." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Tôi thường mua vội món gì đó ăn nhanh vì lớp học của tôi bắt đầu lúc 7:30 sáng." },
+      { tag: "món quen thuộc", text: "Hầu hết các ngày, tôi ăn một ổ bánh mì và uống một ly cà phê cho bữa sáng." },
+      { tag: "lý do · bánh mì", text: "Tôi thật sự rất thích bánh mì vì nó giá cả phải chăng, thơm ngon và tiện mua trên đường đến trường." },
+      { tag: "lý do · cà phê", text: "Còn về cà phê thì nó giúp tôi tỉnh táo và tập trung xuyên suốt cả buổi sáng." }
+    ]
+  },
+  breakfast_q2: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Tôi thích ăn sáng bên ngoài hơn vì nó tiện lợi hơn." },
+      { tag: "ví dụ", text: "Chẳng hạn, mỗi sáng tôi thường mua một ổ bánh mì và một ly cà phê." },
+      { tag: "tiết kiệm thời gian", text: "Chỉ mất khoảng bốn phút thôi, nên tôi tiết kiệm được rất nhiều thời gian." },
+      { tag: "kết luận", text: "Điều này hoàn toàn phù hợp với tôi vì tôi khá bận rộn với việc học." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Tôi thích ăn sáng bên ngoài hơn vì nó tiện lợi hơn nhiều và giúp tôi tiết kiệm rất nhiều thời gian." },
+      { tag: "ví dụ", text: "Chẳng hạn, mỗi sáng tôi thường ghé một quầy đồ ăn gần đó mua một ổ bánh mì và một ly cà phê." },
+      { tag: "tốc độ & phù hợp", text: "Tôi chỉ mất không quá bốn phút để mua bữa sáng, điều này quá hợp với một người có lịch trình bận rộn như tôi." },
+      { tag: "hệ quả", text: "Tôi không phải tốn thời gian chuẩn bị đồ ăn ở nhà, nên có thể đến trường đúng giờ." }
+    ]
+  },
+  breakfast_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ bữa sáng rất quan trọng" },
+      { tag: "lý do", text: "vì nó cung cấp năng lượng để bắt đầu ngày mới và giúp chúng ta tập trung tốt hơn vào công việc hay việc học." },
+      { tag: "ví dụ cá nhân", text: "Chẳng hạn, mỗi khi tôi bỏ bữa sáng, tôi thường cảm thấy mệt mỏi và thấy khó tập trung." },
+      { tag: "kết luận", text: "Vì vậy, tôi luôn cố gắng không bỏ bữa ăn này." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do 1", text: "Có chứ, chắc chắn rồi. Tôi nghĩ bữa sáng là một bữa ăn rất quan trọng vì nó cung cấp nguồn năng lượng chúng ta cần để bắt đầu ngày mới." },
+      { tag: "lý do 2", text: "Nó cũng giúp chúng ta duy trì sự tập trung và tập trung tốt hơn vào công việc hay việc học." },
+      { tag: "ví dụ cá nhân", text: "Chẳng hạn, bất cứ khi nào tôi bỏ bữa sáng, tôi thường có xu hướng cảm thấy mệt mỏi và gặp khó khăn trong việc tập trung." },
+      { tag: "kết luận", text: "Đó là lý do tôi luôn cố gắng không bỏ lỡ bữa ăn này." }
+    ]
+  },
+
+  // 34. A BALANCED DIET
+  balanced_diet_q1: {
+    b1: [
+      { tag: "trả lời", text: "Không, không hẳn vậy." },
+      { tag: "lý do 1", text: "Tôi khá bận rộn với việc học, nên thường xuyên bỏ bữa sáng hoặc đi ăn ngoài vì tiện lợi hơn." },
+      { tag: "lý do 2", text: "Tôi cũng không ăn đủ trái cây và rau củ." },
+      { tag: "hướng cải thiện", text: "Tôi biết điều này không tốt cho sức khỏe, nên đang cố gắng cải thiện thói quen ăn uống của mình." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Không hẳn vậy. Hiện tại tôi không nghĩ mình đang có một chế độ ăn thật sự cân bằng vì tôi khá bận rộn với việc học." },
+      { tag: "thói quen 1", text: "Phần lớn thời gian tôi hay bỏ bữa sáng và ăn ngoài vì tiện lợi hơn." },
+      { tag: "thói quen 2", text: "Bên cạnh đó, tôi cũng không ăn đủ trái cây và rau củ." },
+      { tag: "hướng cải thiện", text: "Tôi biết đây không phải một thói quen ăn uống lành mạnh, nên tôi đang cố gắng thay đổi chế độ ăn của mình theo hướng tốt hơn." }
+    ]
+  },
+  balanced_diet_q2: {
+    b1: [
+      { tag: "bữa sáng", text: "Vào bữa sáng, tôi thường ăn một ổ bánh mì và uống một ly cà phê. Thỉnh thoảng tôi bỏ bữa sáng nếu quá bận." },
+      { tag: "bữa trưa", text: "Vào bữa trưa, tôi thường đi ăn ngoài cùng bạn bè hoặc mua đồ ăn mang về." },
+      { tag: "bữa tối", text: "Vào bữa tối, tôi thường ăn cơm nhà tự nấu." },
+      { tag: "cảm nhận", text: "Tôi thích ăn ở nhà hơn vì cảm giác thoải mái hơn." }
+    ],
+    b2: [
+      { tag: "bữa sáng", text: "Vào bữa sáng, tôi thường ghé một quầy đồ ăn gần đó mua một ổ bánh mì và một ly cà phê. Đôi khi tôi còn bỏ hẳn bữa sáng nếu quá bận." },
+      { tag: "bữa trưa", text: "Vào bữa trưa, tôi thường ăn ngoài với bạn bè hoặc mua ít đồ ăn mang về vì tiện lợi hơn." },
+      { tag: "bữa tối", text: "Còn về bữa tối, tôi thường ăn cơm nhà tự nấu." },
+      { tag: "lý do thích ăn ở nhà", text: "Tôi thích ăn ở nhà vào buổi tối vì có nhiều thời gian rảnh hơn và có thể thưởng thức một bữa ăn đàng hoàng." }
+    ]
+  },
+  balanced_diet_q3: {
+    b1: [
+      { tag: "trả lời", text: "Tôi nghĩ điều đó còn tùy vào hoàn cảnh." },
+      { tag: "nhóm 1 · sống với bố mẹ", text: "Các bạn thiếu niên sống cùng bố mẹ thường có chế độ ăn cân bằng hơn vì bố mẹ nấu ăn cho." },
+      { tag: "nhóm 2 · ở riêng", text: "Tuy nhiên, sinh viên đại học và người trẻ đi làm có thể thấy khó vì họ thường quá bận để nấu những bữa ăn lành mạnh ở nhà." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi nghĩ điều này phụ thuộc vào hoàn cảnh sống của họ." },
+      { tag: "nhóm 1 · sống với bố mẹ", text: "Chẳng hạn, nếu thiếu niên sống cùng bố mẹ thì thường dễ duy trì chế độ ăn cân bằng hơn vì bố mẹ chuẩn bị bữa ăn và quan tâm đến dinh dưỡng của các bạn." },
+      { tag: "nhóm 2 · sống tự lập", text: "Tuy nhiên, với những người trẻ sống tự lập như sinh viên đại học hay người trẻ mới đi làm thì điều đó khá khó khăn." },
+      { tag: "kết luận", text: "Họ thường quá bận để chuẩn bị bữa ăn lành mạnh, nên việc duy trì một chế độ ăn cân bằng thật sự là một thử thách." }
+    ]
   }
 };
 
@@ -10503,7 +11553,7 @@ window.PART1_VIETNAMESE_STORIES = {
 })();
 
 // ============================================================================
-// LỖI CẦN TRÁNH TÁCH RIÊNG THEO LEVEL B1 & B2 (51 CÂU · 17 CHỦ ĐỀ HOÀN THIỆN)
+// LỖI CẦN TRÁNH TÁCH RIÊNG THEO LEVEL B1 & B2 (57 CÂU · 19 CHỦ ĐỀ HOÀN THIỆN)
 // ============================================================================
 window.PART1_LEVEL_PITFALLS = {
   // 01. TRAVELLING
@@ -11149,6 +12199,82 @@ window.PART1_LEVEL_PITFALLS = {
       "Phát âm: Dễ đọc sai 'habit' (/ˈhæbɪt/ — nhấn âm 1), 'basis' (/ˈbeɪsɪs/ — âm cuối /s/), 'coffee' (/ˈkɔːfi/), 'busy' (/ˈbɪzi/) và 'weekends' (/ˈwiːkendz/).",
       "Ngữ pháp: Dùng V-ing sau 'have a habit of' và 'enjoy' ('have a habit of going for a walk', 'enjoy going out for coffee'); không bỏ mạo từ 'a' trong 'on a daily basis'.",
       "Ngữ pháp: Dùng đúng cụm 'some of my close friends' (danh từ số nhiều sau 'some of') và phân biệt 'at weekends' với 'during the week'."
+    ]
+  },
+
+  // 19. BREAKFAST
+  breakfast_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'breakfast' (/ˈbrekfəst/ — vần /e/, KHÔNG đọc 'brếch-phát'), 'affordable' (/əˈfɔːrdəbl/ — nhấn âm 2), 'delicious' (/dɪˈlɪʃəs/ — nhấn âm 2) và 'focused' (/ˈfoʊkəst/ — đuôi /t/).",
+      "Ngữ pháp: Tính từ đứng SAU đại từ bất định 'something' ('something quick', tránh 'quick something'); dùng giới từ 'at' trước giờ ('start at 7:30 a.m.').",
+      "Ngữ pháp: Dùng động từ nguyên mẫu sau 'helps me' ('coffee helps me stay focused during the morning', tránh 'helps me staying')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'breakfast' (/ˈbrekfəst/), 'affordable' (/əˈfɔːrdəbl/), 'delicious' (/dɪˈlɪʃəs/), 'awake' (/əˈweɪk/ — nhấn âm 2) và 'throughout' (/θruːˈaʊt/ — âm /θ/).",
+      "Ngữ pháp: Dùng 'something + adj + to V' ('grab something quick to eat') và cụm 'on my way to school' (không có 'the' trước 'school').",
+      "Ngữ pháp: Dùng 'As for + N' để chuyển mạch sang đối tượng thứ hai ('As for coffee, it helps me stay awake and focused throughout the morning') và giữ V nguyên mẫu sau 'helps me'."
+    ]
+  },
+  breakfast_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'prefer' (/prɪˈfɜːr/ — nhấn âm 2), 'convenient' (/kənˈviːniənt/ — nhấn âm 2), 'minutes' (/ˈmɪnɪts/ — KHÔNG đọc 'mai-nút') và 'busy' (/ˈbɪzi/ — vần /ɪ/).",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' ('prefer having breakfast outside', tránh 'prefer have') và chia động từ số ít 'takes' sau 'It' ('It only takes about four minutes').",
+      "Ngữ pháp: Nhớ giới từ 'for' trong 'perfect for me' và giới từ 'with' trong 'busy with my studies'; không dùng 'in/on' trước 'every morning'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'convenient' (/kənˈviːniənt/), 'stall' (/stɔːl/ — âm cuối /l/), 'minutes' (/ˈmɪnɪts/), 'hectic' (/ˈhektɪk/) và 'schedule' (/ˈskedʒuːl/).",
+      "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which is + adj' để bình luận cả ý trước (', which is perfect for someone with a hectic schedule like me', tránh dùng ', that is').",
+      "Ngữ pháp: Dùng V-ing sau 'spend time' ('don't have to spend time preparing food at home', tránh 'spend time to prepare') và giữ đúng cụm 'no more than four minutes' cùng 'on time'."
+    ]
+  },
+  breakfast_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/ — nhấn âm 1), 'energy' (/ˈenərdʒi/ — nhấn âm 1), 'tired' (/ˈtaɪərd/) và 'concentrate' (/ˈkɑːnsntreɪt/ — nhấn âm 1).",
+      "Ngữ pháp: Dùng cấu trúc 'find it + adj + to V' ('find it difficult to concentrate', không bỏ tân ngữ giả 'it') và giữ giới từ 'on' sau 'focus' ('focus better on our work or studies').",
+      "Ngữ pháp: Dùng 'try not to + V nguyên mẫu' cho lời phủ định ('try not to skip this meal') và chia động từ số ít sau 'it' ('gives us energy ... and helps us focus better')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'energy' (/ˈenərdʒi/), 'focused' (/ˈfoʊkəst/ — đuôi /t/), 'difficulty' (/ˈdɪfɪkəlti/) và 'concentrating' (/ˈkɑːnsntreɪtɪŋ/).",
+      "Ngữ pháp: Dùng V-ing sau 'have difficulty' ('have difficulty concentrating', tránh 'difficulty to concentrate') và 'tend to + V nguyên mẫu' ('tend to feel tired').",
+      "Ngữ pháp: Dùng mệnh đề quan hệ rút gọn tự nhiên ('the energy we need to start the day') và 'try not to + V' ('try not to miss this meal')."
+    ]
+  },
+
+  // 34. A BALANCED DIET
+  balanced_diet_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'convenient' (/kənˈviːniənt/ — nhấn âm 2), 'fruit' (/fruːt/ — KHÔNG đọc 'phờ-ruýt'), 'vegetables' (/ˈvedʒtəblz/ — chỉ 3 âm tiết) và 'healthy' (/ˈhelθi/ — âm /θ/).",
+      "Ngữ pháp: Đặt 'enough' đứng TRƯỚC danh từ ('don't eat enough fruit and vegetables') và giữ 'fruit' không đếm được đi với 'vegetables' số nhiều.",
+      "Ngữ pháp: Dùng Hiện tại tiếp diễn 'I'm trying to + V nguyên mẫu' để nói về nỗ lực đang thực hiện ('I'm trying to improve my eating habits')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'balanced' (/ˈbælənst/ — đuôi /t/), 'diet' (/ˈdaɪət/ — 2 âm tiết), 'besides' (/bɪˈsaɪdz/ — có âm /z/ cuối) và 'vegetables' (/ˈvedʒtəblz/ — 3 âm tiết).",
+      "Ngữ pháp: Chú ý cụm cố định 'at the moment' (có 'the') và 'change my diet for the better' (thay đổi theo hướng tốt hơn); đặt 'enough' trước 'fruit and vegetables'.",
+      "Ngữ pháp: Dùng mạo từ 'a' trước danh từ đếm được số ít ('a very balanced diet', 'not a healthy eating habit') và 'I'm trying to + V nguyên mẫu'."
+    ]
+  },
+  balanced_diet_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'breakfast' (/ˈbrekfəst/ — vần /e/), 'takeaway' (/ˈteɪkəweɪ/), 'home-cooked' (/ˌhoʊm kʊkt/ — đuôi /t/) và 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết).",
+      "Ngữ pháp: Không dùng mạo từ trước tên bữa ăn ('For breakfast', 'For lunch', 'For dinner', tránh 'For the lunch') và giữ 'takeaway food' không đếm được.",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' ('I prefer eating at home', tránh 'prefer eat') và dùng dạng số nhiều cho thói quen hằng ngày ('home-cooked meals')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'stall' (/stɔːl/), 'altogether' (/ˌɔːltəˈɡeðər/ — nhấn âm 3), 'takeaway' (/ˈteɪkəweɪ/), 'evening' (/ˈiːvnɪŋ/ — 2 âm tiết) và 'proper' (/ˈprɑːpər/).",
+      "Ngữ pháp: Dùng 'some' trước danh từ không đếm được 'takeaway food' ('buy some takeaway food', không dùng 'a takeaway food') và 'As for + N' để chuyển sang bữa tối.",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' ('prefer eating at home in the evening') và giữ mạo từ 'a' trước danh từ đếm được số ít ('a nearby food stall', 'a proper meal')."
+    ]
+  },
+  balanced_diet_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'depends' (/dɪˈpendz/), 'situation' (/ˌsɪtʃuˈeɪʃn/ — nhấn âm 3), 'balanced' (/ˈbælənst/), 'adults' (/əˈdʌlts/) và 'healthy' (/ˈhelθi/).",
+      "Ngữ pháp: Chia động từ số ít 'it depends on the situation' (không quên '-s' và giới từ 'on'); dùng mệnh đề quan hệ 'who' cho người ('Teenagers who live with their parents').",
+      "Ngữ pháp: Dùng cấu trúc 'find it + adj' ('may find it difficult', không quên 'it') và 'too + adj + to V' ('too busy to cook healthy meals at home')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'maintain' (/meɪnˈteɪn/ — nhấn âm 2), 'nutrition' (/nuˈtrɪʃn/ — nhấn âm 2), 'independently' (/ˌɪndɪˈpendəntli/) và 'challenge' (/ˈtʃælɪndʒ/).",
+      "Ngữ pháp: Dùng cấu trúc 'it's + adj + for + O + to V' ('it's usually easier for them to maintain a balanced diet') và giới từ 'about' sau 'care' ('care about their nutrition').",
+      "Ngữ pháp: Dùng 'too + adj + to V' ('too busy to prepare healthy meals') và cụm V-ing làm chủ ngữ ('maintaining a balanced diet can be a real challenge')."
     ]
   }
 };

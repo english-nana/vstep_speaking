@@ -59,6 +59,10 @@
     "shirt", "shirts", "appointment", "presentable", "personality", "reflect", "easy-going", "judge", "dress",
     "backpack", "spacious", "stationery", "lightweight", "vendors", "sellers", "cashiers", "cardboard",
     "box", "reusable", "environmentally", "pocket", "spending", "part-time", "afford", "financial", "responsible", "benefit",
+    "breakfast", "meal", "grab", "quick", "delicious", "awake", "focused", "stall", "nearby", "hectic",
+    "minutes", "preparing", "skip", "concentrate", "concentrating", "miss", "classes", "studies", "cup", "outside",
+    "balanced", "diet", "fruit", "vegetables", "healthy", "takeaway", "home-cooked", "proper", "teenagers",
+    "maintain", "maintaining", "nutrition", "adults", "challenge", "altogether", "improve", "eating", "dinner",
     "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
@@ -128,7 +132,7 @@
     "all in all", "to sum up", "ultimately", "generally speaking",
     "apart from that", "to some extent", "not only that", "another reason is that",
     "that way", "another thing i like is that", "one reason is that", "besides",
-    "most of the time", "more importantly", "besides that", "eventually"
+    "most of the time", "more importantly", "besides that", "eventually", "as for"
   ];
   const GENERAL_HIGHER_LEXIS = [
     "in the long run", "from my perspective", "as far as i'm concerned",
@@ -166,7 +170,7 @@
     "beautiful", "beaches", "mountains", "spending", "enjoying", "outdoors",
     "walking", "animals", "monkeys", "elephants", "giraffes", "interesting", "children",
     "wearing", "looking", "expensive", "important", "comfortable", "trousers", "friendly", "serious", "clothes", "confident", "situation", "someone",
-    "shopping", "throwing"
+    "shopping", "throwing", "healthy", "difficult", "university", "teenagers", "they're"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -225,6 +229,13 @@
     "aware of the importance of", "manage my own spending", "personal expenses",
     "save as much money as possible", "able to afford", "put some money aside",
     "from an early age", "develop good financial habits", "avoid unnecessary spending", "more responsible with money",
+    "grab something quick to eat", "easy to grab", "on my way to school", "stay awake and focused", "throughout the morning",
+    "nearby food stall", "no more than", "hectic schedule", "spend time preparing food", "get to school on time",
+    "stay focused", "have difficulty concentrating", "tend to feel tired",
+    "at the moment", "healthy eating habit", "change my diet for the better",
+    "skip breakfast altogether", "buy some takeaway food", "enjoy a proper meal",
+    "living situation", "maintain a balanced diet", "care about their nutrition", "live independently",
+    "too busy to prepare", "a real challenge",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",
@@ -606,6 +617,12 @@
       if (
         /^a\s+time$/i.test(m[1]) &&
         (/\b(?:there\s+(?:was|is)|at|for|once\s+upon)\s+$/i.test(beforeMatch) || /^\s+when\b/i.test(afterMatch))
+      ) {
+        continue;
+      }
+      if (
+        /^food$/i.test(m[2]) &&
+        /^\s+(?:stall|court|truck|market|shop|stand|vendor|store|item|chain|delivery|place|cart|festival|blogger)\b/i.test(afterMatch)
       ) {
         continue;
       }
