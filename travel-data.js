@@ -432,18 +432,18 @@ window.SPEAKING_TOPICS = [
                 example: "Many visitors come to <strong>my hometown</strong> during the dry season."
               },
               {
-                word: "the rainy season",
-                ipa: "/ðə ˈreɪni ˈsiːzn/",
-                pos: "n. phr.",
-                meaning: "mùa mưa",
-                example: "It is harder to go sightseeing in <strong>the rainy season</strong>."
+                word: "usually sunny",
+                ipa: "/ˈjuːʒuəli ˈsʌni/",
+                pos: "adj. phr.",
+                meaning: "thường có nắng đẹp",
+                example: "The weather is <strong>usually sunny</strong> during the dry season."
               },
               {
-                word: "local food",
-                ipa: "/ˈloʊkl fuːd/",
-                pos: "n. phr.",
-                meaning: "đồ ăn đặc sản địa phương",
-                example: "Travelers love trying fresh <strong>local food</strong> at the market."
+                word: "easier to",
+                ipa: "/ˈiːziər tuː/",
+                pos: "adj. phr.",
+                meaning: "dễ dàng hơn để làm gì",
+                example: "When it is dry, it is <strong>easier to</strong> visit different places."
               }
             ]
           },
@@ -1221,11 +1221,11 @@ window.SPEAKING_TOPICS = [
                 example: "Midday temperatures can be <strong>quite hot</strong> in southern cities."
               },
               {
-                word: "spring and autumn",
-                ipa: "/sprɪŋ ænd ˈɔːtəm/",
+                word: "spring, summer, autumn, and winter",
+                ipa: "/sprɪŋ ˈsʌmər ˈɔːtəm ænd ˈwɪntər/",
                 pos: "n. phr.",
-                meaning: "mùa xuân và mùa thu",
-                example: "<strong>Spring and autumn</strong> are very pleasant in northern Vietnam."
+                meaning: "xuân, hạ, thu và đông",
+                example: "In the north, there are four seasons: <strong>spring, summer, autumn, and winter</strong>."
               }
             ]
           }
@@ -2182,18 +2182,18 @@ window.SPEAKING_TOPICS = [
                 example: "You can <strong>ask anything</strong> you want and get a quick reply."
               },
               {
-                word: "check grammar",
-                ipa: "/tʃek ˈɡræmər/",
-                pos: "v. phr.",
-                meaning: "kiểm tra lỗi ngữ pháp",
-                example: "I also use ChatGPT to <strong>check grammar</strong> in my writing."
+                word: "yes, of course",
+                ipa: "/jes əv kɔːrs/",
+                pos: "phr.",
+                meaning: "vâng, tất nhiên rồi",
+                example: "<strong>Yes, of course</strong>, I use helpful study apps every day."
               },
               {
-                word: "save time",
-                ipa: "/seɪv taɪm/",
-                pos: "v. phr.",
-                meaning: "tiết kiệm thời gian",
-                example: "Smart apps help me <strong>save time</strong> every evening."
+                word: "like ChatGPT",
+                ipa: "/laɪk ˌtʃæt dʒiː piː ˈtiː/",
+                pos: "phr.",
+                meaning: "như là ChatGPT",
+                example: "Many students use AI tools <strong>like ChatGPT</strong> for homework."
               }
             ]
           },
@@ -2265,11 +2265,11 @@ window.SPEAKING_TOPICS = [
                 example: "I ask ChatGPT to <strong>give me some examples</strong> for each new phrase."
               },
               {
-                word: "user-friendly",
-                ipa: "/ˌjuːzər ˈfrendli/",
-                pos: "adj.",
-                meaning: "thân thiện với người dùng",
-                example: "Modern AI apps have a very <strong>user-friendly</strong> interface."
+                word: "makes learning more convenient",
+                ipa: "/meɪks ˈlɜːrnɪŋ mɔːr kənˈviːniənt/",
+                pos: "v. phr.",
+                meaning: "giúp việc học trở nên tiện lợi hơn",
+                example: "Using ChatGPT on my phone <strong>makes learning more convenient</strong>."
               }
             ]
           }
@@ -2351,18 +2351,18 @@ window.SPEAKING_TOPICS = [
                 example: "I keep several study apps <strong>on my phone</strong>."
               },
               {
-                word: "get quick answers",
-                ipa: "/ɡet kwɪk ˈænsərz/",
+                word: "just need to",
+                ipa: "/dʒʌst niːd tuː/",
                 pos: "v. phr.",
-                meaning: "nhận được câu trả lời nhanh",
-                example: "Students like AI because they can <strong>get quick answers</strong>."
+                meaning: "chỉ cần làm gì",
+                example: "I <strong>just need to</strong> open the app and type my question."
               },
               {
-                word: "learn faster",
-                ipa: "/lɜːrn ˈfæstər/",
-                pos: "v. phr.",
-                meaning: "học nhanh hơn",
-                example: "Clear explanations help me <strong>learn faster</strong>."
+                word: "I'd like to ask",
+                ipa: "/aɪd laɪk tuː æsk/",
+                pos: "phr.",
+                meaning: "tôi muốn hỏi",
+                example: "I can type in anything that <strong>I'd like to ask</strong>."
               }
             ]
           },
@@ -2434,11 +2434,11 @@ window.SPEAKING_TOPICS = [
                 example: "AI is a great backup when my teacher is <strong>unavailable</strong>."
               },
               {
-                word: "instant feedback",
-                ipa: "/ˈɪnstənt ˈfiːdbæk/",
-                pos: "n. phr.",
-                meaning: "phản hồi tức thì",
-                example: "Learners enjoy getting <strong>instant feedback</strong> on their sentences."
+                word: "another reason is that",
+                ipa: "/əˈnʌðər ˈriːzn ɪz ðæt/",
+                pos: "phr.",
+                meaning: "một lý do khác là...",
+                example: "<strong>Another reason is that</strong> AI apps help me practise new skills."
               }
             ]
           }
@@ -2520,18 +2520,18 @@ window.SPEAKING_TOPICS = [
                 example: "Smart technology is growing fast <strong>in my country</strong>."
               },
               {
-                word: "work and study",
-                ipa: "/wɜːrk ænd ˈstʌdi/",
-                pos: "n. phr.",
-                meaning: "công việc và học tập",
-                example: "AI supports people in both <strong>work and study</strong>."
+                word: "for their work",
+                ipa: "/fɔːr ðer wɜːrk/",
+                pos: "phr.",
+                meaning: "cho công việc của họ",
+                example: "Many people use AI <strong>for their work</strong> and study."
               },
               {
-                word: "helpful tool",
-                ipa: "/ˈhelpfl tuːl/",
+                word: "ChatGPT or Gemini",
+                ipa: "/ˌtʃæt dʒiː piː ˈtiː ɔːr ˈdʒemɪnaɪ/",
                 pos: "n. phr.",
-                meaning: "công cụ hữu ích",
-                example: "Gemini has become a <strong>helpful tool</strong> for learners."
+                meaning: "công cụ ChatGPT hoặc Gemini",
+                example: "I often use <strong>ChatGPT or Gemini</strong> to review hard lessons."
               }
             ]
           },
@@ -2711,11 +2711,11 @@ window.SPEAKING_TOPICS = [
                 example: "A <strong>mobile phone</strong> is very useful for students today."
               },
               {
-                word: "make a phone call",
-                ipa: "/meɪk ə foʊn kɔːl/",
+                word: "helps me",
+                ipa: "/helps miː/",
                 pos: "v. phr.",
-                meaning: "gọi điện thoại",
-                example: "It is easy to <strong>make a phone call</strong> anytime."
+                meaning: "giúp tôi",
+                example: "My mobile phone <strong>helps me</strong> stay in touch with everyone."
               }
             ]
           },
@@ -2780,18 +2780,18 @@ window.SPEAKING_TOPICS = [
                 example: "Having everything in one device makes life really <strong>convenient</strong>."
               },
               {
-                word: "stay connected",
-                ipa: "/steɪ kəˈnektɪd/",
-                pos: "v. phr.",
-                meaning: "giữ kết nối",
-                example: "Smartphones help us <strong>stay connected</strong> with loved ones."
+                word: "studying, working, and entertainment",
+                ipa: "/ˈstʌdiɪŋ ˈwɜːrkɪŋ ænd ˌentərˈteɪnmənt/",
+                pos: "n. phr.",
+                meaning: "học tập, làm việc và giải trí",
+                example: "I can use my phone for <strong>studying, working, and entertainment</strong>."
               },
               {
-                word: "essential item",
-                ipa: "/ɪˈsenʃl ˈaɪtəm/",
-                pos: "n. phr.",
-                meaning: "vật dụng thiết yếu",
-                example: "A mobile phone has become an <strong>essential item</strong> for everyone."
+                word: "find it really convenient",
+                ipa: "/faɪnd ɪt ˈriːəli kənˈviːniənt/",
+                pos: "v. phr.",
+                meaning: "thấy nó thực sự rất tiện lợi",
+                example: "Because it does so many tasks, I <strong>find it really convenient</strong>."
               }
             ]
           }
@@ -2859,32 +2859,32 @@ window.SPEAKING_TOPICS = [
                 example: "I take a short break when I <strong>feel tired</strong> after studying."
               },
               {
-                word: "good way to relax",
-                ipa: "/ɡʊd weɪ tuː rɪˈlæks/",
+                word: "good way for me to relax",
+                ipa: "/ɡʊd weɪ fɔːr miː tuː rɪˈlæks/",
                 pos: "n. phr.",
-                meaning: "cách tốt để thư giãn",
-                example: "Watching short videos is a <strong>good way to relax</strong>."
+                meaning: "cách tốt để tôi thư giãn",
+                example: "Watching short videos is a <strong>good way for me to relax</strong>."
               },
               {
                 word: "after studying",
                 ipa: "/ˈæftər ˈstʌdiɪŋ/",
                 pos: "adv. phr.",
                 meaning: "sau khi học xong",
-                example: "I like listening to music <strong>after studying</strong>."
+                example: "I like watching clips on my phone <strong>after studying</strong>."
               },
               {
-                word: "funny videos",
-                ipa: "/ˈfʌni ˈvɪdioʊz/",
-                pos: "n. phr.",
-                meaning: "những video hài hước",
-                example: "Many students watch <strong>funny videos</strong> on TikTok."
+                word: "on YouTube and TikTok",
+                ipa: "/ɑːn ˈjuːtuːb ænd ˈtɪktɑːk/",
+                pos: "adv. phr.",
+                meaning: "trên YouTube và TikTok",
+                example: "I enjoy watching videos <strong>on YouTube and TikTok</strong>."
               },
               {
-                word: "chat with friends",
-                ipa: "/tʃæt wɪð frendz/",
+                word: "mostly use",
+                ipa: "/ˈmoʊstli juːz/",
                 pos: "v. phr.",
-                meaning: "trò chuyện với bạn bè",
-                example: "I also use my phone to <strong>chat with friends</strong>."
+                meaning: "chủ yếu sử dụng",
+                example: "I <strong>mostly use</strong> my phone for entertainment in my free time."
               }
             ]
           },
@@ -2956,11 +2956,11 @@ window.SPEAKING_TOPICS = [
                 example: "When I feel tired, I watch <strong>funny videos</strong> on TikTok to relax."
               },
               {
-                word: "scroll through",
-                ipa: "/skroʊl θruː/",
-                pos: "phr. v.",
-                meaning: "lướt xem (trên màn hình)",
-                example: "I sometimes <strong>scroll through</strong> TikTok for ten minutes after class."
+                word: "learning and entertainment",
+                ipa: "/ˈlɜːrnɪŋ ænd ˌentərˈteɪnmənt/",
+                pos: "n. phr.",
+                meaning: "học tập và giải trí",
+                example: "I use my phone mostly for <strong>learning and entertainment</strong>."
               }
             ]
           }
@@ -3226,18 +3226,18 @@ window.SPEAKING_TOPICS = [
                 example: "My <strong>teachers</strong> often send class notices by email."
               },
               {
-                word: "reply quickly",
-                ipa: "/rɪˈplaɪ ˈkwɪkli/",
-                pos: "v. phr.",
-                meaning: "trả lời nhanh chóng",
-                example: "I try to <strong>reply quickly</strong> when someone emails me."
+                word: "especially in the morning",
+                ipa: "/ɪˈspeʃəli ɪn ðə ˈmɔːrnɪŋ/",
+                pos: "adv. phr.",
+                meaning: "đặc biệt là vào buổi sáng",
+                example: "I check my inbox every day, <strong>especially in the morning</strong>."
               },
               {
-                word: "new messages",
-                ipa: "/nuː ˈmesɪdʒɪz/",
+                word: "other people",
+                ipa: "/ˈʌðər ˈpiːpl/",
                 pos: "n. phr.",
-                meaning: "các tin nhắn / thư mới",
-                example: "I check my app every day to see if there are <strong>new messages</strong>."
+                meaning: "những người khác",
+                example: "I don't want to miss messages from my teachers or <strong>other people</strong>."
               }
             ]
           },
@@ -3402,11 +3402,11 @@ window.SPEAKING_TOPICS = [
                 example: "Most people in Vietnam use <strong>Messenger and Zalo</strong> every day."
               },
               {
-                word: "group chat",
-                ipa: "/ɡruːp tʃæt/",
-                pos: "n. phr.",
-                meaning: "nhóm trò chuyện",
-                example: "Our class shares homework reminders in a <strong>group chat</strong>."
+                word: "prefer messaging apps",
+                ipa: "/prɪˈfɜːr ˈmesɪdʒɪŋ æps/",
+                pos: "v. phr.",
+                meaning: "thích các ứng dụng nhắn tin hơn",
+                example: "Most students <strong>prefer messaging apps</strong> because they are faster."
               }
             ]
           },
@@ -3564,18 +3564,18 @@ window.SPEAKING_TOPICS = [
                 example: "Most of my emails are about <strong>my studies</strong>."
               },
               {
-                word: "study schedule",
-                ipa: "/ˈstʌdi ˈskedʒuːl/",
-                pos: "n. phr.",
-                meaning: "lịch học",
-                example: "The school emails us when our <strong>study schedule</strong> changes."
+                word: "mostly receive",
+                ipa: "/ˈmoʊstli rɪˈsiːv/",
+                pos: "v. phr.",
+                meaning: "chủ yếu nhận được",
+                example: "I <strong>mostly receive</strong> emails about school notices and online orders."
               },
               {
-                word: "useful messages",
-                ipa: "/ˈjuːsfl ˈmesɪdʒɪz/",
-                pos: "n. phr.",
-                meaning: "những tin nhắn hữu ích",
-                example: "I always keep <strong>useful messages</strong> in a separate folder."
+                word: "get emails from",
+                ipa: "/ɡet ˈiːmeɪlz frʌm/",
+                pos: "v. phr.",
+                meaning: "nhận được email từ",
+                example: "I sometimes <strong>get emails from</strong> my university about events."
               }
             ]
           },
@@ -3917,18 +3917,18 @@ window.SPEAKING_TOPICS = [
                 example: "Young people see lots of ads on <strong>Facebook and TikTok</strong>."
               },
               {
-                word: "on TV",
-                ipa: "/ɑːn ˌtiːˈviː/",
-                pos: "adv. phr.",
-                meaning: "trên truyền hình",
-                example: "My parents still watch many commercials <strong>on TV</strong>."
+                word: "usually see",
+                ipa: "/ˈjuːʒuəli siː/",
+                pos: "v. phr.",
+                meaning: "thường nhìn thấy",
+                example: "I <strong>usually see</strong> short product ads when I go online."
               },
               {
-                word: "billboards",
-                ipa: "/ˈbɪlbɔːrdz/",
-                pos: "n.",
-                meaning: "biển quảng cáo cỡ lớn",
-                example: "There are huge <strong>billboards</strong> near busy crossroads."
+                word: "see them when",
+                ipa: "/siː ðem wen/",
+                pos: "v. phr.",
+                meaning: "nhìn thấy chúng khi",
+                example: "I also <strong>see them when</strong> watching videos or visiting malls."
               }
             ]
           },
@@ -8328,11 +8328,11 @@ window.SPEAKING_TOPICS = [
                 example: "<strong>Saving for the future</strong> gives adults real peace of mind."
               },
               {
-                word: "it wasn't until ... that",
-                ipa: "/ɪt ˈwʌznt ənˈtɪl ... ðæt/",
+                word: "it wasn't until",
+                ipa: "/ɪt ˈwʌznt ənˈtɪl/",
                 pos: "phr.",
-                meaning: "mãi cho đến khi ... thì mới ...",
-                example: "<strong>It wasn't until</strong> college <strong>that</strong> I tracked my monthly bills."
+                meaning: "mãi cho đến khi ... (thì mới...)",
+                example: "<strong>It wasn't until</strong> I started university that I began to save money."
               },
               {
                 word: "manage my own spending",
@@ -10498,6 +10498,669 @@ window.PART1_VIETNAMESE_STORIES = {
       if (!entry || !q.levels) return;
       if (q.levels.b1 && Array.isArray(entry.b1)) q.levels.b1.vietnameseStory = entry.b1;
       if (q.levels.b2 && Array.isArray(entry.b2)) q.levels.b2.vietnameseStory = entry.b2;
+    });
+  });
+})();
+
+// ============================================================================
+// LỖI CẦN TRÁNH TÁCH RIÊNG THEO LEVEL B1 & B2 (51 CÂU · 17 CHỦ ĐỀ HOÀN THIỆN)
+// ============================================================================
+window.PART1_LEVEL_PITFALLS = {
+  // 01. TRAVELLING
+  travelling_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'enjoyable' (/ɪnˈdʒɔɪəbl/ — nhấn âm 2), 'choice' (/tʃɔɪs/ — âm cuối /s/) và hay nuốt đuôi /s/, /z/ ở 'friends', 'places', 'photos', 'problems'.",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' ('prefer travelling with friends', tránh 'prefer travel') và giữ động từ to be số ít khi cụm V-ing làm chủ ngữ ('travelling with friends is a better choice').",
+      "Ngữ pháp: Dùng câu điều kiện loại 1 với Hiện tại đơn ở mệnh đề 'if' ('if we have any problems during the trip, we can help each other')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/ — nhấn âm 1), 'transportation' (/ˌtrænspərˈteɪʃn/ — nhấn âm 3) và hay bỏ âm cuối ở 'experiences' (/ɪkˈspɪriənsɪz/), 'costs' (/kɒsts/).",
+      "Ngữ pháp: Dùng V-ing sau cả 'prefer' và 'enjoy' ('prefer travelling', 'enjoy sharing new experiences') và giữ to be số ít sau cụm V-ing làm chủ ngữ ('travelling with friends is a better choice').",
+      "Ngữ pháp: Giữ đúng dạng số nhiều ở các danh từ đếm được ('new places', 'different kinds of local food', 'travel costs', 'hotel rooms')."
+    ]
+  },
+  travelling_q2: {
+    b1: [
+      "Phát âm: Hay đọc sai 'clothes' (/kloʊðz/ — 1 âm tiết, không đọc 2 âm), 'medicines' (/ˈmedɪsnz/), 'charged' (/tʃɑːrdʒd/ — đuôi /d/) và 'directions' (/dəˈrekʃnz/).",
+      "Ngữ pháp: Dùng V-ing sau giới từ 'Before' ('Before going on a trip', tránh 'Before go'); dùng cấu trúc bị động 'is fully charged' (tránh 'is full charge').",
+      "Ngữ pháp: Giữ 'to V' chỉ mục đích sau 'need it' ('need it to take photos and find directions') và không bỏ '-s' ở 'personal items', 'basic medicines'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'toiletries' (/ˈtɔɪlətriz/), 'documents' (/ˈdɑːkjumənts/ — nhấn âm 1), 'advance' (/ədˈvæns/ — nhấn âm 2) và 'charged' (/tʃɑːrdʒd/).",
+      "Ngữ pháp: Nhớ giới từ 'in' trong cụm 'in advance' (đặt trước) và dùng 'make sure + mệnh đề' ('make sure I don't forget anything important', 'make sure my phone is fully charged').",
+      "Ngữ pháp: Sau tính từ bất định 'anything', tính từ đứng sau ('anything important', không nói 'important anything') và dùng 'plan some places to visit'."
+    ]
+  },
+  travelling_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'season' (/ˈsiːzn/ — âm /z/), 'hometown' (/ˈhoʊmtaʊn/), 'easier' (/ˈiːziər/) và 'activities' (/ækˈtɪvətiz/ — nhấn âm 2).",
+      "Ngữ pháp: Luôn có mạo từ 'the' trước mùa cụ thể và so sánh nhất ('the dry season is the best time to travel in my hometown').",
+      "Ngữ pháp: Dùng cấu trúc 'it's easier to + V' ('it's easier to visit different places and enjoy outdoor activities', không thêm 'to' trước động từ thứ hai nếu đã nối bằng 'and')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'tourists' (/ˈtʊrɪsts/ — cụm cuối /sts/), 'floating' (/ˈfloʊtɪŋ/), 'worrying' (/ˈwɜːriɪŋ/) và 'outdoor' (/ˈaʊtdɔːr/).",
+      "Ngữ pháp: Với danh từ không đếm được 'rain' phải dùng 'there isn't much rain' (không dùng 'aren't many rain'); giữ V-ing sau giới từ 'without' ('without worrying too much about heavy rain').",
+      "Ngữ pháp: Giữ đủ giới từ 'about' sau 'worrying' và chia động từ nguyên mẫu sau 'can' ('can visit floating markets and try local food')."
+    ]
+  },
+
+  // 02. TRIPS
+  trips_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/ — nhấn âm 1), 'routine' (/ruːˈtiːn/ — nhấn âm 2), 'sightseeing' (/ˈsaɪtsiːɪŋ/) và 'explore' (/ɪkˈsplɔːr/).",
+      "Ngữ pháp: Dùng V-ing sau 'enjoy' ('enjoy going on trips', tránh 'enjoy to go') và giữ 'to V' sau 'have a chance' ('have a chance to explore new places, go sightseeing, and spend time').",
+      "Ngữ pháp: Giữ đúng cụm 'go on trips' (không nói 'go trips') và 'take a break from my daily routine' (có giới từ 'from')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'routine' (/ruːˈtiːn/ — nhấn âm 2), 'recharge' (/ˌriːˈtʃɑːrdʒ/), 'attractions' (/əˈtrækʃnz/ — nhấn âm 2) và 'memories' (/ˈmeməriz/).",
+      "Ngữ pháp: Dùng V-ing sau 'be really into' và 'enjoy' ('I'm really into travelling', 'I enjoy exploring..., trying..., and visiting...'); sau 'help + O' dùng V nguyên mẫu ('helps me take a break ... and recharge').",
+      "Ngữ pháp: Cụm V-ing làm chủ ngữ chia động từ số ít ('travelling with friends gives us a chance to create wonderful memories')."
+    ]
+  },
+  trips_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'planning' (/ˈplænɪŋ/), 'future' (/ˈfjuːtʃər/ — âm /tʃ/), 'weather' (/ˈweðər/ — âm /ð/) và 'forward' (/ˈfɔːrwərd/).",
+      "Ngữ pháp: Dùng 'be planning to + V' cho dự định tương lai ('I'm planning to visit Da Lat') và 'want to + V' nối 3 động từ ('want to enjoy..., visit..., and try...').",
+      "Ngữ pháp: Nhớ giới từ 'to' trong cụm 'look forward to it' (mong chờ điều đó, không bỏ 'to')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'actually' (/ˈæktʃuəli/), 'detailed' (/ˈdiːteɪld/), 'attractions' (/əˈtrækʃnz/), 'opportunity' (/ˌɑːpərˈtuːnəti/ — nhấn âm 3) và 'quality' (/ˈkwɒləti/).",
+      "Ngữ pháp: Dùng Hiện tại hoàn thành với 'yet' trong câu phủ định ('We haven't made any detailed plans yet') và 'would love to + V' ('we'd love to visit...').",
+      "Ngữ pháp: Dùng cấu trúc 'a great opportunity for + O + to V' ('a great opportunity for us to relax and spend quality time together')."
+    ]
+  },
+  trips_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'natural' (/ˈnætʃrəl/ — 2–3 âm tiết, âm /tʃ/), 'scenery' (/ˈsiːnəri/ — nhấn âm 1), 'especially' (/ɪˈspeʃəli/) và 'mountains' (/ˈmaʊntnz/).",
+      "Ngữ pháp: 'scenery' và 'fresh air' là danh từ không đếm được nên không thêm '-s' hay 'a' ('beautiful natural scenery', 'the fresh air').",
+      "Ngữ pháp: Giữ dạng song song V-ing sau 'like' ('spending time outdoors, taking photos, and enjoying the fresh air') và dùng 'These trips help me relax' (chủ ngữ số nhiều → 'help')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'scenery' (/ˈsiːnəri/), 'surrounded' (/səˈraʊndɪd/ — đuôi /ɪd/), 'relaxed' (/rɪˈlækst/ — đuôi /t/) và 'recharge' (/ˌriːˈtʃɑːrdʒ/).",
+      "Ngữ pháp: Dùng bị động V-ing sau 'love' ('love being surrounded by beautiful scenery', tránh 'love surrounding by') và dùng 'feel relaxed' (tính từ '-ed' cho cảm xúc người).",
+      "Ngữ pháp: Sau 'enjoy' giữ chuỗi V-ing song song ('swimming, taking photos, and exploring local attractions') và dùng 'a great way to + V' ('a great way to recharge my energy')."
+    ]
+  },
+
+  // 03. SEASONS
+  seasons_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'seasons' (/ˈsiːznz/ — âm /z/), 'north' (/nɔːrθ/ — âm /θ/), 'south' (/saʊθ/ — âm /θ/) và 'familiar' (/fəˈmɪliər/ — nhấn âm 2).",
+      "Ngữ pháp: Chia đúng 'There are' trước danh từ số nhiều ('There are four seasons in the north of Vietnam') và giữ mạo từ 'the' trước vùng miền ('the north', 'the south').",
+      "Ngữ pháp: Nhớ giới từ 'with' sau 'familiar' ('I'm more familiar with these two seasons', tránh 'familiar to' khi nói quen thuộc với sự vật)."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'depends' (/dɪˈpendz/), 'autumn' (/ˈɔːtəm/ — âm 'n' cuối câm), 'mainly' (/ˈmeɪnli/) và 'during' (/ˈdʊrɪŋ/).",
+      "Ngữ pháp: Luôn chia động từ số ít 'It depends on where you live' (không quên '-s' và giới từ 'on'); giữ trật tự trần thuật sau 'where' ('where you live', không đảo ngữ).",
+      "Ngữ pháp: Dùng chủ ngữ giả 'it' kèm động từ chia '-s' khi nói về mưa ('it rains more during the rainy season', tránh 'it rain more')."
+    ]
+  },
+  seasons_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'favorite' (/ˈfeɪvərɪt/), 'season' (/ˈsiːzn/), 'different' (/ˈdɪfrənt/) và 'worry' (/ˈwɜːri/).",
+      "Ngữ pháp: Với danh từ không đếm được 'rain' dùng 'there isn't much rain' (tránh 'there aren't many rain'); dùng V-ing sau 'worry about' ('worry about getting wet').",
+      "Ngữ pháp: Dùng 'don't have to + V nguyên mẫu' ('don't have to worry about...') và giữ 'can + V' song song ('can go out ... or travel to different places')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'favorite' (/ˈfeɪvərɪt/), 'often' (/ˈɔːfn/ — âm 't' thường câm), 'outdoor' (/ˈaʊtdɔːr/) và 'sudden' (/ˈsʌdn/).",
+      "Ngữ pháp: Dùng cấu trúc 'find it + adj + to V' ('I find it easier to make plans with my friends', không quên tân ngữ giả 'it').",
+      "Ngữ pháp: Giữ đúng cụm 'take part in outdoor activities' (đủ 3 từ 'take part in') và 'worry too much about sudden rain'."
+    ]
+  },
+  seasons_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'especially' (/ɪˈspeʃəli/ — nhấn âm 2), 'south' (/saʊθ/ — âm /θ/), 'tourists' (/ˈtʊrɪsts/) và 'activities' (/ækˈtɪvətiz/).",
+      "Ngữ pháp: Dùng mạo từ 'the' trước tên mùa, so sánh nhất và vùng miền ('the dry season', 'the best time to visit Vietnam', 'the south').",
+      "Ngữ pháp: Sau 'can' giữ động từ nguyên mẫu song song ('tourists can visit different places and enjoy outdoor activities')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'southern' (/ˈsʌðərn/ — vần /ʌ/, KHÔNG đọc 'sao-thần'), 'sightseeing' (/ˈsaɪtsiːɪŋ/), 'tourists' (/ˈtʊrɪsts/) và 'worrying' (/ˈwɜːriɪŋ/).",
+      "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which is + adj' để chỉ cả mệnh đề trước (', which is great for sightseeing', tránh dùng ', that is').",
+      "Ngữ pháp: Nhớ mạo từ 'the' trước 'Mekong Delta' và dùng V-ing sau 'without' ('without worrying too much about sudden rain')."
+    ]
+  },
+
+  // 04. WEATHER
+  weather_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'unpredictable' (/ˌʌnprɪˈdɪktəbl/ — nhấn âm 3), 'suddenly' (/ˈsʌdnli/), 'caught' (/kɔːt/) và 'afterwards' (/ˈæftərwərdz/).",
+      "Ngữ pháp: Không giữ từ 'like' khi trả lời 'What is the weather like?' (đúng: 'It's quite unpredictable', sai: 'It is like unpredictable'); dùng 'get caught in the rain' và 'get wet'.",
+      "Ngữ pháp: Dùng tính từ 'sick' sau 'get' ('might get sick afterwards', không dùng danh từ 'sickness') và giữ nguyên mẫu sau 'can / might'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'unpredictable' (/ˌʌnprɪˈdɪktəbl/ — nhấn âm 3), 'showers' (/ˈʃaʊərz/), 'earlier' (/ˈɜːrliər/), 'soaked' (/soʊkt/ — 1 âm tiết, đuôi /t/) và 'afterwards' (/ˈæftərwərdz/).",
+      "Ngữ pháp: Chia động từ số ít sau chủ ngữ không đếm được 'the sudden rain' ('catches me off guard'); dùng 'get + V3' cho bị động ('get completely soaked').",
+      "Ngữ pháp: Kết hợp Hiện tại hoàn thành 'when it's been sunny just a few minutes earlier' để nhấn mạnh trời mới vừa nắng ngay trước đó."
+    ]
+  },
+  weather_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'comfortable' (/ˈkʌmftəbl/ — chỉ đọc 3 âm tiết), 'outdoor' (/ˈaʊtdɔːr/), 'activities' (/ækˈtɪvətiz/) và 'worrying' (/ˈwɜːriɪŋ/).",
+      "Ngữ pháp: Sau giới từ 'without' phải dùng V-ing ('without worrying about rain', tránh 'without worry'); dùng đúng 'go on a trip' (không bỏ 'on').",
+      "Ngữ pháp: Giữ giới từ 'for' trong 'great for outdoor activities' và dùng 'can + V nguyên mẫu' ('can hang out with my friends or go on a trip')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'especially' (/ɪˈspeʃəli/ — nhấn âm 2), 'worrying' (/ˈwɜːriɪŋ/), 'enjoyable' (/ɪnˈdʒɔɪəbl/ — nhấn âm 2) và 'outdoor' (/ˈaʊtdɔːr/).",
+      "Ngữ pháp: Đặt 'the most' ở cuối mệnh đề ('I enjoy cool and dry weather the most') và dùng V-ing sau 'without' ('without worrying about heavy rain').",
+      "Ngữ pháp: Dùng 'make + O + tính từ so sánh hơn' ('makes outdoor activities much more enjoyable', tránh thêm 'to be')."
+    ]
+  },
+  weather_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/ — nhấn âm 1), 'activities' (/ækˈtɪvətiz/), 'however' (/haʊˈevər/) và 'difficult' (/ˈdɪfɪkəlt/).",
+      "Ngữ pháp: Dùng 'can + V nguyên mẫu' song song ('can go outside and do many activities', 'can hang out ... or go on a trip').",
+      "Ngữ pháp: Dùng cấu trúc 'it's + adj + to V' ('it's difficult to go outside', tránh bỏ chủ ngữ giả 'it')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/ — nhấn âm 1), 'energetic' (/ˌenərˈdʒetɪk/ — nhấn âm 3), 'heavily' (/ˈhevɪli/), 'annoying' (/əˈnɔɪɪŋ/) và 'inconvenient' (/ˌɪnkənˈviːniənt/ — nhấn âm 3).",
+      "Ngữ pháp: Dùng 'has a big impact on + N' ('has a big impact on both my mood and daily activities') và trạng từ 'heavily' sau động từ 'rains' ('when it rains heavily', tránh 'rains heavy').",
+      "Ngữ pháp: Dùng 'find it + adj' ('I find it quite annoying and inconvenient') và giữ V nguyên mẫu sau 'can't / have to' ('can't go outside and have to change my plans')."
+    ]
+  },
+
+  // 05. AI TOOLS
+  ai_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'applications' (/ˌæplɪˈkeɪʃnz/ — nhấn âm 3), 'almost' (/ˈɔːlmoʊst/) và 'useful' (/ˈjuːsfl/ — âm /s/, không đọc /z/).",
+      "Ngữ pháp: Dùng 'use it to + V nguyên mẫu' ('use it to ask anything I want and help me with my study'); giữ giới từ 'with' trong 'help me with my study'.",
+      "Ngữ pháp: Sau 'like' khi nêu ví dụ không chia động từ ('AI applications like ChatGPT') và không thêm '-s' vào 'every day'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'difficulty' (/ˈdɪfɪkəlti/ — nhấn âm 1), 'expression' (/ɪkˈspreʃn/ — nhấn âm 2) và 'convenient' (/kənˈviːniənt/ — nhấn âm 2).",
+      "Ngữ pháp: Dùng V-ing sau 'have difficulty' ('have difficulty understanding an English expression', tránh 'difficulty to understand') và 'ask + O + to V' ('ask ChatGPT to explain it and give me some examples').",
+      "Ngữ pháp: Chia động từ số ít sau 'it' ('helps me', 'saves me a lot of time and makes learning more convenient')."
+    ]
+  },
+  ai_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'helpful' (/ˈhelpfl/), 'install' (/ɪnˈstɔːl/ — nhấn âm 2, âm cuối /l/) và 'application' (/ˌæplɪˈkeɪʃn/ — nhấn âm 3).",
+      "Ngữ pháp: Câu hỏi dùng 'them' nên trả lời thống nhất bằng số nhiều ('I use them because they are helpful and easy to use').",
+      "Ngữ pháp: Giữ giới từ 'in' trong 'type in' và 'on' trong 'on my phone' ('install the ChatGPT application on my phone, and type in anything that I'd like to ask')."
+    ],
+    b2: [
+      "Phát âm: Chú ý âm 'h' câm ở 'hours' (/ˈaʊərz/), nhấn đúng trọng âm 'immediately' (/ɪˈmiːdiətli/ — âm 2), 'information' (/ˌɪnfərˈmeɪʃn/) và 'unavailable' (/ˌʌnəˈveɪləbl/ — âm 3).",
+      "Ngữ pháp: Sau 'Instead of' dùng V-ing ('Instead of spending hours searching for information'); không quên giới từ 'for' trong 'searching for information'.",
+      "Ngữ pháp: Dùng cấu trúc danh ngữ dẫn lý do ('the main reason is that...', 'Another reason is that...') và chia đúng 'they save me a lot of time'."
+    ]
+  },
+  ai_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'popular' (/ˈpɑːpjələr/ — nhấn âm 1), 'convenient' (/kənˈviːniənt/ — nhấn âm 2), 'explain' (/ɪkˈspleɪn/) và âm /k/ cuối 'homework' (/ˈhoʊmwɜːrk/).",
+      "Ngữ pháp: 'AI' là chủ ngữ số ít ('AI is very popular') và 'homework' là danh từ không đếm được (không nói 'homeworks').",
+      "Ngữ pháp: Dùng V nguyên mẫu sau 'help + O' ('help me do homework', tránh 'help me doing homework') và 'use ... to + V' ('use ChatGPT or Gemini to explain...')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'technology' (/tekˈnɑːlədʒi/ — nhấn âm 2), 'especially' (/ɪˈspeʃəli/), 'realise' (/ˈriːəlaɪz/) và 'office' (/ˈɔːfɪs/).",
+      "Ngữ pháp: Dùng Hiện tại hoàn thành cho xu hướng đang phát triển ('AI has become quite popular in Vietnam') và Hiện tại tiếp diễn cho sự thay đổi dần ('more and more people are starting to realise').",
+      "Ngữ pháp: Giữ trật tự trần thuật sau 'how useful' ('how useful this technology can be', không đảo ngữ) và dùng số nhiều ở 'many students', 'teachers', 'office workers'."
+    ]
+  },
+
+  // 06. MOBILE PHONES
+  phone_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'mobile' (/ˈmoʊbl/), 'touch' (/tʌtʃ/ — vần /ʌ/), 'information' (/ˌɪnfərˈmeɪʃn/ — nhấn âm 3) và 'relax' (/rɪˈlæks/).",
+      "Ngữ pháp: 'information' là danh từ không đếm được (không thêm '-s', không dùng 'an') và phải đi với giới từ 'for' ('search for information').",
+      "Ngữ pháp: Giữ động từ nguyên mẫu sau 'helps me' và 'use it to' ('helps me stay in touch', 'use it to search..., study..., and relax')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'basis' (/ˈbeɪsɪs/ — âm cuối /s/), 'entertainment' (/ˌentərˈteɪnmənt/ — nhấn âm 3) và 'convenient' (/kənˈviːniənt/).",
+      "Ngữ pháp: Chia động từ số ít sau 'it' ('plays an important role', 'helps me stay in touch'); dùng V-ing/danh từ sau giới từ 'for' ('for studying, working, and entertainment').",
+      "Ngữ pháp: Giữ đúng cấu trúc 'find it + adj' ('so I find it really convenient') và mạo từ 'a' trong 'on a daily basis'."
+    ]
+  },
+  phone_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'entertainment' (/ˌentərˈteɪnmənt/ — nhấn âm 3), 'especially' (/ɪˈspeʃəli/), 'tired' (/ˈtaɪərd/) và 'relax' (/rɪˈlæks/).",
+      "Ngữ pháp: Dùng giới từ 'for' chỉ mục đích ('use my phone for entertainment') và giới từ 'on' trước tên nền tảng ('on YouTube and TikTok', tránh 'in YouTube').",
+      "Ngữ pháp: Dùng V-ing sau 'after' ('after studying') và cấu trúc 'a good way for + O + to V' ('a good way for me to relax')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'vocabulary' (/voʊˈkæbjəleri/ — nhấn âm 2), 'listening' (/ˈlɪsnɪŋ/ — âm 't' câm), 'source' (/sɔːrs/ — âm cuối /s/) và 'entertainment' (/ˌentərˈteɪnmənt/).",
+      "Ngữ pháp: Giữ số nhiều ở 'listening skills', 'funny videos', nhưng không thêm '-s' vào danh từ không đếm được 'vocabulary'; dùng giới từ 'on' ('on YouTube', 'on TikTok').",
+      "Ngữ pháp: Dùng cấu trúc song song 'both ... and ...' ('both a learning tool and a source of entertainment') và 'to V' chỉ mục đích ('to improve... and learn...')."
+    ]
+  },
+  phone_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'hours' (/ˈaʊərz/ — âm 'h' câm), 'social' (/ˈsoʊʃl/), 'media' (/ˈmiːdiə/), 'result' (/rɪˈzʌlt/ — nhấn âm 2) và 'outdoor' (/ˈaʊtdɔːr/).",
+      "Ngữ pháp: Dùng V-ing sau 'spend + thời gian' ('spend hours using their phones', 'spend more time doing other things', tránh 'spend time to do').",
+      "Ngữ pháp: Dùng 'less' trước danh từ không đếm được 'time' ('have less time for outdoor activities or talking with their family') và giữ nguyên mẫu sau 'should'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'extent' (/ɪkˈstent/ — nhấn âm 2), 'several' (/ˈsevrəl/), 'scrolling' (/ˈskroʊlɪŋ/), 'attention' (/əˈtenʃn/) và 'manage' (/ˈmænɪdʒ/).",
+      "Ngữ pháp: Dùng V-ing sau 'spend + thời gian' ('spend several hours a day scrolling through social media or watching short videos') và giới từ 'to' trong 'pay less attention to'.",
+      "Ngữ pháp: Dùng đại từ phản thân số nhiều 'themselves' khớp với 'mobile phones' ('mobile phones are bad themselves') và 'learn to + V' ('learn to manage our screen time')."
+    ]
+  },
+
+  // 07. EMAIL
+  email_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'usually' (/ˈjuːʒuəli/), 'twice' (/twaɪs/ — âm cuối /s/), 'especially' (/ɪˈspeʃəli/) và 'messages' (/ˈmesɪdʒɪz/ — 3 âm tiết).",
+      "Ngữ pháp: Dùng 'once or twice a day' (có mạo từ 'a', không nói 'one or two times day') và giữ 'want to make sure + mệnh đề' ('I want to make sure I don't miss any important messages').",
+      "Ngữ pháp: Dùng 'any' trong câu phủ định ('don't miss any important messages') và không quên '-s' ở 'messages', 'teachers'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'mainly' (/ˈmeɪnli/), 'deadlines' (/ˈdedlaɪnz/), 'announcements' (/əˈnaʊnsmənts/ — nhấn âm 2) và 'communicate' (/kəˈmjuːnɪkeɪt/ — nhấn âm 2).",
+      "Ngữ pháp: Dùng 'there are' với danh từ số nhiều ('see if there are any new messages'), nhưng giữ 'information' không đếm được ('any important information', không thêm '-s').",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' ('prefer using messaging apps to communicate with my friends') và không bỏ giới từ 'with' sau 'communicate'."
+    ]
+  },
+  email_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'prefer' (/prɪˈfɜːr/ — nhấn âm 2), 'messaging' (/ˈmesɪdʒɪŋ/), 'easier' (/ˈiːziər/) và 'reply' (/rɪˈplaɪ/ — nhấn âm 2).",
+      "Ngữ pháp: Dùng dạng so sánh hơn đúng của tính từ ngắn ('faster and easier to use', tránh nói 'more fast / more easy').",
+      "Ngữ pháp: Dùng 'can + V nguyên mẫu' song song ('can send a message ... and get a reply right away') và 'to + V' chỉ mục đích ('to stay in touch with my friends')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'communication' (/kəˌmjuːnɪˈkeɪʃn/ — nhấn âm 4), 'effort' (/ˈefərt/), 'suitable' (/ˈsuːtəbl/ — vần /uː/) và 'situation' (/ˌsɪtʃuˈeɪʃn/).",
+      "Ngữ pháp: Giữ đúng giới từ 'for' trong 'suitable for formal communication' và 'applying for a job', giới từ 'on' trong 'depending on the situation'.",
+      "Ngữ pháp: Dùng V-ing sau 'such as' khi liệt kê hành động ('such as contacting teachers or applying for a job') và giữ danh từ không đếm được 'effort' đi với 'much' ('without much effort')."
+    ]
+  },
+  email_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'receive' (/rɪˈsiːv/ — nhấn âm 2), 'services' (/ˈsɜːrvɪsɪz/), 'university' (/ˌjuːnɪˈvɜːrsəti/) và 'announcements' (/əˈnaʊnsmənts/).",
+      "Ngữ pháp: Nhớ dùng số nhiều cho các danh từ chung ('receive emails', 'online services', 'important announcements', 'school activities').",
+      "Ngữ pháp: Dùng giới từ 'about' để nói về nội dung email ('emails about my studies', 'emails from my university about important announcements')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'related' (/rɪˈleɪtɪd/ — đuôi /ɪd/), 'schedule' (/ˈskedʒuːl/), 'confirmation' (/ˌkɑːnfərˈmeɪʃn/ — nhấn âm 3) và 'register' (/ˈredʒɪstər/ — âm /dʒ/).",
+      "Ngữ pháp: Giữ đúng giới từ 'to' trong 'are related to my studies' và giới từ 'for' trong 'register for an online account' (tránh bỏ thiếu giới từ).",
+      "Ngữ pháp: Chia động từ số nhiều 'are' khớp với chủ ngữ số nhiều 'Most of the emails I receive' và giữ '-s' ở 'announcements', 'important dates', 'changes', 'confirmation emails'."
+    ]
+  },
+
+  // 08. ADVERTISING
+  ads_q1: {
+    b1: [
+      "Phát âm: Dễ nhấn sai trọng âm ở 'advertisements' (/ˌædvərˈtaɪzmənts/ hoặc /ədˈvɜːrtɪsmənts/), 'annoying' (/əˈnɔɪɪŋ/) và 'frequently' (/ˈfriːkwəntli/).",
+      "Ngữ pháp: Dùng tính từ đuôi '-ing' cho vật gây cảm giác ('interesting', 'can be annoying', tránh nói 'ads are annoyed').",
+      "Ngữ pháp: Dùng 'Some ... others ...' để đối chiếu hai nhóm quảng cáo và giữ đại từ số nhiều 'them' ('skip them')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'advertisements' (/ˌædvərˈtaɪzmənts/), 'platforms' (/ˈplætfɔːrmz/), 'discounts' (/ˈdɪskaʊnts/) và 'interrupt' (/ˌɪntəˈrʌpt/ — nhấn âm 3).",
+      "Ngữ pháp: Dùng cấu trúc 'find + O + adj đuôi -ing' ('find them annoying', tránh 'find them annoyed') và cụm động từ 'come across' không thêm giới từ khác.",
+      "Ngữ pháp: Giữ đúng dạng số nhiều ở 'advertisements', 'social media platforms', 'interesting products', 'special discounts' và dùng Hiện tại tiếp diễn trong 'the videos I'm watching'."
+    ]
+  },
+  ads_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'advertisements' (/ˌædvərˈtaɪzmənts/), 'especially' (/ɪˈspeʃəli/), 'walking' (/ˈwɔːkɪŋ/ — âm 'l' câm) và 'malls' (/mɔːlz/).",
+      "Ngữ pháp: Dùng đúng giới từ 'on social media' (tránh 'in social media') và rút gọn mệnh đề thời gian bằng V-ing ('when watching YouTube videos or walking around shopping malls').",
+      "Ngữ pháp: Giữ dạng số nhiều ở 'advertisements', 'YouTube videos', 'shopping malls'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'platforms' (/ˈplætfɔːrmz/), 'clothes' (/kloʊðz/ — 1 âm tiết), 'electronic' (/ɪˌlekˈtrɑːnɪk/ — nhấn âm 3) và 'billboards' (/ˈbɪlbɔːrdz/ — đuôi /dz/).",
+      "Ngữ pháp: Dùng đúng giới từ theo ngữ cảnh: 'on social media platforms and websites', 'advertisements for clothes...', 'along the streets', 'in shopping malls'.",
+      "Ngữ pháp: Giữ nguyên mẫu song song sau 'when I' ('when I watch YouTube videos or scroll through TikTok') và không bỏ '-s' ở 'websites', 'electronic products', 'large billboards'."
+    ]
+  },
+  ads_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'advertisement' (/ˌædvərˈtaɪzmənt/), 'looked' (/lʊkt/ — đuôi /t/), 'quality' (/ˈkwɒləti/) và 'purchase' (/ˈpɜːrtʃəs/).",
+      "Ngữ pháp: Dùng V-ing sau 'remember' (nhớ chuyện đã xảy ra) và sau 'after' ('remember buying a pair of shoes after seeing an advertisement').",
+      "Ngữ pháp: Giữ toàn bộ động từ kể chuyện ở Quá khứ đơn ('looked', 'were on sale', 'was quite good', 'was happy with my purchase') và dùng 'they / were' khớp với 'shoes'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'headphones' (/ˈhedfoʊnz/), 'features' (/ˈfiːtʃərz/), 'fortunately' (/ˈfɔːrtʃənətli/) và 'decision' (/dɪˈsɪʒn/).",
+      "Ngữ pháp: Dùng 'There was a time when + Quá khứ đơn' để mở đầu câu chuyện quá khứ và giữ Quá khứ đơn nhất quán ('bought', 'showed', 'offered', 'became', 'decided', 'worked', 'didn't regret').",
+      "Ngữ pháp: Dùng V-ing sau 'After' ('After checking a few customer reviews'), giới từ 'in' trong 'became interested in' và đại từ số nhiều 'them / they' khớp với 'headphones'."
+    ]
+  },
+
+  // 09. YOUR BIGGEST ACHIEVEMENT
+  achievement_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'achievement' (/əˈtʃiːvmənt/ — nhấn âm 2), 'graduating' (/ˈɡrædʒueɪtɪŋ/ — âm /dʒ/), 'university' (/ˌjuːnɪˈvɜːrsəti/) và 'degree' (/dɪˈɡriː/ — nhấn âm 2).",
+      "Ngữ pháp: Sau 'My biggest achievement is...' khi nói một hành động phải dùng V-ing ('is graduating from university', tránh 'is graduate').",
+      "Ngữ pháp: Dùng Quá khứ đơn cho nỗ lực đã qua ('because I worked very hard for it') và 'help + O + V nguyên mẫu' ('will help me find a good job')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'achievement' (/əˈtʃiːvmənt/), 'academic' (/ˌækəˈdemɪk/ — nhấn âm 3), 'bachelor's' (/ˈbætʃələrz/ — 3 âm tiết) và 'career' (/kəˈrɪr/ — nhấn âm 2).",
+      "Ngữ pháp: Dùng V-ing sau 'is' ('is graduating from university'); chia động từ số nhiều 'have' cho chủ ngữ ghép nối bằng 'and' ('all my hard work and effort have finally paid off').",
+      "Ngữ pháp: Giữ sở hữu cách ở 'my bachelor's degree' và nối hai động từ nguyên mẫu sau 'help me' ('help me find a well-paid job and build a successful career')."
+    ]
+  },
+  achievement_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'relieved' (/rɪˈliːvd/ — âm cuối /d/), 'bachelor's' (/ˈbætʃələrz/), 'degree' (/dɪˈɡriː/) và 'grades' (/ɡreɪdz/).",
+      "Ngữ pháp: Câu hỏi ở Quá khứ đơn ('How did you feel...?') nên toàn bộ động từ phải chia quá khứ ('felt', 'was', 'got', 'knew', 'was', tránh trộn Hiện tại đơn).",
+      "Ngữ pháp: Dùng Quá khứ hoàn thành 'had paid off' cho hành động hoàn tất trước lúc đó và dùng tính từ 'happy / proud / relieved' sau 'felt / was'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'relieved' (/rɪˈliːvd/ — đuôi /d/), 'completed' và 'graduated' (đuôi /ɪd/), 'academic' (/ˌækəˈdemɪk/) và 'confident' (/ˈkɒnfɪdənt/ — nhấn âm 1).",
+      "Ngữ pháp: Kết hợp Quá khứ đơn ('felt', 'was', 'knew', 'gave', 'made') với Quá khứ hoàn thành ('had finally completed', 'had finally paid off') để rõ trình tự thời gian.",
+      "Ngữ pháp: Dùng tính từ sau 'make + O' ('made me more confident about my future', tránh dùng danh từ 'confidence') và nhớ giới từ 'about' sau 'confident'."
+    ]
+  },
+  achievement_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'tuition' (/tuˈɪʃn/ — nhấn âm 2), 'difficulties' (/ˈdɪfɪkəltiz/ — nhấn âm 1), 'subjects' (/ˈsʌbdʒekts/) và 'thankful' (/ˈθæŋkfl/ — âm /θ/).",
+      "Ngữ pháp: Chia đúng Quá khứ đơn bất quy tắc ('paid', 'had') và quy tắc ('helped'); giữ giới từ 'with' trong 'had difficulties with some subjects'.",
+      "Ngữ pháp: Dùng đúng cặp giới từ 'thankful to someone for something' ('thankful to them for their support')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'tuition' (/tuˈɪʃn/ — nhấn âm 2), 'throughout' (/θruːˈaʊt/ — âm /θ/), 'struggling' (/ˈstrʌɡlɪŋ/), 'grateful' (/ˈɡreɪtfl/) và 'journey' (/ˈdʒɜːrni/).",
+      "Ngữ pháp: Dùng Quá khứ tiếp diễn sau 'when' để tả bối cảnh đang gặp khó khăn ('especially when I was struggling with some subjects') và Hiện tại hoàn thành ('have always supported me').",
+      "Ngữ pháp: Dùng giới từ 'to' sau 'grateful' ('grateful to all of them') và 'make + O + tính từ so sánh hơn' ('made my university journey much easier')."
+    ]
+  },
+
+  // 12. SHOPPING
+  shopping_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'usually' (/ˈjuːʒuəli/), 'twice' (/twaɪs/ — âm cuối /s/) và 'supermarket' (/ˈsuːpərmɑːrkɪt/ — nhấn âm 1).",
+      "Ngữ pháp: Dùng 'once or twice a week' (có mạo từ 'a') và 'spend less money' (dùng 'less' trước danh từ không đếm được 'money', không dùng 'fewer').",
+      "Ngữ pháp: Chia động từ số ít sau 'It' ('It saves me a lot of time and helps me spend less money')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'supermarket' (/ˈsuːpərmɑːrkɪt/), 'groceries' (/ˈɡroʊsəriz/), 'budget' (/ˈbʌdʒɪt/ — âm /dʒ/), 'unnecessary' (/ʌnˈnesəseri/) và 'purchases' (/ˈpɜːrtʃəsɪz/).",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' và 'avoid' ('prefer doing my shopping', 'avoid making unnecessary purchases', tránh 'avoid to make').",
+      "Ngữ pháp: Chia động từ số ít sau 'it' ('saves me a lot of time and helps me manage my budget better') và dùng 'for the whole week' (có 'the')."
+    ]
+  },
+  shopping_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'convenient' (/kənˈviːniənt/ — nhấn âm 2), 'compare' (/kəmˈper/ — nhấn âm 2), 'prices' (/ˈpraɪsɪz/) và 'discount' (/ˈdɪskaʊnt/).",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' và giới từ 'without' ('prefer shopping online', 'without leaving my house', tránh 'without leave').",
+      "Ngữ pháp: Chia động từ số ít sau 'This' ('This saves me a lot of time') và giữ 'can + V nguyên mẫu' ('can compare prices and use discount codes')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'convenient' (/kənˈviːniənt/), 'advantage' (/ədˈvæntɪdʒ/ — nhấn âm 2), 'physical' (/ˈfɪzɪkl/) và 'effort' (/ˈefərt/).",
+      "Ngữ pháp: Nhớ giới từ 'of' trong cụm 'take advantage of discounts' và dùng V-ing sau 'without' ('without having to travel to physical stores').",
+      "Ngữ pháp: Dùng 'Another thing I like is that + mệnh đề' và chia động từ số ít 'This saves me a lot of time and effort'."
+    ]
+  },
+  shopping_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'headphones' (/ˈhedfoʊnz/), 'advertisement' (/ˌædvərˈtaɪzmənt/), 'looked' (/lʊkt/ — đuôi /t/), 'quality' (/ˈkwɒləti/) và 'purchase' (/ˈpɜːrtʃəs/).",
+      "Ngữ pháp: 'headphones' luôn là số nhiều nên dùng 'them / they / were' ('I bought them', 'they were on sale'); dùng V-ing sau 'after' ('after seeing an advertisement').",
+      "Ngữ pháp: Giữ đúng giới từ 'on sale' và 'happy with my purchase', đồng thời chia Quá khứ đơn đồng nhất suốt câu trả lời."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'headphones' (/ˈhedfoʊnz/), 'advertisement' (/ˌædvərˈtaɪzmənt/), 'features' (/ˈfiːtʃərz/), 'fortunately' (/ˈfɔːrtʃənətli/) và 'decision' (/dɪˈsɪʒn/).",
+      "Ngữ pháp: Dùng V-ing sau 'after' ('after seeing', 'After checking a few customer reviews') và đại từ số nhiều 'them / they' khớp với 'headphones'.",
+      "Ngữ pháp: Nhớ giới từ 'in' trong 'became interested in the product' và giữ Quá khứ đơn đồng nhất ('decided', 'showed', 'offered', 'worked', 'didn't regret')."
+    ]
+  },
+
+  // 14. INVENTIONS
+  inventions_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'invention' (/ɪnˈvenʃn/ — nhấn âm 2), 'entertain' (/ˌentərˈteɪn/ — nhấn âm 3) và 'lives' (/laɪvz/ — vần /aɪvz/, KHÔNG đọc 'líp').",
+      "Ngữ pháp: Giữ hòa hợp chủ - vị số ít ('the mobile phone is ... it allows ... It makes our lives much easier') và dùng 'allow + O + to V' ('allows us to stay in touch').",
+      "Ngữ pháp: Động từ 'entertain' cần có tân ngữ đi kèm ('entertain ourselves') và giữ 3 động từ nguyên mẫu song song sau 'use it to'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'inventions' (/ɪnˈvenʃnz/), 'entertainment' (/ˌentərˈteɪnmənt/ — nhấn âm 3), 'convenient' (/kənˈviːniənt/) và 'lives' (/laɪvz/).",
+      "Ngữ pháp: Sau 'one of the + so sánh nhất' luôn dùng danh từ số nhiều ('one of the greatest inventions'); dùng 'allow + O + to V' ('allows people to stay in touch').",
+      "Ngữ pháp: Dùng giới từ 'for + danh từ' ('use it for work, study and entertainment') và Hiện tại hoàn thành ('It has made our daily lives much easier and more convenient')."
+    ]
+  },
+  inventions_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'vocabulary' (/voʊˈkæbjəleri/ — nhấn âm 2) và không đọc âm 't' câm ở 'listening' (/ˈlɪsnɪŋ/).",
+      "Ngữ pháp: Chia động từ số ít sau 'My phone / It' ('makes my daily life much easier', 'helps me improve my listening skills').",
+      "Ngữ pháp: Dùng giới từ 'on' trước 'YouTube', không thêm '-s' vào 'vocabulary' và giữ V nguyên mẫu sau 'helps me'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'convenient' (/kənˈviːniənt/), 'listening' (/ˈlɪsnɪŋ/ — âm 't' câm), 'vocabulary' (/voʊˈkæbjəleri/), 'useful' (/ˈjuːsfl/ — âm /s/) và 'improving' (/ɪmˈpruːvɪŋ/).",
+      "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which + V số ít' để chỉ cả mệnh đề trước (', which helps me improve my listening skills', tránh dùng ', that helps').",
+      "Ngữ pháp: Sau giới từ 'for' phải dùng V-ing ('a really useful tool for improving my English', tránh 'for improve') và Hiện tại hoàn thành ('has made my daily life...')."
+    ]
+  },
+  inventions_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'invent' (/ɪnˈvent/ — nhấn âm 2), 'chatbot' (/ˈtʃætbɒt/), 'expression' (/ɪkˈspreʃn/ — nhấn âm 2), 'explain' (/ɪkˈspleɪn/) và 'useful' (/ˈjuːsfl/).",
+      "Ngữ pháp: Dùng 'would like to + V' ('I'd like to invent...') và 'would be' cho giả định ('I think it would be very useful').",
+      "Ngữ pháp: Dùng cấu trúc 'ask + O + to V' ('ask it to explain the meaning and give me some examples') và giữ giới từ 'with' trong 'help me with my daily tasks'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'inventor' (/ɪnˈventər/ — nhấn âm 2), 'difficulty' (/ˈdɪfɪkəlti/ — nhấn âm 1), 'expression' (/ɪkˈspreʃn/), 'explain' (/ɪkˈspleɪn/) và 'useful' (/ˈjuːsfl/).",
+      "Ngữ pháp: Giữ đúng Câu điều kiện loại 2 cho tình huống giả định ở hiện tại ('If I were an inventor, I'd love to create...', 'it would be a really useful tool', tránh dùng 'will').",
+      "Ngữ pháp: Dùng V-ing sau 'have difficulty' ('have difficulty understanding an English expression') và 'ask + O + to V' ('simply ask it to explain the meaning and give me some examples')."
+    ]
+  },
+
+  // 15. FASHION
+  fashion_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'clothes' (/kloʊðz/ — 1 âm tiết), 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết), 'heard' (/hɜːrd/), 'quality' (/ˈkwɒləti/) và 'purchase' (/ˈpɜːrtʃəs/).",
+      "Ngữ pháp: Dùng V-ing sau 'After' ('After reading some customer reviews') và dùng danh từ số nhiều sau 'a few' ('buy a few items').",
+      "Ngữ pháp: Giữ Quá khứ đơn đồng nhất khi kể lần đầu mua ('heard', 'decided', 'was', 'was happy with my purchase')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'several' (/ˈsevrəl/), 'advertisements' (/ˌædvərˈtaɪzmənts/), 'positive' (/ˈpɑːzətɪv/), 'stylish' (/ˈstaɪlɪʃ/ — vần /aɪ/) và 'durable' (/ˈdʊrəbl/ — nhấn âm 1).",
+      "Ngữ pháp: Dùng mệnh đề quan hệ không xác định có dấu phẩy (', which is a pretty well-known clothing brand', ', which were mostly positive') — chú ý 'is' với danh từ số ít và 'were' với 'reviews' số nhiều.",
+      "Ngữ pháp: Dùng cấu trúc 'turned out to be + adj' ('turned out to be stylish and durable') và 'caught my attention' (quá khứ của 'catch')."
+    ]
+  },
+  fashion_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết), 'quality' (/ˈkwɒləti/), 'affordable' (/əˈfɔːrdəbl/ — nhấn âm 2) và 'trends' (/trendz/).",
+      "Ngữ pháp: Dùng 'because they're good quality and quite affordable' (khớp đại từ số nhiều 'they' với 'clothes') và giữ 'don't + V nguyên mẫu' ('don't follow them very often').",
+      "Ngữ pháp: Không dùng 'prefer to' trước danh từ ('I prefer simple and comfortable clothes')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'rather' (/ˈræðər/), 'stylish' (/ˈstaɪlɪʃ/), 'durable' (/ˈdʊrəbl/), 'trends' (/trendz/) và 'suit' (/suːt/ — KHÔNG đọc 'suýt').",
+      "Ngữ pháp: Dùng V-ing ở cả hai vế của 'prefer ... rather than ...' ('prefer wearing ... rather than following every fashion trend'); sau 'every' là danh từ số ít ('every fashion trend').",
+      "Ngữ pháp: Động từ 'suit' không đi với giới từ ('if they suit my personal style', tránh 'suit with my style')."
+    ]
+  },
+  fashion_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'confident' (/ˈkɒnfɪdənt/), 'stylish' (/ˈstaɪlɪʃ/), 'tidy' (/ˈtaɪdi/) và 'expensive' (/ɪkˈspensɪv/ — nhấn âm 2).",
+      "Ngữ pháp: Dùng V nguyên mẫu sau 'help + O' ('helps young people look good and feel more confident').",
+      "Ngữ pháp: Cụm V-ing làm chủ ngữ chia động từ số ít ('looking neat and tidy is more important than wearing expensive clothes')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'tidy' (/ˈtaɪdi/), 'confident' (/ˈkɒnfɪdənt/), 'impression' (/ɪmˈpreʃn/ — nhấn âm 2) và 'durable' (/ˈdʊrəbl/).",
+      "Ngữ pháp: Nối chuỗi 3 động từ nguyên mẫu sau 'helps them' ('look neat and tidy, feel more confident and make a good impression on others'); nhớ giới từ 'on' trong 'make a good impression on others'.",
+      "Ngữ pháp: Dùng 'choose to + V' ('choose to wear') và 'don't think they have to + V' ('don't think they have to wear expensive clothes to look good')."
+    ]
+  },
+
+  // 21. ZOOS
+  zoos_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'actually' (/ˈæktʃuəli/), 'botanical' (/bəˈtænɪkl/ — nhấn âm 2), 'giraffes' (/dʒəˈræfs/ — nhấn âm 2) và 'elephants' (/ˈelɪfənts/).",
+      "Ngữ pháp: Câu hỏi ở Quá khứ đơn ('When was the last time...?') nên giữ toàn bộ động từ ở quá khứ ('went', 'saw', 'was', 'had a lot of fun', tránh 'go / see').",
+      "Ngữ pháp: Dùng V-ing sau 'have fun' ('had a lot of fun walking around the zoo') và nhớ thêm '-s' ở danh từ số nhiều ('monkeys, giraffes and elephants')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'botanical' (/bəˈtænɪkl/ — nhấn âm 2), 'rarely' (/ˈrerli/), 'giraffes' (/dʒəˈræfs/), 'elephants' (/ˈelɪfənts/) và 'fortunately' (/ˈfɔːrtʃənətli/).",
+      "Ngữ pháp: Giữ Quá khứ đơn khi kể chuyến đi ('went', 'was', 'had a chance to see', 'had a really great time') nhưng dùng Hiện tại đơn trong mệnh đề quan hệ nói sự thật thường lệ ('that I rarely get to see in real life').",
+      "Ngữ pháp: Nhớ dùng số nhiều sau 'many different kinds of' ('many different kinds of animals') và 'such as' ('monkeys, giraffes and elephants')."
+    ]
+  },
+  zoos_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'favourite' (/ˈfeɪvərɪt/), 'giraffe' (/dʒəˈræf/ — nhấn âm 2, âm /dʒ/), 'rarely' (/ˈrerli/) và 'experience' (/ɪkˈspɪriəns/).",
+      "Ngữ pháp: Dùng đại từ 'one' thay thế danh từ đã nhắc trước đó ('had a chance to feed one' = cho một con hươu ăn) để tránh lặp từ.",
+      "Ngữ pháp: Chuyển thì linh hoạt: Hiện tại đơn nêu sở thích ('is', 'rarely see') + Quá khứ đơn kể kỷ niệm ('visited', 'had a chance', 'was')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'giraffe' (/dʒəˈræf/), 'impressed' (/ɪmˈprest/ — đuôi /t/), 'surprisingly' (/sərˈpraɪzɪŋli/), 'huge' (/hjuːdʒ/ — có âm /j/) và 'fascinating' (/ˈfæsɪneɪtɪŋ/).",
+      "Ngữ pháp: Phân biệt tính từ đuôi '-ed' cho cảm xúc người ('I was really impressed by it') với đuôi '-ing' cho đặc điểm sự vật ('they're surprisingly huge and fascinating').",
+      "Ngữ pháp: Dùng 'such a + adj + N đếm được số ít' ('such a wonderful experience') và 'What's more,' để bổ sung ý cùng chiều."
+    ]
+  },
+  zoos_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'children' (/ˈtʃɪldrən/), 'rarely' (/ˈrerli/) và 'educational' (/ˌedʒuˈkeɪʃənl/ — nhấn âm 3).",
+      "Ngữ pháp: 'children' đã là số nhiều (không thêm '-s'); giữ trật tự câu trần thuật trong mệnh đề danh ngữ ('what they eat and where they live', không đảo ngữ).",
+      "Ngữ pháp: Dùng cụm V-ing làm chủ ngữ chia số ít ('visiting a zoo is both fun and educational') và 'give + O + a chance to V'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'observing' (/əbˈzɜːrvɪŋ/ — nhấn âm 2), 'wildlife' (/ˈwaɪldlaɪf/), 'species' (/ˈspiːʃiːz/), 'endangered' (/ɪnˈdeɪndʒərd/) và 'educational' (/ˌedʒuˈkeɪʃənl/).",
+      "Ngữ pháp: Dùng V-ing sau giới từ 'By' ('By observing these animals', tránh 'By observe') và giữ trật tự trần thuật ở mệnh đề danh ngữ ('how different animals live, what they eat and why some species are endangered').",
+      "Ngữ pháp: Dùng đúng cụm 'have a positive impact on + N' ('have a positive impact on children') và lưu ý 'species' giữ nguyên dạng ở cả số ít lẫn số nhiều."
+    ]
+  },
+
+  // 23. BAGS
+  bags_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'backpack' (/ˈbækpæk/), 'stationery' (/ˈsteɪʃəneri/), 'documents' (/ˈdɑːkjumənts/), 'lightweight' (/ˈlaɪtweɪt/) và 'durable' (/ˈdʊrəbl/).",
+      "Ngữ pháp: 'stationery' là danh từ không đếm được (không thêm '-s'), còn 'chargers', 'documents' là số nhiều; giữ 'such as' khi liệt kê ví dụ.",
+      "Ngữ pháp: Chia động từ số ít sau 'It' ('It's from Uniqlo', 'It's very useful for my daily activities')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'spacious' (/ˈspeɪʃəs/ — nhấn âm 1, âm /ʃ/), 'stationery' (/ˈsteɪʃəneri/), 'lightweight' (/ˈlaɪtweɪt/), 'design' (/dɪˈzaɪn/ — âm /z/) và 'durable' (/ˈdʊrəbl/).",
+      "Ngữ pháp: Đặt 'enough' đứng SAU tính từ ('spacious enough to hold everything I need', tránh 'enough spacious'); dùng 'What I really like about it is that...' kèm động từ số ít 'is'.",
+      "Ngữ pháp: Dùng Hiện tại hoàn thành tiếp diễn 'I've been using it for a while' cho hành động bắt đầu trong quá khứ và vẫn tiếp diễn đến hiện tại."
+    ]
+  },
+  bags_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'local' (/ˈloʊkl/), 'cashiers' (/kæˈʃɪrz/ — nhấn âm 2, âm /ʃ/), 'whether' (/ˈweðər/), 'cardboard' (/ˈkɑːrdbɔːrd/) và 'convenient' (/kənˈviːniənt/).",
+      "Ngữ pháp: Dùng giới từ 'into' cho hành động bỏ đồ vào túi ('put the things I buy into plastic bags') và giữ trật tự trần thuật sau 'whether' ('ask me whether I want...').",
+      "Ngữ pháp: Dùng 'easy to + V nguyên mẫu' ('convenient and easy to carry') và chia động từ theo chủ ngữ số nhiều ('sellers usually put', 'cashiers often ask')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'vendors' (/ˈvendərz/), 'cashiers' (/kæˈʃɪrz/), 'whether' (/ˈweðər/), 'purchases' (/ˈpɜːrtʃəsɪz/) và 'cardboard' (/ˈkɑːrdbɔːrd/).",
+      "Ngữ pháp: Dùng cấu trúc bị động dịch vụ 'have + O + V3' ('have my purchases packed in plastic bags'); giữ trật tự trần thuật sau 'whether' ('ask whether I'd like to...').",
+      "Ngữ pháp: Phân biệt giới từ 'into' khi bỏ vào ('put ... into plastic bags') và 'in' khi đóng gói ('packed in plastic bags'), cùng so sánh hơn 'easier to carry around'."
+    ]
+  },
+  bags_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'reusable' (/ˌriːˈjuːzəbl/ — âm /z/), 'environment' (/ɪnˈvaɪrənmənt/), 'waste' (/weɪst/ — âm cuối /st/), 'durable' (/ˈdʊrəbl/) và 'groceries' (/ˈɡroʊsəriz/).",
+      "Ngữ pháp: Sau 'instead of' phải dùng V-ing ('instead of throwing them away', tránh 'instead of throw'); đặt đại từ 'them' ở giữa cụm động từ ('throwing them away').",
+      "Ngữ pháp: 'plastic waste' là danh từ không đếm được (không thêm '-s'); dùng nguyên mẫu sau 'should / can' ('should use', 'can use', 'can carry')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'reusable' (/ˌriːˈjuːzəbl/), 'environmentally' (/ɪnˌvaɪrənˈmentəli/), 'waste' (/weɪst/), 'durable' (/ˈdʊrəbl/) và 'groceries' (/ˈɡroʊsəriz/).",
+      "Ngữ pháp: Dùng đại từ 'ones' thay cho 'bags' để tránh lặp từ ('instead of plastic ones', 'reusable ones can be used many times') và chia bị động với động từ khuyết thiếu ('can be used').",
+      "Ngữ pháp: Sau 'every' là danh từ số ít ('after every shopping trip') và đặt đại từ 'them' giữa 'throw ... away' ('throw them away')."
+    ]
+  },
+
+  // 25. CLOTHES
+  clothes_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'colored' (/ˈkʌlərd/ — vần /ʌ/), 'clothes' (/kloʊðz/ — 1 âm tiết), 'especially' (/ɪˈspeʃəli/) và 'outfit' (/ˈaʊtfɪt/).",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' và 'spend time' ('prefer wearing dark-colored clothes', 'spend much time choosing an outfit', tránh 'spend time to choose').",
+      "Ngữ pháp: Dùng 'easy to + V' ('easy to match with other clothes') và đại từ số nhiều 'they / them' khớp với 'clothes'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'colored' (/ˈkʌlərd/), 'clothes' (/kloʊðz/ — 1 âm tiết), 'especially' (/ɪˈspeʃəli/), 'items' (/ˈaɪtəmz/) và 'confident' (/ˈkɒnfɪdənt/).",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' và 'spend time' ('prefer wearing', 'spend too much time choosing what to wear') và dùng cụm 'mix and match with other items'.",
+      "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which + V số ít' cho cả ý trước (', which makes me feel comfortable and confident')."
+    ]
+  },
+  clothes_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'situation' (/ˌsɪtʃuˈeɪʃn/), 'casual' (/ˈkæʒuəl/ — âm /ʒ/), 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết), 'trousers' (/ˈtraʊzərz/) và 'tidy' (/ˈtaɪdi/).",
+      "Ngữ pháp: Chia động từ số ít 'It depends on the situation' (không quên '-s' và giới từ 'on'); dùng số nhiều với 'shorts', 'trousers' (không nói 'a trouser').",
+      "Ngữ pháp: Dùng V-ing sau 'prefer' ('prefer wearing shirts and trousers') và 'to V' chỉ mục đích ('to look neat and tidy')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'casual' (/ˈkæʒuəl/ — âm /ʒ/), 'trousers' (/ˈtraʊzərz/), 'appointment' (/əˈpɔɪntmənt/ — nhấn âm 2), 'formal' (/ˈfɔːrml/) và 'presentable' (/prɪˈzentəbl/ — nhấn âm 2).",
+      "Ngữ pháp: Dùng 'usually go for + N' ('usually go for casual clothes'), 'tend to + V' ('tend to wear something a bit more formal') và giữ số nhiều cho 'shorts', 'jeans', 'trousers'.",
+      "Ngữ pháp: So sánh hơn của tính từ ngắn 'neat' là 'neater' ('look neater and more presentable') và giữ song song 'at home or hanging out with my friends'."
+    ]
+  },
+  clothes_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'somehow' (/ˈsʌmhaʊ/), 'personality' (/ˌpɜːrsəˈnæləti/ — nhấn âm 3), 'trousers' (/ˈtraʊzərz/), 'serious' (/ˈsɪriəs/) và 'casual' (/ˈkæʒuəl/).",
+      "Ngữ pháp: Dùng đúng mệnh đề quan hệ chỉ người 'people who often wear...' và 'those who wear...' (chủ ngữ số nhiều → động từ 'wear' không thêm '-s').",
+      "Ngữ pháp: Dùng động từ khuyết thiếu 'may' để nhận xét mềm mại ('may look quite serious', 'may seem more friendly and easy-going')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'reflect' (/rɪˈflekt/ — nhấn âm 2), 'personality' (/ˌpɜːrsəˈnæləti/), 'professional' (/prəˈfeʃənl/), 'frequently' (/ˈfriːkwəntli/) và 'judge' (/dʒʌdʒ/).",
+      "Ngữ pháp: Chú ý hòa hợp chủ - vị số ít ở 'someone who often wears... might appear' so với số nhiều ở 'people who frequently wear... may seem'.",
+      "Ngữ pháp: Dùng cấu trúc 'appear to be + adj' ('appear to be quite serious or professional') và 'judge someone's personality by + N' ('just by the way they dress')."
+    ]
+  },
+
+  // 26. SAVING MONEY
+  saving_money_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'pocket' (/ˈpɒkɪt/), 'breakfast' (/ˈbrekfəst/ — vần /e/, KHÔNG đọc 'brếch-phát'), 'manage' (/ˈmænɪdʒ/) và 'university' (/ˌjuːnɪˈvɜːrsəti/).",
+      "Ngữ pháp: Câu hỏi ở Quá khứ đơn ('Did you save...?') nên chia quá khứ toàn bộ ('was', 'gave', 'didn't know', 'started', 'entered').",
+      "Ngữ pháp: Dùng 'a little' trước danh từ không đếm được 'pocket money' (không dùng 'a few') và dùng V-ing sau 'started' ('started saving money')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'amount' (/əˈmaʊnt/ — nhấn âm 2), 'pocket' (/ˈpɒkɪt/), 'aware' (/əˈwer/ — nhấn âm 2), 'importance' (/ɪmˈpɔːrtns/) và 'university' (/ˌjuːnɪˈvɜːrsəti/).",
+      "Ngữ pháp: Dùng 'let + O + V nguyên mẫu' ('didn't really let me manage my own money', tránh 'let me to manage') và 'aware of + N/V-ing' ('aware of the importance of managing money or saving').",
+      "Ngữ pháp: Dùng cấu trúc nhấn mạnh 'It wasn't until + mệnh đề quá khứ + that + mệnh đề quá khứ' ('It wasn't until I started university that I began to save money')."
+    ]
+  },
+  saving_money_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'saved' (/seɪvd/ — đuôi /d/), 'smartphone' (/ˈsmɑːrtfoʊn/), 'earn' (/ɜːrn/), 'enough' (/ɪˈnʌf/ — vần /ʌf/) và 'future' (/ˈfjuːtʃər/).",
+      "Ngữ pháp: Giữ Quá khứ đơn cho câu chuyện năm ngoái ('saved', 'wanted', 'took', 'had', 'liked'), chuyển Hiện tại đơn cho thói quen hiện nay ('I also save some money').",
+      "Ngữ pháp: Đặt 'enough' đứng TRƯỚC danh từ ('enough money') và sau 'in case' dùng Hiện tại đơn ('in case I need it', tránh 'in case I will need it')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'expenses' (/ɪkˈspensɪz/ — nhấn âm 2), 'eventually' (/ɪˈventʃuəli/ — nhấn âm 2), 'afford' (/əˈfɔːrd/ — nhấn âm 2) và 'aside' (/əˈsaɪd/).",
+      "Ngữ pháp: Dùng 'as much + danh từ không đếm được + as possible' ('save as much money as possible', tránh 'as many money') và 'be able to afford + N' ('was able to afford the phone').",
+      "Ngữ pháp: Sau 'in case' dùng Hiện tại đơn để chỉ khả năng tương lai ('in case I need it in the future') và dùng cụm 'put some money aside'."
+    ]
+  },
+  saving_money_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'manage' (/ˈmænɪdʒ/), 'unnecessary' (/ʌnˈnesəseri/), 'habit' (/ˈhæbɪt/) và 'benefit' (/ˈbenɪfɪt/ — nhấn âm 1).",
+      "Ngữ pháp: Dùng V-ing sau 'avoid' ('avoid buying unnecessary things', tránh 'avoid to buy') và giới từ 'for' trong 'save up for things they really want'.",
+      "Ngữ pháp: Dùng V nguyên mẫu sau 'helps them' ('helps them manage ... and avoid ...') và mệnh đề quan hệ 'a good habit that will benefit them in the future'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'financial' (/faɪˈnænʃl/ — nhấn âm 2), 'unnecessary' (/ʌnˈnesəseri/), 'importantly' (/ɪmˈpɔːrtntli/) và 'responsible' (/rɪˈspɒnsəbl/ — nhấn âm 2).",
+      "Ngữ pháp: Dùng V nguyên mẫu sau 'help + O' ('helps them develop good financial habits') nhưng dùng 'to V' sau 'teach + O' ('teaches them to be more responsible').",
+      "Ngữ pháp: Giữ đúng giới từ 'with' trong 'responsible with money', 'for' trong 'save up for' và 'of' trong 'understand the importance of saving for the future'."
+    ]
+  },
+
+  // 29. OUTDOOR ACTIVITIES
+  outdoor_activities_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'travelling' (/ˈtrævəlɪŋ/), 'routine' (/ruːˈtiːn/ — nhấn âm 2), 'famous' (/ˈfeɪməs/) và 'memories' (/ˈmeməriz/).",
+      "Ngữ pháp: Dùng V-ing sau 'enjoy' ('enjoy travelling with my friends', tránh 'enjoy to travel') và giữ V nguyên mẫu sau 'helps me' ('helps me relax and take a break').",
+      "Ngữ pháp: Giữ Quá khứ đơn đồng nhất trong câu kể chuyến đi năm ngoái ('went', 'visited', 'tried', 'made')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'routine' (/ruːˈtiːn/ — nhấn âm 2), 'attractions' (/əˈtrækʃnz/ — nhấn âm 2), 'explored' (/ɪkˈsplɔːrd/ — đuôi /d/) và 'memories' (/ˈmeməriz/).",
+      "Ngữ pháp: Dùng V-ing sau 'enjoy' ('enjoy going on trips') và giữ Quá khứ đơn đồng nhất cho cả chuỗi hành động năm ngoái ('went', 'visited', 'tried', 'explored', 'was', 'made').",
+      "Ngữ pháp: Phân biệt 'such a(n) + adj + danh từ đếm được số ít' ('such a wonderful experience') với 'so + adj' ('so wonderful')."
+    ]
+  },
+  outdoor_activities_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'depends' (/dɪˈpendz/), 'activity' (/ækˈtɪvəti/ — nhấn âm 2), 'however' (/haʊˈevər/) và 'quiet' (/ˈkwaɪət/ — 2 âm tiết, tránh nhầm 'quite').",
+      "Ngữ pháp: Chia động từ số ít 'It depends on the activity' (không quên '-s' và giới từ 'on') và dùng V-ing sau 'prefer / like' ('prefer travelling', 'like going for walks alone').",
+      "Ngữ pháp: Dùng 'can + V nguyên mẫu' song song ('can visit different places and take photos together', 'can enjoy some quiet time and relax')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'activity' (/ækˈtɪvəti/), 'rather' (/ˈræðər/ — âm /ð/), 'enjoyable' (/ɪnˈdʒɔɪəbl/), 'personal' (/ˈpɜːrsənl/) và 'pace' (/peɪs/ — âm cuối /s/).",
+      "Ngữ pháp: Dùng V-ing sau 'when it comes to', 'prefer', 'rather than' và 'enjoy' ('when it comes to travelling', 'prefer going on trips ... rather than travelling alone').",
+      "Ngữ pháp: Giữ cấu trúc V-ing song song sau 'like' ('like having some personal time and being able to go at my own pace')."
+    ]
+  },
+  outdoor_activities_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'activity' (/ækˈtɪvəti/), 'coffee' (/ˈkɔːfi/), 'weekends' (/ˈwiːkendz/) và 'busy' (/ˈbɪzi/ — vần /ɪ/, KHÔNG đọc 'bu-zi').",
+      "Ngữ pháp: Chia động từ số ít 'It depends on the activity'; giữ mạo từ 'a' trong 'go for a walk' và không dùng 'in/on' trước 'every morning / every day'.",
+      "Ngữ pháp: Phân biệt giới từ thời gian: 'at weekends' (vào cuối tuần) và 'during the week' (trong tuần)."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'habit' (/ˈhæbɪt/ — nhấn âm 1), 'basis' (/ˈbeɪsɪs/ — âm cuối /s/), 'coffee' (/ˈkɔːfi/), 'busy' (/ˈbɪzi/) và 'weekends' (/ˈwiːkendz/).",
+      "Ngữ pháp: Dùng V-ing sau 'have a habit of' và 'enjoy' ('have a habit of going for a walk', 'enjoy going out for coffee'); không bỏ mạo từ 'a' trong 'on a daily basis'.",
+      "Ngữ pháp: Dùng đúng cụm 'some of my close friends' (danh từ số nhiều sau 'some of') và phân biệt 'at weekends' với 'during the week'."
+    ]
+  }
+};
+
+(function attachPart1LevelPitfalls() {
+  const map = window.PART1_LEVEL_PITFALLS || {};
+  (window.SPEAKING_TOPICS || []).forEach(t => {
+    (t.questions || []).forEach(q => {
+      const entry = map[q.id];
+      if (!entry || !q.levels) return;
+      if (q.levels.b1 && Array.isArray(entry.b1)) q.levels.b1.pitfalls = entry.b1;
+      if (q.levels.b2 && Array.isArray(entry.b2)) q.levels.b2.pitfalls = entry.b2;
     });
   });
 })();

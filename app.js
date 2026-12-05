@@ -3649,7 +3649,13 @@
                     (Array.isArray(levelData.strategy) && levelData.strategy.length > 0))
               );
               const hasModel = Boolean(levelData && String(levelData.modelAnswer || "").trim());
-              const hasPitfalls = Boolean(Array.isArray(question.pitfalls) && question.pitfalls.length > 0);
+              const activePitfalls =
+                levelData && Array.isArray(levelData.pitfalls) && levelData.pitfalls.length > 0
+                  ? levelData.pitfalls
+                  : Array.isArray(question.pitfalls)
+                    ? question.pitfalls
+                    : [];
+              const hasPitfalls = activePitfalls.length > 0;
               const hasVocab = Boolean(levelData && Array.isArray(levelData.vocab) && levelData.vocab.length > 0);
               const hasPart23Guide = Boolean(
                 (isPart2 && ((levelData && levelData.optionGuide) || question.optionGuide)) ||
@@ -3670,7 +3676,7 @@
                       <h2 class="guide-section-title">Nội dung bài học đang được cập nhật</h2>
                     </div>
                     <p style="margin:0;font-size:14px;line-height:1.65;color:#52525B;">
-                      Phần phân tích câu hỏi, cách trả lời, bài nói mẫu (Level B1 &amp; B2), lỗi cần tránh và bảng từ vựng cho chủ đề <strong>${escapeHtml(topic.title)}</strong> đang được biên soạn và sẽ cập nhật sớm.
+                      Phần gợi ý lập luận, bài nói mẫu (Level B1 &amp; B2), lỗi cần tránh và bảng từ vựng cho chủ đề <strong>${escapeHtml(topic.title)}</strong> đang được biên soạn và sẽ cập nhật sớm.
                     </p>
                     <p style="margin:10px 0 0;font-size:13.5px;line-height:1.6;color:#71717A;">
                       Trong lúc này, bạn vẫn có thể đọc câu hỏi ở khung bên trái, bấm <strong>Bắt đầu ghi âm</strong> để tự luyện phản xạ (2–3 câu theo mạch Trả lời → Lý do → Ví dụ) và nộp bài bình thường.
@@ -3692,6 +3698,9 @@
               </div>
             </div>
 
+            ${
+              isPart2 || isPart3
+                ? `
             <section class="guide-section">
               <div class="guide-section-header">
                 <h2 class="guide-section-title">${isPart3 ? "I. Phân tích đề & Triển khai 3 ý sơ đồ" : "I. Phân tích câu hỏi"}</h2>
@@ -3784,13 +3793,16 @@
                 })()
               }
             </section>
+              `
+                : ""
+            }
 
             ${
               !isPart2 && !isPart3
                 ? `
                 <section class="guide-section">
                   <div class="guide-section-header">
-                    <h2 class="guide-section-title">II. Gợi ý lập luận</h2>
+                    <h2 class="guide-section-title">I. Gợi ý lập luận</h2>
                     ${
                       Array.isArray(levelData.vietnameseStory) && levelData.vietnameseStory.length > 0
                         ? `<span style="font-size:11.5px;color:#71717A;">Câu chuyện của em là gì?</span>`
@@ -3824,7 +3836,7 @@
 
             <section class="guide-section">
               <div class="guide-section-header">
-                <h2 class="guide-section-title">${isPart2 || isPart3 ? "II. Bài nói mẫu" : "III. Câu trả lời mẫu"}</h2>
+                <h2 class="guide-section-title">${isPart2 || isPart3 ? "II. Bài nói mẫu" : "II. Câu trả lời mẫu"}</h2>
                 <button type="button" class="listen-sample-btn" id="btn-listen-sample">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
                   <span>${isPart2 || isPart3 ? "Nghe bài nói mẫu" : "Nghe câu trả lời mẫu"}</span>
@@ -3877,10 +3889,10 @@
 
             <section class="guide-section is-amber-tips">
               <div class="guide-section-header">
-                <h2 class="guide-section-title"><i class="fas fa-lightbulb" style="margin-right:6px;"></i>${isPart2 ? "III. Lỗi cần tránh" : "IV. Lỗi cần tránh"}</h2>
+                <h2 class="guide-section-title"><i class="fas fa-lightbulb" style="margin-right:6px;"></i>${isPart3 ? "IV. Lỗi cần tránh" : "III. Lỗi cần tránh"}</h2>
               </div>
               <ol class="guide-numbered">
-                ${question.pitfalls
+                ${activePitfalls
                   .map(p => {
                     const safe = escapeHtml(p);
                     const formatted = safe.replace(/^(Phát âm|Ngữ pháp):/i, "<strong>$1:</strong>");
@@ -3892,7 +3904,7 @@
 
             <section class="guide-section">
               <div class="guide-section-header">
-                <h2 class="guide-section-title">${isPart2 ? "IV. Từ vựng nên dùng" : "V. Từ vựng nên dùng"}</h2>
+                <h2 class="guide-section-title">${isPart3 ? "V. Từ vựng nên dùng" : "IV. Từ vựng nên dùng"}</h2>
                 <span style="font-size:11.5px;color:#71717A;">Bấm vào từ để nghe phát âm · Bấm +Lưu từ vào kho</span>
               </div>
               <div class="vocab-table-wrap">
