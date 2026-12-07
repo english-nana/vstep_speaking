@@ -6858,31 +6858,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Các cuộc thi",
     description: "Luyện 3 câu hỏi về cuộc thi gần nhất bạn tham gia, cảm xúc khi thi và mức độ phổ biến ở địa phương.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "competitions_q1",
         num: 1,
         prompt: "When was the last time you took part in a competition?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi trải nghiệm quá khứ ('When was the last time you took part in a competition?'). Gắn với sự kiện ai cũng có thể kể mượt (kỳ thi tuyển sinh đại học quốc gia), nêu mức độ cạnh tranh gay gắt, điểm chuẩn cao (26/30), áp lực, nỗ lực ôn thi rồi chốt kết quả trúng tuyển.",
+          tense: "Quá khứ đơn xuyên suốt câu chuyện ('was', 'took / attended', 'had to compete', 'needed / was', 'studied / put', 'paid off', 'got admitted') kết hợp Hiện tại hoàn thành nhấn mạnh ('one of the most competitive competitions I've ever had').",
+          length: "5 câu mạch lạc (B1 ~89 từ | B2 ~109 từ), liên kết trực tiếp với cốt truyện kỳ thi đại học ở chủ đề 22 (Success)."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'competitive' (/kəmˈpetətɪv/ — nhấn âm 2), 'compete' (/kəmˈpiːt/ — nhấn âm 2), 'millions' (/ˈmɪljənz/), 'major' (/ˈmeɪdʒər/), 'pressure' (/ˈpreʃər/) và 'fortunately' (/ˈfɔːrtʃənətli/).",
+          "Ngữ pháp: Dùng 'one of the most + adj + danh từ số nhiều + I've ever had' ('one of the most competitive competitions I've ever had') và giới từ 'with' sau 'compete' ('compete with millions of students').",
+          "Ngữ pháp: Dùng V-ing sau giới từ 'for' ('the bar for getting into my chosen major') và giữ mệnh đề quan hệ không xác định ', which is...' giữa hai dấu phẩy."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + Mức độ cạnh tranh (national university entrance exam + compete with millions)",
+                text: "Lần gần nhất tham gia cuộc thi là kỳ thi tuyển sinh đại học quốc gia — rất cạnh tranh vì phải thi cùng hàng triệu học sinh cả nước."
+              },
+              {
+                label: "Mục tiêu & Áp lực (26/30 points + chosen major + under a lot of pressure → studied very hard)",
+                text: "Cần khoảng 26/30 điểm để vào ngành Sư phạm tiếng Anh, chịu nhiều áp lực nên đã học rất chăm chỉ để chuẩn bị."
+              },
+              {
+                label: "Kết quả (Luckily, hard work paid off → got into my dream university)",
+                text: "May mắn là mọi công sức cuối cùng đã được đền đáp và mình đã đậu vào trường đại học mơ ước."
+              }
+            ],
+            modelAnswer:
+              "The last time I took part in a competition was when I took the <strong>national university entrance exam</strong>. It was <strong>very competitive</strong> because I had to <strong>compete with</strong> millions of students <strong>across the country</strong>. Besides, I needed around 26 out of 30 points to get into my <strong>chosen major</strong>, which is English Language Teacher Education. I was <strong>under a lot of pressure</strong> at the time, so I studied very hard to <strong>prepare for the exam</strong>. Luckily, all my hard work <strong>paid off in the end</strong>, and I got into my dream university.",
+            vocab: [
+              {
+                word: "national university entrance exam",
+                ipa: "/ˈnæʃnəl ˌjuːnɪˈvɜːrsəti ˈentrəns ɪɡˈzæm/",
+                pos: "n. phr.",
+                meaning: "kỳ thi tuyển sinh đại học quốc gia",
+                example: "Taking the <strong>national university entrance exam</strong> was a huge turning point for me."
+              },
+              {
+                word: "very competitive",
+                ipa: "/ˈveri kəmˈpetətɪv/",
+                pos: "adj. phr.",
+                meaning: "rất mang tính cạnh tranh",
+                example: "Getting into a top university is always <strong>very competitive</strong>."
+              },
+              {
+                word: "compete with",
+                ipa: "/kəmˈpiːt wɪð/",
+                pos: "v. phr.",
+                meaning: "cạnh tranh với, thi đấu với",
+                example: "In that contest, I had to <strong>compete with</strong> strong students from other provinces."
+              },
+              {
+                word: "across the country",
+                ipa: "/əˈkrɔːs ðə ˈkʌntri/",
+                pos: "prep. phr.",
+                meaning: "trên khắp cả nước",
+                example: "Students <strong>across the country</strong> take the exam on the same days."
+              },
+              {
+                word: "chosen major",
+                ipa: "/ˈtʃoʊzn ˈmeɪdʒər/",
+                pos: "n. phr.",
+                meaning: "chuyên ngành đã chọn",
+                example: "I worked extra hard to get into my <strong>chosen major</strong>."
+              },
+              {
+                word: "under a lot of pressure",
+                ipa: "/ˈʌndər ə lɑːt əv ˈpreʃər/",
+                pos: "prep. phr.",
+                meaning: "chịu rất nhiều áp lực",
+                example: "Many Grade 12 students feel <strong>under a lot of pressure</strong> before exams."
+              },
+              {
+                word: "prepare for the exam",
+                ipa: "/prɪˈper fɔːr ði ɪɡˈzæm/",
+                pos: "v. phr.",
+                meaning: "ôn tập / chuẩn bị cho kỳ thi",
+                example: "We spent months solving past papers to <strong>prepare for the exam</strong>."
+              },
+              {
+                word: "paid off in the end",
+                ipa: "/peɪd ɔːf ɪn ði end/",
+                pos: "v. phr.",
+                meaning: "cuối cùng đã được đền đáp",
+                example: "All those late study nights really <strong>paid off in the end</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + So sánh nhất (attended + one of the most competitive competitions I've ever had)",
+                text: "Lần gần nhất tham gia cuộc thi là kỳ thi tuyển sinh đại học quốc gia — một trong những kỳ thi cạnh tranh khốc liệt nhất từng trải qua."
+              },
+              {
+                label: "Mức điểm chuẩn & Nỗ lực (the bar for getting into + under a lot of pressure → put effort into studies)",
+                text: "Mức điểm đầu vào ngành Sư phạm tiếng Anh khá cao (khoảng 26/30); chịu nhiều áp lực nên đã dồn sức ôn tập hết mình."
+              },
+              {
+                label: "Kết quả (Fortunately, eventually paid off → got admitted to my first-choice university)",
+                text: "May mắn là mọi nỗ lực cuối cùng được đền đáp và đã trúng tuyển trường đại học nguyện vọng 1."
+              }
+            ],
+            modelAnswer:
+              "The last time I took part in a competition was when I <strong>attended</strong> the national university entrance exam. I'd say it was <strong>one of the most competitive</strong> competitions I've ever had because I had to compete with millions of students across the country. Besides, <strong>the bar for getting into</strong> my chosen major, which is English Language Teacher Education, was <strong>quite high</strong>, at around 26 out of 30. I was under a lot of pressure at the time, so I <strong>put a lot of effort into</strong> my studies and <strong>tried my best</strong> to prepare for the exam. Fortunately, all my hard work <strong>eventually paid off</strong>, and I finally <strong>got admitted to my first-choice university</strong>.",
+            vocab: [
+              {
+                word: "attended",
+                ipa: "/əˈtendɪd/",
+                pos: "v.",
+                meaning: "đã tham dự",
+                example: "Thousands of candidates <strong>attended</strong> the national contest that year."
+              },
+              {
+                word: "one of the most competitive",
+                ipa: "/wʌn əv ðə moʊst kəmˈpetətɪv/",
+                pos: "phr.",
+                meaning: "một trong những ... cạnh tranh nhất",
+                example: "Medicine is <strong>one of the most competitive</strong> majors in Vietnam."
+              },
+              {
+                word: "the bar for getting into",
+                ipa: "/ðə bɑːr fɔːr ˈɡetɪŋ ˈɪntuː/",
+                pos: "n. phr.",
+                meaning: "mức chuẩn / ngưỡng yêu cầu để vào",
+                example: "<strong>The bar for getting into</strong> top public universities keeps rising."
+              },
+              {
+                word: "quite high",
+                ipa: "/kwaɪt haɪ/",
+                pos: "adj. phr.",
+                meaning: "khá cao",
+                example: "The admission score for that program was <strong>quite high</strong> last year."
+              },
+              {
+                word: "put a lot of effort into",
+                ipa: "/pʊt ə lɑːt əv ˈefərt ˈɪntuː/",
+                pos: "v. phr.",
+                meaning: "đặt rất nhiều nỗ lực vào",
+                example: "She <strong>put a lot of effort into</strong> improving her writing skills."
+              },
+              {
+                word: "tried my best",
+                ipa: "/traɪd maɪ best/",
+                pos: "v. phr.",
+                meaning: "đã cố gắng hết sức mình",
+                example: "Even though I felt nervous, I <strong>tried my best</strong> on test day."
+              },
+              {
+                word: "eventually paid off",
+                ipa: "/ɪˈventʃuəli peɪd ɔːf/",
+                pos: "v. phr.",
+                meaning: "cuối cùng cũng được đền đáp",
+                example: "Months of disciplined revision <strong>eventually paid off</strong>."
+              },
+              {
+                word: "got admitted to my first-choice university",
+                ipa: "/ɡɑːt ədˈmɪtɪd tuː maɪ fɜːrst tʃɔɪs ˌjuːnɪˈvɜːrsəti/",
+                pos: "v. phr.",
+                meaning: "được nhận vào trường đại học nguyện vọng 1",
+                example: "My whole family celebrated when I <strong>got admitted to my first-choice university</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "competitions_q2",
         num: 2,
         prompt: "What was the competition about, and how did you feel?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nối tiếp 2 vế về nội dung cuộc thi và cảm xúc ('What was the competition about, and how did you feel?'). Dùng câu chuyển mượt 'As I mentioned earlier' để tránh lặp ý gượng, nêu rõ cảm giác căng thẳng/áp lực kèm 2 lý do, rồi chốt nỗ lực và kết quả tích cực.",
+          tense: "Quá khứ đơn xuyên suốt ('mentioned', 'was', 'felt', 'had to compete', 'needed', 'paid off').",
+          length: "5 câu mạch lạc (B1 ~58 từ | B2 ~76 từ), tái sử dụng toàn bộ cụm cốt lõi từ Câu 1."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'mentioned' (/ˈmenʃnd/ — đuôi /d/), 'earlier' (/ˈɜːrliər/), 'stressed' (/strest/ — 1 âm tiết, đuôi /t/), 'extremely' (/ɪkˈstriːmli/) và 'fortunately' (/ˈfɔːrtʃənətli/).",
+          "Ngữ pháp: Dùng tính từ đuôi '-ed' cho cảm xúc người ('I felt really stressed', tránh 'felt stressful') và giới từ 'under' trong 'under a lot of pressure'.",
+          "Ngữ pháp: Chú ý trật tự mạo từ sau 'quite' ('quite a high score', không nói 'a quite high score') và dấu phẩy sau từ nối 'Therefore,'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "Chuyển ý (As I mentioned earlier → national university entrance exam)",
+                text: "Như đã đề cập trước đó, đó là kỳ thi tuyển sinh đại học quốc gia."
+              },
+              {
+                label: "Cảm xúc & 2 lý do (felt really stressed + compete with many students + quite a high score)",
+                text: "Cảm thấy rất căng thẳng vì phải cạnh tranh với nhiều học sinh cả nước và cần điểm khá cao để vào ngành đã chọn."
+              },
+              {
+                label: "Nỗ lực & Kết quả (study very hard → Luckily, paid off in the end)",
+                text: "Phải học rất chăm để vào đại học mơ ước; may mắn là cuối cùng công sức đã được đền đáp."
+              }
+            ],
+            modelAnswer:
+              "<strong>As I mentioned earlier</strong>, it was the <strong>national university entrance exam</strong>. I <strong>felt really stressed</strong> because I had to <strong>compete with</strong> many students <strong>across the country</strong>. Besides, I needed quite a high score to get into my <strong>chosen major</strong>. I had to <strong>study very hard</strong> to get into my dream university. Luckily, all my hard work <strong>paid off in the end</strong>.",
+            vocab: [
+              {
+                word: "As I mentioned earlier",
+                ipa: "/æz aɪ ˈmenʃnd ˈɜːrliər/",
+                pos: "phr.",
+                meaning: "như tôi đã đề cập trước đó",
+                example: "<strong>As I mentioned earlier</strong>, that exam was the toughest test I've taken."
+              },
+              {
+                word: "national university entrance exam",
+                ipa: "/ˈnæʃnəl ˌjuːnɪˈvɜːrsəti ˈentrəns ɪɡˈzæm/",
+                pos: "n. phr.",
+                meaning: "kỳ thi tuyển sinh đại học quốc gia",
+                example: "The <strong>national university entrance exam</strong> takes place every summer."
+              },
+              {
+                word: "felt really stressed",
+                ipa: "/felt ˈriːəli strest/",
+                pos: "v. phr.",
+                meaning: "cảm thấy thật sự căng thẳng",
+                example: "I <strong>felt really stressed</strong> during the week before the test."
+              },
+              {
+                word: "compete with",
+                ipa: "/kəmˈpiːt wɪð/",
+                pos: "v. phr.",
+                meaning: "cạnh tranh với",
+                example: "Applicants have to <strong>compete with</strong> thousands of other candidates."
+              },
+              {
+                word: "across the country",
+                ipa: "/əˈkrɔːs ðə ˈkʌntri/",
+                pos: "prep. phr.",
+                meaning: "trên khắp cả nước",
+                example: "High schoolers <strong>across the country</strong> prepare for this test."
+              },
+              {
+                word: "chosen major",
+                ipa: "/ˈtʃoʊzn ˈmeɪdʒər/",
+                pos: "n. phr.",
+                meaning: "ngành học đã chọn",
+                example: "You need strong English scores for my <strong>chosen major</strong>."
+              },
+              {
+                word: "study very hard",
+                ipa: "/ˈstʌdi ˈveri hɑːrd/",
+                pos: "v. phr.",
+                meaning: "học tập rất chăm chỉ",
+                example: "I had to <strong>study very hard</strong> to improve my weak subjects."
+              },
+              {
+                word: "paid off in the end",
+                ipa: "/peɪd ɔːf ɪn ði end/",
+                pos: "v. phr.",
+                meaning: "cuối cùng đã được đền đáp",
+                example: "Staying focused for a whole year <strong>paid off in the end</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "Chuyển ý + Cảm xúc & Lý do 1 (As I mentioned earlier + felt stressed & under a lot of pressure)",
+                text: "Như đã nói ở trên, đó là kỳ thi đại học quốc gia; cảm thấy rất căng thẳng và chịu nhiều áp lực vì cạnh tranh với quá nhiều học sinh."
+              },
+              {
+                label: "Lý do 2 (Another reason was that the bar for getting into my chosen major was quite high)",
+                text: "Một lý do nữa là mức điểm chuẩn vào ngành đã chọn khá cao."
+              },
+              {
+                label: "Hành động & Kết quả (Therefore, work extremely hard + put effort → Fortunately, eventually paid off)",
+                text: "Vì vậy phải học cực kỳ chăm chỉ để vào đại học nguyện vọng 1; may mắn là nỗ lực cuối cùng cũng được đền đáp."
+              }
+            ],
+            modelAnswer:
+              "As I mentioned earlier, it was the national university entrance exam. I felt really stressed and was <strong>under a lot of pressure</strong> at the time because I had to compete with so many students across the country. <strong>Another reason was that</strong> <strong>the bar for getting into</strong> my chosen major was quite high. Therefore, I had to <strong>work extremely hard</strong> and <strong>put a lot of effort into</strong> my studies to get into my <strong>first-choice university</strong>. <strong>Fortunately</strong>, all my hard work <strong>eventually paid off</strong>.",
+            vocab: [
+              {
+                word: "under a lot of pressure",
+                ipa: "/ˈʌndər ə lɑːt əv ˈpreʃər/",
+                pos: "prep. phr.",
+                meaning: "chịu rất nhiều áp lực",
+                example: "I was <strong>under a lot of pressure</strong> to achieve a top score."
+              },
+              {
+                word: "another reason was that",
+                ipa: "/əˈnʌðər ˈriːzn wəz ðæt/",
+                pos: "phr.",
+                meaning: "một lý do khác là...",
+                example: "<strong>Another reason was that</strong> my parents had high hopes for me."
+              },
+              {
+                word: "the bar for getting into",
+                ipa: "/ðə bɑːr fɔːr ˈɡetɪŋ ˈɪntuː/",
+                pos: "n. phr.",
+                meaning: "ngưỡng điểm / mức chuẩn để vào",
+                example: "<strong>The bar for getting into</strong> teacher training programs was very competitive."
+              },
+              {
+                word: "work extremely hard",
+                ipa: "/wɜːrk ɪkˈstriːmli hɑːrd/",
+                pos: "v. phr.",
+                meaning: "làm việc / học tập cực kỳ chăm chỉ",
+                example: "Candidates must <strong>work extremely hard</strong> to stand out."
+              },
+              {
+                word: "put a lot of effort into",
+                ipa: "/pʊt ə lɑːt əv ˈefərt ˈɪntuː/",
+                pos: "v. phr.",
+                meaning: "dồn nhiều công sức vào",
+                example: "I <strong>put a lot of effort into</strong> revising every chapter thoroughly."
+              },
+              {
+                word: "first-choice university",
+                ipa: "/fɜːrst tʃɔɪs ˌjuːnɪˈvɜːrsəti/",
+                pos: "n. phr.",
+                meaning: "trường đại học nguyện vọng 1",
+                example: "Getting into my <strong>first-choice university</strong> felt like a dream come true."
+              },
+              {
+                word: "fortunately",
+                ipa: "/ˈfɔːrtʃənətli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Fortunately</strong>, I stayed calm and finished all sections on time."
+              },
+              {
+                word: "eventually paid off",
+                ipa: "/ɪˈventʃuəli peɪd ɔːf/",
+                pos: "v. phr.",
+                meaning: "cuối cùng cũng được đền đáp",
+                example: "All those hours of solving practice tests <strong>eventually paid off</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "competitions_q3",
         num: 3,
         prompt: "Are competitions popular in your area? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi xã hội Yes/No kèm lý do ('Are competitions popular in your area? Why or why not?'). Khẳng định phổ biến ở học sinh/giới trẻ, nêu ví dụ trường học trong khu phố tổ chức đa dạng cuộc thi (học thuật đến thể thao) rồi giải thích động lực tham gia (giải thưởng, thể hiện tài năng, được công nhận).",
+          tense: "Hiện tại đơn diễn tả thực trạng và thói quen chung ('are', 'organise', 'take part in / tend to attract', 'offer', 'give').",
+          length: "4 câu mạch lạc (B1 ~56 từ | B2 ~65 từ), dùng cấu trúc rút gọn 'ranging from ... to ...' và collocation 'attract a lot of participants', 'gain recognition' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'neighbourhood' (/ˈneɪbərhʊd/), 'organise' (/ˈɔːrɡənaɪz/), 'academic' (/ˌækəˈdemɪk/ — nhấn âm 3), 'participants' (/pɑːrˈtɪsɪpənts/ — nhấn âm 2) và 'recognition' (/ˌrekəɡˈnɪʃn/ — nhấn âm 3).",
+          "Ngữ pháp: Dùng cấu trúc 'ranging from A to B' (có V-ing 'ranging' và giới từ 'to') và giữ 3 động từ song song ('win..., show... and receive...' hoặc 'offer... and give...').",
+          "Ngữ pháp: 'recognition' là danh từ không đếm được nên không thêm 'a' hay '-s' ('receive/gain recognition from others', không nói 'a recognition')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Yes, definitely + quite popular among students and young people)",
+                text: "Khẳng định các cuộc thi khá phổ biến ở thành phố mình, đặc biệt trong học sinh và người trẻ."
+              },
+              {
+                label: "E (schools in my neighbourhood organise academic contests & sports competitions)",
+                text: "Ví dụ nhiều trường trong khu phố tổ chức đa dạng cuộc thi mỗi năm như thi học thuật và thi thể thao."
+              },
+              {
+                label: "R (win valuable prizes, show their talents and receive recognition from others)",
+                text: "Nhiều người tham gia vì có thể thắng giải thưởng giá trị, thể hiện tài năng và nhận được sự công nhận từ mọi người."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. Competitions are <strong>quite popular</strong> in my city, especially among students and young people. For example, many schools <strong>in my neighbourhood</strong> <strong>organise</strong> different kinds of competitions every year, such as <strong>academic contests</strong> and sports competitions. Many people <strong>take part in</strong> these competitions because they can <strong>win valuable prizes</strong>, <strong>show their talents</strong> and <strong>receive recognition</strong> from others.",
+            vocab: [
+              {
+                word: "quite popular",
+                ipa: "/kwaɪt ˈpɑːpjələr/",
+                pos: "adj. phr.",
+                meaning: "khá phổ biến",
+                example: "English speaking contests are <strong>quite popular</strong> among university students."
+              },
+              {
+                word: "in my neighbourhood",
+                ipa: "/ɪn maɪ ˈneɪbərhʊd/",
+                pos: "prep. phr.",
+                meaning: "trong khu phố / khu vực tôi sống",
+                example: "Schools <strong>in my neighbourhood</strong> often hold weekend events."
+              },
+              {
+                word: "organise",
+                ipa: "/ˈɔːrɡənaɪz/",
+                pos: "v.",
+                meaning: "tổ chức",
+                example: "Student clubs <strong>organise</strong> singing and dancing contests every spring."
+              },
+              {
+                word: "academic contests",
+                ipa: "/ˌækəˈdemɪk ˈkɑːntests/",
+                pos: "n. phr.",
+                meaning: "các cuộc thi học thuật",
+                example: "Top learners enjoy joining math and English <strong>academic contests</strong>."
+              },
+              {
+                word: "take part in",
+                ipa: "/teɪk pɑːrt ɪn/",
+                pos: "v. phr.",
+                meaning: "tham gia vào",
+                example: "Hundreds of students <strong>take part in</strong> the annual sports day."
+              },
+              {
+                word: "win valuable prizes",
+                ipa: "/wɪn ˈvæljuəbl ˈpraɪzɪz/",
+                pos: "v. phr.",
+                meaning: "giành những giải thưởng giá trị",
+                example: "Competitors work hard hoping to <strong>win valuable prizes</strong>."
+              },
+              {
+                word: "show their talents",
+                ipa: "/ʃoʊ ðer ˈtælənts/",
+                pos: "v. phr.",
+                meaning: "thể hiện tài năng của họ",
+                example: "School stages let young people <strong>show their talents</strong> confidently."
+              },
+              {
+                word: "receive recognition",
+                ipa: "/rɪˈsiːv ˌrekəɡˈnɪʃn/",
+                pos: "v. phr.",
+                meaning: "nhận được sự công nhận",
+                example: "Winners feel proud when they <strong>receive recognition</strong> from teachers."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Yes, definitely + pretty common among students and young people)",
+                text: "Các cuộc thi khá phổ biến ở thành phố mình, đặc biệt trong giới học sinh và người trẻ."
+              },
+              {
+                label: "E (schools organise different kinds of competitions, ranging from academic contests to sporting events)",
+                text: "Hằng năm nhiều trường trong khu phố tổ chức đa dạng cuộc thi, trải dài từ học thuật đến sự kiện thể thao."
+              },
+              {
+                label: "R (tend to attract a lot of participants + offer attractive prizes + show talents & gain recognition)",
+                text: "Thu hút đông đảo thí sinh vì có giải thưởng hấp dẫn và mang lại cơ hội thể hiện tài năng, được mọi người công nhận."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. Competitions are <strong>pretty common</strong> in my city, especially among students and young people. For example, every year, many schools in my neighbourhood organise different kinds of competitions, <strong>ranging from</strong> academic contests to <strong>sporting events</strong>. These competitions <strong>tend to</strong> <strong>attract a lot of participants</strong>, probably because they <strong>offer attractive prizes</strong> and <strong>give people a chance</strong> to show their talents and <strong>gain recognition</strong> from others.",
+            vocab: [
+              {
+                word: "pretty common",
+                ipa: "/ˈprɪti ˈkɑːmən/",
+                pos: "adj. phr.",
+                meaning: "khá phổ biến, thường thấy",
+                example: "Online quizzes and debate contests are <strong>pretty common</strong> nowadays."
+              },
+              {
+                word: "ranging from",
+                ipa: "/ˈreɪndʒɪŋ frʌm/",
+                pos: "v. phr.",
+                meaning: "trải dài từ ... (đến ...)",
+                example: "The festival includes activities <strong>ranging from</strong> art contests to music shows."
+              },
+              {
+                word: "sporting events",
+                ipa: "/ˈspɔːrtɪŋ ɪˈvents/",
+                pos: "n. phr.",
+                meaning: "các sự kiện / giải đấu thể thao",
+                example: "Local <strong>sporting events</strong> bring students from different schools together."
+              },
+              {
+                word: "tend to",
+                ipa: "/tend tuː/",
+                pos: "v. phr.",
+                meaning: "có xu hướng, thường hay",
+                example: "Well-organised contests <strong>tend to</strong> receive strong community support."
+              },
+              {
+                word: "attract a lot of participants",
+                ipa: "/əˈtrækt ə lɑːt əv pɑːrˈtɪsɪpənts/",
+                pos: "v. phr.",
+                meaning: "thu hút rất nhiều người tham gia",
+                example: "City marathons <strong>attract a lot of participants</strong> every weekend."
+              },
+              {
+                word: "offer attractive prizes",
+                ipa: "/ˈɔːfər əˈtræktɪv ˈpraɪzɪz/",
+                pos: "v. phr.",
+                meaning: "đưa ra những giải thưởng hấp dẫn",
+                example: "Sponsors often <strong>offer attractive prizes</strong> like scholarships and laptops."
+              },
+              {
+                word: "give people a chance",
+                ipa: "/ɡɪv ˈpiːpl ə tʃæns/",
+                pos: "v. phr.",
+                meaning: "mang lại cho mọi người cơ hội",
+                example: "Public contests <strong>give people a chance</strong> to test their abilities."
+              },
+              {
+                word: "gain recognition",
+                ipa: "/ɡeɪn ˌrekəɡˈnɪʃn/",
+                pos: "v. phr.",
+                meaning: "đạt được sự công nhận / ghi nhận",
+                example: "Young artists enter competitions to <strong>gain recognition</strong> for their work."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -6894,31 +7376,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Hạnh phúc & Tinh thần tích cực",
     description: "Luyện 3 câu hỏi về sự vui vẻ trong cuộc sống, điều làm bạn hạnh phúc và tầm quan trọng của thái độ tích cực.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "happiness_q1",
         num: 1,
         prompt: "Do you think you are an easily happy person? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tự đánh giá tính cách Yes/No kèm lý do ('Do you think you are an easily happy person? Why?'). Trả lời chân thực 'Not really' vì hay đặt mục tiêu/tiêu chuẩn cao cho bản thân, lấy ví dụ chọn ngành điểm cao hồi cấp 3 rồi chốt bài học đang tập trân trọng những gì mình đang có.",
+          tense: "Hiện tại đơn cho tính cách ('I'm quite demanding', 'tend to set', 'makes') + Quá khứ đơn cho ví dụ cấp 3 ('chose', 'required', 'was') + Hiện tại tiếp diễn cho sự thay đổi ('I'm trying / learning to appreciate').",
+          length: "4–5 câu mạch lạc (B1 ~68 từ | B2 ~92 từ), nổi bật với cụm thành ngữ B2 'demanding of myself', 'set the bar high', 'rather than constantly focusing on'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'demanding' (/dɪˈmændɪŋ/ — nhấn âm 2), 'required' (/rɪˈkwaɪərd/), 'expectations' (/ˌekspekˈteɪʃnz/ — nhấn âm 3), 'satisfied' (/ˈsætɪsfaɪd/) và 'appreciate' (/əˈpriːʃieɪt/ — nhấn âm 2).",
+          "Ngữ pháp: Dùng giới từ 'of' trong 'demanding of myself' và 'high expectations of myself', giới từ 'with' sau 'satisfied' ('feel satisfied with what I've achieved').",
+          "Ngữ pháp: Dùng V-ing sau 'instead of' và 'rather than' ('instead of always thinking about...', 'rather than constantly focusing on...') và giữ 'it' trong 'makes it difficult for me to feel satisfied'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Not really + set high goals for myself → not always easy to feel happy)",
+                text: "Không hẳn vậy vì thường đặt mục tiêu cao cho bản thân nên không phải lúc nào cũng dễ thấy vui."
+              },
+              {
+                label: "E (in high school → chose a university major that required a high score → under a lot of pressure)",
+                text: "Ví dụ hồi cấp 3 chọn ngành đại học đòi hỏi điểm cao nên từng chịu rất nhiều áp lực."
+              },
+              {
+                label: "Hướng thay đổi (That's why I'm trying to appreciate what I have instead of...)",
+                text: "Vì thế hiện đang cố gắng trân trọng những gì mình có thay vì cứ nghĩ về điều chưa đạt được."
+              }
+            ],
+            modelAnswer:
+              "<strong>Not really</strong>. I often <strong>set high goals</strong> for myself, so it's not always easy for me to feel happy. For example, when I was <strong>in high school</strong>, I chose a <strong>university major</strong> that <strong>required a high score</strong> to get into. I was <strong>under a lot of pressure</strong> at the time. That's why I'm trying to <strong>appreciate what I have</strong> <strong>instead of</strong> always thinking about what I haven't achieved yet.",
+            vocab: [
+              {
+                word: "not really",
+                ipa: "/nɑːt ˈriːəli/",
+                pos: "adv. phr.",
+                meaning: "không hẳn vậy, không thực sự lắm",
+                example: "<strong>Not really</strong>, I sometimes worry too much about small mistakes."
+              },
+              {
+                word: "set high goals",
+                ipa: "/set haɪ ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đặt ra những mục tiêu cao",
+                example: "Ambitious students often <strong>set high goals</strong> for their future."
+              },
+              {
+                word: "in high school",
+                ipa: "/ɪn haɪ skuːl/",
+                pos: "prep. phr.",
+                meaning: "khi còn học cấp ba",
+                example: "When I was <strong>in high school</strong>, I spent most weekends studying."
+              },
+              {
+                word: "university major",
+                ipa: "/ˌjuːnɪˈvɜːrsəti ˈmeɪdʒər/",
+                pos: "n. phr.",
+                meaning: "chuyên ngành đại học",
+                example: "Choosing the right <strong>university major</strong> takes careful thought."
+              },
+              {
+                word: "required a high score",
+                ipa: "/rɪˈkwaɪərd ə haɪ skɔːr/",
+                pos: "v. phr.",
+                meaning: "đòi hỏi mức điểm cao",
+                example: "That scholarship program <strong>required a high score</strong> in English."
+              },
+              {
+                word: "under a lot of pressure",
+                ipa: "/ˈʌndər ə lɑːt əv ˈpreʃər/",
+                pos: "prep. phr.",
+                meaning: "chịu nhiều áp lực",
+                example: "Setting strict targets can put you <strong>under a lot of pressure</strong>."
+              },
+              {
+                word: "appreciate what I have",
+                ipa: "/əˈpriːʃieɪt wʌt aɪ hæv/",
+                pos: "v. phr.",
+                meaning: "trân trọng những gì tôi đang có",
+                example: "Taking time to rest helps me <strong>appreciate what I have</strong>."
+              },
+              {
+                word: "instead of",
+                ipa: "/ɪnˈsted ʌv/",
+                pos: "prep.",
+                meaning: "thay vì",
+                example: "Focus on your progress <strong>instead of</strong> comparing yourself to others."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (Not really + quite demanding of myself + tend to set the bar high)",
+                text: "Không hẳn vì khá khắt khe với bản thân và hay đặt tiêu chuẩn cao cho hầu hết mọi việc mình làm."
+              },
+              {
+                label: "E + Phân tích (chose high-score major → pressure; high expectations make it difficult to feel satisfied)",
+                text: "Ví dụ hồi cấp 3 chọn ngành điểm khá cao nên chịu nhiều áp lực; kỳ vọng cao đôi khi khiến khó thấy hài lòng với những gì đã đạt."
+              },
+              {
+                label: "Hướng thay đổi (learning to appreciate what I already have rather than constantly focusing on...)",
+                text: "Vì vậy đang học cách trân trọng những gì đã có thay vì liên tục chú ý vào điều chưa đạt được."
+              }
+            ],
+            modelAnswer:
+              "Not really. I'm quite <strong>demanding of myself</strong> and <strong>tend to</strong> <strong>set the bar high</strong> for almost everything I do. For example, when I was in high school, I chose a university major that required a pretty high score to get into, so I was under a lot of pressure at the time. I think having <strong>high expectations of myself</strong> sometimes makes it difficult for me to <strong>feel satisfied with</strong> what I've achieved. That's why I'm learning to <strong>appreciate what I already have</strong> <strong>rather than</strong> <strong>constantly focusing on</strong> what I haven't achieved yet.",
+            vocab: [
+              {
+                word: "demanding of myself",
+                ipa: "/dɪˈmændɪŋ əv maɪˈself/",
+                pos: "adj. phr.",
+                meaning: "khắt khe / đòi hỏi cao với bản thân",
+                example: "Being too <strong>demanding of myself</strong> used to cause unnecessary stress."
+              },
+              {
+                word: "tend to",
+                ipa: "/tend tuː/",
+                pos: "v. phr.",
+                meaning: "có xu hướng, thường hay",
+                example: "Perfectionists <strong>tend to</strong> notice small flaws before achievements."
+              },
+              {
+                word: "set the bar high",
+                ipa: "/set ðə bɑːr haɪ/",
+                pos: "v. phr.",
+                meaning: "đặt tiêu chuẩn cao",
+                example: "It's good to <strong>set the bar high</strong>, as long as you stay balanced."
+              },
+              {
+                word: "high expectations of myself",
+                ipa: "/haɪ ˌekspekˈteɪʃnz əv maɪˈself/",
+                pos: "n. phr.",
+                meaning: "những kỳ vọng cao đối với bản thân",
+                example: "Having <strong>high expectations of myself</strong> motivates me but can be tiring."
+              },
+              {
+                word: "feel satisfied with",
+                ipa: "/fiːl ˈsætɪsfaɪd wɪð/",
+                pos: "v. phr.",
+                meaning: "cảm thấy hài lòng với",
+                example: "I'm learning to pause and <strong>feel satisfied with</strong> small wins."
+              },
+              {
+                word: "appreciate what I already have",
+                ipa: "/əˈpriːʃieɪt wʌt aɪ ɔːlˈredi hæv/",
+                pos: "v. phr.",
+                meaning: "trân trọng những gì tôi đang có sẵn",
+                example: "Gratitude helps me <strong>appreciate what I already have</strong> every day."
+              },
+              {
+                word: "rather than",
+                ipa: "/ˈræðər ðæn/",
+                pos: "conj.",
+                meaning: "thay vì, hơn là",
+                example: "I try to enjoy the journey <strong>rather than</strong> worrying about results."
+              },
+              {
+                word: "constantly focusing on",
+                ipa: "/ˈkɑːnstəntli ˈfoʊkəsɪŋ ɑːn/",
+                pos: "v. phr.",
+                meaning: "liên tục tập trung / chú tâm vào",
+                example: "<strong>Constantly focusing on</strong> what's missing makes people unhappy."
+              }
+            ]
+          }
+        }
       },
       {
         id: "happiness_q2",
         num: 2,
         prompt: "What usually makes you happy?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi sở thích / cảm xúc cá nhân ('What usually makes you happy?'). Nêu điều mang lại hạnh phúc (đạt được mục tiêu đặt ra), minh họa bằng chính trải nghiệm đậu đại học mơ ước để tái sử dụng mượt 100% kho từ vựng Nhóm 05, rồi chốt cảm giác tự hào.",
+          tense: "Hiện tại đơn cho thói quen cảm xúc ('usually feel happy when I achieve / manage to achieve') + Quá khứ đơn cho câu chuyện ví dụ ('took', 'felt', 'studied / put', 'paid off', 'gave', 'made').",
+          length: "6 câu mạch lạc (B1 ~78 từ | B2 ~106 từ), kết nối hoàn hảo với chủ đề 21–24."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'achieve' (/əˈtʃiːv/ — nhấn âm 2), 'manage' (/ˈmænɪdʒ/), 'stressed' (/strest/ — đuôi /t/), 'fortunately' (/ˈfɔːrtʃənətli/) và 'achievement' (/əˈtʃiːvmənt/).",
+          "Ngữ pháp: Dùng 'manage to + V nguyên mẫu' ('manage to achieve the goals I've set for myself') và nhớ 'make + O + V nguyên mẫu' ('made me feel really happy', tránh 'made me to feel').",
+          "Ngữ pháp: Giữ Quá khứ đơn nhất quán xuyên suốt phần ví dụ hồi cấp 3 ('was', 'took', 'felt', 'had to', 'put', 'paid off', 'got admitted', 'gave', 'made')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (feel happy when I achieve the goals I've set for myself)",
+                text: "Thường thấy hạnh phúc khi đạt được những mục tiêu mình tự đặt ra."
+              },
+              {
+                label: "E (in high school → national university entrance exam → stressed → studied very hard)",
+                text: "Ví dụ hồi cấp 3 thi tuyển sinh đại học quốc gia — rất căng thẳng vì cạnh tranh lớn nhưng đã học rất chăm chỉ."
+              },
+              {
+                label: "Kết quả & Cảm xúc (Luckily, paid off → dream university → really happy and proud of myself)",
+                text: "May mắn là nỗ lực được đền đáp, đậu đại học mơ ước và cảm thấy rất vui, tự hào về bản thân."
+              }
+            ],
+            modelAnswer:
+              "I usually feel happy when I <strong>achieve the goals</strong> I've <strong>set for myself</strong>. For example, when I was in high school, I took the <strong>national university entrance exam</strong>. I <strong>felt really stressed</strong> because I had to <strong>compete with</strong> many students across the country. However, I studied very hard and tried my best to <strong>prepare for the exam</strong>. Luckily, all my hard work <strong>paid off in the end</strong>, and I got into my dream university. I felt really happy and <strong>proud of myself</strong>.",
+            vocab: [
+              {
+                word: "achieve the goals",
+                ipa: "/əˈtʃiːv ðə ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đạt được các mục tiêu",
+                example: "Working step by step helps me <strong>achieve the goals</strong> I plan."
+              },
+              {
+                word: "set for myself",
+                ipa: "/set fɔːr maɪˈself/",
+                pos: "v. phr.",
+                meaning: "tự đặt ra cho bản thân",
+                example: "I feel proud whenever I reach a target I <strong>set for myself</strong>."
+              },
+              {
+                word: "national university entrance exam",
+                ipa: "/ˈnæʃnəl ˌjuːnɪˈvɜːrsəti ˈentrəns ɪɡˈzæm/",
+                pos: "n. phr.",
+                meaning: "kỳ thi tuyển sinh đại học quốc gia",
+                example: "Passing the <strong>national university entrance exam</strong> made my family so happy."
+              },
+              {
+                word: "felt really stressed",
+                ipa: "/felt ˈriːəli strest/",
+                pos: "v. phr.",
+                meaning: "cảm thấy rất căng thẳng",
+                example: "Before getting the results, I <strong>felt really stressed</strong>."
+              },
+              {
+                word: "compete with",
+                ipa: "/kəmˈpiːt wɪð/",
+                pos: "v. phr.",
+                meaning: "cạnh tranh với",
+                example: "I knew I had to <strong>compete with</strong> many talented students."
+              },
+              {
+                word: "prepare for the exam",
+                ipa: "/prɪˈper fɔːr ði ɪɡˈzæm/",
+                pos: "v. phr.",
+                meaning: "ôn tập chuẩn bị cho kỳ thi",
+                example: "My friends and I studied together to <strong>prepare for the exam</strong>."
+              },
+              {
+                word: "paid off in the end",
+                ipa: "/peɪd ɔːf ɪn ði end/",
+                pos: "v. phr.",
+                meaning: "cuối cùng đã được đền đáp",
+                example: "Seeing my admission letter proved my hard work <strong>paid off in the end</strong>."
+              },
+              {
+                word: "proud of myself",
+                ipa: "/praʊd əv maɪˈself/",
+                pos: "adj. phr.",
+                meaning: "tự hào về bản thân",
+                example: "Finishing that difficult challenge made me truly <strong>proud of myself</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (feel happy when I manage to achieve the goals I've set for myself)",
+                text: "Thường cảm thấy hạnh phúc khi xoay xở chinh phục được các mục tiêu tự đặt ra."
+              },
+              {
+                label: "E (national university entrance exam → stressed & under a lot of pressure → put a lot of effort)",
+                text: "Ví dụ hồi cấp 3 thi đại học quốc gia — vừa căng thẳng vừa áp lực nhưng đã dồn sức ôn tập hết mình."
+              },
+              {
+                label: "Kết quả & Cảm xúc (Fortunately, eventually paid off → first-choice university → great sense of achievement)",
+                text: "May mắn là nỗ lực cuối cùng được đền đáp, đậu nguyện vọng 1 — mang lại cảm giác thành tựu to lớn, vui và tự hào."
+              }
+            ],
+            modelAnswer:
+              "I usually feel happy when I <strong>manage to achieve</strong> the goals I've set for myself. For example, when I was in high school, I took the national university entrance exam. I felt really stressed and was <strong>under a lot of pressure</strong> <strong>at the time</strong> because I had to compete with so many students across the country. However, I <strong>put a lot of effort into</strong> my studies and tried my best to prepare for the exam. <strong>Fortunately</strong>, all my hard work <strong>eventually paid off</strong>, and I <strong>got admitted to my first-choice university</strong>. That gave me <strong>a great sense of achievement</strong> and made me feel really happy and proud of myself.",
+            vocab: [
+              {
+                word: "manage to achieve",
+                ipa: "/ˈmænɪdʒ tuː əˈtʃiːv/",
+                pos: "v. phr.",
+                meaning: "xoay xở / thành công đạt được",
+                example: "Nothing beats the joy when you <strong>manage to achieve</strong> a tough goal."
+              },
+              {
+                word: "under a lot of pressure",
+                ipa: "/ˈʌndər ə lɑːt əv ˈpreʃər/",
+                pos: "prep. phr.",
+                meaning: "chịu nhiều áp lực",
+                example: "Even while <strong>under a lot of pressure</strong>, I kept following my study plan."
+              },
+              {
+                word: "at the time",
+                ipa: "/æt ðə taɪm/",
+                pos: "adv. phr.",
+                meaning: "vào thời điểm đó",
+                example: "I felt exhausted <strong>at the time</strong>, but the result was worth it."
+              },
+              {
+                word: "put a lot of effort into",
+                ipa: "/pʊt ə lɑːt əv ˈefərt ˈɪntuː/",
+                pos: "v. phr.",
+                meaning: "dồn nhiều công sức vào",
+                example: "Whenever I <strong>put a lot of effort into</strong> a project, I feel proud of the outcome."
+              },
+              {
+                word: "fortunately",
+                ipa: "/ˈfɔːrtʃənətli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Fortunately</strong>, everything went better than I had expected."
+              },
+              {
+                word: "eventually paid off",
+                ipa: "/ɪˈventʃuəli peɪd ɔːf/",
+                pos: "v. phr.",
+                meaning: "cuối cùng cũng được đền đáp",
+                example: "All my patience and daily revision <strong>eventually paid off</strong>."
+              },
+              {
+                word: "got admitted to my first-choice university",
+                ipa: "/ɡɑːt ədˈmɪtɪd tuː maɪ fɜːrst tʃɔɪs ˌjuːnɪˈvɜːrsəti/",
+                pos: "v. phr.",
+                meaning: "được nhận vào trường đại học nguyện vọng 1",
+                example: "The day I <strong>got admitted to my first-choice university</strong> was unforgettable."
+              },
+              {
+                word: "a great sense of achievement",
+                ipa: "/ə ɡreɪt sens əv əˈtʃiːvmənt/",
+                pos: "n. phr.",
+                meaning: "một cảm giác thành tựu to lớn",
+                example: "Reaching my target band score gave me <strong>a great sense of achievement</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "happiness_q3",
         num: 3,
         prompt: "Do you think it is important to stay positive in life? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think it is important to stay positive in life? Why?'). Khẳng định dứt khoát, giải thích tác hại của suy nghĩ tiêu cực lên tinh thần, kể lại sự thay đổi tích cực của chính bản thân (từ quá khắt khe sang biết trân trọng) rồi chốt lợi ích.",
+          tense: "Hiện tại đơn cho quan điểm ('is', 'can make', 'helps') + Quá khứ đơn với 'used to' cho thói quen cũ ('used to be', 'tended', 'was', 'found') + Hiện tại hoàn thành cho sự thay đổi hiện nay ('I've now learned to...').",
+          length: "4–5 câu mạch lạc (B1 ~70 từ | B2 ~99 từ), tái sử dụng trọn vẹn cụm từ Câu 1 ('demanding of myself', 'set the bar high', 'appreciate what I already have')."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'positive' (/ˈpɑːzətɪv/), 'exhausted' (/ɪɡˈzɔːstɪd/ — âm 'h' câm, đuôi /ɪd/), 'negatively' (/ˈneɡətɪvli/), 'mental' (/ˈmentl/) và 'ease' (/iːz/ — âm /z/).",
+          "Ngữ pháp: Dùng 'used to + V nguyên mẫu' cho trạng thái trong quá khứ ('used to be quite demanding of myself') và giữ tân ngữ giả 'it' trong 'found it difficult to feel happy / satisfied'.",
+          "Ngữ pháp: Phân biệt động từ 'affect' ('negatively affect our mental health', không dùng 'effect') và dùng trạng từ 'positively' sau động từ 'think' ('think more positively')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Yes, definitely + staying positive is important; negative thoughts → stressed and tired)",
+                text: "Khẳng định sống tích cực rất quan trọng vì suy nghĩ tiêu cực dễ khiến ta căng thẳng và mệt mỏi."
+              },
+              {
+                label: "E · Quá khứ (set high goals → under a lot of pressure → difficult to feel happy with what I had achieved)",
+                text: "Ví dụ trước đây hay đặt mục tiêu cao nên chịu nhiều áp lực và khó thấy vui với điều đã đạt được."
+              },
+              {
+                label: "Sự thay đổi (learned to think positively & appreciate what I already have → feel more relaxed)",
+                text: "Tuy nhiên nay đã học cách nghĩ tích cực và trân trọng những gì đang có, giúp thấy thư giãn và tận hưởng cuộc sống hơn."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think <strong>staying positive</strong> is important because <strong>negative thoughts</strong> can make us feel <strong>stressed and tired</strong>. For example, in the past, I often <strong>set high goals</strong> for myself, so I was <strong>under a lot of pressure</strong> and found it difficult to feel happy with what I had achieved. However, I've now learned to <strong>think positively</strong> and <strong>appreciate what I already have</strong>. This helps me <strong>feel more relaxed</strong> and enjoy my life more.",
+            vocab: [
+              {
+                word: "staying positive",
+                ipa: "/ˈsteɪɪŋ ˈpɑːzətɪv/",
+                pos: "v. phr.",
+                meaning: "giữ tinh thần tích cực",
+                example: "<strong>Staying positive</strong> helps students get through stressful exam weeks."
+              },
+              {
+                word: "negative thoughts",
+                ipa: "/ˈneɡətɪv θɔːts/",
+                pos: "n. phr.",
+                meaning: "những suy nghĩ tiêu cực",
+                example: "Too many <strong>negative thoughts</strong> can quickly drain your energy."
+              },
+              {
+                word: "stressed and tired",
+                ipa: "/strest ænd ˈtaɪərd/",
+                pos: "adj. phr.",
+                meaning: "căng thẳng và mệt mỏi",
+                example: "Worrying all day makes people feel <strong>stressed and tired</strong>."
+              },
+              {
+                word: "set high goals",
+                ipa: "/set haɪ ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đặt ra các mục tiêu cao",
+                example: "In the past, I always <strong>set high goals</strong> without giving myself a break."
+              },
+              {
+                word: "under a lot of pressure",
+                ipa: "/ˈʌndər ə lɑːt əv ˈpreʃər/",
+                pos: "prep. phr.",
+                meaning: "chịu rất nhiều áp lực",
+                example: "When you're <strong>under a lot of pressure</strong>, it's hard to enjoy daily life."
+              },
+              {
+                word: "think positively",
+                ipa: "/θɪŋk ˈpɑːzətɪvli/",
+                pos: "v. phr.",
+                meaning: "suy nghĩ tích cực",
+                example: "Even after a small failure, I try to <strong>think positively</strong>."
+              },
+              {
+                word: "appreciate what I already have",
+                ipa: "/əˈpriːʃieɪt wʌt aɪ ɔːlˈredi hæv/",
+                pos: "v. phr.",
+                meaning: "trân trọng những gì mình đang có",
+                example: "Writing a journal helps me <strong>appreciate what I already have</strong>."
+              },
+              {
+                word: "feel more relaxed",
+                ipa: "/fiːl mɔːr rɪˈlækst/",
+                pos: "v. phr.",
+                meaning: "cảm thấy thư giãn hơn",
+                example: "Letting go of perfectionism helps me <strong>feel more relaxed</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (constantly focusing on negative things → feel exhausted & negatively affect mental health)",
+                text: "Giữ tinh thần tích cực rất quan trọng vì cứ tập trung vào điều tiêu cực sẽ khiến ta kiệt sức và ảnh hưởng xấu đến sức khỏe tinh thần."
+              },
+              {
+                label: "E · Quá khứ (used to be demanding of myself & set the bar high → constantly under pressure)",
+                text: "Trước kia từng rất khắt khe và đặt tiêu chuẩn cao cho mọi thứ nên luôn áp lực và khó hài lòng với thành tựu đã đạt."
+              },
+              {
+                label: "Sự thay đổi (learned to think more positively & appreciate what I already have → feel more at ease)",
+                text: "Tuy nhiên nay đã học cách suy nghĩ tích cực hơn và trân trọng hiện tại, giúp tâm trạng nhẹ nhõm và tận hưởng cuộc sống hơn."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think it's really important to stay positive in life because <strong>constantly focusing on</strong> negative things can make us <strong>feel exhausted</strong> and <strong>negatively affect our mental health</strong>. For example, in the past, I <strong>used to be</strong> quite <strong>demanding of myself</strong> and tended to <strong>set the bar high</strong> for almost everything I did. As a result, I was constantly under a lot of pressure and found it difficult to <strong>feel satisfied with</strong> what I'd achieved. However, I've now learned to think more positively and appreciate what I already have. This helps me <strong>feel more at ease</strong> and enjoy my life more.",
+            vocab: [
+              {
+                word: "constantly focusing on",
+                ipa: "/ˈkɑːnstəntli ˈfoʊkəsɪŋ ɑːn/",
+                pos: "v. phr.",
+                meaning: "liên tục tập trung vào",
+                example: "<strong>Constantly focusing on</strong> past mistakes stops you from moving forward."
+              },
+              {
+                word: "feel exhausted",
+                ipa: "/fiːl ɪɡˈzɔːstɪd/",
+                pos: "v. phr.",
+                meaning: "cảm thấy kiệt sức",
+                example: "Overthinking every small problem makes me <strong>feel exhausted</strong>."
+              },
+              {
+                word: "negatively affect our mental health",
+                ipa: "/ˈneɡətɪvli əˈfekt aʊər ˈmentl helθ/",
+                pos: "v. phr.",
+                meaning: "ảnh hưởng tiêu cực đến sức khỏe tinh thần của chúng ta",
+                example: "Long-term stress can <strong>negatively affect our mental health</strong>."
+              },
+              {
+                word: "used to be",
+                ipa: "/juːst tuː biː/",
+                pos: "v. phr.",
+                meaning: "đã từng là (thói quen/trạng thái trước đây)",
+                example: "I <strong>used to be</strong> overly worried about every exam result."
+              },
+              {
+                word: "demanding of myself",
+                ipa: "/dɪˈmændɪŋ əv maɪˈself/",
+                pos: "adj. phr.",
+                meaning: "khắt khe / đòi hỏi cao với bản thân",
+                example: "When I'm less <strong>demanding of myself</strong>, I learn much faster."
+              },
+              {
+                word: "set the bar high",
+                ipa: "/set ðə bɑːr haɪ/",
+                pos: "v. phr.",
+                meaning: "đặt tiêu chuẩn cao",
+                example: "People who always <strong>set the bar high</strong> rarely give themselves credit."
+              },
+              {
+                word: "feel satisfied with",
+                ipa: "/fiːl ˈsætɪsfaɪd wɪð/",
+                pos: "v. phr.",
+                meaning: "cảm thấy hài lòng với",
+                example: "A positive mindset makes it easier to <strong>feel satisfied with</strong> life."
+              },
+              {
+                word: "feel more at ease",
+                ipa: "/fiːl mɔːr æt iːz/",
+                pos: "v. phr.",
+                meaning: "cảm thấy nhẹ nhõm, thoải mái hơn",
+                example: "Accepting imperfections helps me <strong>feel more at ease</strong> every day."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -10146,31 +11110,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Khó khăn trong cuộc sống",
     description: "Luyện 3 câu hỏi về khó khăn lớn từng trải qua, cách vượt qua và người bạn thường tìm đến nhờ giúp đỡ.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "difficulties_q1",
         num: 1,
         prompt: "Have you ever faced any big difficulties in your life?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi trải nghiệm quá khứ ('Have you ever faced any big difficulties in your life?'). Khẳng định dứt khoát ('Yes, definitely'), tái sử dụng ngay thử thách kỳ thi tuyển sinh đại học quốc gia (cạnh tranh cao, điểm chuẩn 26/30, căng thẳng áp lực) rồi chốt sự nỗ lực và kết quả xứng đáng.",
+          tense: "Quá khứ đơn kể trải nghiệm ('was', 'had to compete', 'felt', 'studied / put', 'paid off', 'got admitted') kết hợp Hiện tại hoàn thành mở đầu ('challenges I've faced', 'experiences I've ever had').",
+          length: "5–6 câu mạch lạc (B1 ~80 từ | B2 ~109 từ), kết nối mượt từ vựng và ý tưởng với chủ đề 22–23."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'challenges' (/ˈtʃælɪndʒɪz/), 'faced' (/feɪst/ — đuôi /t/), 'competitive' (/kəmˈpetətɪv/), 'experiences' (/ɪkˈspɪriənsɪz/) và 'fortunately' (/ˈfɔːrtʃənətli/).",
+          "Ngữ pháp: Sau 'One of the biggest + danh từ số nhiều' dùng động từ số ít ('was') và dùng V-ing cho hành động làm bổ ngữ ('was taking the national university entrance exam').",
+          "Ngữ pháp: Dùng Hiện tại hoàn thành với 'ever' sau so sánh nhất ('one of the most competitive experiences I've ever had') và giữ giới từ 'to' trong 'got admitted to'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Yes, definitely + one of the biggest challenges was taking the entrance exam)",
+                text: "Khẳng định và chọn thử thách lớn nhất là kỳ thi tuyển sinh đại học quốc gia."
+              },
+              {
+                label: "Khó khăn & Cảm xúc (compete with many students + 26/30 points → stressed & under pressure)",
+                text: "Phải cạnh tranh với nhiều thí sinh cả nước và cần 26/30 điểm vào ngành chọn nên rất căng thẳng, áp lực."
+              },
+              {
+                label: "Nỗ lực & Kết quả (However, studied very hard → Luckily, paid off → dream university)",
+                text: "Tuy nhiên đã học rất chăm chỉ, cuối cùng công sức được đền đáp và đậu đại học mơ ước."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. One of the <strong>biggest challenges</strong> in my life was taking the <strong>national university entrance exam</strong>. I had to <strong>compete with</strong> many students across the country and needed around 26 out of 30 points to get into my <strong>chosen major</strong>. I <strong>felt really stressed</strong> and was <strong>under a lot of pressure</strong> at the time. However, I studied very hard and tried my best to <strong>prepare for the exam</strong>. Luckily, all my hard work <strong>paid off in the end</strong>, and I got into my dream university.",
+            vocab: [
+              {
+                word: "biggest challenges",
+                ipa: "/ˈbɪɡɪst ˈtʃælɪndʒɪz/",
+                pos: "n. phr.",
+                meaning: "những thử thách lớn nhất",
+                example: "Moving to a new city alone was one of my <strong>biggest challenges</strong>."
+              },
+              {
+                word: "national university entrance exam",
+                ipa: "/ˈnæʃnəl ˌjuːnɪˈvɜːrsəti ˈentrəns ɪɡˈzæm/",
+                pos: "n. phr.",
+                meaning: "kỳ thi tuyển sinh đại học quốc gia",
+                example: "Preparing for the <strong>national university entrance exam</strong> tested my patience."
+              },
+              {
+                word: "compete with",
+                ipa: "/kəmˈpiːt wɪð/",
+                pos: "v. phr.",
+                meaning: "cạnh tranh với",
+                example: "Students had to <strong>compete with</strong> thousands of strong applicants."
+              },
+              {
+                word: "chosen major",
+                ipa: "/ˈtʃoʊzn ˈmeɪdʒər/",
+                pos: "n. phr.",
+                meaning: "chuyên ngành đã chọn",
+                example: "I needed high marks in three subjects for my <strong>chosen major</strong>."
+              },
+              {
+                word: "felt really stressed",
+                ipa: "/felt ˈriːəli strest/",
+                pos: "v. phr.",
+                meaning: "cảm thấy rất căng thẳng",
+                example: "Whenever mock test scores dropped, I <strong>felt really stressed</strong>."
+              },
+              {
+                word: "under a lot of pressure",
+                ipa: "/ˈʌndər ə lɑːt əv ˈpreʃər/",
+                pos: "prep. phr.",
+                meaning: "chịu rất nhiều áp lực",
+                example: "I was <strong>under a lot of pressure</strong> during my final year of high school."
+              },
+              {
+                word: "prepare for the exam",
+                ipa: "/prɪˈper fɔːr ði ɪɡˈzæm/",
+                pos: "v. phr.",
+                meaning: "chuẩn bị cho kỳ thi",
+                example: "I made a strict timetable to <strong>prepare for the exam</strong>."
+              },
+              {
+                word: "paid off in the end",
+                ipa: "/peɪd ɔːf ɪn ði end/",
+                pos: "v. phr.",
+                meaning: "cuối cùng đã được đền đáp",
+                example: "Never giving up really <strong>paid off in the end</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (challenges I've faced + one of the most competitive experiences I've ever had)",
+                text: "Một trong những thử thách lớn nhất từng đối mặt là kỳ thi đại học quốc gia — trải nghiệm cạnh tranh nhất từng có."
+              },
+              {
+                label: "Áp lực (the bar for getting into was quite high + felt stressed & under pressure)",
+                text: "Điểm chuẩn vào ngành đã chọn khá cao (26/30) khiến mình rất căng thẳng và áp lực vào lúc đó."
+              },
+              {
+                label: "Nỗ lực & Kết quả (However, put a lot of effort → Fortunately, eventually paid off → first-choice university)",
+                text: "Tuy nhiên đã dồn hết tâm sức ôn thi; may mắn là nỗ lực cuối cùng được đền đáp và đậu nguyện vọng 1."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. One of the biggest <strong>challenges I've faced</strong> in my life was taking the national university entrance exam. It was one of the <strong>most competitive experiences</strong> I've ever had because I had to compete with so many students across the country. Besides, <strong>the bar for getting into</strong> my chosen major was <strong>quite high</strong>, at around 26 out of 30. I felt really stressed and was under a lot of pressure at the time. However, I <strong>put a lot of effort into</strong> my studies and tried my best to prepare for the exam. <strong>Fortunately</strong>, all my hard work <strong>eventually paid off</strong>, and I <strong>got admitted to my first-choice university</strong>.",
+            vocab: [
+              {
+                word: "challenges I've faced",
+                ipa: "/ˈtʃælɪndʒɪz aɪv feɪst/",
+                pos: "n. phr.",
+                meaning: "những thử thách tôi từng đối mặt",
+                example: "That period was one of the hardest <strong>challenges I've faced</strong>."
+              },
+              {
+                word: "most competitive experiences",
+                ipa: "/moʊst kəmˈpetətɪv ɪkˈspɪriənsɪz/",
+                pos: "n. phr.",
+                meaning: "những trải nghiệm cạnh tranh nhất",
+                example: "Applying for that scholarship was one of my <strong>most competitive experiences</strong>."
+              },
+              {
+                word: "the bar for getting into",
+                ipa: "/ðə bɑːr fɔːr ˈɡetɪŋ ˈɪntuː/",
+                pos: "n. phr.",
+                meaning: "mức chuẩn đầu vào để vào",
+                example: "<strong>The bar for getting into</strong> top universities is very demanding."
+              },
+              {
+                word: "quite high",
+                ipa: "/kwaɪt haɪ/",
+                pos: "adj. phr.",
+                meaning: "khá cao",
+                example: "Expectations from my teachers were <strong>quite high</strong> that year."
+              },
+              {
+                word: "put a lot of effort into",
+                ipa: "/pʊt ə lɑːt əv ˈefərt ˈɪntuː/",
+                pos: "v. phr.",
+                meaning: "dồn nhiều công sức vào",
+                example: "I <strong>put a lot of effort into</strong> mastering grammar and reading."
+              },
+              {
+                word: "fortunately",
+                ipa: "/ˈfɔːrtʃənətli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Fortunately</strong>, my family supported me through every stressful week."
+              },
+              {
+                word: "eventually paid off",
+                ipa: "/ɪˈventʃuəli peɪd ɔːf/",
+                pos: "v. phr.",
+                meaning: "cuối cùng cũng được đền đáp",
+                example: "Staying disciplined every day <strong>eventually paid off</strong>."
+              },
+              {
+                word: "got admitted to my first-choice university",
+                ipa: "/ɡɑːt ədˈmɪtɪd tuː maɪ fɜːrst tʃɔɪs ˌjuːnɪˈvɜːrsəti/",
+                pos: "v. phr.",
+                meaning: "trúng tuyển vào trường đại học nguyện vọng 1",
+                example: "I felt deeply relieved when I <strong>got admitted to my first-choice university</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "difficulties_q2",
         num: 2,
         prompt: "How did you overcome those difficulties?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi giải pháp/cách xử lý quá khứ ('How did you overcome those difficulties?'). Nêu 3 bước hành động cực thực tế (đặt mục tiêu rõ ràng, dành thời gian ôn bài & làm đề, chia nhỏ mục tiêu lớn thành từng bước nhỏ) rồi nêu tác dụng giảm áp lực và kết quả thành công.",
+          tense: "Quá khứ đơn xuyên suốt câu chuyện ('set', 'tried / put', 'spent', 'divided / broke down', 'helped', 'paid off', 'got').",
+          length: "5 câu mạch lạc (B1 ~70 từ | B2 ~82 từ), nổi bật ở B2 với cụm động từ 'broke my final goal down into', 'manageable steps', 'avoid feeling overwhelmed or burned out'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'overcome' (/ˌoʊvərˈkʌm/ — nhấn âm 3), 'specific' (/spəˈsɪfɪk/ — nhấn âm 2), 'manageable' (/ˈmænɪdʒəbl/), 'overwhelmed' (/ˌoʊvərˈwelmd/ — đuôi /d/) và 'motivated' (/ˈmoʊtɪveɪtɪd/).",
+          "Ngữ pháp: Dùng V-ing sau 'spend + thời gian' ('spent most of my free time reviewing ... and doing practice tests') và sau 'avoid' ('avoid feeling overwhelmed or burned out', tránh 'avoid to feel').",
+          "Ngữ pháp: Dùng động từ nguyên mẫu sau 'helped me' ('helped me feel less stressed / avoid feeling...') và nhớ quá khứ của 'set' vẫn là 'set', quá khứ của 'break' là 'broke'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "Bước 1 & 2 (set clear goals + spent free time reviewing lessons & doing practice tests)",
+                text: "Đặt mục tiêu rõ ràng và dành phần lớn thời gian rảnh để ôn bài và làm đề luyện tập."
+              },
+              {
+                label: "Bước 3 (divided my big goal into smaller goals → one at a time)",
+                text: "Chia mục tiêu lớn thành các mục tiêu nhỏ hơn và hoàn thành từng bước một."
+              },
+              {
+                label: "Tác dụng & Kết quả (feel less stressed & stay motivated → Luckily, paid off → dream university)",
+                text: "Cách này giúp bớt căng thẳng, giữ động lực và cuối cùng đậu đại học mơ ước."
+              }
+            ],
+            modelAnswer:
+              "To <strong>overcome those difficulties</strong>, I <strong>set clear goals</strong> for myself and tried my best to achieve them. I spent most of my free time <strong>reviewing my lessons</strong> and <strong>doing practice tests</strong>. I also <strong>divided my big goal</strong> into smaller goals and tried to achieve them <strong>one at a time</strong>. This helped me <strong>feel less stressed</strong> and <strong>stay motivated</strong>. Luckily, all my hard work paid off in the end, and I got into my dream university.",
+            vocab: [
+              {
+                word: "overcome those difficulties",
+                ipa: "/ˌoʊvərˈkʌm ðoʊz ˈdɪfɪkəltiz/",
+                pos: "v. phr.",
+                meaning: "vượt qua những khó khăn đó",
+                example: "Having a clear plan helped me <strong>overcome those difficulties</strong>."
+              },
+              {
+                word: "set clear goals",
+                ipa: "/set klɪr ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đặt ra những mục tiêu rõ ràng",
+                example: "Before each semester, I <strong>set clear goals</strong> for every subject."
+              },
+              {
+                word: "reviewing my lessons",
+                ipa: "/rɪˈvjuːɪŋ maɪ ˈlesnz/",
+                pos: "v. phr.",
+                meaning: "ôn lại các bài học của tôi",
+                example: "I spent two hours every evening <strong>reviewing my lessons</strong>."
+              },
+              {
+                word: "doing practice tests",
+                ipa: "/ˈduːɪŋ ˈpræktɪs tests/",
+                pos: "v. phr.",
+                meaning: "làm các bài thi thử / đề luyện tập",
+                example: "<strong>Doing practice tests</strong> helped me manage my exam time better."
+              },
+              {
+                word: "divided my big goal",
+                ipa: "/dɪˈvaɪdɪd maɪ bɪɡ ɡoʊl/",
+                pos: "v. phr.",
+                meaning: "chia nhỏ mục tiêu lớn của tôi",
+                example: "I <strong>divided my big goal</strong> into weekly study checklists."
+              },
+              {
+                word: "one at a time",
+                ipa: "/wʌn æt ə taɪm/",
+                pos: "adv. phr.",
+                meaning: "từng cái một, từng bước một",
+                example: "It's much easier to solve difficult problems <strong>one at a time</strong>."
+              },
+              {
+                word: "feel less stressed",
+                ipa: "/fiːl les strest/",
+                pos: "v. phr.",
+                meaning: "cảm thấy bớt căng thẳng hơn",
+                example: "Planning ahead always helps me <strong>feel less stressed</strong>."
+              },
+              {
+                word: "stay motivated",
+                ipa: "/steɪ ˈmoʊtɪveɪtɪd/",
+                pos: "v. phr.",
+                meaning: "duy trì động lực",
+                example: "Celebrating small wins helped me <strong>stay motivated</strong> all year."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "Bước 1 & 2 (set specific goals + put effort + spent free time reviewing lessons & doing practice tests)",
+                text: "Đặt mục tiêu cụ thể, dồn công sức ôn bài và làm đề luyện tập trong phần lớn thời gian rảnh."
+              },
+              {
+                label: "Bước 3 (broke my final goal down into smaller, more manageable steps → one at a time)",
+                text: "Chia nhỏ mục tiêu cuối cùng thành các bước nhỏ dễ kiểm soát hơn và chinh phục từng bước một."
+              },
+              {
+                label: "Tác dụng & Kết quả (avoid feeling overwhelmed or burned out → Fortunately, eventually paid off)",
+                text: "Giúp tránh cảm giác quá tải hay kiệt sức; cuối cùng công sức được đền đáp và đậu nguyện vọng 1."
+              }
+            ],
+            modelAnswer:
+              "To overcome those difficulties, I <strong>set specific goals</strong> for myself and <strong>put a lot of effort into</strong> achieving them. I spent most of my free time reviewing my lessons and doing practice tests to prepare for the exam. Besides, I also <strong>broke my final goal down into</strong> smaller, more <strong>manageable steps</strong> and tried to achieve them one at a time. This helped me <strong>avoid feeling overwhelmed</strong> or <strong>burned out</strong>. Fortunately, all my hard work <strong>eventually paid off</strong>, and I <strong>got admitted to my first-choice university</strong>.",
+            vocab: [
+              {
+                word: "set specific goals",
+                ipa: "/set spəˈsɪfɪk ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đặt ra các mục tiêu cụ thể",
+                example: "It's more effective to <strong>set specific goals</strong> for each week."
+              },
+              {
+                word: "put a lot of effort into",
+                ipa: "/pʊt ə lɑːt əv ˈefərt ˈɪntuː/",
+                pos: "v. phr.",
+                meaning: "dồn nhiều công sức vào",
+                example: "She <strong>put a lot of effort into</strong> improving her weak skills."
+              },
+              {
+                word: "broke my final goal down into",
+                ipa: "/broʊk maɪ ˈfaɪnl ɡoʊl daʊn ˈɪntuː/",
+                pos: "phr. v.",
+                meaning: "chia nhỏ mục tiêu cuối cùng thành",
+                example: "I <strong>broke my final goal down into</strong> simple daily targets."
+              },
+              {
+                word: "manageable steps",
+                ipa: "/ˈmænɪdʒəbl steps/",
+                pos: "n. phr.",
+                meaning: "các bước nhỏ dễ kiểm soát / vừa sức",
+                example: "Large projects feel much easier when split into <strong>manageable steps</strong>."
+              },
+              {
+                word: "avoid feeling overwhelmed",
+                ipa: "/əˈvɔɪd ˈfiːlɪŋ ˌoʊvərˈwelmd/",
+                pos: "v. phr.",
+                meaning: "tránh cảm giác bị choáng ngợp / quá tải",
+                example: "Taking short breaks helps students <strong>avoid feeling overwhelmed</strong>."
+              },
+              {
+                word: "burned out",
+                ipa: "/bɜːrnd aʊt/",
+                pos: "adj. phr.",
+                meaning: "kiệt sức, cạn kiệt năng lượng",
+                example: "Studying without rest can quickly leave you <strong>burned out</strong>."
+              },
+              {
+                word: "eventually paid off",
+                ipa: "/ɪˈventʃuəli peɪd ɔːf/",
+                pos: "v. phr.",
+                meaning: "cuối cùng cũng được đền đáp",
+                example: "Following that study routine <strong>eventually paid off</strong>."
+              },
+              {
+                word: "got admitted to my first-choice university",
+                ipa: "/ɡɑːt ədˈmɪtɪd tuː maɪ fɜːrst tʃɔɪs ˌjuːnɪˈvɜːrsəti/",
+                pos: "v. phr.",
+                meaning: "được nhận vào trường đại học nguyện vọng 1",
+                example: "After months of hard work, I <strong>got admitted to my first-choice university</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "difficulties_q3",
         num: 3,
         prompt: "Who do you usually ask for help when you have a problem? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi về người hỗ trợ kèm lý do ('Who do you usually ask for help when you have a problem? Why?'). Nêu ngay đối tượng (một người bạn thân lớn tuổi hơn), trình bày 2 phẩm chất (giàu kinh nghiệm sống + biết lắng nghe không phán xét), kể ví dụ thực tế suýt chia tay người yêu rồi chốt kết quả.",
+          tense: "Hiện tại đơn mô tả thói quen và tính cách bạn ('usually ask / turn to', 'is', 'has', 'allows') kết hợp Quá khứ đơn cho câu chuyện ví dụ ('was', 'broke up', 'turned to', 'told', 'listened', 'gave', 'managed').",
+          length: "6 câu mạch lạc (B1 ~85 từ | B2 ~109 từ), ghi điểm B2 với mệnh đề quan hệ ', which allows me to...', thành ngữ 'as a last resort' và 'avoid the worst-case scenario'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'advice' (/ədˈvaɪs/ — âm cuối /s/, tránh nhầm động từ 'advise' /z/), 'listener' (/ˈlɪsnər/ — âm 't' câm), 'judged' (/dʒʌdʒd/), 'resort' (/rɪˈzɔːrt/) và 'scenario' (/səˈnerioʊ/).",
+          "Ngữ pháp: 'advice' là danh từ không đếm được nên dùng 'useful/valuable advice' hoặc 'some valuable advice' (KHÔNG nói 'an advice' hay 'advices').",
+          "Ngữ pháp: Dùng 'turn to + người + for advice', 'without + V-ing' ('without feeling judged'), 'allow + O + to V' ('allows me to share my thoughts') và 'Thanks to + N' ('Thanks to his support')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (one of my close friends → older, more life experience + a good listener)",
+                text: "Thường nhờ một người bạn thân vì anh ấy lớn tuổi hơn, nhiều kinh nghiệm sống và biết lắng nghe."
+              },
+              {
+                label: "E (there was a time when I almost broke up with my girlfriend → asked him for advice)",
+                text: "Ví dụ từng có lúc suýt chia tay bạn gái nên đã hỏi lời khuyên của anh ấy."
+              },
+              {
+                label: "Hành động & Kết quả (told me to calm down & deal with the problem → Thanks to his support, didn't break up)",
+                text: "Anh ấy khuyên bình tĩnh và giúp mình giải quyết vấn đề; nhờ vậy hai đứa đã không chia tay."
+              }
+            ],
+            modelAnswer:
+              "I usually ask one of my <strong>close friends</strong> for help when I have a problem. He's older than me and has more <strong>life experience</strong>, so he can give me <strong>useful advice</strong>. He's also <strong>a good listener</strong>, so I <strong>feel comfortable sharing</strong> my problems with him. For example, there was a time when I almost <strong>broke up with</strong> my girlfriend, so I asked him for advice. He told me to <strong>calm down</strong> and helped me <strong>deal with the problem</strong>. Thanks to his support, we didn't break up.",
+            vocab: [
+              {
+                word: "close friends",
+                ipa: "/kloʊs frendz/",
+                pos: "n. phr.",
+                meaning: "những người bạn thân",
+                example: "Having a few <strong>close friends</strong> makes hard times easier to handle."
+              },
+              {
+                word: "life experience",
+                ipa: "/laɪf ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "kinh nghiệm sống",
+                example: "Older friends often give wiser answers because of their <strong>life experience</strong>."
+              },
+              {
+                word: "useful advice",
+                ipa: "/ˈjuːsfl ədˈvaɪs/",
+                pos: "n. phr.",
+                meaning: "lời khuyên hữu ích",
+                example: "My mentor always gives me <strong>useful advice</strong> about study and work."
+              },
+              {
+                word: "a good listener",
+                ipa: "/ə ɡʊd ˈlɪsnər/",
+                pos: "n. phr.",
+                meaning: "một người biết lắng nghe",
+                example: "Being <strong>a good listener</strong> is one of the best qualities in a friend."
+              },
+              {
+                word: "feel comfortable sharing",
+                ipa: "/fiːl ˈkʌmftəbl ˈʃerɪŋ/",
+                pos: "v. phr.",
+                meaning: "cảm thấy thoải mái khi chia sẻ",
+                example: "I <strong>feel comfortable sharing</strong> personal stories with people I trust."
+              },
+              {
+                word: "broke up with",
+                ipa: "/broʊk ʌp wɪð/",
+                pos: "phr. v.",
+                meaning: "đã chia tay với",
+                example: "He was really sad after he <strong>broke up with</strong> his girlfriend."
+              },
+              {
+                word: "calm down",
+                ipa: "/kɑːm daʊn/",
+                pos: "phr. v.",
+                meaning: "bình tĩnh lại",
+                example: "Take a deep breath and <strong>calm down</strong> before making any decision."
+              },
+              {
+                word: "deal with the problem",
+                ipa: "/diːl wɪð ðə ˈprɑːbləm/",
+                pos: "v. phr.",
+                meaning: "giải quyết / xử lý vấn đề",
+                example: "Talking openly helped us <strong>deal with the problem</strong> together."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (turn to a close friend → a few years older + really good listener, which allows me to share without feeling judged)",
+                text: "Thường tìm đến một người bạn thân lớn hơn vài tuổi, nhiều kinh nghiệm sống và cực kỳ biết lắng nghe nên mình thoải mái chia sẻ mà không sợ bị phán xét."
+              },
+              {
+                label: "E (almost broke up with my girlfriend → turned to him for advice as a last resort)",
+                text: "Ví dụ từng có lần suýt chia tay bạn gái và không biết làm sao nên tìm đến anh ấy như giải pháp cuối cùng."
+              },
+              {
+                label: "Kết quả (calm down + valuable advice → Thanks to his support, managed to avoid the worst-case scenario)",
+                text: "Anh ấy khuyên bình tĩnh, lắng nghe và cho lời khuyên quý giá; nhờ vậy mình tránh được kịch bản tệ nhất."
+              }
+            ],
+            modelAnswer:
+              "I usually <strong>turn to</strong> one of my close friends whenever I have a problem. He's <strong>a few years older</strong> than me and has more life experience, so he can give me useful advice. He's also a really good listener, which <strong>allows me to share my thoughts</strong> <strong>without feeling judged</strong>. For example, there was a time when I almost broke up with my girlfriend and didn't know what to do, so I turned to him for advice <strong>as a last resort</strong>. He told me to calm down, listened to my problems and gave me some <strong>valuable advice</strong>. Thanks to his support, I <strong>managed to</strong> <strong>avoid the worst-case scenario</strong>.",
+            vocab: [
+              {
+                word: "turn to",
+                ipa: "/tɜːrn tuː/",
+                pos: "phr. v.",
+                meaning: "tìm đến (ai đó để nhờ giúp đỡ / lời khuyên)",
+                example: "Whenever I face a tough decision, I <strong>turn to</strong> my older brother."
+              },
+              {
+                word: "a few years older",
+                ipa: "/ə fjuː jɪrz ˈoʊldər/",
+                pos: "adj. phr.",
+                meaning: "lớn hơn vài tuổi",
+                example: "My best friend is <strong>a few years older</strong> and much calmer than me."
+              },
+              {
+                word: "allows me to share my thoughts",
+                ipa: "/əˈlaʊz miː tuː ʃer maɪ θɔːts/",
+                pos: "v. phr.",
+                meaning: "cho phép tôi chia sẻ suy nghĩ của mình",
+                example: "His kindness <strong>allows me to share my thoughts</strong> honestly."
+              },
+              {
+                word: "without feeling judged",
+                ipa: "/wɪˈðaʊt ˈfiːlɪŋ dʒʌdʒd/",
+                pos: "prep. phr.",
+                meaning: "mà không cảm thấy bị phán xét",
+                example: "True friends let you open up <strong>without feeling judged</strong>."
+              },
+              {
+                word: "as a last resort",
+                ipa: "/æz ə læst rɪˈzɔːrt/",
+                pos: "prep. phr.",
+                meaning: "như một giải pháp / cứu cánh cuối cùng",
+                example: "I only borrow money from friends <strong>as a last resort</strong>."
+              },
+              {
+                word: "valuable advice",
+                ipa: "/ˈvæljuəbl ədˈvaɪs/",
+                pos: "n. phr.",
+                meaning: "những lời khuyên quý giá",
+                example: "My teacher gave me some <strong>valuable advice</strong> before the interview."
+              },
+              {
+                word: "managed to",
+                ipa: "/ˈmænɪdʒd tuː/",
+                pos: "v. phr.",
+                meaning: "đã xoay xở / thành công làm được",
+                example: "With his help, I <strong>managed to</strong> fix the misunderstanding."
+              },
+              {
+                word: "avoid the worst-case scenario",
+                ipa: "/əˈvɔɪd ðə wɜːrst keɪs səˈnerioʊ/",
+                pos: "v. phr.",
+                meaning: "tránh được kịch bản / tình huống tệ nhất",
+                example: "Preparing a backup plan helps us <strong>avoid the worst-case scenario</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -13110,6 +14556,131 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "cuộc sống hiện tại", text: "Ông không còn phải lo lắng về chuyện tiền bạc nữa và có thể dành thời gian làm điều mình yêu thích, đó là làm vườn." },
       { tag: "kết luận", text: "Với tôi, có thể tận hưởng cuộc sống mà không mang quá nhiều hối tiếc chính là định nghĩa của thành công. Đó là lý do tôi coi ông là người thành công nhất mà tôi biết." }
     ]
+  },
+
+  // 23. COMPETITIONS
+  competitions_q1: {
+    b1: [
+      { tag: "trả lời", text: "Lần gần nhất tôi tham gia một cuộc thi là khi tôi dự kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "mức độ cạnh tranh", text: "Kỳ thi đó rất cạnh tranh vì tôi phải thi đấu với hàng triệu học sinh trên khắp cả nước." },
+      { tag: "điểm chuẩn & ngành", text: "Bên cạnh đó, tôi cần khoảng 26 trên 30 điểm để vào được chuyên ngành đã chọn là Sư phạm tiếng Anh." },
+      { tag: "áp lực & nỗ lực", text: "Lúc đó tôi chịu rất nhiều áp lực, nên tôi đã học rất chăm chỉ để chuẩn bị cho kỳ thi." },
+      { tag: "kết quả", text: "May mắn là mọi công sức của tôi cuối cùng đã được đền đáp, và tôi đã vào được trường đại học mơ ước." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Lần gần nhất tôi tham gia một cuộc thi là khi tôi dự kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "mức độ cạnh tranh", text: "Tôi cho rằng đó là một trong những cuộc thi cạnh tranh khốc liệt nhất tôi từng trải qua vì tôi phải cạnh tranh với hàng triệu thí sinh trên khắp cả nước." },
+      { tag: "điểm chuẩn & ngành", text: "Bên cạnh đó, mức chuẩn để vào chuyên ngành đã chọn của tôi — ngành Sư phạm tiếng Anh — khá cao, rơi vào khoảng 26/30 điểm." },
+      { tag: "áp lực & nỗ lực", text: "Lúc đó tôi chịu rất nhiều áp lực, nên tôi đã dồn rất nhiều tâm sức vào việc học và cố gắng hết mình để ôn thi." },
+      { tag: "kết quả", text: "May mắn thay, tất cả sự chăm chỉ của tôi cuối cùng cũng được đền đáp, và tôi đã trúng tuyển vào trường đại học nguyện vọng 1." }
+    ]
+  },
+  competitions_q2: {
+    b1: [
+      { tag: "nội dung", text: "Như tôi đã đề cập trước đó, đó là kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "cảm xúc & lý do 1", text: "Tôi cảm thấy thật sự căng thẳng vì phải cạnh tranh với rất nhiều học sinh trên khắp cả nước." },
+      { tag: "lý do 2", text: "Bên cạnh đó, tôi cần mức điểm khá cao để vào được ngành học mình đã chọn." },
+      { tag: "nỗ lực & kết quả", text: "Tôi đã phải học rất chăm chỉ để đậu đại học mơ ước. May mắn là cuối cùng mọi công sức đều được đền đáp." }
+    ],
+    b2: [
+      { tag: "nội dung", text: "Như tôi đã đề cập trước đó, đó là kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "cảm xúc & lý do 1", text: "Lúc ấy tôi cảm thấy rất căng thẳng và chịu nhiều áp lực vì phải cạnh tranh với quá nhiều học sinh trên cả nước." },
+      { tag: "lý do 2", text: "Một lý do khác là mức điểm chuẩn để vào chuyên ngành tôi chọn khá cao." },
+      { tag: "nỗ lực & kết quả", text: "Vì vậy, tôi đã phải học cực kỳ chăm chỉ và dồn rất nhiều công sức vào việc học để đậu đại học nguyện vọng 1. May mắn thay, mọi nỗ lực cuối cùng cũng được đền đáp." }
+    ]
+  },
+  competitions_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Các cuộc thi khá phổ biến ở thành phố của tôi, đặc biệt là trong giới học sinh và người trẻ." },
+      { tag: "ví dụ", text: "Chẳng hạn, nhiều trường học trong khu phố tôi tổ chức nhiều loại cuộc thi khác nhau mỗi năm, như các cuộc thi học thuật và thể thao." },
+      { tag: "lý do thu hút", text: "Nhiều người tham gia các cuộc thi này vì họ có thể giành giải thưởng giá trị, thể hiện tài năng và nhận được sự công nhận từ mọi người." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Các cuộc thi khá phổ biến ở thành phố của tôi, đặc biệt là giữa học sinh và giới trẻ." },
+      { tag: "ví dụ", text: "Chẳng hạn, hằng năm nhiều trường trong khu phố của tôi tổ chức đa dạng các cuộc thi, trải dài từ những cuộc thi học thuật đến các sự kiện thể thao." },
+      { tag: "lý do thu hút", text: "Những cuộc thi này thường thu hút rất đông thí sinh, có lẽ vì chúng mang lại giải thưởng hấp dẫn và cho mọi người cơ hội thể hiện tài năng cũng như nhận được sự ghi nhận từ người khác." }
+    ]
+  },
+
+  // 24. DIFFICULTIES IN LIFE
+  difficulties_q1: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Một trong những thử thách lớn nhất cuộc đời tôi là tham dự kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "khó khăn & áp lực", text: "Tôi phải cạnh tranh với nhiều học sinh cả nước và cần khoảng 26/30 điểm để vào ngành đã chọn. Lúc đó tôi thấy rất căng thẳng và chịu nhiều áp lực." },
+      { tag: "nỗ lực & kết quả", text: "Tuy nhiên, tôi đã học rất chăm chỉ và cố gắng hết sức để ôn thi. May mắn là cuối cùng công sức được đền đáp và tôi đã vào được đại học mơ ước." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Một trong những thử thách lớn nhất tôi từng đối mặt trong đời là tham dự kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "mức độ cạnh tranh", text: "Đó là một trong những trải nghiệm cạnh tranh nhất tôi từng có vì phải thi đấu với rất nhiều học sinh cả nước, hơn nữa mức điểm chuẩn ngành tôi chọn khá cao, tầm 26/30." },
+      { tag: "cảm xúc & nỗ lực", text: "Lúc đó tôi cảm thấy vô cùng căng thẳng và áp lực. Tuy nhiên, tôi đã dồn rất nhiều nỗ lực cho việc học và cố gắng hết mình để ôn thi." },
+      { tag: "kết quả", text: "May mắn thay, tất cả sự chăm chỉ của tôi cuối cùng đã được đền đáp, và tôi đã trúng tuyển trường đại học nguyện vọng 1." }
+    ]
+  },
+  difficulties_q2: {
+    b1: [
+      { tag: "bước 1 & 2", text: "Để vượt qua những khó khăn đó, tôi đặt ra mục tiêu rõ ràng cho bản thân và cố gắng hết sức để đạt được. Tôi dành phần lớn thời gian rảnh để ôn bài và làm đề luyện tập." },
+      { tag: "bước 3 · chia nhỏ", text: "Tôi cũng chia mục tiêu lớn thành các mục tiêu nhỏ hơn và cố gắng chinh phục từng bước một." },
+      { tag: "tác dụng & kết quả", text: "Điều này giúp tôi bớt căng thẳng và giữ vững động lực. May mắn là công sức cuối cùng được đền đáp và tôi đậu đại học mơ ước." }
+    ],
+    b2: [
+      { tag: "bước 1 & 2", text: "Để vượt qua những khó khăn đó, tôi đặt ra những mục tiêu cụ thể cho bản thân và dồn nhiều công sức để hoàn thành. Tôi dành phần lớn thời gian rảnh ôn bài và làm đề luyện thi." },
+      { tag: "bước 3 · chia nhỏ", text: "Bên cạnh đó, tôi cũng chia nhỏ mục tiêu cuối cùng thành các bước nhỏ vừa sức hơn và cố gắng hoàn thành từng bước một." },
+      { tag: "tác dụng & kết quả", text: "Điều này giúp tôi tránh cảm giác quá tải hay kiệt sức. May mắn thay, mọi nỗ lực cuối cùng được đền đáp và tôi đã trúng tuyển nguyện vọng 1." }
+    ]
+  },
+  difficulties_q3: {
+    b1: [
+      { tag: "trả lời & lý do 1", text: "Tôi thường nhờ một người bạn thân giúp đỡ khi gặp vấn đề. Anh ấy lớn tuổi hơn tôi và có nhiều kinh nghiệm sống hơn, nên có thể cho tôi lời khuyên hữu ích." },
+      { tag: "lý do 2", text: "Anh ấy cũng là một người biết lắng nghe, nên tôi thấy thoải mái khi chia sẻ vấn đề của mình với anh." },
+      { tag: "ví dụ thực tế", text: "Chẳng hạn, từng có lần tôi suýt chia tay bạn gái nên đã hỏi lời khuyên của anh ấy. Anh khuyên tôi bình tĩnh lại và giúp tôi giải quyết vấn đề." },
+      { tag: "kết quả", text: "Nhờ có sự hỗ trợ của anh ấy, chúng tôi đã không chia tay." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do 1", text: "Tôi thường tìm đến một người bạn thân bất cứ khi nào gặp vấn đề. Anh ấy lớn hơn tôi vài tuổi và giàu kinh nghiệm sống hơn, nên có thể cho tôi những lời khuyên hữu ích." },
+      { tag: "lý do 2", text: "Anh ấy cũng là người cực kỳ biết lắng nghe, điều đó cho phép tôi thoải mái chia sẻ suy nghĩ mà không sợ bị phán xét." },
+      { tag: "ví dụ thực tế", text: "Chẳng hạn, từng có lúc tôi suýt chia tay bạn gái và không biết phải làm gì, nên tôi đã tìm đến anh nhờ tư vấn như giải pháp cuối cùng. Anh bảo tôi bình tĩnh, lắng nghe câu chuyện và cho tôi vài lời khuyên rất giá trị." },
+      { tag: "kết quả", text: "Nhờ sự hỗ trợ của anh ấy, tôi đã xoay xở tránh được kịch bản tệ nhất." }
+    ]
+  },
+
+  // 25. HAPPINESS
+  happiness_q1: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Không hẳn vậy. Tôi thường đặt mục tiêu cao cho bản thân, nên không phải lúc nào cũng dễ để tôi cảm thấy vui." },
+      { tag: "ví dụ", text: "Chẳng hạn, hồi còn học cấp 3, tôi chọn một ngành đại học đòi hỏi mức điểm cao mới vào được, nên lúc đó tôi chịu rất nhiều áp lực." },
+      { tag: "hướng thay đổi", text: "Đó là lý do tôi đang cố gắng trân trọng những gì mình có thay vì lúc nào cũng nghĩ về những điều mình chưa đạt được." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Không hẳn vậy. Tôi khá khắt khe với bản thân và có xu hướng đặt tiêu chuẩn cao cho hầu hết mọi việc mình làm." },
+      { tag: "ví dụ", text: "Chẳng hạn, khi còn học cấp 3, tôi chọn một ngành đại học đòi hỏi điểm đầu vào khá cao, nên thời điểm đó tôi chịu rất nhiều áp lực." },
+      { tag: "phân tích & thay đổi", text: "Tôi nghĩ việc kỳ vọng cao ở bản thân đôi khi khiến tôi khó thấy hài lòng với những gì mình đã đạt được. Vì thế tôi đang học cách trân trọng những gì mình đang có thay vì liên tục tập trung vào điều chưa đạt." }
+    ]
+  },
+  happiness_q2: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thường cảm thấy hạnh phúc khi đạt được những mục tiêu mình tự đặt ra." },
+      { tag: "ví dụ · áp lực", text: "Chẳng hạn, hồi cấp 3 tôi tham gia kỳ thi tuyển sinh đại học quốc gia. Tôi thấy rất căng thẳng vì phải cạnh tranh với nhiều học sinh trên cả nước." },
+      { tag: "nỗ lực & kết quả", text: "Tuy nhiên, tôi đã học rất chăm chỉ và cố gắng hết mình để ôn thi. May mắn là công sức cuối cùng được đền đáp và tôi đã đậu đại học mơ ước." },
+      { tag: "cảm xúc", text: "Lúc đó tôi cảm thấy thật sự hạnh phúc và tự hào về bản thân." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thường cảm thấy hạnh phúc khi xoay xở đạt được những mục tiêu mình tự đặt ra." },
+      { tag: "ví dụ · áp lực", text: "Chẳng hạn, hồi còn học cấp 3, tôi tham dự kỳ thi tuyển sinh đại học quốc gia. Lúc đó tôi cảm thấy rất căng thẳng và chịu nhiều áp lực vì phải cạnh tranh với quá nhiều học sinh cả nước." },
+      { tag: "nỗ lực & kết quả", text: "Tuy nhiên, tôi đã dồn rất nhiều công sức cho việc học và cố gắng hết mình ôn thi. May mắn thay, nỗ lực cuối cùng cũng được đền đáp và tôi trúng tuyển vào trường đại học nguyện vọng 1." },
+      { tag: "cảm xúc", text: "Điều đó mang lại cho tôi một cảm giác thành tựu to lớn và khiến tôi thật sự vui sướng, tự hào về bản thân." }
+    ]
+  },
+  happiness_q3: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ giữ tinh thần tích cực rất quan trọng vì những suy nghĩ tiêu cực có thể khiến chúng ta căng thẳng và mệt mỏi." },
+      { tag: "ví dụ · quá khứ", text: "Chẳng hạn, trước đây tôi thường đặt mục tiêu cao cho bản thân, nên chịu rất nhiều áp lực và thấy khó vui với những gì mình đã đạt được." },
+      { tag: "thay đổi & lợi ích", text: "Tuy nhiên, giờ tôi đã học cách suy nghĩ tích cực và trân trọng những gì mình đang có. Điều này giúp tôi thấy thư giãn hơn và tận hưởng cuộc sống hơn." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ việc giữ thái độ tích cực trong cuộc sống thật sự quan trọng vì liên tục tập trung vào điều tiêu cực có thể khiến ta kiệt sức và ảnh hưởng xấu đến sức khỏe tinh thần." },
+      { tag: "ví dụ · quá khứ", text: "Chẳng hạn, trước đây tôi từng khá khắt khe với bản thân và hay đặt tiêu chuẩn cao cho hầu hết mọi thứ mình làm. Kết quả là tôi luôn ở trong trạng thái áp lực và khó thấy hài lòng với những gì mình đạt được." },
+      { tag: "thay đổi & lợi ích", text: "Tuy nhiên, hiện nay tôi đã học cách nghĩ tích cực hơn và trân trọng những gì mình đang có sẵn. Điều này giúp tôi cảm thấy nhẹ nhõm hơn và tận hưởng cuộc sống nhiều hơn." }
+    ]
   }
 };
 
@@ -13962,6 +15533,120 @@ window.PART1_LEVEL_PITFALLS = {
       "Phát âm: Dễ đọc sai 'accomplished' (/əˈkɑːmplɪʃt/ — đuôi /t/), 'lives' (/laɪvz/), 'gardening' (/ˈɡɑːrdnɪŋ/), 'regrets' (/rɪˈɡrets/) và 'definition' (/ˌdefɪˈnɪʃn/ — nhấn âm 3).",
       "Ngữ pháp: Khi dùng 'no longer' không thêm 'not' ('He no longer has to worry about money') và dùng mệnh đề quan hệ không xác định ', which is gardening' sau dấu phẩy.",
       "Ngữ pháp: Dùng V-ing sau giới từ 'without' ('without having too many regrets') và sau 'spend his time' ('spend his time doing what he loves')."
+    ]
+  },
+
+  // 23. COMPETITIONS
+  competitions_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'competitive' (/kəmˈpetətɪv/ — nhấn âm 2), 'compete' (/kəmˈpiːt/), 'millions' (/ˈmɪljənz/), 'major' (/ˈmeɪdʒər/) và 'pressure' (/ˈpreʃər/).",
+      "Ngữ pháp: Dùng Quá khứ đơn đồng nhất suốt câu chuyện ('was', 'took', 'had to compete', 'needed', 'studied', 'paid off', 'got into') và nhớ giới từ 'with' sau 'compete'.",
+      "Ngữ pháp: Giữ đúng cụm '26 out of 30 points' và giới từ 'under' trong 'under a lot of pressure'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'attended' (/əˈtendɪd/ — đuôi /ɪd/), 'competitive' (/kəmˈpetətɪv/), 'fortunately' (/ˈfɔːrtʃənətli/), 'eventually' (/ɪˈventʃuəli/) và 'admitted' (/ədˈmɪtɪd/).",
+      "Ngữ pháp: Dùng 'one of the most + adj + danh từ số nhiều + I've ever had' ('one of the most competitive competitions I've ever had') và V-ing sau 'for' ('the bar for getting into...').",
+      "Ngữ pháp: Giữ mệnh đề quan hệ không xác định ', which is English Language Teacher Education,' giữa 2 dấu phẩy và dùng bị động 'got admitted to my first-choice university'."
+    ]
+  },
+  competitions_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'mentioned' (/ˈmenʃnd/ — đuôi /d/), 'earlier' (/ˈɜːrliər/), 'stressed' (/strest/ — đuôi /t/) và 'national' (/ˈnæʃnəl/ — vần /æ/).",
+      "Ngữ pháp: Dùng tính từ đuôi '-ed' cho cảm xúc người ('felt really stressed', tránh 'felt stressful') và đặt 'quite' TRƯỚC mạo từ 'a' ('quite a high score').",
+      "Ngữ pháp: Giữ Quá khứ đơn nhất quán ('was', 'felt', 'had to compete', 'needed', 'had to study', 'paid off') và giới từ 'with' sau 'compete'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'mentioned' (/ˈmenʃnd/), 'pressure' (/ˈpreʃər/), 'therefore' (/ˈðerfɔːr/ — âm /ð/), 'extremely' (/ɪkˈstriːmli/) và 'fortunately' (/ˈfɔːrtʃənətli/).",
+      "Ngữ pháp: Dùng 'Another reason was that + mệnh đề quá khứ' khớp thì với câu chuyện và dùng V-ing sau 'for' ('the bar for getting into my chosen major').",
+      "Ngữ pháp: Dùng giới từ 'into' trong 'put a lot of effort into my studies' và nối 2 động từ nguyên mẫu sau 'had to' ('had to work ... and put...')."
+    ]
+  },
+  competitions_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'neighbourhood' (/ˈneɪbərhʊd/), 'organise' (/ˈɔːrɡənaɪz/), 'academic' (/ˌækəˈdemɪk/ — nhấn âm 3), 'valuable' (/ˈvæljuəbl/) và 'recognition' (/ˌrekəɡˈnɪʃn/).",
+      "Ngữ pháp: 'recognition' là danh từ không đếm được (không nói 'a recognition'); giữ 3 động từ nguyên mẫu song song sau 'can' ('win..., show... and receive...').",
+      "Ngữ pháp: Giữ đủ giới từ trong 'take part in these competitions' và dạng số nhiều ở 'different kinds of competitions', 'academic contests', 'valuable prizes'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'ranging' (/ˈreɪndʒɪŋ/), 'participants' (/pɑːrˈtɪsɪpənts/ — nhấn âm 2), 'attractive' (/əˈtræktɪv/ — nhấn âm 2) và 'recognition' (/ˌrekəɡˈnɪʃn/).",
+      "Ngữ pháp: Dùng đúng cấu trúc rút gọn ', ranging from A to B' (có 'ranging' và 'to') và 'tend to + V nguyên mẫu' ('tend to attract a lot of participants').",
+      "Ngữ pháp: Dùng 'give people a chance to + V' với 2 động từ song song ('to show their talents and gain recognition from others')."
+    ]
+  },
+
+  // 24. DIFFICULTIES IN LIFE
+  difficulties_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'challenges' (/ˈtʃælɪndʒɪz/), 'national' (/ˈnæʃnəl/), 'compete' (/kəmˈpiːt/), 'stressed' (/strest/) và 'pressure' (/ˈpreʃər/).",
+      "Ngữ pháp: Sau 'One of the biggest + danh từ số nhiều' chia động từ số ít 'was' và dùng V-ing ('was taking the national university entrance exam').",
+      "Ngữ pháp: Giữ Quá khứ đơn đồng nhất suốt câu chuyện ('was', 'had to', 'needed', 'felt', 'studied', 'tried', 'paid off', 'got') và nhớ giới từ 'under' trong 'under a lot of pressure'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'challenges' (/ˈtʃælɪndʒɪz/), 'faced' (/feɪst/ — đuôi /t/), 'competitive' (/kəmˈpetətɪv/), 'experiences' (/ɪkˈspɪriənsɪz/) và 'admitted' (/ədˈmɪtɪd/).",
+      "Ngữ pháp: Kết hợp Hiện tại hoàn thành cho trải nghiệm đời người ('challenges I've faced', 'experiences I've ever had') với Quá khứ đơn khi kể chi tiết sự việc.",
+      "Ngữ pháp: Dùng 'put a lot of effort into my studies' và bị động 'got admitted to my first-choice university' (đủ giới từ 'into' và 'to')."
+    ]
+  },
+  difficulties_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'overcome' (/ˌoʊvərˈkʌm/ — nhấn âm 3), 'difficulties' (/ˈdɪfɪkəltiz/), 'reviewing' (/rɪˈvjuːɪŋ/), 'divided' (/dɪˈvaɪdɪd/) và 'motivated' (/ˈmoʊtɪveɪtɪd/).",
+      "Ngữ pháp: Dùng V-ing sau 'spent + thời gian' ('spent most of my free time reviewing ... and doing practice tests', tránh 'spent time to review').",
+      "Ngữ pháp: Giữ quá khứ của 'set' là 'set' (không có 'setted') và dùng V nguyên mẫu song song sau 'helped me' ('helped me feel less stressed and stay motivated')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'specific' (/spəˈsɪfɪk/ — nhấn âm 2), 'manageable' (/ˈmænɪdʒəbl/), 'overwhelmed' (/ˌoʊvərˈwelmd/ — đuôi /d/) và 'burned' (/bɜːrnd/).",
+      "Ngữ pháp: Dùng V-ing sau 'avoid' ('avoid feeling overwhelmed or burned out', tránh 'avoid to feel') và sau 'put a lot of effort into' ('into achieving them').",
+      "Ngữ pháp: Chú ý cụm động từ tách tân ngữ 'broke my final goal down into smaller, more manageable steps' (quá khứ của 'break' là 'broke')."
+    ]
+  },
+  difficulties_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'experience' (/ɪkˈspɪriəns/), 'advice' (/ədˈvaɪs/ — âm cuối /s/), 'listener' (/ˈlɪsnər/ — âm 't' câm), 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết) và 'calm' (/kɑːm/ — âm 'l' câm).",
+      "Ngữ pháp: 'advice' là danh từ không đếm được nên KHÔNG dùng 'an advice' hay 'advices' ('give me useful advice', 'asked him for advice').",
+      "Ngữ pháp: Dùng V-ing sau 'feel comfortable' ('feel comfortable sharing') và dùng 'tell + O + to V' ('told me to calm down') khác với 'help + O + V nguyên mẫu' ('helped me deal with')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'whenever' (/wenˈevər/), 'listener' (/ˈlɪsnər/), 'judged' (/dʒʌdʒd/), 'resort' (/rɪˈzɔːrt/) và 'scenario' (/səˈnerioʊ/).",
+      "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which allows me to + V' ('which allows me to share my thoughts without feeling judged') và V-ing sau 'without'.",
+      "Ngữ pháp: Dùng 'turn to + người + for advice', 'manage to + V nguyên mẫu' ('managed to avoid the worst-case scenario') và không đếm được cho 'some valuable advice'."
+    ]
+  },
+
+  // 25. HAPPINESS
+  happiness_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'major' (/ˈmeɪdʒər/), 'required' (/rɪˈkwaɪərd/), 'pressure' (/ˈpreʃər/), 'appreciate' (/əˈpriːʃieɪt/ — nhấn âm 2) và 'achieved' (/əˈtʃiːvd/).",
+      "Ngữ pháp: Dùng V-ing sau 'instead of' ('instead of always thinking about...') và giữ trật tự câu trần thuật trong mệnh đề danh ngữ ('what I have', 'what I haven't achieved yet').",
+      "Ngữ pháp: Phân biệt thì: Quá khứ đơn cho ví dụ cấp 3 ('chose', 'required', 'was') và Hiện tại tiếp diễn cho nỗ lực hiện tại ('I'm trying to appreciate')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'demanding' (/dɪˈmændɪŋ/ — nhấn âm 2), 'expectations' (/ˌekspekˈteɪʃnz/ — nhấn âm 3), 'satisfied' (/ˈsætɪsfaɪd/), 'appreciate' (/əˈpriːʃieɪt/) và 'constantly' (/ˈkɑːnstəntli/).",
+      "Ngữ pháp: Giữ đúng giới từ 'of' trong 'demanding of myself' và 'high expectations of myself', giới từ 'with' trong 'feel satisfied with' và giới từ 'on' trong 'focusing on'.",
+      "Ngữ pháp: Chủ ngữ V-ing chia động từ số ít ('having high expectations of myself sometimes makes it difficult for me to feel satisfied') và dùng V-ing sau 'rather than' ('rather than constantly focusing on')."
+    ]
+  },
+  happiness_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'achieve' (/əˈtʃiːv/ — nhấn âm 2), 'national' (/ˈnæʃnəl/), 'stressed' (/strest/ — đuôi /t/), 'compete' (/kəmˈpiːt/) và 'proud' (/praʊd/).",
+      "Ngữ pháp: Dùng Hiện tại hoàn thành trong mệnh đề rút gọn 'the goals I've set for myself' và giữ Quá khứ đơn xuyên suốt phần ví dụ cấp 3 ('took', 'felt', 'had to', 'studied', 'paid off', 'got').",
+      "Ngữ pháp: Nhớ giới từ 'of' trong 'proud of myself' và giới từ 'for' trong 'prepare for the exam'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'manage' (/ˈmænɪdʒ/), 'pressure' (/ˈpreʃər/), 'fortunately' (/ˈfɔːrtʃənətli/), 'eventually' (/ɪˈventʃuəli/) và 'achievement' (/əˈtʃiːvmənt/).",
+      "Ngữ pháp: Dùng 'manage to + V nguyên mẫu' ('manage to achieve') và 'make + O + V nguyên mẫu' ('made me feel really happy', tránh 'made me to feel').",
+      "Ngữ pháp: Giữ đúng cụm 'under a lot of pressure at the time', 'put a lot of effort into my studies' và bị động 'got admitted to my first-choice university'."
+    ]
+  },
+  happiness_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'positive' (/ˈpɑːzətɪv/), 'negative' (/ˈneɡətɪv/), 'thoughts' (/θɔːts/ — âm /θ/), 'positively' (/ˈpɑːzətɪvli/) và 'appreciate' (/əˈpriːʃieɪt/).",
+      "Ngữ pháp: Dùng cụm V-ing làm chủ ngữ số ít ('staying positive is important'), giữ 'it' trong 'found it difficult to feel happy' và dùng trạng từ 'positively' sau 'think'.",
+      "Ngữ pháp: Kết hợp 3 mốc thì hợp lý: Quá khứ hoàn thành ('what I had achieved'), Hiện tại hoàn thành ('I've now learned to...') và Hiện tại đơn ('This helps me feel more relaxed')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'constantly' (/ˈkɑːnstəntli/), 'exhausted' (/ɪɡˈzɔːstɪd/ — âm 'h' câm), 'negatively' (/ˈneɡətɪvli/), 'demanding' (/dɪˈmændɪŋ/) và 'ease' (/iːz/ — âm /z/).",
+      "Ngữ pháp: Phân biệt động từ 'affect' ('negatively affect our mental health', không dùng 'effect') và dùng 'used to + V nguyên mẫu' cho thói quen quá khứ ('used to be quite demanding').",
+      "Ngữ pháp: Dùng cấu trúc 'find it + adj + to V' ('found it difficult to feel satisfied with what I'd achieved') và 'feel more at ease' (có giới từ 'at')."
     ]
   }
 };

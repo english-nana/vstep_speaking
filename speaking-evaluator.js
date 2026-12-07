@@ -72,6 +72,12 @@
     "nowadays", "motorbike", "car", "vehicles", "distances", "order", "development", "opportunities", "lives",
     "excellent", "performance", "challenging", "milestones", "varies", "accomplishing", "accomplished",
     "national", "entrance", "admitted", "dream", "grandfather", "gardening", "regrets", "definition",
+    "competition", "competitions", "compete", "attended", "millions", "major", "bar", "first-choice",
+    "organise", "organize", "contests", "contest", "sporting", "events", "attract", "participants",
+    "prizes", "talents", "recognition", "overcome", "reviewing", "practice", "divided", "manageable",
+    "overwhelmed", "burned", "listener", "judged", "girlfriend", "resort", "worst-case", "scenario",
+    "demanding", "expectations", "satisfied", "appreciate", "constantly", "focusing", "positive",
+    "positively", "negative", "negatively", "thoughts", "exhausted", "ease",
     "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
@@ -180,7 +186,11 @@
     "walking", "animals", "monkeys", "elephants", "giraffes", "interesting", "children",
     "wearing", "looking", "expensive", "important", "comfortable", "trousers", "friendly", "serious", "clothes", "confident", "situation", "someone",
     "shopping", "throwing", "healthy", "difficult", "university", "teenagers", "they're", "cooking", "themselves",
-    "motorbike", "leaving", "biggest", "greatest", "studied", "different", "personal", "doesn't", "grandfather", "success", "gardening"
+    "motorbike", "leaving", "biggest", "greatest", "studied", "different", "personal", "doesn't", "grandfather", "success", "gardening",
+    "english", "language", "education", "schools", "stressed", "luckily", "learned", "already", "millions", "compete",
+    "earlier", "mentioned", "lessons", "practice", "smaller", "thinking", "haven't", "besides", "however", "definitely",
+    "especially", "receive", "achieve", "achieved", "negative", "thoughts", "pressure", "national", "entrance", "challenges",
+    "organise", "contests", "talents"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -263,6 +273,15 @@
     "varies greatly", "from one person to another", "accomplishing the goals", "national university entrance exam",
     "got admitted to", "accomplished most of the goals", "in good health", "stable lives of their own",
     "no longer", "the definition of success",
+    "one of the most competitive", "the bar for getting into", "got admitted to my first-choice university",
+    "first-choice university", "another reason was that", "work extremely hard", "pretty common",
+    "ranging from", "sporting events", "attract a lot of participants", "offer attractive prizes", "gain recognition",
+    "most competitive experiences", "set specific goals", "broke my final goal down into", "manageable steps",
+    "avoid feeling overwhelmed", "burned out", "turn to", "allows me to share my thoughts", "without feeling judged",
+    "as a last resort", "valuable advice", "avoid the worst-case scenario",
+    "demanding of myself", "set the bar high", "high expectations of myself", "feel satisfied with",
+    "constantly focusing on", "manage to achieve", "feel exhausted", "negatively affect our mental health",
+    "feel more at ease",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",
@@ -1394,10 +1413,10 @@
     );
     const hasAdvancedGrammar =
       /\b(would|could|might)\s+(?:be|have|help|allow|enable|make|prefer|choose|rather|say|love|enjoy)\b/i.test(lower) ||
-      /\b(?:have|has|had)\s+(?:(?:finally|always|already|never|really|gradually)\s+)?(?:been|done|made|seen|tried|learned|learnt|worked|helped|changed|improved|visited|experienced|achieved|grown|become|gained|built|completed|graduated|paid|supported)\b/i.test(lower) ||
+      /\b(?:have|has|had|i've|we've|they've|he's|she's|haven't|hasn't|hadn't|i'd)\s+(?:(?:finally|always|already|never|really|gradually|ever|now)\s+)?(?:been|done|made|seen|tried|learned|learnt|worked|helped|changed|improved|visited|experienced|achieved|grown|become|gained|built|completed|graduated|paid|supported|faced|set|accomplished|had)\b/i.test(lower) ||
       /\b(?:is|are|was|were)\s+(?:related|used|designed|connected|based|linked|interested|impressed|endangered)\s*(?:to|for|in|on|with|by)?\b/i.test(lower) ||
       /\bsuch\s+an?\s+[a-z]+\s+[a-z]+\b|\bhave\s+a\s+habit\s+of\s+[a-z]+ing\b|\bby\s+[a-z]+ing\b|\bavoid\s+[a-z]+ing\b|\bit\s+(?:wasn't|was\s+not)\s+until\b|\baware\s+of\b|\bhave\s+my\s+[a-z]+\s+[a-z]+ed\b/i.test(lower) ||
-      /\bnot\s+only\b|\bwhereas\b|\beven\s+though\b|\bdespite\b|\balthough\b/i.test(lower);
+      /\bnot\s+only\b|\bwhereas\b|\beven\s+though\b|\bdespite\b|\balthough\b|\brather\s+than\b/i.test(lower);
 
     const pronErrorCount = errors.filter(e =>
       ["stt_lie_like", "local_foot", "share_cause", "pack_close"].includes(e.key)
@@ -1780,9 +1799,13 @@
       usedDiscourse.length > 0 ||
       (usedComplex.length >= 2 && hasAdvancedGrammar && sophCount >= 6) ||
       (usedComplex.length >= 1 && hasAdvancedGrammar && richLexis1.length >= 3 && (sophCount >= 7 || richLexis1.length >= 5));
+    const c1LexisHits1 = C1_SIGNAL_PHRASES.filter(
+      p => !promptTokens.has(p) && hasWholeWordOrPhrase(lower, p)
+    );
     const hasC1Profile =
       errorTypeCount === 0 &&
       wordCount >= 52 &&
+      c1LexisHits1.length >= 1 &&
       (richLexis1.length >= 4 || (richLexis1.length >= 2 && sophCount >= 8)) &&
       usedRelative.length >= 1 &&
       usedComplex.length >= 1 &&
