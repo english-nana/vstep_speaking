@@ -17043,807 +17043,807 @@ window.PART1_TOPIC_GROUPS = [
 })();
 
 // ============================================================================
-// CÂU CHUYỆN TIẾNG VIỆT ("II. CÁCH TRẢ LỜI") — TRỌN BỘ NHÓM 01, NHÓM 02 & NHÓM 03 (16 CHỦ ĐỀ · 96 BÀI)
+// CÂU CHUYỆN TIẾNG VIỆT ("II. CÁCH TRẢ LỜI") — TRỌN BỘ 32 CHỦ ĐỀ HOÀN THIỆN (NHÓM 01–06 · 192 BÀI)
 // ============================================================================
 window.PART1_VIETNAMESE_STORIES = {
   // 01. TRAVELLING
   travelling_q1: {
     b1: [
-      { tag: "trả lời", text: "Tôi thích đi du lịch cùng bạn bè hơn" },
-      { tag: "lý do", text: "vì nó vui và thú vị hơn." },
-      { tag: "hoạt động", text: "Chúng tôi có thể tham quan những địa điểm mới, thử các món ăn địa phương và chụp ảnh cùng nhau." },
-      { tag: "thêm ý", text: "Ngoài ra, nếu gặp bất kỳ vấn đề nào trong chuyến đi, chúng tôi có thể giúp đỡ lẫn nhau." },
-      { tag: "kết luận", text: "Vì vậy, tôi nghĩ đi du lịch với bạn bè là lựa chọn tốt hơn đối với tôi." }
+      { tag: "trả lời", text: "Tôi thích đi du lịch với bạn bè hơn" },
+      { tag: "lý do", text: "vì đi đông vừa vui vừa thú vị hơn nhiều." },
+      { tag: "hoạt động", text: "Tụi tôi có thể cùng nhau khám phá mấy chỗ mới, ăn thử đặc sản địa phương và chụp thật nhiều ảnh." },
+      { tag: "thêm ý", text: "Hơn nữa, lỡ trên đường đi có trục trặc gì thì cả nhóm còn hỗ trợ, giúp đỡ lẫn nhau được." },
+      { tag: "kết luận", text: "Thế nên với tôi, đi du lịch cùng bạn bè vẫn là lựa chọn tuyệt nhất." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi chắc chắn thích đi du lịch cùng bạn bè hơn" },
-      { tag: "lý do 1", text: "vì tôi thích chia sẻ những trải nghiệm mới với những người mình quen biết." },
-      { tag: "ví dụ", text: "Chẳng hạn, chúng tôi có thể khám phá nhiều địa điểm mới, thử đủ loại món ăn địa phương và chụp thật nhiều ảnh cùng nhau." },
-      { tag: "lý do 2 · chi phí", text: "Một lý do nữa là chúng tôi có thể chia sẻ chi phí du lịch, chẳng hạn như tiền phòng khách sạn và phương tiện đi lại." },
-      { tag: "kết luận", text: "Đó là lý do tôi nghĩ đi du lịch cùng bạn bè là lựa chọn tốt hơn cho mình." }
+      { tag: "trả lời", text: "Chắc chắn là tôi thích đi du lịch với bạn bè hơn rồi," },
+      { tag: "lý do 1", text: "vì tôi rất mê cảm giác được sẻ chia những trải nghiệm mới mẻ cùng người quen." },
+      { tag: "ví dụ", text: "Chẳng hạn cả nhóm có thể rủ nhau khám phá chỗ mới, thưởng thức đủ món đặc sản địa phương và chụp bao nhiêu ảnh kỷ niệm." },
+      { tag: "lý do 2 · chi phí", text: "Thêm nữa là tụi tôi chia được đủ thứ chi phí như tiền phòng khách sạn hay đi lại cho đỡ tốn." },
+      { tag: "kết luận", text: "Bởi vậy tôi luôn thấy đi cùng bạn bè là lựa chọn hợp với mình nhất." }
     ]
   },
   travelling_q2: {
     b1: [
-      { tag: "trả lời", text: "Trước khi đi du lịch, tôi thường chuẩn bị quần áo, đồ dùng cá nhân và một ít thuốc cơ bản." },
-      { tag: "thêm ý", text: "Bên cạnh đó, tôi luôn đảm bảo điện thoại của mình được sạc đầy pin" },
-      { tag: "lý do", text: "vì tôi cần dùng nó để chụp ảnh và tìm đường." }
+      { tag: "trả lời", text: "Trước mỗi chuyến đi, tôi thường chuẩn bị sẵn quần áo, đồ dùng cá nhân và ít thuốc cơ bản." },
+      { tag: "thêm ý", text: "Ngoài ra, lúc nào tôi cũng sạc đầy pin điện thoại trước khi đi" },
+      { tag: "lý do", text: "vì cần dùng để chụp ảnh với tra đường." }
     ],
     b2: [
-      { tag: "mở đầu", text: "Chà, tôi thường lập một danh sách kiểm tra để đảm bảo mình không quên bất kỳ thứ gì quan trọng." },
-      { tag: "bước 1 · hành lý", text: "Đầu tiên, tôi xếp quần áo, đồ dùng vệ sinh cá nhân và giấy tờ tùy thân." },
-      { tag: "bước 2 · đặt trước", text: "Tôi cũng đặt trước khách sạn và lên kế hoạch vài địa điểm sẽ ghé thăm." },
-      { tag: "thêm ý", text: "Bên cạnh đó, tôi luôn đảm bảo điện thoại được sạc đầy pin" },
-      { tag: "lý do", text: "vì tôi cần dùng nó để chụp ảnh và tìm đường." }
+      { tag: "mở đầu", text: "Thường thì tôi hay ghi sẵn một danh sách đồ cần mang để khỏi quên mấy thứ quan trọng." },
+      { tag: "bước 1 · hành lý", text: "Đầu tiên là xếp quần áo, đồ vệ sinh cá nhân với giấy tờ tùy thân." },
+      { tag: "bước 2 · đặt trước", text: "Tôi cũng đặt phòng khách sạn trước và lên sẵn vài điểm sẽ ghé chơi." },
+      { tag: "thêm ý", text: "Chưa kể lúc nào tôi cũng kiểm tra cho điện thoại đầy pin" },
+      { tag: "lý do", text: "vì đi chơi cần dùng để chụp hình và xem bản đồ liên tục." }
     ]
   },
   travelling_q3: {
     b1: [
-      { tag: "trả lời", text: "Tôi nghĩ mùa khô là thời điểm tuyệt nhất để du lịch ở quê tôi." },
-      { tag: "khía cạnh thời tiết", text: "Thời tiết thường có nắng," },
-      { tag: "hệ quả", text: "nên việc tham quan nhiều địa điểm khác nhau và tận hưởng các hoạt động ngoài trời trở nên dễ dàng hơn." }
+      { tag: "trả lời", text: "Tôi nghĩ mùa khô là thời điểm đẹp nhất để đi chơi ở quê tôi." },
+      { tag: "khía cạnh thời tiết", text: "Lúc đó trời thường nắng ráo," },
+      { tag: "hệ quả", text: "nên đi tham quan đây đó hay chơi ngoài trời đều dễ dàng, thoải mái hơn nhiều." }
     ],
     b2: [
-      { tag: "trả lời", text: "Theo tôi thì mùa khô là thời điểm đẹp nhất để đến thăm quê tôi." },
-      { tag: "khía cạnh thời tiết", text: "Vào khoảng thời gian này, trời thường nắng và không mưa nhiều," },
-      { tag: "hệ quả", text: "nên việc đi tham quan nhiều nơi và tận hưởng các hoạt động ngoài trời dễ dàng hơn." },
-      { tag: "ví dụ", text: "Chẳng hạn, du khách có thể ghé thăm chợ nổi và thưởng thức món ăn địa phương mà không cần quá lo lắng về mưa lớn." }
+      { tag: "trả lời", text: "Theo tôi thì mùa khô là lúc lý tưởng nhất để ghé thăm quê tôi." },
+      { tag: "khía cạnh thời tiết", text: "Khoảng thời gian này trời nắng đẹp, ít mưa," },
+      { tag: "hệ quả", text: "nên đi tham quan nhiều nơi hay tận hưởng các hoạt động ngoài trời đều thuận tiện hơn hẳn." },
+      { tag: "ví dụ", text: "Chẳng hạn du khách có thể thoải mái đi chợ nổi, thưởng thức món ngon địa phương mà chẳng lo mưa to làm hỏng chuyến đi." }
     ]
   },
 
   // 02. TRIPS
   trips_q1: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi rất thích đi du lịch" },
-      { tag: "lý do", text: "vì tôi có thể tạm nghỉ ngơi khỏi nhịp sống hằng ngày và thư giãn." },
-      { tag: "hoạt động", text: "Tôi cũng có cơ hội khám phá những địa điểm mới, đi ngắm cảnh và dành thời gian bên bạn bè." }
+      { tag: "trả lời", text: "Có chứ, thích lắm luôn. Tôi rất mê đi du lịch" },
+      { tag: "lý do", text: "vì được tạm gác lại nhịp sống hằng ngày để nghỉ ngơi, thư giãn." },
+      { tag: "hoạt động", text: "Tôi còn có dịp khám phá những nơi mới mẻ, ngắm cảnh đẹp và tận hưởng thời gian bên bạn bè." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi thật sự rất mê đi du lịch" },
-      { tag: "lý do", text: "vì nó giúp tôi tạm rời khỏi nhịp sống hằng ngày và nạp lại năng lượng." },
-      { tag: "hoạt động", text: "Tôi thích khám phá những nơi mới mẻ, thử nhiều món ăn địa phương khác nhau và ghé thăm các điểm tham quan nổi tiếng." },
-      { tag: "thêm ý", text: "Bên cạnh đó, đi du lịch cùng bạn bè còn cho chúng tôi cơ hội tạo nên những kỷ niệm tuyệt đẹp bên nhau." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi thật sự rất mê đi du lịch" },
+      { tag: "lý do", text: "vì mỗi chuyến đi giúp tôi tạm thoát khỏi guồng quay hằng ngày và nạp lại năng lượng." },
+      { tag: "hoạt động", text: "Tôi thích khám phá những vùng đất mới, thử đủ món đặc sản địa phương và ghé các điểm tham quan nổi tiếng." },
+      { tag: "thêm ý", text: "Hơn nữa, đi cùng bạn bè còn là dịp tuyệt vời để tụi tôi lưu giữ thật nhiều kỷ niệm đẹp bên nhau." }
     ]
   },
   trips_q2: {
     b1: [
-      { tag: "trả lời", text: "Có chứ. Tôi đang dự định sẽ đi Đà Lạt với vài người bạn trong tương lai gần." },
-      { tag: "hoạt động dự kiến", text: "Chúng tôi muốn tận hưởng thời tiết mát mẻ, tham quan vài địa điểm đẹp và thử các món ăn địa phương." },
-      { tag: "cảm xúc", text: "Tôi thật sự rất mong chờ chuyến đi này." }
+      { tag: "trả lời", text: "Có chứ. Sắp tới tôi đang tính rủ vài người bạn lên Đà Lạt chơi." },
+      { tag: "hoạt động dự kiến", text: "Tụi tôi muốn tận hưởng không khí mát mẻ, đi thăm vài chỗ đẹp và ăn thử đồ ăn địa phương." },
+      { tag: "cảm xúc", text: "Tôi đang háo hức mong tới chuyến đi này lắm." }
     ],
     b2: [
-      { tag: "trả lời", text: "Thật ra là có đấy. Tôi đang hy vọng sẽ có một chuyến đi Đà Lạt cùng vài người bạn thân vào khoảng năm tới." },
-      { tag: "kế hoạch dự kiến", text: "Chúng tôi vẫn chưa lên lịch trình chi tiết, nhưng chúng tôi rất muốn ghé thăm vài điểm du lịch nổi tiếng, tận hưởng không khí mát mẻ và thử đồ ăn địa phương." },
-      { tag: "cảm nhận", text: "Tôi nghĩ đó sẽ là một cơ hội tuyệt vời để chúng tôi thư giãn và có khoảng thời gian thật chất lượng bên nhau." }
+      { tag: "trả lời", text: "Thật ra là có đấy. Tôi đang ấp ủ một chuyến đi Đà Lạt cùng vài người bạn thân vào khoảng năm tới." },
+      { tag: "kế hoạch dự kiến", text: "Tụi tôi chưa lên lịch trình cụ thể đâu, nhưng chắc chắn muốn ghé mấy điểm nổi tiếng, hít thở không khí mát lạnh và thưởng thức đặc sản ở đó." },
+      { tag: "cảm nhận", text: "Đó hứa hẹn sẽ là dịp quá tuyệt để cả nhóm xả hơi và có khoảng thời gian thật chất lượng bên nhau." }
     ]
   },
   trips_q3: {
     b1: [
-      { tag: "trả lời", text: "Tôi thích những chuyến đi đến những nơi có phong cảnh thiên nhiên đẹp, đặc biệt là biển và núi." },
-      { tag: "hoạt động", text: "Tôi thích dành thời gian ở ngoài trời, chụp ảnh và hít thở bầu không khí trong lành." },
-      { tag: "lợi ích", text: "Những chuyến đi này giúp tôi thư giãn và tạm nghỉ ngơi sau việc học." }
+      { tag: "trả lời", text: "Tôi thích đi những nơi có cảnh thiên nhiên đẹp, nhất là biển với núi." },
+      { tag: "hoạt động", text: "Tôi mê cảm giác được ở ngoài trời, chụp hình và hít thở không khí trong lành." },
+      { tag: "lợi ích", text: "Mấy chuyến đi như vậy giúp tôi thư giãn và xả stress sau những ngày học căng thẳng." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi thích những chuyến đi đến các vùng có phong cảnh thiên nhiên tươi đẹp, đặc biệt là biển và núi." },
-      { tag: "lý do", text: "Tôi thích được hòa mình giữa khung cảnh tuyệt đẹp vì điều đó giúp tôi cảm thấy thư giãn và quên đi những căng thẳng hằng ngày." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi rất thích đi bơi, chụp ảnh và khám phá các điểm tham quan địa phương." },
-      { tag: "kết luận", text: "Tôi nghĩ những chuyến đi như vậy là cách tuyệt vời để nạp lại năng lượng." }
+      { tag: "trả lời", text: "Tôi rất thích những chuyến đi về với thiên nhiên tươi đẹp, đặc biệt là biển và núi." },
+      { tag: "lý do", text: "Được hòa mình giữa khung cảnh đẹp làm lòng tôi dịu hẳn xuống và quên hết áp lực thường ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn tôi rất mê đi bơi, chụp ảnh và la cà khám phá mấy điểm thú vị ở địa phương." },
+      { tag: "kết luận", text: "Với tôi, những chuyến đi như vậy là cách nạp lại năng lượng tuyệt vời nhất." }
     ]
   },
 
   // 03. SEASONS
   seasons_q1: {
     b1: [
-      { tag: "trả lời", text: "Miền Bắc Việt Nam có bốn mùa, nhưng miền Nam chỉ có hai mùa thôi." },
+      { tag: "trả lời", text: "Miền Bắc Việt Nam có bốn mùa, còn miền Nam chỉ có hai mùa thôi." },
       { tag: "liệt kê", text: "Đó là mùa khô và mùa mưa." },
-      { tag: "liên hệ bản thân", text: "Vì tôi sống ở miền Nam nên tôi quen thuộc với hai mùa này hơn." }
+      { tag: "liên hệ bản thân", text: "Vì tôi sống ở miền Nam nên tôi quen với hai mùa này hơn." }
     ],
     b2: [
-      { tag: "mở đầu", text: "Chà, còn tùy vào nơi bạn sống nữa." },
-      { tag: "miền Bắc", text: "Ở miền Bắc Việt Nam thì có bốn mùa, gồm xuân, hạ, thu và đông." },
-      { tag: "tương phản · miền Nam", text: "Tuy nhiên, ở miền Nam chúng tôi chủ yếu chỉ có hai mùa là mùa khô và mùa mưa." },
-      { tag: "đặc điểm thời tiết", text: "Thời tiết khá nóng quanh năm, nhưng vào mùa mưa thì trời mưa nhiều hơn." }
+      { tag: "mở đầu", text: "Còn tùy xem bạn sống ở vùng nào nữa." },
+      { tag: "miền Bắc", text: "Ngoài miền Bắc Việt Nam có đủ bốn mùa xuân, hạ, thu, đông." },
+      { tag: "tương phản · miền Nam", text: "Còn trong miền Nam chỗ tôi chủ yếu chỉ có hai mùa rõ rệt là mùa khô và mùa mưa." },
+      { tag: "đặc điểm thời tiết", text: "Quanh năm trời khá nóng, nhưng bước sang mùa mưa thì mưa dày hơn nhiều." }
     ]
   },
   seasons_q2: {
     b1: [
-      { tag: "trả lời", text: "Mùa yêu thích của tôi là mùa khô" },
-      { tag: "lý do", text: "vì thời tiết đẹp và không mưa nhiều." },
-      { tag: "hoạt động", text: "Tôi có thể đi chơi với bạn bè hoặc đi du lịch đến nhiều nơi khác nhau." },
-      { tag: "thêm ý", text: "Tôi cũng không phải lo bị ướt mỗi khi ra ngoài." }
+      { tag: "trả lời", text: "Tôi thích mùa khô nhất" },
+      { tag: "lý do", text: "vì trời đẹp và ít mưa." },
+      { tag: "hoạt động", text: "Tôi có thể thoải mái đi chơi với bạn bè hay đi du lịch đây đó." },
+      { tag: "thêm ý", text: "Mỗi lần ra đường cũng chẳng phải nơm nớp lo bị ướt mưa." }
     ],
     b2: [
-      { tag: "trả lời", text: "Theo tôi thì mùa khô là mùa yêu thích nhất của tôi" },
-      { tag: "lý do", text: "vì tôi rất thích thời tiết có nắng." },
-      { tag: "hoạt động", text: "Trong khoảng thời gian này, tôi có thể ra ngoài thường xuyên hơn và tham gia các hoạt động ngoài trời." },
-      { tag: "thêm ý", text: "Ngoài ra, tôi cũng thấy dễ lên kế hoạch với bạn bè hơn vì không phải quá lo lắng về những cơn mưa bất chợt." }
+      { tag: "trả lời", text: "Mùa tôi thích nhất chắc chắn là mùa khô" },
+      { tag: "lý do", text: "vì tôi rất mê trời nắng ráo." },
+      { tag: "hoạt động", text: "Vào mùa này tôi hay ra ngoài hơn và thoải mái tham gia đủ hoạt động ngoài trời." },
+      { tag: "thêm ý", text: "Chưa kể hẹn hò, lên kèo với bạn bè cũng dễ hơn hẳn vì chẳng phải lo mấy cơn mưa bất chợt." }
     ]
   },
   seasons_q3: {
     b1: [
-      { tag: "trả lời", text: "Tôi nghĩ mùa khô là thời điểm tuyệt nhất để ghé thăm Việt Nam, đặc biệt là miền Nam." },
-      { tag: "khía cạnh thời tiết", text: "Thời tiết thường có nắng," },
-      { tag: "hệ quả", text: "nên du khách có thể tham quan nhiều nơi khác nhau và tận hưởng các hoạt động ngoài trời." }
+      { tag: "trả lời", text: "Tôi nghĩ mùa khô là lúc tuyệt nhất để đến Việt Nam, nhất là khu vực miền Nam." },
+      { tag: "khía cạnh thời tiết", text: "Lúc ấy trời thường nắng đẹp," },
+      { tag: "hệ quả", text: "nên khách du lịch tha hồ đi chơi nhiều nơi và tận hưởng các hoạt động ngoài trời." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi nghĩ mùa khô là thời điểm lý tưởng nhất để đến thăm Việt Nam, đặc biệt là khu vực phía Nam." },
-      { tag: "khía cạnh thời tiết", text: "Thời tiết thường ấm áp và nhiều nắng, rất thích hợp cho việc ngắm cảnh." },
-      { tag: "ví dụ", text: "Chẳng hạn, du khách có thể ghé thăm Đồng bằng sông Cửu Long và tham gia nhiều hoạt động mà không cần quá lo lắng về mưa bất chợt." }
+      { tag: "trả lời", text: "Theo tôi, mùa khô là thời điểm lý tưởng nhất để du lịch Việt Nam, đặc biệt là miền Nam." },
+      { tag: "khía cạnh thời tiết", text: "Trời thường ấm áp và đầy nắng, quá hợp để đi ngắm cảnh." },
+      { tag: "ví dụ", text: "Chẳng hạn du khách có thể về miền Tây thăm Đồng bằng sông Cửu Long và trải nghiệm đủ thứ mà không phải lo mưa bất chợt." }
     ]
   },
 
   // 04. WEATHER
   weather_q1: {
     b1: [
-      { tag: "trả lời", text: "Thời tiết khá thất thường và khó đoán." },
-      { tag: "ví dụ", text: "Trời có thể bất ngờ đổ mưa ngay cả khi đang nắng." },
-      { tag: "cảm nhận", text: "Tôi thật sự không thích kiểu thời tiết này" },
-      { tag: "lý do & hệ quả", text: "vì thỉnh thoảng tôi bị mắc mưa, bị ướt và cảm giác như mình có thể bị ốm sau đó." }
+      { tag: "trả lời", text: "Thời tiết chỗ tôi khá thất thường, khó đoán lắm." },
+      { tag: "ví dụ", text: "Đang nắng chang chang mà trời có thể bất ngờ đổ mưa ngay được." },
+      { tag: "cảm nhận", text: "Tôi thật sự không ưa kiểu thời tiết này chút nào" },
+      { tag: "lý do & hệ quả", text: "vì lâu lâu lại bị mắc mưa, ướt hết cả người rồi có cảm giác như sắp bệnh tới nơi." }
     ],
     b2: [
-      { tag: "trả lời", text: "Quê tôi nằm ở miền Nam Việt Nam, nên thời tiết khá thất thường." },
-      { tag: "ví dụ", text: "Chỗ tôi thường có những cơn mưa rào bất chợt, ngay cả khi chỉ vài phút trước đó trời vẫn còn nắng." },
-      { tag: "cảm nhận", text: "Thú thật, tôi rất ghét kiểu thời tiết này" },
-      { tag: "lý do", text: "vì những cơn mưa bất chợt hay khiến tôi trở tay không kịp." },
-      { tag: "hệ quả", text: "Đôi khi tôi bị ướt sũng hoàn toàn và cảm thấy như mình có thể bị ốm sau đó." }
+      { tag: "trả lời", text: "Quê tôi ở miền Nam Việt Nam nên thời tiết khá đỏng đảnh, thất thường." },
+      { tag: "ví dụ", text: "Chỗ tôi rất hay đổ mưa rào bất chợt, dù mới vài phút trước trời vẫn còn nắng đẹp." },
+      { tag: "cảm nhận", text: "Thú thật là tôi rất ghét kiểu thời tiết này" },
+      { tag: "lý do", text: "vì mấy cơn mưa đột ngột hay làm tôi trở tay không kịp." },
+      { tag: "hệ quả", text: "Có hôm ướt sũng từ đầu tới chân, về nhà thấy người ớn lạnh như sắp ốm vậy." }
     ]
   },
   weather_q2: {
     b1: [
-      { tag: "trả lời", text: "Tôi thích thời tiết mát mẻ" },
-      { tag: "lý do", text: "vì nó thoải mái và không quá nóng." },
-      { tag: "thêm ý", text: "Kiểu thời tiết này cũng rất tuyệt cho các hoạt động ngoài trời." },
-      { tag: "ví dụ", text: "Tôi có thể đi chơi với bạn bè hoặc đi du lịch mà không phải lo trời mưa." }
+      { tag: "trả lời", text: "Tôi thích trời mát mẻ" },
+      { tag: "lý do", text: "vì dễ chịu, không bị nóng bức quá." },
+      { tag: "thêm ý", text: "Kiểu thời tiết này chơi ngoài trời cũng rất thích." },
+      { tag: "ví dụ", text: "Tôi có thể đi chơi với bạn bè hay đi du lịch mà chẳng lo trời mưa." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi thích thời tiết mát mẻ và khô ráo nhất, đặc biệt là khi trời không mưa và cũng không quá nắng gắt." },
-      { tag: "lý do", text: "Tôi nghĩ kiểu thời tiết này thật sự hoàn hảo cho các hoạt động ngoài trời." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể đi chơi với bạn bè hoặc đi du lịch mà không lo mưa lớn." },
-      { tag: "cảm nhận", text: "Điều đó khiến các hoạt động ngoài trời trở nên thú vị hơn nhiều." }
+      { tag: "trả lời", text: "Tôi thích nhất là trời mát mẻ, khô ráo — không mưa mà cũng đừng nắng gắt quá." },
+      { tag: "lý do", text: "Kiểu thời tiết đó phải nói là hoàn hảo cho mọi hoạt động ngoài trời." },
+      { tag: "ví dụ", text: "Chẳng hạn tôi có thể thoải mái đi chơi với bạn bè hay đi du lịch mà không ngại mưa lớn." },
+      { tag: "cảm nhận", text: "Nhờ vậy mấy chuyến đi chơi ngoài trời cũng vui và trọn vẹn hơn hẳn." }
     ]
   },
   weather_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi." },
-      { tag: "trời đẹp", text: "Tôi rất thích thời tiết mát mẻ và khô ráo vì tôi có thể ra ngoài và làm nhiều hoạt động." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể đi chơi với bạn bè hoặc đi du lịch." },
-      { tag: "tương phản · trời mưa", text: "Tuy nhiên, tôi không thích mưa lớn vì rất khó để đi ra ngoài." }
+      { tag: "trả lời", text: "Có chứ, ảnh hưởng rõ luôn." },
+      { tag: "trời đẹp", text: "Tôi rất mê trời mát mẻ, khô ráo vì được ra ngoài làm bao nhiêu việc thích thú." },
+      { tag: "ví dụ", text: "Chẳng hạn đi cà phê với bạn bè hay đi du lịch." },
+      { tag: "tương phản · trời mưa", text: "Ngược lại, tôi không thích mưa to vì đi đâu cũng bất tiện, khó khăn." }
     ],
     b2: [
-      { tag: "trả lời", text: "Chắc chắn rồi. Thời tiết có tác động lớn đến cả tâm trạng lẫn các hoạt động hằng ngày của tôi." },
-      { tag: "trời đẹp", text: "Khi trời mát mẻ và khô ráo, tôi cảm thấy tràn đầy năng lượng hơn và có thể tận hưởng các hoạt động ngoài trời." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể đi chơi với bạn bè hoặc đi du lịch mà không lo mưa lớn." },
-      { tag: "tương phản · trời mưa", text: "Tuy nhiên, khi trời mưa to, tôi thấy khá phiền phức và bất tiện vì tôi không thể ra ngoài và phải thay đổi kế hoạch." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Thời tiết tác động rất lớn đến cả tâm trạng lẫn lịch sinh hoạt hằng ngày của tôi." },
+      { tag: "trời đẹp", text: "Hôm nào trời mát mẻ, khô ráo là người tôi tràn đầy năng lượng, chỉ muốn ra ngoài tận hưởng thôi." },
+      { tag: "ví dụ", text: "Như đi tụ tập với bạn bè hay làm chuyến du lịch mà chẳng phải lo mưa gió." },
+      { tag: "tương phản · trời mưa", text: "Còn gặp hôm mưa như trút thì thấy phiền và bất tiện ghê, chẳng đi đâu được mà kế hoạch cũng phải hủy hoặc đổi hết." }
     ]
   },
 
-  // 21. ZOOS
+  // 06. ZOOS
   zoos_q1: {
     b1: [
-      { tag: "trả lời", text: "Thật ra, tháng trước tôi đã đến Thảo Cầm Viên ở TP. Hồ Chí Minh cùng vợ." },
-      { tag: "trải nghiệm", text: "Tôi đã nhìn thấy nhiều loài động vật thú vị," },
-      { tag: "ví dụ", text: "chẳng hạn như khỉ, hươu cao cổ và voi." },
-      { tag: "khía cạnh thời tiết", text: "Hôm đó trời có nắng, nên chúng tôi đã rất vui khi đi dạo quanh sở thú." }
+      { tag: "trả lời", text: "Thật ra mới tháng trước tôi có đi Thảo Cầm Viên ở TP. Hồ Chí Minh cùng vợ." },
+      { tag: "trải nghiệm", text: "Tôi được tận mắt ngắm bao nhiêu loài động vật thú vị," },
+      { tag: "ví dụ", text: "như khỉ, hươu cao cổ với voi." },
+      { tag: "khía cạnh thời tiết", text: "Hôm đó trời nắng đẹp nên hai vợ chồng đi dạo quanh sở thú vui lắm." }
     ],
     b2: [
-      { tag: "trả lời", text: "Thật ra, tháng trước tôi đã đến Thảo Cầm Viên ở TP. Hồ Chí Minh cùng vợ." },
-      { tag: "cảm nhận", text: "Đó là một trải nghiệm rất thú vị" },
-      { tag: "lý do", text: "vì tôi có cơ hội được tận mắt nhìn thấy nhiều loài động vật khác nhau mà hiếm khi có dịp thấy ngoài đời thực," },
+      { tag: "trả lời", text: "Thật ra tháng trước tôi vừa đi Thảo Cầm Viên ở TP. Hồ Chí Minh với vợ." },
+      { tag: "cảm nhận", text: "Hôm đó thú vị lắm" },
+      { tag: "lý do", text: "vì tôi được nhìn tận mắt nhiều loài động vật ngoài đời hiếm khi có dịp gặp," },
       { tag: "ví dụ", text: "chẳng hạn như khỉ, hươu cao cổ và voi." },
-      { tag: "khía cạnh thời tiết", text: "May mắn là hôm đó thời tiết khô ráo và có nắng, nên chúng tôi đã có một khoảng thời gian thật sự tuyệt vời ở đó." }
+      { tag: "khía cạnh thời tiết", text: "May sao hôm đó trời khô ráo, nắng đẹp nên hai vợ chồng đã có khoảng thời gian thật sự rất vui ở đó." }
     ]
   },
   zoos_q2: {
     b1: [
-      { tag: "trả lời", text: "Loài vật yêu thích của tôi là hươu cao cổ" },
-      { tag: "lý do", text: "vì nó rất to lớn và thân thiện. Tôi cũng hiếm khi thấy hươu cao cổ ngoài đời thực." },
-      { tag: "kỷ niệm", text: "Khi đi sở thú cùng vợ, chúng tôi đã có cơ hội cho một con ăn." },
-      { tag: "cảm nhận", text: "Đó thật sự là một trải nghiệm tuyệt vời." }
+      { tag: "trả lời", text: "Tôi thích hươu cao cổ nhất" },
+      { tag: "lý do", text: "vì chúng vừa cao lớn vừa hiền lành, thân thiện. Ngoài đời tôi cũng hiếm khi được gặp hươu cao cổ lắm." },
+      { tag: "kỷ niệm", text: "Hôm đi sở thú với vợ, hai đứa tôi còn được tự tay cho một chú ăn nữa." },
+      { tag: "cảm nhận", text: "Trải nghiệm đó thật sự rất tuyệt." }
     ],
     b2: [
-      { tag: "trả lời", text: "Theo tôi thì hươu cao cổ là loài động vật tôi thích nhất." },
-      { tag: "cảm nhận & lý do", text: "Tôi thật sự rất ấn tượng với chúng khi đi sở thú vì tôi hiếm khi có dịp nhìn thấy hươu cao cổ ngoài đời thực, và chúng to lớn, cuốn hút đến bất ngờ." },
-      { tag: "thêm ý · kỷ niệm", text: "Hơn nữa, vợ chồng tôi còn có cơ hội cho một con ăn trong chuyến tham quan đó." },
-      { tag: "kết luận", text: "Đó thật sự là một trải nghiệm quá tuyệt vời, và tôi chắc chắn sẽ nhớ mãi trong thời gian dài." }
+      { tag: "trả lời", text: "Loài vật tôi mê nhất chắc chắn là hươu cao cổ." },
+      { tag: "cảm nhận & lý do", text: "Hôm đi sở thú tôi ấn tượng mạnh với chúng lắm, phần vì ngoài đời hiếm gặp, phần vì nhìn tận mắt chúng vừa to lớn vừa cuốn hút bất ngờ." },
+      { tag: "thêm ý · kỷ niệm", text: "Đã vậy vợ chồng tôi còn có dịp tự tay cho một chú ăn ngay trong chuyến đi đó." },
+      { tag: "kết luận", text: "Đúng là một kỷ niệm quá tuyệt vời, chắc chắn tôi sẽ nhớ mãi." }
     ]
   },
   zoos_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ sở thú rất tốt cho trẻ em." },
-      { tag: "lợi ích 1", text: "Sở thú cho trẻ cơ hội nhìn thấy nhiều loài động vật khác nhau mà chúng hiếm khi thấy ngoài đời thực." },
-      { tag: "lợi ích 2", text: "Các em cũng có thể học thêm về động vật," },
-      { tag: "ví dụ", text: "chẳng hạn như chúng ăn gì và sống ở đâu." },
-      { tag: "kết luận", text: "Tôi nghĩ đi tham quan sở thú vừa vui vừa mang tính giáo dục cho trẻ nhỏ." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi thấy đi sở thú rất tốt cho trẻ con." },
+      { tag: "lợi ích 1", text: "Tụi nhỏ có dịp tận mắt nhìn thấy nhiều loài động vật mà bình thường hiếm khi gặp ngoài đời." },
+      { tag: "lợi ích 2", text: "Các bé còn học thêm được bao nhiêu điều về động vật," },
+      { tag: "ví dụ", text: "như chúng ăn gì và sống ở đâu." },
+      { tag: "kết luận", text: "Tôi nghĩ đi sở thú vừa vui lại vừa mở mang kiến thức cho trẻ nhỏ." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ sở thú có thể mang lại tác động tích cực cho trẻ em" },
-      { tag: "lý do", text: "vì nơi đây cho trẻ cơ hội nhìn thấy nhiều loài động vật khác nhau mà các em hiếm khi có dịp gặp ngoài đời thực." },
-      { tag: "lợi ích giáo dục", text: "Bằng cách quan sát những loài vật này, các em có thể hiểu thêm về thiên nhiên và động vật hoang dã," },
-      { tag: "ví dụ", text: "chẳng hạn như cách các loài sống ra sao, chúng ăn gì và vì sao một số loài đang có nguy cơ tuyệt chủng." },
-      { tag: "kết luận", text: "Tôi nghĩ đó là một trải nghiệm vừa thú vị vừa giàu tính giáo dục cho trẻ em." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi thấy sở thú mang lại rất nhiều điều bổ ích cho trẻ em" },
+      { tag: "lý do", text: "vì giúp các bé tận mắt ngắm nhiều loài vật ngoài đời hiếm khi có dịp thấy." },
+      { tag: "lợi ích giáo dục", text: "Qua việc quan sát trực tiếp, tụi nhỏ sẽ hiểu thêm về thiên nhiên và thế giới hoang dã," },
+      { tag: "ví dụ", text: "chẳng hạn từng loài sống thế nào, ăn gì và vì sao có những loài đang đứng trước nguy cơ tuyệt chủng." },
+      { tag: "kết luận", text: "Đó thật sự là trải nghiệm vừa hào hứng vừa giàu giá trị giáo dục cho trẻ nhỏ." }
     ]
   },
 
-  // 29. OUTDOOR ACTIVITIES
+  // 05. OUTDOOR ACTIVITIES
   outdoor_activities_q1: {
     b1: [
       { tag: "trả lời", text: "Tôi thích đi du lịch cùng bạn bè." },
-      { tag: "lý do", text: "Điều đó giúp tôi thư giãn và tạm nghỉ ngơi khỏi nhịp sống hằng ngày." },
-      { tag: "ví dụ", text: "Năm ngoái tôi đã đi Đà Lạt với bạn bè." },
-      { tag: "hoạt động", text: "Chúng tôi đã ghé thăm vài địa điểm nổi tiếng, thử các món ăn địa phương và tạo nên rất nhiều kỷ niệm đẹp cùng nhau." }
+      { tag: "lý do", text: "Đi chơi như vậy giúp tôi thư giãn và tạm quên nhịp sống bận rộn hằng ngày." },
+      { tag: "ví dụ", text: "Năm ngoái tôi có đi Đà Lạt với nhóm bạn." },
+      { tag: "hoạt động", text: "Tụi tôi ghé vài chỗ nổi tiếng, ăn thử đặc sản địa phương và có bao nhiêu kỷ niệm vui bên nhau." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi thật sự rất thích đi du lịch cùng bạn bè" },
-      { tag: "lý do", text: "vì nó giúp tôi tạm gác lại nhịp sống hằng ngày." },
-      { tag: "ví dụ", text: "Chẳng hạn, năm ngoái tôi đã đi Đà Lạt với nhóm bạn của mình." },
-      { tag: "hoạt động", text: "Chúng tôi đã tham quan vài điểm du lịch nổi tiếng, thưởng thức món ăn địa phương và cùng nhau khám phá thành phố." },
-      { tag: "cảm nhận", text: "Đó thật sự là một trải nghiệm tuyệt vời, và chúng tôi đã có rất nhiều kỷ niệm đẹp bên nhau." }
+      { tag: "trả lời", text: "Tôi thật sự rất mê đi du lịch cùng bạn bè" },
+      { tag: "lý do", text: "vì đó là dịp để tạm rời khỏi nhịp sống thường ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn năm ngoái tôi có chuyến đi Đà Lạt cùng đám bạn." },
+      { tag: "hoạt động", text: "Tụi tôi đi tham quan mấy điểm du lịch nổi tiếng, thưởng thức món ngon địa phương rồi cùng nhau dạo quanh khám phá thành phố." },
+      { tag: "cảm nhận", text: "Chuyến đi đó vui ơi là vui, tụi tôi mang về cả kho kỷ niệm đẹp." }
     ]
   },
   outdoor_activities_q2: {
     b1: [
-      { tag: "trả lời", text: "Còn tùy vào từng hoạt động nữa." },
-      { tag: "đi cùng bạn", text: "Tôi thích đi du lịch cùng bạn bè hơn vì vui hơn, và chúng tôi có thể tham quan nhiều nơi khác nhau rồi chụp ảnh cùng nhau." },
-      { tag: "tương phản · một mình", text: "Tuy nhiên, tôi lại thích đi bộ một mình vì tôi có thể tận hưởng chút thời gian yên tĩnh và thư giãn." }
+      { tag: "trả lời", text: "Còn tùy hoạt động gì nữa." },
+      { tag: "đi cùng bạn", text: "Đi du lịch thì tôi thích đi với bạn bè hơn vì vui hơn, cả nhóm cùng nhau tham quan nhiều chỗ rồi chụp ảnh chung." },
+      { tag: "tương phản · một mình", text: "Nhưng đi bộ thì tôi lại thích đi một mình để tận hưởng chút yên tĩnh và thư giãn." }
     ],
     b2: [
-      { tag: "trả lời", text: "Theo tôi thì còn tùy vào hoạt động đó là gì." },
-      { tag: "ví dụ 1 · cùng bạn", text: "Chẳng hạn, khi nói đến du lịch, tôi thích đi cùng bạn bè hơn là đi một mình vì vui và thú vị hơn. Chúng tôi có thể ghé các điểm tham quan nổi tiếng, chụp ảnh cùng nhau và tạo nên những kỷ niệm tuyệt đẹp." },
-      { tag: "tương phản · một mình", text: "Mặt khác, tôi lại thích đi bộ một mình vì tôi thích có chút thời gian riêng tư và được đi theo nhịp độ của riêng mình." }
+      { tag: "trả lời", text: "Còn tùy xem đó là hoạt động nào nữa." },
+      { tag: "ví dụ 1 · cùng bạn", text: "Chẳng hạn nhắc tới du lịch thì tôi thích đi cùng bạn bè hơn đi một mình vì vui và thú vị hơn hẳn — tụi tôi cùng ghé mấy điểm nổi tiếng, chụp ảnh và lưu giữ nhiều kỷ niệm đẹp." },
+      { tag: "tương phản · một mình", text: "Ngược lại, đi bộ thì tôi lại thích đi một mình hơn vì muốn có chút không gian riêng và thong thả bước theo nhịp độ của mình." }
     ]
   },
   outdoor_activities_q3: {
     b1: [
-      { tag: "trả lời", text: "Còn tùy vào từng hoạt động." },
-      { tag: "tần suất 1 · hằng ngày", text: "Ví dụ, tôi đi bộ mỗi sáng nên tôi làm việc đó hằng ngày." },
-      { tag: "tần suất 2 · cuối tuần", text: "Tôi cũng hay đi uống cà phê với vài người bạn thân, nhưng chúng tôi chỉ đi được vào cuối tuần" },
+      { tag: "trả lời", text: "Cũng tùy từng hoạt động nữa." },
+      { tag: "tần suất 1 · hằng ngày", text: "Ví dụ sáng nào tôi cũng đi bộ, nên việc đó làm mỗi ngày luôn." },
+      { tag: "tần suất 2 · cuối tuần", text: "Tôi cũng hay đi cà phê với mấy người bạn thân, nhưng chỉ đi được cuối tuần thôi" },
       { tag: "lý do", text: "vì trong tuần ai cũng bận." }
     ],
     b2: [
-      { tag: "trả lời", text: "Còn tùy vào từng hoạt động." },
-      { tag: "tần suất 1 · hằng ngày", text: "Chẳng hạn, tôi có thói quen đi bộ vào mỗi buổi sáng và tôi duy trì việc đó đều đặn hằng ngày." },
-      { tag: "tần suất 2 · cuối tuần", text: "Tôi cũng thích ra ngoài uống cà phê với vài người bạn thân, nhưng chúng tôi chỉ làm được điều đó vào cuối tuần" },
-      { tag: "lý do", text: "vì trong tuần khá bận rộn." }
+      { tag: "trả lời", text: "Còn tùy từng hoạt động nữa." },
+      { tag: "tần suất 1 · hằng ngày", text: "Chẳng hạn tôi có thói quen đi bộ mỗi sáng và giữ đều đặn hằng ngày luôn." },
+      { tag: "tần suất 2 · cuối tuần", text: "Tôi cũng rất thích ra ngoài cà phê tán gẫu với vài người bạn thân, nhưng tụi tôi chỉ rảnh vào cuối tuần" },
+      { tag: "lý do", text: "vì mấy ngày trong tuần bận túi bụi." }
     ]
   },
 
-  // 05. AI TOOLS
+  // 07. AI TOOLS
   ai_q1: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi dùng các ứng dụng AI như ChatGPT hầu như mỗi ngày." },
-      { tag: "cảm nhận", text: "Tôi thấy nó rất hữu ích và dễ sử dụng." },
-      { tag: "cách dùng", text: "Tôi dùng nó để hỏi bất kỳ điều gì mình muốn và hỗ trợ cho việc học." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Hầu như ngày nào tôi cũng dùng mấy ứng dụng AI như ChatGPT." },
+      { tag: "cảm nhận", text: "Tôi thấy nó cực kỳ hữu ích mà lại dễ dùng." },
+      { tag: "cách dùng", text: "Cần hỏi gì tôi cũng gõ vào, vừa tiện vừa hỗ trợ việc học rất tốt." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi chủ yếu dùng ChatGPT" },
-      { tag: "lý do", text: "vì nó giúp tôi trong cả việc học lẫn các công việc hằng ngày." },
-      { tag: "ví dụ", text: "Chẳng hạn, khi tôi gặp khó khăn trong việc hiểu một cách diễn đạt tiếng Anh, tôi có thể nhờ ChatGPT giải thích và cho vài ví dụ." },
-      { tag: "kết luận", text: "Nó giúp tôi tiết kiệm rất nhiều thời gian và khiến việc học tiện lợi hơn." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi dùng nhiều nhất là ChatGPT" },
+      { tag: "lý do", text: "vì nó hỗ trợ tôi đủ thứ, từ học tập đến công việc hằng ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn gặp một cách diễn đạt tiếng Anh nào chưa hiểu rõ, tôi chỉ cần nhờ ChatGPT giải thích cặn kẽ và cho vài ví dụ." },
+      { tag: "kết luận", text: "Nhờ vậy tôi tiết kiệm được khối thời gian mà việc học cũng nhẹ nhàng, tiện lợi hơn nhiều." }
     ]
   },
   ai_q2: {
     b1: [
-      { tag: "trả lời", text: "Tôi dùng chúng vì chúng hữu ích và dễ sử dụng." },
-      { tag: "cách dùng", text: "Tôi chỉ cần cài ứng dụng ChatGPT trên điện thoại rồi gõ bất cứ điều gì tôi muốn hỏi." }
+      { tag: "trả lời", text: "Tôi dùng vì chúng vừa hữu ích lại vừa dễ xài." },
+      { tag: "cách dùng", text: "Chỉ cần cài app ChatGPT trên điện thoại, muốn hỏi gì là gõ vào ngay." }
     ],
     b2: [
-      { tag: "lý do 1", text: "Chà, lý do chính là chúng giúp tôi tiết kiệm rất nhiều thời gian." },
-      { tag: "so sánh", text: "Thay vì tốn hàng giờ tìm kiếm thông tin, tôi chỉ cần hỏi một chatbot AI và nhận câu trả lời gần như ngay lập tức." },
-      { tag: "lý do 2", text: "Một lý do khác là chúng khá hữu ích cho việc học những điều mới." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể luyện tập tiếng Anh khi giáo viên không có mặt." }
+      { tag: "lý do 1", text: "Lý do lớn nhất là mấy công cụ này giúp tôi tiết kiệm rất nhiều thời gian." },
+      { tag: "so sánh", text: "Thay vì mất hàng tiếng đồng hồ tự lục tìm thông tin, tôi chỉ cần hỏi chatbot AI là có câu trả lời gần như tức thì." },
+      { tag: "lý do 2", text: "Thêm nữa là chúng hỗ trợ tự học cái mới rất tốt." },
+      { tag: "ví dụ", text: "Chẳng hạn tôi có thể tự luyện tiếng Anh ngay cả khi không có giáo viên bên cạnh." }
     ]
   },
   ai_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. AI rất phổ biến ở nước tôi" },
-      { tag: "lý do", text: "vì nó quá tiện lợi." },
-      { tag: "cách dùng", text: "Mọi người dùng AI cho công việc, học tập và cả những vấn đề thường ngày." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi thường dùng ChatGPT hoặc Gemini để giải thích bài học khó hoặc giúp làm bài tập về nhà." }
+      { tag: "trả lời", text: "Có chứ, phổ biến lắm. Ở nước tôi ai cũng biết AI" },
+      { tag: "lý do", text: "vì nó quá tiện." },
+      { tag: "cách dùng", text: "Mọi người dùng AI cho đủ thứ từ công việc, học hành cho đến mấy chuyện thường ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn tôi hay dùng ChatGPT hay Gemini để giảng lại bài khó hoặc hỗ trợ làm bài tập về nhà." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, tôi cho là vậy. AI đã trở nên khá phổ biến ở Việt Nam, đặc biệt là trong giới trẻ." },
-      { tag: "nhóm 1 · học sinh", text: "Nhiều học sinh, sinh viên dùng các công cụ như ChatGPT để hỗ trợ việc học." },
-      { tag: "nhóm 2 · người đi làm", text: "Giáo viên và nhân viên văn phòng cũng dùng AI để tiết kiệm thời gian và nâng cao hiệu quả công việc." },
-      { tag: "kết luận", text: "Tôi nghĩ ngày càng nhiều người bắt đầu nhận ra công nghệ này hữu ích đến mức nào." }
+      { tag: "trả lời", text: "Đúng là vậy. AI giờ đã khá phổ biến ở Việt Nam, đặc biệt là với giới trẻ." },
+      { tag: "nhóm 1 · học sinh", text: "Rất nhiều học sinh, sinh viên dùng công cụ như ChatGPT để hỗ trợ việc học." },
+      { tag: "nhóm 2 · người đi làm", text: "Thầy cô và dân văn phòng cũng tận dụng AI để tiết kiệm thời gian và làm việc hiệu quả hơn." },
+      { tag: "kết luận", text: "Tôi thấy ngày càng nhiều người nhận ra công nghệ này hữu ích đến mức nào." }
     ]
   },
 
-  // 06. MOBILE PHONES
+  // 08. MOBILE PHONES
   phone_q1: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi dùng điện thoại di động mỗi ngày" },
-      { tag: "lý do", text: "vì nó giúp tôi giữ liên lạc với gia đình và bạn bè." },
-      { tag: "thêm ý", text: "Tôi cũng có thể dùng nó để tra cứu thông tin, học tiếng Anh và thư giãn sau một ngày dài." }
+      { tag: "trả lời", text: "Có chứ, ngày nào tôi cũng dùng điện thoại" },
+      { tag: "lý do", text: "vì nhờ nó tôi giữ liên lạc được với gia đình và bạn bè." },
+      { tag: "thêm ý", text: "Tôi còn dùng để tra cứu thông tin, học tiếng Anh và giải trí, thư giãn sau một ngày dài." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi dùng điện thoại di động hằng ngày vì nó đóng vai trò quan trọng trong cuộc sống của tôi." },
-      { tag: "lợi ích 1", text: "Nó giúp tôi giữ liên lạc với gia đình và bạn bè, ngay cả khi chúng tôi ở xa nhau." },
-      { tag: "thêm ý", text: "Không chỉ vậy, tôi còn có thể dùng nó cho việc học, công việc và giải trí," },
-      { tag: "cảm nhận", text: "nên tôi thấy nó thật sự rất tiện lợi." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Ngày nào tôi cũng dùng điện thoại vì nó gần như không thể thiếu trong cuộc sống của mình." },
+      { tag: "lợi ích 1", text: "Nhờ chiếc điện thoại mà tôi vẫn giữ liên lạc thường xuyên với gia đình và bạn bè, kể cả khi ở cách nhau rất xa." },
+      { tag: "thêm ý", text: "Chưa hết, tôi còn dùng cho việc học, công việc lẫn giải trí," },
+      { tag: "cảm nhận", text: "nên phải nói là tiện ơi là tiện." }
     ]
   },
   phone_q2: {
     b1: [
-      { tag: "trả lời", text: "Tôi chủ yếu dùng điện thoại để giải trí, đặc biệt là xem video trên YouTube và TikTok." },
-      { tag: "thời điểm", text: "Tôi thường làm vậy khi có chút thời gian rảnh hoặc thấy mệt sau giờ học." },
-      { tag: "cảm nhận", text: "Đó là một cách hay để tôi thư giãn." }
+      { tag: "trả lời", text: "Tôi dùng điện thoại chủ yếu để giải trí, nhất là xem video trên YouTube với TikTok." },
+      { tag: "thời điểm", text: "Cứ lúc nào rảnh rỗi hay học xong thấy mệt là tôi hay mở ra xem." },
+      { tag: "cảm nhận", text: "Với tôi đó là cách thư giãn rất hiệu quả." }
     ],
     b2: [
-      { tag: "trả lời", text: "Theo tôi thì tôi dùng nó chủ yếu cho việc học và giải trí." },
-      { tag: "ví dụ 1 · học tập", text: "Chẳng hạn, tôi thường xem các video học tiếng Anh trên YouTube để cải thiện kỹ năng nghe và học từ vựng mới." },
-      { tag: "ví dụ 2 · giải trí", text: "Còn khi thấy mệt, thỉnh thoảng tôi xem vài video hài hước trên TikTok để thư giãn." },
-      { tag: "kết luận", text: "Vì vậy, điện thoại vừa là công cụ học tập vừa là nguồn giải trí của tôi." }
+      { tag: "trả lời", text: "Chủ yếu tôi dùng điện thoại cho hai việc: học tập và giải trí." },
+      { tag: "ví dụ 1 · học tập", text: "Chẳng hạn tôi hay mở mấy video học tiếng Anh trên YouTube để luyện nghe và trau dồi thêm từ vựng mới." },
+      { tag: "ví dụ 2 · giải trí", text: "Còn lúc nào mệt mỏi, thỉnh thoảng tôi lướt xem vài clip hài trên TikTok cho khuây khỏa." },
+      { tag: "kết luận", text: "Nên chiếc điện thoại vừa là công cụ học tập, vừa là góc giải trí của tôi." }
     ]
   },
   phone_q3: {
     b1: [
-      { tag: "trả lời", text: "Có, tôi nghĩ vậy. Nhiều người dành hàng giờ liền dùng điện thoại, đặc biệt là trên mạng xã hội." },
-      { tag: "hệ quả", text: "Kết quả là họ có ít thời gian hơn cho các hoạt động ngoài trời hoặc trò chuyện với gia đình." },
-      { tag: "lời khuyên", text: "Tôi nghĩ mọi người nên dùng điện thoại ít lại và dành nhiều thời gian hơn cho những việc khác." }
+      { tag: "trả lời", text: "Ừ, tôi cũng thấy vậy. Nhiều người dán mắt vào điện thoại hàng tiếng đồng hồ, nhất là lướt mạng xã hội." },
+      { tag: "hệ quả", text: "Thành ra họ chẳng còn mấy thời gian ra ngoài vận động hay trò chuyện với gia đình." },
+      { tag: "lời khuyên", text: "Tôi nghĩ mọi người nên bớt dùng điện thoại lại để dành thời gian cho những việc ý nghĩa khác." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có, ở một mức độ nào đó. Ngày nay, nhiều người dành vài tiếng mỗi ngày để lướt mạng xã hội hoặc xem video ngắn." },
-      { tag: "hệ quả", text: "Tôi nghĩ đây có thể là một vấn đề vì họ dễ lãng phí nhiều thời gian và ít chú ý đến những người xung quanh hơn." },
-      { tag: "góc nhìn cân bằng", text: "Tuy nhiên, tôi không cho rằng bản thân chiếc điện thoại là xấu." },
-      { tag: "kết luận", text: "Quan trọng hơn là cách mọi người sử dụng nó, nên tôi nghĩ chúng ta cần học cách kiểm soát thời gian dùng màn hình." }
+      { tag: "trả lời", text: "Cũng đúng ở một mức độ nào đó. Giờ nhiều người tốn mấy tiếng mỗi ngày chỉ để lướt mạng xã hội hay xem video ngắn." },
+      { tag: "hệ quả", text: "Tôi thấy điều này dễ thành vấn đề vì họ lãng phí quá nhiều thời gian và ít quan tâm đến những người xung quanh hơn." },
+      { tag: "góc nhìn cân bằng", text: "Tuy nhiên, bản thân chiếc điện thoại đâu có xấu." },
+      { tag: "kết luận", text: "Quan trọng vẫn là cách mình sử dụng, nên ai cũng cần học cách kiểm soát thời gian nhìn màn hình." }
     ]
   },
 
-  // 07. EMAIL
+  // 09. EMAIL
   email_q1: {
     b1: [
-      { tag: "trả lời", text: "Tôi thường kiểm tra email một hoặc hai lần mỗi ngày, đặc biệt là vào buổi sáng." },
-      { tag: "lý do", text: "Tôi muốn đảm bảo mình không bỏ lỡ bất kỳ tin nhắn quan trọng nào từ thầy cô hoặc người khác." }
+      { tag: "trả lời", text: "Tôi thường kiểm tra email một đến hai lần mỗi ngày, nhất là vào buổi sáng." },
+      { tag: "lý do", text: "Tôi làm vậy để chắc chắn mình không bỏ sót tin nhắn quan trọng nào từ thầy cô hay mọi người." }
     ],
     b2: [
-      { tag: "trả lời", text: "Theo tôi thì tôi kiểm tra email vài lần mỗi ngày, chủ yếu vào buổi sáng và buổi tối." },
-      { tag: "mục đích", text: "Tôi thường kiểm tra xem có tin nhắn mới nào về việc học hay công việc không. Tôi không muốn bỏ lỡ thông tin quan trọng, đặc biệt là hạn nộp bài hoặc thông báo từ thầy cô." },
-      { tag: "tương phản", text: "Tuy nhiên, tôi không kiểm tra quá thường xuyên vì tôi thích dùng ứng dụng nhắn tin để trò chuyện với bạn bè hơn." }
+      { tag: "trả lời", text: "Tôi hay kiểm tra email vài lần mỗi ngày, chủ yếu vào buổi sáng và buổi tối." },
+      { tag: "mục đích", text: "Tôi xem có thư mới nào liên quan đến việc học hay công việc không, sợ bỏ lỡ thông tin quan trọng — nhất là hạn nộp bài hay thông báo từ thầy cô." },
+      { tag: "tương phản", text: "Dù vậy tôi cũng không mở hộp thư liên tục vì nhắn chuyện với bạn bè thì tôi thích dùng app nhắn tin hơn." }
     ]
   },
   email_q2: {
     b1: [
-      { tag: "trả lời", text: "Tôi thích các ứng dụng nhắn tin hơn" },
-      { tag: "lý do", text: "vì chúng nhanh hơn và dễ sử dụng hơn." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi có thể gửi tin nhắn cho bạn bè và nhận được phản hồi ngay lập tức." },
-      { tag: "thêm ý", text: "Tôi cũng dùng các ứng dụng như Messenger và Zalo để giữ liên lạc với bạn bè." }
+      { tag: "trả lời", text: "Tôi thích app nhắn tin hơn" },
+      { tag: "lý do", text: "vì vừa nhanh vừa dễ dùng." },
+      { tag: "ví dụ", text: "Chẳng hạn nhắn cho bạn bè một cái là nhận được hồi âm ngay lập tức." },
+      { tag: "thêm ý", text: "Tôi cũng hay dùng Messenger với Zalo để giữ liên lạc với bạn bè." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi chắc chắn thích dùng ứng dụng nhắn tin hơn cho giao tiếp hằng ngày vì chúng nhanh và dễ dùng hơn." },
-      { tag: "ví dụ", text: "Tôi có thể nhắn tin, chia sẻ ảnh hoặc gọi video mà không tốn nhiều công sức." },
-      { tag: "tương phản · email", text: "Tuy nhiên, tôi nghĩ email phù hợp hơn cho giao tiếp trang trọng, chẳng hạn như liên hệ với thầy cô hoặc nộp đơn xin việc." },
-      { tag: "kết luận", text: "Vì vậy, tôi dùng cả hai, tùy vào từng tình huống." }
+      { tag: "trả lời", text: "Trong giao tiếp hằng ngày thì chắc chắn tôi thích app nhắn tin hơn vì nhanh gọn và tiện dùng." },
+      { tag: "ví dụ", text: "Chỉ cần vài thao tác là tôi nhắn tin, gửi ảnh hay gọi video thoải mái chẳng tốn công gì." },
+      { tag: "tương phản · email", text: "Còn email thì hợp hơn cho những lúc cần trang trọng, như liên hệ với thầy cô hay gửi đơn xin việc." },
+      { tag: "kết luận", text: "Thế nên tôi dùng cả hai, tùy từng tình huống." }
     ]
   },
   email_q3: {
     b1: [
-      { tag: "trả lời", text: "Tôi chủ yếu nhận được email về việc học và các dịch vụ trực tuyến." },
-      { tag: "ví dụ", text: "Chẳng hạn, thỉnh thoảng tôi nhận được email từ trường đại học về các thông báo quan trọng hoặc hoạt động của trường." }
+      { tag: "trả lời", text: "Email tôi nhận được chủ yếu xoay quanh chuyện học và các dịch vụ online." },
+      { tag: "ví dụ", text: "Chẳng hạn thỉnh thoảng trường đại học gửi thư thông báo mấy tin quan trọng hoặc các hoạt động của trường." }
     ],
     b2: [
-      { tag: "trả lời", text: "Hầu hết các email tôi nhận được đều liên quan đến việc học và các dịch vụ trực tuyến." },
-      { tag: "ví dụ 1 · học tập", text: "Chẳng hạn, tôi thường nhận thông báo về các hoạt động của trường, những ngày quan trọng hoặc thay đổi trong lịch học." },
-      { tag: "ví dụ 2 · dịch vụ", text: "Tôi cũng nhận được email xác nhận mỗi khi đăng ký tài khoản trực tuyến hoặc mua sắm online." }
+      { tag: "trả lời", text: "Phần lớn email gửi tới hộp thư của tôi đều liên quan đến việc học và các dịch vụ trực tuyến." },
+      { tag: "ví dụ 1 · học tập", text: "Chẳng hạn tôi hay nhận thông báo về hoạt động của trường, mấy mốc ngày quan trọng hoặc khi lịch học có thay đổi." },
+      { tag: "ví dụ 2 · dịch vụ", text: "Ngoài ra còn có mấy thư xác nhận mỗi khi tôi đăng ký tài khoản online hay đặt hàng qua mạng." }
     ]
   },
 
-  // 14. INVENTIONS
+  // 10. INVENTIONS
   inventions_q1: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ điện thoại di động là một phát minh tuyệt vời" },
-      { tag: "lý do 1", text: "vì nó cho phép chúng ta giữ liên lạc với gia đình và bạn bè." },
-      { tag: "thêm ý", text: "Chúng ta cũng có thể dùng nó để học tập, làm việc và giải trí." },
-      { tag: "kết luận", text: "Nó giúp cuộc sống của chúng ta dễ dàng hơn rất nhiều." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi thấy điện thoại di động là một phát minh quá tuyệt vời" },
+      { tag: "lý do 1", text: "vì nó giúp mình giữ liên lạc với gia đình và bạn bè mọi lúc." },
+      { tag: "thêm ý", text: "Mình còn dùng được cho việc học, công việc lẫn giải trí nữa." },
+      { tag: "kết luận", text: "Nhờ có nó mà cuộc sống của chúng ta nhẹ nhàng hơn rất nhiều." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ điện thoại di động là một trong những phát minh vĩ đại nhất" },
-      { tag: "lý do 1", text: "vì nó cho phép mọi người giữ liên lạc với gia đình và bạn bè, ngay cả khi họ sống ở rất xa." },
-      { tag: "thêm ý", text: "Không chỉ vậy, chúng ta còn có thể dùng nó cho công việc, học tập và giải trí." },
-      { tag: "kết luận", text: "Nó đã giúp cuộc sống hằng ngày của chúng ta trở nên dễ dàng và tiện lợi hơn rất nhiều." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Với tôi, điện thoại di động là một trong những phát minh vĩ đại nhất" },
+      { tag: "lý do 1", text: "vì nó giúp mọi người kết nối với gia đình và bạn bè dễ dàng, kể cả khi sống cách nhau nửa vòng trái đất." },
+      { tag: "thêm ý", text: "Không dừng ở đó, ta còn dùng được cho công việc, học tập lẫn giải trí." },
+      { tag: "kết luận", text: "Phải nói chiếc điện thoại đã làm cuộc sống hằng ngày của chúng ta tiện lợi và dễ dàng hơn gấp nhiều lần." }
     ]
   },
   inventions_q2: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Chiếc điện thoại giúp cuộc sống hằng ngày của tôi dễ dàng hơn nhiều." },
-      { tag: "ví dụ", text: "Tôi thường dùng nó để xem các video tiếng Anh trên YouTube và học từ vựng mới." },
-      { tag: "lợi ích thêm", text: "Nó cũng giúp tôi cải thiện kỹ năng nghe của mình." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Chiếc điện thoại giúp sinh hoạt hằng ngày của tôi dễ dàng hơn hẳn." },
+      { tag: "ví dụ", text: "Tôi hay dùng nó để xem mấy video tiếng Anh trên YouTube và học thêm từ mới." },
+      { tag: "lợi ích thêm", text: "Nó cũng giúp kỹ năng nghe của tôi tiến bộ lên nhiều." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Chiếc điện thoại đã giúp cuộc sống hằng ngày của tôi trở nên dễ dàng và tiện lợi hơn nhiều." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi thường dùng nó để xem các video học tiếng Anh trên YouTube," },
-      { tag: "lợi ích", text: "điều này giúp tôi cải thiện kỹ năng nghe và học thêm từ vựng mới." },
-      { tag: "kết luận", text: "Tôi nghĩ đó thật sự là một công cụ rất hữu ích để nâng cao tiếng Anh của mình." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Chiếc điện thoại giúp cuộc sống thường ngày của tôi nhẹ nhàng và tiện lợi hơn nhiều lắm." },
+      { tag: "ví dụ", text: "Chẳng hạn tôi hay mở mấy video học tiếng Anh trên YouTube," },
+      { tag: "lợi ích", text: "nhờ đó mà kỹ năng nghe cải thiện rõ rệt và vốn từ vựng cũng dày thêm." },
+      { tag: "kết luận", text: "Tôi thấy đây thật sự là trợ thủ đắc lực giúp mình nâng trình tiếng Anh." }
     ]
   },
   inventions_q3: {
     b1: [
-      { tag: "trả lời", text: "Tôi muốn phát minh ra một chatbot AI thông minh có thể giúp tôi xử lý các công việc hằng ngày." },
-      { tag: "ví dụ", text: "Chẳng hạn, nếu tôi không hiểu một cách diễn đạt tiếng Anh nào đó, tôi có thể nhờ nó giải thích nghĩa và cho tôi vài ví dụ." },
-      { tag: "cảm nhận", text: "Tôi nghĩ nó sẽ rất hữu ích." }
+      { tag: "trả lời", text: "Tôi muốn chế tạo một chatbot AI thật thông minh có thể phụ tôi xử lý mấy việc hằng ngày." },
+      { tag: "ví dụ", text: "Chẳng hạn gặp một cụm tiếng Anh nào không hiểu, tôi chỉ cần nhờ nó giải thích nghĩa và cho vài ví dụ." },
+      { tag: "cảm nhận", text: "Có một công cụ như thế thì tiện phải biết." }
     ],
     b2: [
-      { tag: "trả lời · giả định", text: "Nếu tôi là một nhà phát minh, tôi rất muốn tạo ra một chatbot AI thông minh có thể giúp tôi giải quyết các vấn đề thường ngày và xử lý những công việc khó." },
-      { tag: "ví dụ", text: "Chẳng hạn, khi tôi gặp khó khăn trong việc hiểu một cách diễn đạt tiếng Anh, tôi chỉ cần nhờ nó giải thích nghĩa và cho tôi vài ví dụ." },
-      { tag: "kết luận & lý do", text: "Tôi nghĩ đó sẽ là một công cụ thật sự hữu ích vì nó có thể giúp tôi tiết kiệm rất nhiều thời gian và làm cuộc sống hằng ngày của tôi dễ dàng hơn nhiều." }
+      { tag: "trả lời · giả định", text: "Nếu là nhà phát minh, tôi rất muốn tạo ra một chatbot AI thông minh giúp mình giải quyết mấy rắc rối thường ngày và xử lý các đầu việc khó." },
+      { tag: "ví dụ", text: "Chẳng hạn mỗi khi gặp một cách diễn đạt tiếng Anh khó hiểu, tôi chỉ việc nhờ nó giải thích cặn kẽ kèm vài ví dụ cụ thể." },
+      { tag: "kết luận & lý do", text: "Có một công cụ như vậy thì quá tuyệt vì nó sẽ giúp tôi tiết kiệm khối thời gian và làm cuộc sống hằng ngày nhẹ nhàng hơn nhiều." }
     ]
   },
 
-  // 08. ADVERTISING
+  // 11. ADVERTISING
   ads_q1: {
     b1: [
-      { tag: "trả lời", text: "Có, khá thường xuyên. Tôi thấy quảng cáo hầu như mỗi ngày, đặc biệt là khi dùng mạng xã hội hoặc xem video trực tuyến." },
-      { tag: "cảm nhận", text: "Một vài quảng cáo khá thú vị, nhưng nhiều cái khác lại gây khó chịu vì chúng xuất hiện quá thường xuyên." },
-      { tag: "cách xử lý", text: "Đôi khi tôi chỉ bấm bỏ qua chúng." }
+      { tag: "trả lời", text: "Có chứ, thấy suốt luôn. Gần như ngày nào tôi cũng gặp quảng cáo, nhất là lúc lướt mạng xã hội hay xem video online." },
+      { tag: "cảm nhận", text: "Vài cái làm cũng thú vị, nhưng nhiều cái lại gây khó chịu vì hiện ra dày đặc quá." },
+      { tag: "cách xử lý", text: "Có lúc tôi chỉ bấm bỏ qua cho nhanh." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi bắt gặp quảng cáo ở hầu khắp mọi nơi, đặc biệt là trên các nền tảng mạng xã hội như Facebook, TikTok và YouTube." },
-      { tag: "mặt tích cực", text: "Một vài quảng cáo thu hút sự chú ý của tôi vì chúng giới thiệu những sản phẩm thú vị hoặc ưu đãi giảm giá đặc biệt." },
-      { tag: "tương phản", text: "Tuy nhiên, đôi khi tôi thấy chúng khá phiền phức vì chúng làm gián đoạn các video tôi đang xem." }
+      { tag: "trả lời", text: "Có chứ, đi đâu cũng thấy. Tôi bắt gặp quảng cáo gần như khắp mọi nơi, nhất là trên mạng xã hội như Facebook, TikTok với YouTube." },
+      { tag: "mặt tích cực", text: "Vài mẫu quảng cáo cũng cuốn hút lắm vì giới thiệu đồ hay ho hoặc có mã giảm giá đặc biệt." },
+      { tag: "tương phản", text: "Nhưng đôi lúc lại thấy phiền ghê vì cứ nhảy ra cắt ngang giữa chừng mấy video tôi đang xem." }
     ]
   },
   ads_q2: {
     b1: [
-      { tag: "trả lời", text: "Tôi thường thấy quảng cáo trên mạng xã hội, đặc biệt là Facebook và TikTok." },
-      { tag: "thêm ý", text: "Tôi cũng thấy chúng khi xem video trên YouTube hoặc khi đi dạo quanh các trung tâm thương mại." }
+      { tag: "trả lời", text: "Tôi hay gặp quảng cáo nhất trên mạng xã hội, đặc biệt là Facebook và TikTok." },
+      { tag: "thêm ý", text: "Lúc xem video trên YouTube hay đi dạo trong trung tâm thương mại tôi cũng thấy suốt." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi chủ yếu thấy quảng cáo trên các nền tảng mạng xã hội và trang web." },
-      { tag: "ví dụ · online", text: "Chẳng hạn, khi xem video YouTube hoặc lướt TikTok, tôi thường thấy quảng cáo quần áo, đồ ăn và các sản phẩm điện tử." },
-      { tag: "thêm ý · ngoài trời", text: "Ngoài ra, thỉnh thoảng tôi cũng thấy những biển quảng cáo lớn dọc theo các con phố hoặc quảng cáo trong trung tâm thương mại." }
+      { tag: "trả lời", text: "Chủ yếu tôi bắt gặp quảng cáo trên các trang mạng xã hội và website." },
+      { tag: "ví dụ · online", text: "Chẳng hạn đang xem YouTube hay lướt TikTok là thấy đầy quảng cáo quần áo, đồ ăn với đồ điện tử." },
+      { tag: "thêm ý · ngoài trời", text: "Ngoài ra thỉnh thoảng ra đường tôi cũng thấy mấy tấm biển quảng cáo cỡ lớn dọc phố hoặc trong trung tâm thương mại." }
     ]
   },
   ads_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ. Tôi nhớ mình từng mua một đôi giày sau khi thấy một quảng cáo trên Facebook." },
-      { tag: "lý do mua", text: "Đôi giày trông rất đẹp và lúc đó lại đang được giảm giá." },
-      { tag: "kết quả", text: "May mắn là chất lượng khá tốt, nên tôi rất hài lòng với món đồ đã mua." }
+      { tag: "trả lời", text: "Có rồi đấy. Tôi nhớ mình từng mua một đôi giày sau khi thấy quảng cáo trên Facebook." },
+      { tag: "lý do mua", text: "Nhìn đôi giày đẹp mắt quá mà lúc đó lại đang giảm giá nữa." },
+      { tag: "kết quả", text: "May sao nhận về chất lượng khá ổn nên tôi ưng món đó lắm." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ. Đã có lần tôi mua một chiếc tai nghe sau khi thấy một quảng cáo trên Facebook." },
-      { tag: "lý do hứng thú", text: "Quảng cáo giới thiệu vài tính năng của chúng và đưa ra ưu đãi giảm giá đặc biệt, nên tôi trở nên hứng thú với sản phẩm." },
-      { tag: "kiểm chứng", text: "Sau khi xem qua vài đánh giá của khách hàng, tôi quyết định mua chúng." },
-      { tag: "kết quả", text: "May mắn là chúng hoạt động khá tốt, nên tôi không hề hối hận về quyết định của mình." }
+      { tag: "trả lời", text: "Có chứ. Có một lần tôi mua hẳn một chiếc tai nghe sau khi xem quảng cáo trên Facebook." },
+      { tag: "lý do hứng thú", text: "Quảng cáo giới thiệu mấy tính năng khá hay lại kèm ưu đãi giảm giá đặc biệt, làm tôi bắt đầu thấy thích." },
+      { tag: "kiểm chứng", text: "Đọc kỹ thêm vài đánh giá của người mua trước rồi tôi mới quyết định chốt đơn." },
+      { tag: "kết quả", text: "May mà dùng khá ổn nên tôi chẳng thấy hối hận chút nào." }
     ]
   },
 
   // 12. SHOPPING
   shopping_q1: {
     b1: [
-      { tag: "trả lời", text: "Tôi thường đi mua sắm một hoặc hai lần mỗi tuần." },
-      { tag: "địa điểm & mục đích", text: "Tôi hay ghé siêu thị gần nhà để mua thức ăn và những thứ khác cần dùng cho cả tuần." },
-      { tag: "lợi ích", text: "Việc đó giúp tôi tiết kiệm rất nhiều thời gian và tiêu ít tiền hơn." }
+      { tag: "trả lời", text: "Tôi thường đi mua sắm một đến hai lần mỗi tuần." },
+      { tag: "địa điểm & mục đích", text: "Tôi hay ghé siêu thị gần nhà mua đồ ăn và mấy thứ cần dùng cho cả tuần luôn." },
+      { tag: "lợi ích", text: "Đi kiểu vậy vừa đỡ tốn thời gian vừa tiêu ít tiền hơn." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi thường đi mua sắm một hoặc hai lần một tuần." },
-      { tag: "địa điểm & mục đích", text: "Tôi hay đi siêu thị gần nhà để mua đồ tạp hóa và thực phẩm cho trọn cả tuần." },
-      { tag: "lý do", text: "Tôi thích mua sắm gói gọn trong một hoặc hai lần đi vì điều đó giúp tôi tiết kiệm nhiều thời gian và quản lý ngân sách tốt hơn." },
-      { tag: "hệ quả", text: "Nhờ vậy, tôi có thể tránh mua những món đồ không cần thiết." }
+      { tag: "trả lời", text: "Tôi thường đi mua sắm một hoặc hai lần mỗi tuần." },
+      { tag: "địa điểm & mục đích", text: "Tôi hay ra siêu thị gần nhà mua thực phẩm và đồ tạp hóa đủ cho trọn cả tuần." },
+      { tag: "lý do", text: "Tôi thích mua gom trong một hai lượt như vậy vì vừa tiết kiệm được khối thời gian vừa dễ kiểm soát chi tiêu hơn." },
+      { tag: "hệ quả", text: "Nhờ thế tôi cũng đỡ mua lung tung mấy món không thật sự cần." }
     ]
   },
   shopping_q2: {
     b1: [
-      { tag: "trả lời", text: "Tôi thích mua sắm trực tuyến hơn" },
-      { tag: "lý do", text: "vì nó tiện lợi hơn." },
-      { tag: "lợi ích 1", text: "Tôi có thể so sánh giá và dùng mã giảm giá để tiết kiệm tiền." },
-      { tag: "lợi ích 2", text: "Tôi cũng có thể mua sắm bất cứ lúc nào mà không cần ra khỏi nhà. Điều này giúp tôi tiết kiệm rất nhiều thời gian." }
+      { tag: "trả lời", text: "Tôi thích mua sắm online hơn" },
+      { tag: "lý do", text: "vì tiện hơn nhiều." },
+      { tag: "lợi ích 1", text: "Tôi có thể dễ dàng so giá giữa các shop rồi áp mã giảm giá để tiết kiệm tiền." },
+      { tag: "lợi ích 2", text: "Thích mua lúc nào cũng được mà chẳng cần bước chân ra khỏi nhà, đỡ tốn biết bao nhiêu thời gian." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi chắc chắn thích mua sắm online hơn" },
-      { tag: "lý do", text: "vì nó tiện lợi hơn và giúp tôi tiết kiệm tiền." },
-      { tag: "lợi ích 1 · giá cả", text: "Tôi có thể dễ dàng so sánh giá giữa nhiều cửa hàng khác nhau và tận dụng giảm giá để có mức giá hời hơn." },
-      { tag: "lợi ích 2 · tiện lợi", text: "Một điểm nữa tôi thích là tôi có thể mua sắm mọi lúc mọi nơi mà không phải đi ra cửa hàng trực tiếp." },
-      { tag: "kết luận", text: "Điều này giúp tôi tiết kiệm rất nhiều thời gian và công sức." }
+      { tag: "trả lời", text: "Chắc chắn là tôi thích mua sắm online hơn rồi" },
+      { tag: "lý do", text: "vì vừa tiện lại vừa tiết kiệm tiền." },
+      { tag: "lợi ích 1 · giá cả", text: "Tôi dễ dàng so sánh giá giữa đủ loại cửa hàng rồi săn ưu đãi để mua được giá hời hơn." },
+      { tag: "lợi ích 2 · tiện lợi", text: "Thêm một điểm tôi rất ưng là muốn mua lúc nào, ở đâu cũng được mà chẳng phải mất công ra tận cửa hàng." },
+      { tag: "kết luận", text: "Nhờ vậy tôi tiết kiệm được biết bao thời gian và công sức." }
     ]
   },
   shopping_q3: {
     b1: [
-      { tag: "trả lời", text: "Món đồ gần nhất tôi mua là một chiếc tai nghe." },
-      { tag: "nguồn gốc", text: "Tôi đã mua nó sau khi thấy một quảng cáo trên TikTok." },
-      { tag: "lý do mua", text: "Chiếc tai nghe trông rất đẹp và lúc đó lại đang được giảm giá." },
-      { tag: "kết quả", text: "May mắn là chất lượng khá tốt, nên tôi rất hài lòng với món đồ đã mua." }
+      { tag: "trả lời", text: "Món gần nhất tôi mua là một chiếc tai nghe." },
+      { tag: "nguồn gốc", text: "Tôi chốt mua ngay sau khi lướt thấy quảng cáo trên TikTok." },
+      { tag: "lý do mua", text: "Kiểu dáng trông đẹp quá mà lúc đó lại đang giảm giá." },
+      { tag: "kết quả", text: "May là chất lượng dùng khá ổn nên tôi rất hài lòng với món đồ này." }
     ],
     b2: [
-      { tag: "trả lời", text: "Món đồ gần nhất tôi mua là một chiếc tai nghe. Tôi quyết định mua chúng sau khi thấy một quảng cáo trên TikTok." },
-      { tag: "lý do hứng thú", text: "Quảng cáo giới thiệu vài tính năng và có ưu đãi giảm giá đặc biệt, nên tôi trở nên hứng thú với sản phẩm đó." },
-      { tag: "kiểm chứng", text: "Sau khi xem qua vài đánh giá của khách hàng, tôi quyết định mua." },
-      { tag: "kết quả", text: "May mắn là chúng hoạt động khá tốt, nên tôi không hề hối hận về quyết định của mình." }
+      { tag: "trả lời", text: "Món gần nhất tôi mua là một chiếc tai nghe, sau khi tình cờ thấy quảng cáo trên TikTok." },
+      { tag: "lý do hứng thú", text: "Quảng cáo giới thiệu mấy tính năng khá hay lại đang có ưu đãi giảm giá đặc biệt, khiến tôi thấy thích ngay." },
+      { tag: "kiểm chứng", text: "Sau khi đọc qua vài bình luận đánh giá của khách hàng, tôi quyết định đặt mua." },
+      { tag: "kết quả", text: "May sao chất lượng dùng khá ngon nên tôi hoàn toàn không hối hận gì cả." }
     ]
   },
 
-  // 15. FASHION
+  // 13. FASHION
   fashion_q1: {
     b1: [
-      { tag: "trả lời", text: "Tôi thường mặc quần áo Uniqlo" },
-      { tag: "lý do", text: "vì chúng đẹp và thoải mái." },
-      { tag: "trải nghiệm lần đầu", text: "Tôi biết đến thương hiệu này lần đầu trên TikTok. Sau khi đọc vài đánh giá của khách hàng, tôi quyết định mua vài món." },
-      { tag: "kết quả", text: "May mắn là chất lượng khá tốt, nên tôi rất hài lòng với món đồ đã mua." }
+      { tag: "trả lời", text: "Tôi hay mặc đồ của Uniqlo" },
+      { tag: "lý do", text: "vì mặc lên vừa đẹp vừa thoải mái." },
+      { tag: "trải nghiệm lần đầu", text: "Lần đầu tôi biết đến hãng này là trên TikTok. Đọc thử vài đánh giá của người mua rồi tôi chốt mấy món." },
+      { tag: "kết quả", text: "May là chất vải khá tốt nên tôi ưng lắm." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi thường mặc quần áo của Uniqlo, một thương hiệu thời trang khá nổi tiếng." },
-      { tag: "nguồn biết đến", text: "Nó thu hút sự chú ý của tôi vì tôi thấy vài quảng cáo trên TikTok." },
-      { tag: "kiểm chứng", text: "Sau khi xem qua vài đánh giá khách hàng mà phần lớn đều tích cực, tôi quyết định mua thử." },
-      { tag: "kết quả", text: "May mắn là quần áo hóa ra vừa thời trang vừa bền, nên tôi không hề hối hận với quyết định của mình." }
+      { tag: "trả lời", text: "Tôi thường mặc đồ của Uniqlo, một hãng thời trang khá có tiếng." },
+      { tag: "nguồn biết đến", text: "Tôi để ý đến hãng này vì lướt TikTok thấy mấy mẫu quảng cáo bắt mắt." },
+      { tag: "kiểm chứng", text: "Xem qua đánh giá của khách hàng thấy đa phần đều khen, nên tôi quyết định mua thử." },
+      { tag: "kết quả", text: "May thay quần áo mặc lên vừa đẹp, hợp dáng lại bền nữa nên tôi chẳng hề hối hận với lựa chọn của mình." }
     ]
   },
   fashion_q2: {
     b1: [
-      { tag: "trả lời", text: "Không hẳn vậy. Tôi thích quần áo đơn giản và thoải mái hơn." },
-      { tag: "thói quen", text: "Tôi thường mua đồ của Uniqlo vì chất lượng tốt và giá khá phải chăng." },
-      { tag: "về xu hướng", text: "Thỉnh thoảng tôi cũng thấy các xu hướng thời trang mới trên TikTok, nhưng tôi không chạy theo chúng thường xuyên lắm." }
+      { tag: "trả lời", text: "Không hẳn đâu. Tôi thích mặc đồ đơn giản, thoải mái hơn." },
+      { tag: "thói quen", text: "Tôi hay mua đồ Uniqlo vì chất lượng ổn mà giá cũng phải chăng." },
+      { tag: "về xu hướng", text: "Thỉnh thoảng lướt TikTok cũng thấy mấy xu hướng thời trang mới nhưng tôi ít khi chạy theo lắm." }
     ],
     b2: [
-      { tag: "trả lời", text: "Không hẳn vậy. Tôi thích mặc đồ đơn giản và thoải mái hơn là chạy theo từng xu hướng thời trang." },
-      { tag: "thói quen", text: "Tôi thường chọn các thương hiệu nổi tiếng như Uniqlo vì quần áo của họ vừa thời trang, thoải mái lại bền." },
-      { tag: "điều kiện thử trend", text: "Thỉnh thoảng tôi có thấy các xu hướng thời trang trên TikTok, nhưng tôi chỉ thử nếu chúng phù hợp với phong cách cá nhân của mình." }
+      { tag: "trả lời", text: "Không hẳn đâu. Tôi thích mặc đồ đơn giản, thoải mái hơn là cứ chạy theo từng xu hướng mới." },
+      { tag: "thói quen", text: "Tôi hay chọn các hãng quen như Uniqlo vì quần áo của họ vừa thời trang, dễ chịu lại bền." },
+      { tag: "điều kiện thử trend", text: "Thỉnh thoảng tôi cũng có xem mấy trend thời trang trên TikTok, nhưng chỉ thử cái nào thật sự hợp gu mình thôi." }
     ]
   },
   fashion_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Thời trang giúp người trẻ trông ưa nhìn và tự tin hơn." },
-      { tag: "ví dụ", text: "Chẳng hạn, họ có thể mặc những bộ đồ đơn giản và thời trang từ các hãng như Uniqlo." },
-      { tag: "quan điểm cân bằng", text: "Tôi nghĩ trông gọn gàng, chỉnh tề quan trọng hơn là mặc quần áo đắt tiền." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Thời trang giúp các bạn trẻ trông tươm tất và tự tin hơn." },
+      { tag: "ví dụ", text: "Chẳng hạn chỉ cần mặc mấy bộ đồ đơn giản mà đẹp từ các hãng như Uniqlo là đã ổn rồi." },
+      { tag: "quan điểm cân bằng", text: "Tôi thấy ăn mặc gọn gàng, chỉn chu vẫn quan trọng hơn là cứ phải diện đồ đắt tiền." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ thời trang đóng vai trò quan trọng trong cuộc sống của giới trẻ" },
-      { tag: "lý do", text: "vì nó giúp họ trông gọn gàng, chỉnh tề, tự tin hơn và tạo ấn tượng tốt với người khác." },
-      { tag: "ví dụ", text: "Chẳng hạn, nhiều bạn trẻ chọn mặc quần áo từ các hãng nổi tiếng như Uniqlo vì chúng thời trang, thoải mái và bền." },
-      { tag: "quan điểm cân bằng", text: "Tuy nhiên, tôi không nghĩ họ phải mặc đồ đắt tiền mới trông đẹp." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi thấy thời trang đóng vai trò khá quan trọng với giới trẻ" },
+      { tag: "lý do", text: "vì nó giúp họ trông gọn gàng, chỉn chu, tự tin hơn và dễ ghi điểm trong mắt người đối diện." },
+      { tag: "ví dụ", text: "Chẳng hạn nhiều bạn trẻ chọn mặc đồ của mấy hãng quen như Uniqlo vì vừa đẹp, thoải mái lại bền." },
+      { tag: "quan điểm cân bằng", text: "Tuy nhiên, đâu nhất thiết phải mặc đồ thật đắt tiền thì mới đẹp." }
     ]
   },
 
-  // 25. CLOTHES
+  // 14. CLOTHES
   clothes_q1: {
     b1: [
-      { tag: "trả lời", text: "Tôi thích mặc quần áo tối màu, đặc biệt là màu đen và xám." },
-      { tag: "lý do 1", text: "Chúng dễ phối với quần áo khác nên tôi không phải tốn nhiều thời gian chọn trang phục." },
-      { tag: "lý do 2", text: "Tôi cũng thấy chúng trông đơn giản và gọn gàng." },
-      { tag: "kết luận", text: "Đó là lý do tôi mặc chúng khá thường xuyên." }
+      { tag: "trả lời", text: "Tôi thích mặc đồ tối màu, nhất là màu đen với xám." },
+      { tag: "lý do 1", text: "Mấy màu này dễ phối đồ lắm nên sáng ra không phải tốn công suy nghĩ." },
+      { tag: "lý do 2", text: "Nhìn cũng đơn giản, gọn gàng nữa." },
+      { tag: "kết luận", text: "Bởi vậy tôi mặc chúng thường xuyên luôn." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi thích mặc quần áo tối màu, đặc biệt là màu đen và xám." },
-      { tag: "lý do 1", text: "Một lý do là chúng dễ phối với các món đồ khác, nên tôi không phải tốn quá nhiều thời gian nghĩ xem nên mặc gì." },
-      { tag: "lý do 2 & cảm nhận", text: "Bên cạnh đó, tôi nghĩ quần áo tối màu mang lại cho tôi vẻ ngoài gọn gàng và tối giản, điều này khiến tôi cảm thấy thoải mái và tự tin." }
+      { tag: "trả lời", text: "Tôi chuộng quần áo tối màu, đặc biệt là đen và xám." },
+      { tag: "lý do 1", text: "Thứ nhất là dễ phối với đủ thứ đồ khác, nên tôi đỡ mất thời gian đứng chọn xem hôm nay mặc gì." },
+      { tag: "lý do 2 & cảm nhận", text: "Hơn nữa, đồ tối màu giúp tôi trông gọn gàng, tối giản — mà mặc lên bản thân cũng thấy thoải mái, tự tin hơn hẳn." }
     ]
   },
   clothes_q2: {
     b1: [
-      { tag: "trả lời", text: "Còn tùy vào từng tình huống nữa." },
-      { tag: "bối cảnh 1 · thoải mái", text: "Khi ở nhà hoặc đi chơi với bạn bè, tôi thường mặc đồ thường ngày như áo thun, áo polo và quần short vì chúng thoải mái." },
-      { tag: "bối cảnh 2 · lịch sự", text: "Tuy nhiên, khi đi học hoặc gặp ai đó, tôi thích mặc áo sơ mi và quần tây để trông gọn gàng và chỉnh tề." }
+      { tag: "trả lời", text: "Còn tùy từng dịp nữa." },
+      { tag: "bối cảnh 1 · thoải mái", text: "Ở nhà hay đi chơi với bạn bè thì tôi cứ mặc đồ đơn giản như áo thun, áo polo với quần short cho thoải mái." },
+      { tag: "bối cảnh 2 · lịch sự", text: "Còn lúc đi học hay đi gặp ai đó, tôi thích mặc áo sơ mi với quần tây cho gọn gàng, lịch sự." }
     ],
     b2: [
-      { tag: "trả lời", text: "Theo tôi thì còn tùy vào tình huống." },
-      { tag: "bối cảnh 1 · thoải mái", text: "Khi ở nhà hoặc tụ tập với bạn bè, tôi thường chọn đồ thường ngày như áo polo, quần short hoặc quần jeans vì chúng thoải mái và dễ mặc." },
-      { tag: "bối cảnh 2 · lịch sự", text: "Tuy nhiên, khi đi học hoặc có cuộc hẹn với ai đó, tôi có xu hướng mặc đồ trang trọng hơn một chút như áo sơ mi và quần tây." },
-      { tag: "kết luận", text: "Tôi nghĩ cách mặc này giúp tôi trông gọn gàng và lịch sự hơn." }
+      { tag: "trả lời", text: "Còn tùy vào từng hoàn cảnh nữa." },
+      { tag: "bối cảnh 1 · thoải mái", text: "Khi ở nhà hoặc đi cà phê tụ tập với bạn bè, tôi hay chọn mấy món thoải mái, dễ mặc như áo polo, quần short hay quần jeans." },
+      { tag: "bối cảnh 2 · lịch sự", text: "Còn những lúc đi học hay có hẹn với ai đó, tôi lại mặc lịch sự hơn một chút với áo sơ mi và quần tây." },
+      { tag: "kết luận", text: "Mặc như vậy trông vừa gọn gàng vừa lịch thiệp hơn hẳn." }
     ]
   },
   clothes_q3: {
     b1: [
-      { tag: "trả lời", text: "Có, tôi nghĩ vậy. Tôi nghĩ quần áo phần nào có thể thể hiện tính cách của một người." },
-      { tag: "ví dụ 1", text: "Chẳng hạn, những người hay mặc áo sơ mi và quần tây trông có vẻ khá nghiêm túc." },
-      { tag: "tương phản · ví dụ 2", text: "Mặt khác, những người mặc đồ thường ngày lại có vẻ thân thiện và dễ gần hơn." },
-      { tag: "góc nhìn cân bằng", text: "Tuy nhiên, tôi không nghĩ quần áo có thể nói lên tất cả về một con người." }
+      { tag: "trả lời", text: "Ừ, tôi cũng nghĩ vậy. Quần áo phần nào cũng hé lộ tính cách của một người." },
+      { tag: "ví dụ 1", text: "Chẳng hạn ai hay mặc sơ mi, quần tây thường tạo cảm giác khá nghiêm túc." },
+      { tag: "tương phản · ví dụ 2", text: "Còn người chuộng đồ thường ngày lại trông thân thiện, dễ gần hơn." },
+      { tag: "góc nhìn cân bằng", text: "Nhưng tất nhiên, quần áo đâu thể nói lên hết tất cả về một con người." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có, tôi nghĩ vậy. Tôi tin rằng trang phục mọi người mặc phần nào có thể phản ánh tính cách của họ." },
-      { tag: "ví dụ 1", text: "Chẳng hạn, ai đó thường mặc áo sơ mi và quần tây có thể trông khá nghiêm túc hoặc chuyên nghiệp." },
-      { tag: "tương phản · ví dụ 2", text: "Mặt khác, những người hay mặc trang phục thường ngày lại có vẻ thân thiện và dễ gần hơn." },
-      { tag: "góc nhìn cân bằng", text: "Tuy nhiên, tôi không nghĩ chúng ta có thể đánh giá tính cách của ai đó chỉ qua cách họ ăn mặc." }
+      { tag: "trả lời", text: "Đúng là vậy. Tôi tin cách ăn mặc phần nào phản ánh tính cách của mỗi người." },
+      { tag: "ví dụ 1", text: "Chẳng hạn người thường xuyên diện sơ mi, quần tây dễ mang lại cảm giác nghiêm túc và chuyên nghiệp." },
+      { tag: "tương phản · ví dụ 2", text: "Ngược lại, ai hay mặc đồ thoải mái, đời thường lại có vẻ cởi mở và dễ gần hơn." },
+      { tag: "góc nhìn cân bằng", text: "Dù vậy, mình cũng không thể chỉ nhìn mỗi bộ đồ họ mặc mà đánh giá hết tính cách của ai đó được." }
     ]
   },
 
-  // 23. BAGS
+  // 15. BAGS
   bags_q1: {
     b1: [
-      { tag: "trả lời", text: "Tôi thường mang một chiếc ba lô vì tôi có thể bỏ mọi thứ mình cần vào bên trong," },
-      { tag: "ví dụ", text: "chẳng hạn như laptop, sạc, văn phòng phẩm và tài liệu." },
-      { tag: "thương hiệu & ưu điểm", text: "Nó là của Uniqlo, một thương hiệu thời trang nổi tiếng. Tôi rất thích nó vì nó nhẹ, đơn giản và bền." },
-      { tag: "kết luận", text: "Nó rất hữu ích cho các hoạt động hằng ngày của tôi." }
+      { tag: "trả lời", text: "Hằng ngày tôi thường đeo ba lô vì nhét được hết mọi thứ mình cần vào trong," },
+      { tag: "ví dụ", text: "như laptop, sạc, đồ dùng học tập với tài liệu." },
+      { tag: "thương hiệu & ưu điểm", text: "Ba lô của tôi là hãng Uniqlo nổi tiếng. Tôi thích chiếc này lắm vì vừa nhẹ, đơn giản lại bền." },
+      { tag: "kết luận", text: "Đeo đi đâu làm gì trong ngày cũng tiện." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi thường mang một chiếc ba lô vì nó đủ rộng để chứa mọi thứ tôi cần cho các hoạt động hằng ngày," },
-      { tag: "ví dụ", text: "chẳng hạn như laptop, bộ sạc, văn phòng phẩm và các tài liệu quan trọng." },
-      { tag: "thương hiệu", text: "Chiếc ba lô của tôi là của Uniqlo, một hãng thời trang nổi tiếng." },
-      { tag: "điểm thích nhất", text: "Điều tôi thật sự thích ở nó là nó nhẹ, có thiết kế đơn giản, gọn gàng và khá bền." },
-      { tag: "cảm nhận", text: "Tôi đã dùng nó được một thời gian rồi và thật sự rất hài lòng với nó." }
+      { tag: "trả lời", text: "Tôi thường đeo ba lô vì đủ rộng để đựng trọn mọi thứ cần cho cả ngày," },
+      { tag: "ví dụ", text: "từ laptop, bộ sạc, văn phòng phẩm đến mấy tài liệu quan trọng." },
+      { tag: "thương hiệu", text: "Chiếc tôi đang dùng là của Uniqlo, một thương hiệu thời trang khá nổi tiếng." },
+      { tag: "điểm thích nhất", text: "Điểm tôi ưng nhất là chiếc ba lô này rất nhẹ, kiểu dáng đơn giản, gọn gàng mà lại khá bền." },
+      { tag: "cảm nhận", text: "Tôi đeo nó một thời gian dài rồi mà vẫn cực kỳ hài lòng." }
     ]
   },
   bags_q2: {
     b1: [
       { tag: "trả lời", text: "Có chứ." },
-      { tag: "tình huống 1 · đi chợ", text: "Khi tôi đi chợ địa phương, người bán thường bỏ đồ tôi mua vào túi ni-lông." },
-      { tag: "tình huống 2 · siêu thị", text: "Ở siêu thị, thu ngân hay hỏi tôi muốn lấy túi ni-lông hay thùng giấy các-tông." },
-      { tag: "lý do chọn", text: "Tôi thường chọn túi ni-lông vì chúng tiện lợi và dễ xách." }
+      { tag: "tình huống 1 · đi chợ", text: "Mỗi lần đi chợ gần nhà, người bán cứ tiện tay bỏ hết đồ tôi mua vào túi ni-lông." },
+      { tag: "tình huống 2 · siêu thị", text: "Còn ở siêu thị thì thu ngân hay hỏi tôi lấy túi ni-lông hay thùng giấy." },
+      { tag: "lý do chọn", text: "Thường tôi vẫn lấy túi ni-lông vì tiện và dễ xách hơn." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có, khá thường xuyên." },
-      { tag: "tình huống 1 · đi chợ", text: "Khi tôi đi chợ địa phương, các tiểu thương thường bỏ những thứ tôi mua vào túi ni-lông." },
-      { tag: "tình huống 2 · siêu thị", text: "Khi tôi đi siêu thị hoặc trung tâm thương mại, thu ngân hay hỏi liệu tôi có muốn đóng gói đồ đã mua vào túi ni-lông hay thùng các-tông không." },
-      { tag: "lý do chọn", text: "Đa phần tôi chọn túi ni-lông vì chúng tiện lợi hơn và dễ mang đi xung quanh hơn." }
+      { tag: "trả lời", text: "Có, khá thường xuyên luôn." },
+      { tag: "tình huống 1 · đi chợ", text: "Khi đi chợ truyền thống, mấy cô chú bán hàng hay bỏ sẵn đồ tôi mua vào túi ni-lông." },
+      { tag: "tình huống 2 · siêu thị", text: "Còn đi siêu thị hay trung tâm thương mại, thu ngân thường hỏi tôi muốn gói đồ vào túi ni-lông hay thùng giấy các-tông." },
+      { tag: "lý do chọn", text: "Đa phần tôi vẫn chọn túi ni-lông vì tiện hơn và xách đi đây đó cũng gọn nhẹ hơn." }
     ]
   },
   bags_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Mọi người nên dùng túi tái sử dụng" },
-      { tag: "lý do 1 · môi trường", text: "vì chúng tốt hơn cho môi trường và giúp giảm rác thải nhựa." },
-      { tag: "lý do 2 · tái sử dụng", text: "Chúng ta có thể dùng chúng nhiều lần thay vì vứt đi sau khi mua sắm." },
-      { tag: "thêm ý", text: "Chúng cũng rất bền và có thể đựng được nhiều đồ tạp hóa." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Mọi người nên chuyển sang dùng túi tái sử dụng" },
+      { tag: "lý do 1 · môi trường", text: "vì tốt cho môi trường hơn và giúp giảm bớt rác thải nhựa." },
+      { tag: "lý do 2 · tái sử dụng", text: "Mình có thể mang đi dùng lại nhiều lần chứ không phải mua xong là vứt." },
+      { tag: "thêm ý", text: "Túi vải cũng bền lắm, đựng được bao nhiêu đồ đi chợ." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ mọi người nên dùng túi tái sử dụng thay vì túi nhựa" },
-      { tag: "lý do 1 · môi trường", text: "vì chúng thân thiện với môi trường hơn và giúp giảm rác thải nhựa." },
-      { tag: "so sánh", text: "Khác với túi ni-lông, túi tái sử dụng có thể được dùng nhiều lần, nên chúng ta không phải vứt chúng đi sau mỗi lần đi mua sắm." },
-      { tag: "thêm ý", text: "Không chỉ vậy, chúng còn khá bền và có thể chứa được rất nhiều đồ tạp hóa." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi nghĩ mọi người nên dùng túi tái sử dụng thay cho túi ni-lông" },
+      { tag: "lý do 1 · môi trường", text: "vì thân thiện với môi trường hơn hẳn và góp phần giảm rác thải nhựa." },
+      { tag: "so sánh", text: "Khác với túi ni-lông dùng một lần, túi tái sử dụng dùng đi dùng lại được bao nhiêu lần, chẳng phải vứt bỏ sau mỗi buổi đi chợ." },
+      { tag: "thêm ý", text: "Chưa kể chúng còn khá bền chắc, chứa được rất nhiều thực phẩm và đồ tạp hóa." }
     ]
   },
 
-  // 26. SAVING MONEY
+  // 16. SAVING MONEY
   saving_money_q1: {
     b1: [
-      { tag: "trả lời", text: "Không, không hẳn vậy." },
-      { tag: "bối cảnh hồi nhỏ", text: "Khi còn nhỏ, bố mẹ chỉ cho tôi một ít tiền tiêu vặt để mua đồ ăn sáng trước khi đi học. Lúc đó tôi chưa thật sự biết cách quản lý hay tiết kiệm tiền." },
-      { tag: "cột mốc thay đổi", text: "Tôi chỉ bắt đầu tiết kiệm tiền khi vào đại học." }
+      { tag: "trả lời", text: "Không, hồi nhỏ tôi không tiết kiệm đâu." },
+      { tag: "bối cảnh hồi nhỏ", text: "Lúc bé bố mẹ chỉ cho ít tiền lẻ mua đồ ăn sáng trước khi đi học, nên tôi cũng chưa biết quản lý hay để dành tiền là gì." },
+      { tag: "cột mốc thay đổi", text: "Mãi tới lúc lên đại học tôi mới bắt đầu tập tiết kiệm." }
     ],
     b2: [
-      { tag: "trả lời", text: "Không, không hẳn vậy. Khi còn nhỏ, bố mẹ không thật sự để tôi tự quản lý tiền của mình." },
-      { tag: "chi tiết hồi nhỏ", text: "Họ chỉ cho tôi một khoản tiền tiêu vặt nhỏ để mua đồ ăn sáng trước giờ học. Ở độ tuổi đó, tôi chưa thật sự nhận thức được tầm quan trọng của việc quản lý tiền hay tiết kiệm cho tương lai." },
-      { tag: "cột mốc thay đổi", text: "Mãi cho đến khi bắt đầu học đại học, tôi mới bắt đầu tiết kiệm tiền và tự quản lý chi tiêu của mình." }
+      { tag: "trả lời", text: "Không hẳn đâu. Hồi nhỏ bố mẹ không để tôi tự giữ hay tự quản lý tiền riêng." },
+      { tag: "chi tiết hồi nhỏ", text: "Bố mẹ chỉ phát cho chút tiền tiêu vặt để ăn sáng trước giờ học. Tuổi đó tôi cũng chưa hề nghĩ đến chuyện quản lý tài chính hay để dành cho tương lai." },
+      { tag: "cột mốc thay đổi", text: "Phải đến tận khi bước chân vào đại học, tôi mới bắt đầu tự cân đối chi tiêu và tiết kiệm tiền." }
     ]
   },
   saving_money_q2: {
     b1: [
-      { tag: "trả lời", text: "Tôi thường tiết kiệm tiền để mua những thứ mình muốn." },
-      { tag: "ví dụ năm ngoái", text: "Chẳng hạn, năm ngoái tôi muốn mua một chiếc smartphone mới, nên tôi đã tiết kiệm tiền và nhận một công việc làm thêm để kiếm thêm thu nhập. Cuối cùng tôi đã có đủ tiền mua chiếc điện thoại mình thích." },
-      { tag: "thêm ý hiện tại", text: "Tôi cũng tiết kiệm một ít tiền cho tương lai phòng khi cần đến." }
+      { tag: "trả lời", text: "Tôi hay để dành tiền để mua mấy món mình thích." },
+      { tag: "ví dụ năm ngoái", text: "Chẳng hạn năm ngoái tôi mê một chiếc điện thoại mới, nên vừa gom góp tiết kiệm vừa đi làm thêm kiếm thêm thu nhập. Cuối cùng cũng đủ tiền rinh chiếc máy mình thích về." },
+      { tag: "thêm ý hiện tại", text: "Tôi cũng để ra một ít cho tương lai phòng khi cần gấp." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi thường tiết kiệm tiền cho các chi phí cá nhân hoặc những món đồ mình muốn mua." },
-      { tag: "ví dụ năm ngoái", text: "Chẳng hạn, năm ngoái tôi rất muốn mua một chiếc smartphone mới, nên tôi đã cố tiết kiệm nhiều tiền nhất có thể và thậm chí đi làm thêm để kiếm thêm tiền." },
-      { tag: "kết quả", text: "Cuối cùng thì tôi cũng có đủ khả năng mua chiếc điện thoại mình thật sự thích." },
-      { tag: "thêm ý hiện tại", text: "Bên cạnh đó, tôi cũng cố gắng để dành riêng một khoản tiền phòng khi cần trong tương lai." }
+      { tag: "trả lời", text: "Tôi thường tiết kiệm để lo chi tiêu cá nhân hoặc mua mấy món đồ mình nhắm sẵn." },
+      { tag: "ví dụ năm ngoái", text: "Chẳng hạn năm ngoái tôi rất muốn đổi sang chiếc smartphone mới, nên cố bóp bụng tiết kiệm hết sức, thậm chí còn đi làm thêm để có thêm tiền." },
+      { tag: "kết quả", text: "Cuối cùng thì tôi cũng tự mua được chiếc điện thoại mình ưng ý." },
+      { tag: "thêm ý hiện tại", text: "Ngoài ra, tôi cũng cố để dành riêng một khoản dự phòng cho những lúc cần thiết sau này." }
     ]
   },
   saving_money_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Trẻ em nên học cách tiết kiệm tiền từ khi còn nhỏ." },
-      { tag: "lợi ích 1", text: "Điều đó giúp các em biết quản lý tiền và tránh mua những thứ không cần thiết." },
-      { tag: "lợi ích 2", text: "Các em cũng có thể để dành tiền cho những món mình thật sự muốn." },
-      { tag: "kết luận", text: "Tôi nghĩ đây là một thói quen tốt sẽ mang lại lợi ích cho các em trong tương lai." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Trẻ con nên được tập tiết kiệm từ bé." },
+      { tag: "lợi ích 1", text: "Nhờ vậy tụi nhỏ sớm biết cách quản lý tiền và tránh mua mấy thứ không cần thiết." },
+      { tag: "lợi ích 2", text: "Các bé còn biết tự gom góp cho món đồ mình thật sự thích." },
+      { tag: "kết luận", text: "Đó là thói quen cực kỳ tốt, sẽ giúp ích cho các em rất nhiều về sau." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ trẻ em nên học cách tiết kiệm tiền từ nhỏ" },
-      { tag: "lý do chính", text: "vì điều đó giúp các em hình thành những thói quen tài chính tốt." },
-      { tag: "kỹ năng cụ thể", text: "Các em có thể học cách quản lý tiền bạc, tránh chi tiêu không cần thiết và tích góp cho những thứ mình thật sự muốn." },
-      { tag: "kết luận", text: "Quan trọng hơn, điều này dạy các em có trách nhiệm hơn với tiền bạc và hiểu được tầm quan trọng của việc tiết kiệm cho tương lai." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi nghĩ nên dạy trẻ tiết kiệm tiền từ sớm" },
+      { tag: "lý do chính", text: "vì điều đó giúp các em rèn được thói quen tài chính lành mạnh ngay từ nhỏ." },
+      { tag: "kỹ năng cụ thể", text: "Tụi nhỏ sẽ biết cách cân đối tiền bạc, hạn chế tiêu xài phung phí và kiên nhẫn tích góp cho thứ mình thật sự muốn." },
+      { tag: "kết luận", text: "Quan trọng hơn cả là các em học được cách có trách nhiệm với đồng tiền và hiểu giá trị của việc để dành cho tương lai." }
     ]
   },
 
-  // 19. BREAKFAST
+  // 17. BREAKFAST
   breakfast_q1: {
     b1: [
-      { tag: "trả lời & lý do", text: "Tôi thường ăn món gì đó nhanh gọn vào bữa sáng vì các tiết học của tôi bắt đầu lúc 7:30 sáng." },
-      { tag: "món cụ thể", text: "Tôi thường ăn một ổ bánh mì và uống một ly cà phê." },
-      { tag: "lý do thích", text: "Bánh mì vừa rẻ vừa ngon, còn cà phê giúp tôi giữ được sự tập trung trong suốt buổi sáng." }
+      { tag: "trả lời & lý do", text: "Sáng ra tôi hay ăn món gì nhanh gọn vì 7 giờ 30 đã vào tiết rồi." },
+      { tag: "món cụ thể", text: "Quen thuộc nhất vẫn là một ổ bánh mì với ly cà phê." },
+      { tag: "lý do thích", text: "Bánh mì vừa rẻ vừa ngon, còn cà phê thì giúp tôi tỉnh táo, tập trung suốt cả buổi sáng." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Tôi thường mua vội món gì đó ăn nhanh vì lớp học của tôi bắt đầu lúc 7:30 sáng." },
-      { tag: "món quen thuộc", text: "Hầu hết các ngày, tôi ăn một ổ bánh mì và uống một ly cà phê cho bữa sáng." },
-      { tag: "lý do · bánh mì", text: "Tôi thật sự rất thích bánh mì vì nó giá cả phải chăng, thơm ngon và tiện mua trên đường đến trường." },
-      { tag: "lý do · cà phê", text: "Còn về cà phê thì nó giúp tôi tỉnh táo và tập trung xuyên suốt cả buổi sáng." }
+      { tag: "trả lời & lý do", text: "Sáng nào tôi cũng hay mua vội món gì ăn nhanh vì 7 giờ 30 đã phải vào lớp." },
+      { tag: "món quen thuộc", text: "Đa phần bữa sáng của tôi là một ổ bánh mì và một ly cà phê." },
+      { tag: "lý do · bánh mì", text: "Tôi mê bánh mì lắm vì vừa rẻ, ngon miệng lại tiện ghé mua ngay trên đường đi học." },
+      { tag: "lý do · cà phê", text: "Còn cà phê thì giúp tôi giữ tỉnh táo và tập trung xuyên suốt buổi sáng." }
     ]
   },
   breakfast_q2: {
     b1: [
-      { tag: "trả lời & lý do", text: "Tôi thích ăn sáng bên ngoài hơn vì nó tiện lợi hơn." },
-      { tag: "ví dụ", text: "Chẳng hạn, mỗi sáng tôi thường mua một ổ bánh mì và một ly cà phê." },
-      { tag: "tiết kiệm thời gian", text: "Chỉ mất khoảng bốn phút thôi, nên tôi tiết kiệm được rất nhiều thời gian." },
-      { tag: "kết luận", text: "Điều này hoàn toàn phù hợp với tôi vì tôi khá bận rộn với việc học." }
+      { tag: "trả lời & lý do", text: "Tôi thích ăn sáng ở ngoài hơn vì tiện hơn nhiều." },
+      { tag: "ví dụ", text: "Chẳng hạn sáng nào tôi cũng mua một ổ bánh mì với ly cà phê." },
+      { tag: "tiết kiệm thời gian", text: "Chưa tới bốn phút là xong, tiết kiệm được khối thời gian." },
+      { tag: "kết luận", text: "Quá hợp với một người khá bận học như tôi." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Tôi thích ăn sáng bên ngoài hơn vì nó tiện lợi hơn nhiều và giúp tôi tiết kiệm rất nhiều thời gian." },
-      { tag: "ví dụ", text: "Chẳng hạn, mỗi sáng tôi thường ghé một quầy đồ ăn gần đó mua một ổ bánh mì và một ly cà phê." },
-      { tag: "tốc độ & phù hợp", text: "Tôi chỉ mất không quá bốn phút để mua bữa sáng, điều này quá hợp với một người có lịch trình bận rộn như tôi." },
-      { tag: "hệ quả", text: "Tôi không phải tốn thời gian chuẩn bị đồ ăn ở nhà, nên có thể đến trường đúng giờ." }
+      { tag: "trả lời & lý do", text: "Tôi thích ăn sáng bên ngoài hơn vì vừa tiện hơn hẳn vừa đỡ tốn rất nhiều thời gian." },
+      { tag: "ví dụ", text: "Chẳng hạn sáng nào tôi cũng tạt qua quán gần nhà mua một ổ bánh mì và một ly cà phê." },
+      { tag: "tốc độ & phù hợp", text: "Tốn chẳng quá bốn phút là xong bữa sáng — cực kỳ hợp với lịch trình bận rộn của tôi." },
+      { tag: "hệ quả", text: "Không phải lích kích nấu nướng ở nhà nên sáng nào tôi cũng kịp đến trường đúng giờ." }
     ]
   },
   breakfast_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ bữa sáng rất quan trọng" },
-      { tag: "lý do", text: "vì nó cung cấp năng lượng để bắt đầu ngày mới và giúp chúng ta tập trung tốt hơn vào công việc hay việc học." },
-      { tag: "ví dụ cá nhân", text: "Chẳng hạn, mỗi khi tôi bỏ bữa sáng, tôi thường cảm thấy mệt mỏi và thấy khó tập trung." },
-      { tag: "kết luận", text: "Vì vậy, tôi luôn cố gắng không bỏ bữa ăn này." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi thấy bữa sáng cực kỳ quan trọng" },
+      { tag: "lý do", text: "vì nó nạp năng lượng cho ngày mới và giúp mình tập trung tốt hơn khi học hay làm việc." },
+      { tag: "ví dụ cá nhân", text: "Chẳng hạn hôm nào lỡ bỏ bữa sáng là tôi thấy mệt lả, chẳng tập trung nổi." },
+      { tag: "kết luận", text: "Nên tôi lúc nào cũng cố không bỏ bữa sáng." }
     ],
     b2: [
-      { tag: "trả lời & lý do 1", text: "Có chứ, chắc chắn rồi. Tôi nghĩ bữa sáng là một bữa ăn rất quan trọng vì nó cung cấp nguồn năng lượng chúng ta cần để bắt đầu ngày mới." },
-      { tag: "lý do 2", text: "Nó cũng giúp chúng ta duy trì sự tập trung và tập trung tốt hơn vào công việc hay việc học." },
-      { tag: "ví dụ cá nhân", text: "Chẳng hạn, bất cứ khi nào tôi bỏ bữa sáng, tôi thường có xu hướng cảm thấy mệt mỏi và gặp khó khăn trong việc tập trung." },
-      { tag: "kết luận", text: "Đó là lý do tôi luôn cố gắng không bỏ lỡ bữa ăn này." }
+      { tag: "trả lời & lý do 1", text: "Chắc chắn rồi. Bữa sáng thật sự rất quan trọng vì nó nạp nguồn năng lượng cần thiết để bắt đầu một ngày mới." },
+      { tag: "lý do 2", text: "Ăn sáng đầy đủ cũng giúp đầu óc tỉnh táo, làm việc hay học hành đều hiệu quả hơn." },
+      { tag: "ví dụ cá nhân", text: "Chẳng hạn cứ hôm nào tôi bỏ bữa sáng là người cứ uể oải, rất khó tập trung." },
+      { tag: "kết luận", text: "Bởi vậy tôi luôn cố gắng không bao giờ bỏ lỡ bữa ăn này." }
     ]
   },
 
-  // 34. A BALANCED DIET
+  // 18. A BALANCED DIET
   balanced_diet_q1: {
     b1: [
-      { tag: "trả lời", text: "Không, không hẳn vậy." },
-      { tag: "lý do 1", text: "Tôi khá bận rộn với việc học, nên thường xuyên bỏ bữa sáng hoặc đi ăn ngoài vì tiện lợi hơn." },
-      { tag: "lý do 2", text: "Tôi cũng không ăn đủ trái cây và rau củ." },
-      { tag: "hướng cải thiện", text: "Tôi biết điều này không tốt cho sức khỏe, nên đang cố gắng cải thiện thói quen ăn uống của mình." }
+      { tag: "trả lời", text: "Không hẳn đâu." },
+      { tag: "lý do 1", text: "Tôi bận học quá nên hay bỏ bữa sáng hoặc ra ngoài ăn cho tiện." },
+      { tag: "lý do 2", text: "Trái cây với rau xanh tôi cũng ăn chưa đủ nữa." },
+      { tag: "hướng cải thiện", text: "Biết là ăn uống kiểu vậy không tốt cho sức khỏe nên tôi đang cố sửa dần." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Không hẳn vậy. Hiện tại tôi không nghĩ mình đang có một chế độ ăn thật sự cân bằng vì tôi khá bận rộn với việc học." },
-      { tag: "thói quen 1", text: "Đa phần tôi hay bỏ bữa sáng và ăn ngoài vì tiện lợi hơn." },
-      { tag: "thói quen 2", text: "Bên cạnh đó, tôi cũng không ăn đủ trái cây và rau củ." },
-      { tag: "hướng cải thiện", text: "Tôi biết đây không phải một thói quen ăn uống lành mạnh, nên tôi đang cố gắng thay đổi chế độ ăn của mình theo hướng tốt hơn." }
+      { tag: "trả lời & lý do", text: "Không hẳn đâu. Hiện tại tôi không nghĩ chế độ ăn của mình đủ cân bằng vì tôi khá bận rộn với việc học." },
+      { tag: "thói quen 1", text: "Đa phần tôi hay bỏ bữa sáng rồi ăn ngoài cho tiện." },
+      { tag: "thói quen 2", text: "Chưa kể lượng trái cây và rau củ tôi ăn cũng không đủ." },
+      { tag: "hướng cải thiện", text: "Tôi biết đây không phải thói quen ăn uống lành mạnh gì, nên đang cố điều chỉnh chế độ ăn cho tốt hơn." }
     ]
   },
   balanced_diet_q2: {
     b1: [
-      { tag: "bữa sáng", text: "Vào bữa sáng, tôi thường ăn một ổ bánh mì và uống một ly cà phê. Thỉnh thoảng tôi bỏ bữa sáng nếu quá bận." },
-      { tag: "bữa trưa", text: "Vào bữa trưa, tôi thường đi ăn ngoài cùng bạn bè hoặc mua đồ ăn mang về." },
-      { tag: "bữa tối", text: "Vào bữa tối, tôi thường ăn cơm nhà tự nấu." },
-      { tag: "cảm nhận", text: "Tôi thích ăn ở nhà hơn vì cảm giác thoải mái hơn." }
+      { tag: "bữa sáng", text: "Sáng thì tôi hay ăn ổ bánh mì với ly cà phê, còn hôm nào bận quá thì bỏ luôn." },
+      { tag: "bữa trưa", text: "Trưa tôi thường đi ăn ngoài với bạn hoặc mua đồ mang về." },
+      { tag: "bữa tối", text: "Tối về thì tôi hay ăn cơm nhà." },
+      { tag: "cảm nhận", text: "Tôi thích ăn ở nhà hơn vì cảm giác thoải mái, ấm cúng." }
     ],
     b2: [
-      { tag: "bữa sáng", text: "Vào bữa sáng, tôi thường ghé một quầy đồ ăn gần đó mua một ổ bánh mì và một ly cà phê. Đôi khi tôi còn bỏ hẳn bữa sáng nếu quá bận." },
-      { tag: "bữa trưa", text: "Vào bữa trưa, tôi thường ăn ngoài với bạn bè hoặc mua ít đồ ăn mang về vì tiện lợi hơn." },
-      { tag: "bữa tối", text: "Còn về bữa tối, tôi thường ăn cơm nhà tự nấu." },
-      { tag: "lý do thích ăn ở nhà", text: "Tôi thích ăn ở nhà vào buổi tối vì có nhiều thời gian rảnh hơn và có thể thưởng thức một bữa ăn đàng hoàng." }
+      { tag: "bữa sáng", text: "Sáng tôi hay tạt qua hàng gần nhà mua ổ bánh mì với ly cà phê, đôi lúc bận quá thì nhịn luôn." },
+      { tag: "bữa trưa", text: "Trưa thì hay đi ăn với bạn hoặc mua ít đồ mang về cho tiện." },
+      { tag: "bữa tối", text: "Còn tối đến tôi thường ăn cơm nhà tự nấu." },
+      { tag: "lý do thích ăn ở nhà", text: "Buổi tối tôi thích ăn ở nhà vì có nhiều thời gian thảnh thơi hơn, được ngồi thưởng thức một bữa cơm trọn vẹn." }
     ]
   },
   balanced_diet_q3: {
     b1: [
-      { tag: "trả lời", text: "Tôi nghĩ điều đó còn tùy vào hoàn cảnh." },
-      { tag: "nhóm 1 · sống với bố mẹ", text: "Các bạn thiếu niên sống cùng bố mẹ thường có chế độ ăn cân bằng hơn vì bố mẹ nấu ăn cho." },
-      { tag: "nhóm 2 · ở riêng", text: "Tuy nhiên, sinh viên đại học và người trẻ đi làm có thể thấy khó vì họ thường quá bận để nấu những bữa ăn lành mạnh ở nhà." }
+      { tag: "trả lời", text: "Tôi nghĩ còn tùy hoàn cảnh sống của từng bạn nữa." },
+      { tag: "nhóm 1 · sống với bố mẹ", text: "Các bạn cấp 2, cấp 3 còn ở với bố mẹ thì thường ăn uống cân bằng hơn vì có bố mẹ nấu cho." },
+      { tag: "nhóm 2 · ở riêng", text: "Còn sinh viên đại học với người trẻ đi làm thì khó hơn, vì hay bận túi bụi chẳng có thời gian nấu đồ ăn lành mạnh ở nhà." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi nghĩ điều này phụ thuộc vào hoàn cảnh sống của họ." },
-      { tag: "nhóm 1 · sống với bố mẹ", text: "Chẳng hạn, nếu thiếu niên sống cùng bố mẹ thì thường dễ duy trì chế độ ăn cân bằng hơn vì bố mẹ chuẩn bị bữa ăn và quan tâm đến dinh dưỡng của các bạn." },
-      { tag: "nhóm 2 · sống tự lập", text: "Tuy nhiên, với những người trẻ sống tự lập như sinh viên đại học hay người trẻ mới đi làm thì điều đó khá khó khăn." },
-      { tag: "kết luận", text: "Họ thường quá bận để chuẩn bị bữa ăn lành mạnh, nên việc duy trì một chế độ ăn cân bằng thật sự là một thử thách." }
+      { tag: "trả lời", text: "Tôi nghĩ chuyện này phụ thuộc nhiều vào hoàn cảnh sống của mỗi người." },
+      { tag: "nhóm 1 · sống với bố mẹ", text: "Chẳng hạn các bạn thiếu niên còn sống cùng gia đình thì dễ ăn uống cân bằng hơn nhiều vì có bố mẹ chuẩn bị bữa ăn và để tâm đến dinh dưỡng." },
+      { tag: "nhóm 2 · sống tự lập", text: "Ngược lại, những người trẻ ra ở riêng như sinh viên hay người mới đi làm lại gặp khá nhiều khó khăn." },
+      { tag: "kết luận", text: "Họ thường quá bận để tự nấu những bữa lành mạnh, nên duy trì chế độ ăn cân bằng thật sự là một thử thách lớn." }
     ]
   },
 
-  // 40. COOKING
+  // 19. COOKING
   cooking_q1: {
     b1: [
-      { tag: "trả lời", text: "Có, nhưng không thường xuyên lắm." },
-      { tag: "lý do & thói quen", text: "Tôi thường bận rộn với việc học, nên hay đi ăn ngoài cùng bạn bè hoặc mua đồ ăn mang về." },
-      { tag: "hạn chế thời gian", text: "Tôi không có nhiều thời gian để nấu ăn ở nhà." },
-      { tag: "ngoại lệ", text: "Tuy nhiên, khi có nhiều thời gian rảnh hơn, tôi vẫn cố gắng tự chuẩn bị các bữa ăn cho mình." }
+      { tag: "trả lời", text: "Có, nhưng cũng không thường xuyên lắm." },
+      { tag: "lý do & thói quen", text: "Tôi hay bận học nên toàn đi ăn ngoài với bạn bè hoặc mua đồ mang về." },
+      { tag: "hạn chế thời gian", text: "Thật sự không có nhiều thời gian để bày vẽ nấu nướng ở nhà." },
+      { tag: "ngoại lệ", text: "Chỉ hôm nào rảnh hơn chút, tôi mới cố gắng tự vào bếp chuẩn bị bữa ăn cho mình." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có, nhưng không thường xuyên lắm." },
-      { tag: "lý do & thói quen", text: "Đa phần tôi ăn ngoài với bạn bè hoặc mua ít đồ ăn mang về vì tôi thường khá bận học và không có nhiều thời gian chuẩn bị cơm nhà." },
-      { tag: "ngoại lệ", text: "Tuy nhiên, bất cứ khi nào có thời gian rảnh, tôi đều cố gắng nấu ăn ở nhà." }
+      { tag: "trả lời", text: "Có, nhưng không thường xuyên lắm đâu." },
+      { tag: "lý do & thói quen", text: "Đa phần tôi ăn ngoài với bạn bè hoặc mua ít đồ mang về vì bình thường khá bận học, chẳng có nhiều thời gian nấu cơm nhà." },
+      { tag: "ngoại lệ", text: "Tuy vậy, cứ lúc nào rảnh rỗi là tôi vẫn cố gắng tự nấu ăn ở nhà." }
     ]
   },
   cooking_q2: {
     b1: [
-      { tag: "trả lời & lý do", text: "Tôi sẽ chọn món trứng chiên vì nó rất dễ làm." },
-      { tag: "cách làm", text: "Tôi chỉ cần cho ít dầu ăn vào chảo, đập một quả trứng vào và chiên cho đến khi chín." },
-      { tag: "hương vị", text: "Mặc dù đơn giản nhưng món này ăn rất ngon." },
-      { tag: "cách ăn", text: "Tôi thường ăn trứng chiên cùng với cơm." }
+      { tag: "trả lời & lý do", text: "Món tôi nấu ngon nhất chắc là trứng chiên vì nó quá dễ làm." },
+      { tag: "cách làm", text: "Tôi chỉ cần cho ít dầu ăn vào chảo, đập quả trứng vào rồi chiên tới khi chín thôi." },
+      { tag: "hương vị", text: "Tuy đơn giản vậy chứ ăn ngon lắm." },
+      { tag: "cách ăn", text: "Tôi hay ăn trứng chiên với cơm trắng." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Tôi sẽ chọn trứng chiên vì món này thật sự rất dễ làm và bạn không cần nhiều nguyên liệu." },
-      { tag: "cách làm", text: "Tất cả những gì tôi cần làm là làm nóng một chút dầu ăn trong chảo, đập một quả trứng vào rồi chiên trên lửa vừa cho đến khi chín." },
-      { tag: "cảm nhận", text: "Mặc dù là một món ăn rất đơn giản, nó lại có hương vị thật sự rất ngon." }
+      { tag: "trả lời & lý do", text: "Chắc là trứng chiên rồi, vì món này siêu dễ làm mà cũng chẳng cần nhiều nguyên liệu." },
+      { tag: "cách làm", text: "Tôi chỉ việc đun nóng chút dầu ăn trong chảo, đập quả trứng vào rồi chiên lửa vừa cho tới khi chín." },
+      { tag: "cảm nhận", text: "Món tuy rất đơn giản nhưng ăn lại cực kỳ ngon miệng." }
     ]
   },
   cooking_q3: {
     b1: [
-      { tag: "trả lời & lý do 1", text: "Có chứ, chắc chắn rồi. Tôi nghĩ nấu ăn là một kỹ năng sống quan trọng." },
-      { tag: "lý do 2", text: "Nó giúp người trẻ tự chăm sóc bản thân, đặc biệt là khi họ sống tự lập." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi là một sinh viên đại học và tôi có thể nấu vài món đơn giản." },
-      { tag: "kết quả", text: "Điều này giúp tôi tự chuẩn bị bữa ăn của mình và ăn uống lành mạnh hơn." }
+      { tag: "trả lời & lý do 1", text: "Chắc chắn rồi. Tôi nghĩ nấu ăn là một kỹ năng sống rất quan trọng." },
+      { tag: "lý do 2", text: "Biết nấu ăn giúp người trẻ tự lo được cho bản thân, nhất là khi ra ở riêng." },
+      { tag: "ví dụ", text: "Chẳng hạn tôi là sinh viên đại học và biết nấu vài món đơn giản." },
+      { tag: "kết quả", text: "Nhờ vậy tôi tự chuẩn bị bữa ăn cho mình và ăn uống lành mạnh hơn nhiều." }
     ],
     b2: [
-      { tag: "trả lời & lý do 1", text: "Có chứ, chắc chắn rồi. Tôi nghĩ người trẻ nên học nấu ăn vì đó là một kỹ năng sống thiết yếu." },
-      { tag: "lợi ích 1", text: "Nếu bạn biết nấu ăn, bạn có thể chăm sóc bản thân và những người mình yêu thương." },
-      { tag: "lợi ích 2", text: "Kỹ năng này đặc biệt hữu ích khi bạn sống tự lập vì bạn không phải phụ thuộc vào đồ ăn mang về suốt." },
-      { tag: "ví dụ & kết quả", text: "Chẳng hạn, là một sinh viên đại học, tôi biết chế biến vài món đơn giản. Nhờ vậy, tôi có thể chăm sóc sức khỏe và duy trì lối sống lành mạnh." }
+      { tag: "trả lời & lý do 1", text: "Chắc chắn rồi. Người trẻ rất nên học nấu ăn vì đây là một kỹ năng sống thiết yếu." },
+      { tag: "lợi ích 1", text: "Biết nấu ăn thì bạn vừa tự chăm lo được cho mình, vừa nấu được cho những người thân yêu." },
+      { tag: "lợi ích 2", text: "Kỹ năng này đặc biệt hữu ích khi sống tự lập vì bạn không phải phụ thuộc vào đồ ăn mang về suốt ngày." },
+      { tag: "ví dụ & kết quả", text: "Như tôi là sinh viên, biết nấu vài món cơ bản thôi nhưng nhờ vậy tôi tự chăm sóc sức khỏe và giữ được lối sống lành mạnh hơn hẳn." }
     ]
   },
 
