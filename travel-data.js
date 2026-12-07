@@ -17850,477 +17850,515 @@ window.PART1_VIETNAMESE_STORIES = {
   // 20. WALKING
   walking_q1: {
     b1: [
-      { tag: "trả lời & lý do", text: "Có, nhưng không thường xuyên lắm vì tôi khá bận rộn với việc học." },
-      { tag: "ngoại lệ buổi sáng", text: "Tuy nhiên, khi không có tiết học vào buổi sáng, tôi thường đi bộ ở công viên gần nhà." },
-      { tag: "lợi ích", text: "Đó là một cách tập thể dục tốt, và nó giúp tôi cảm thấy thư giãn cũng như tràn đầy năng lượng." }
+      { tag: "trả lời & lý do", text: "Có chứ, nhưng không thường xuyên lắm vì tôi khá bận học." },
+      { tag: "ngoại lệ buổi sáng", text: "Chỉ khi nào buổi sáng không có tiết, tôi mới hay ra công viên gần nhà đi bộ." },
+      { tag: "lợi ích", text: "Đó là cách tập thể dục rất hay, giúp tôi thấy thư giãn và tràn đầy năng lượng." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Có, nhưng không thường xuyên lắm vì tôi thường khá bận rộn với việc học và không có nhiều thời gian rảnh." },
-      { tag: "ngoại lệ buổi sáng", text: "Tuy nhiên, bất cứ khi nào không có tiết học vào buổi sáng, tôi thường đi bộ ở công viên gần nhà như một hình thức tập thể dục." },
-      { tag: "cảm nhận & lợi ích", text: "Tôi thấy đi bộ khá thư giãn, và nó giúp tôi cảm thấy tỉnh táo, tràn đầy năng lượng suốt cả ngày." }
+      { tag: "trả lời & lý do", text: "Có, nhưng cũng không thường xuyên lắm vì bình thường tôi khá bận học, chẳng có nhiều thời gian rảnh." },
+      { tag: "ngoại lệ buổi sáng", text: "Tuy nhiên, cứ hôm nào buổi sáng trống tiết là tôi hay ra công viên gần nhà đi bộ, coi như tập thể dục luôn." },
+      { tag: "cảm nhận & lợi ích", text: "Tôi thấy đi bộ rất thư giãn, giúp tinh thần sảng khoái và có năng lượng suốt cả ngày." }
     ]
   },
   walking_q2: {
     b1: [
-      { tag: "địa điểm", text: "Tôi thường đi bộ ở công viên gần nhà." },
-      { tag: "mô tả", text: "Đó là một công viên rộng với nhiều không gian xanh, nên là nơi rất tuyệt để đi bộ và tập thể dục." },
-      { tag: "thời gian & lý do", text: "Tôi hay đến đó vào sáng sớm, khoảng 6 hoặc 7 giờ sáng vì tôi thích ánh nắng buổi sáng và không khí trong lành." }
+      { tag: "địa điểm", text: "Tôi hay đi bộ ở công viên gần nhà." },
+      { tag: "mô tả", text: "Công viên khá rộng, nhiều cây xanh, nên đi dạo hay tập thể dục ở đó rất thích." },
+      { tag: "thời gian & lý do", text: "Tôi thường ra đó từ sáng sớm, tầm 6–7 giờ vì thích nắng sáng và không khí trong lành." }
     ],
     b2: [
-      { tag: "địa điểm", text: "Tôi thường đi bộ ở công viên trong khu phố của mình." },
-      { tag: "mô tả", text: "Đó là một công viên rất lớn với nhiều không gian xanh, điều này khiến nó trở thành một nơi hoàn hảo để đi bộ và tập thể dục." },
-      { tag: "thời gian & lý do", text: "Tôi thường có xu hướng đến đó vào sáng sớm, tầm 6 hoặc 7 giờ sáng vì tôi rất thích ánh nắng ban mai dịu nhẹ và hít thở không khí trong lành trong lúc đi bộ." },
-      { tag: "cảm nhận", text: "Tôi thấy đó là một cách tuyệt vời để bắt đầu ngày mới." }
+      { tag: "địa điểm", text: "Tôi thường đi bộ ở công viên ngay trong khu mình sống." },
+      { tag: "mô tả", text: "Công viên rất rộng và nhiều mảng xanh, cực kỳ lý tưởng để đi dạo và vận động." },
+      { tag: "thời gian & lý do", text: "Tôi hay ra đó từ sáng sớm, tầm 6 hoặc 7 giờ vì rất mê cảm giác đón nắng mai dịu nhẹ và hít thở bầu không khí trong lành lúc bước đi." },
+      { tag: "cảm nhận", text: "Với tôi, đó là cách quá tuyệt để bắt đầu một ngày mới." }
     ]
   },
   walking_q3: {
     b1: [
-      { tag: "trả lời & lý do 1", text: "Có, tôi nghĩ vậy. Người ngày nay có vẻ đi bộ ít hơn trước đây vì hầu hết mọi người đều có xe máy hoặc ô tô." },
-      { tag: "thói quen di chuyển", text: "Họ thường dùng những phương tiện này thay vì đi bộ, ngay cả cho những quãng đường ngắn." },
-      { tag: "lý do 2 · online", text: "Bên cạnh đó, mọi người có thể dễ dàng mua sắm trực tuyến và đặt đồ ăn mà không cần rời khỏi nhà." },
-      { tag: "kết quả", text: "Kết quả là họ không cần phải đi bộ nhiều như trước nữa." }
+      { tag: "trả lời & lý do 1", text: "Ừ, tôi cũng thấy vậy. Bây giờ mọi người có vẻ đi bộ ít hơn trước vì hầu như ai cũng có xe máy hoặc ô tô." },
+      { tag: "thói quen di chuyển", text: "Mọi người quen lấy xe đi thay vì đi bộ, kể cả những quãng đường rất ngắn." },
+      { tag: "lý do 2 · online", text: "Chưa kể, giờ mua sắm online hay đặt đồ ăn tận nhà quá dễ, chẳng cần ra khỏi cửa." },
+      { tag: "kết quả", text: "Thế nên mọi người cũng không còn cần đi bộ nhiều như trước nữa." }
     ],
     b2: [
-      { tag: "trả lời & lý do 1", text: "Có, tôi nghĩ vậy. Mọi người ngày nay có vẻ đi bộ ít hơn so với trước kia, có lẽ vì đa số đều sở hữu ít nhất một chiếc xe máy hoặc ô tô." },
-      { tag: "thói quen di chuyển", text: "Họ có xu hướng dùng những phương tiện này để đi lại thay vì đi bộ, ngay cả khi di chuyển quãng đường ngắn." },
-      { tag: "lý do 2 · công nghệ", text: "Một lý do khác là cùng với sự phát triển của công nghệ, mọi người có thể dễ dàng mua sắm online hay đặt đồ ăn ngay tại chính ngôi nhà thoải mái của mình." },
-      { tag: "kết quả", text: "Kết quả là họ có ít cơ hội đi bộ hơn trong cuộc sống hằng ngày." }
+      { tag: "trả lời & lý do 1", text: "Đúng là vậy. Giờ mọi người có vẻ đi bộ ít hơn hồi xưa nhiều, có lẽ vì đa số ai cũng có ít nhất một chiếc xe máy hay ô tô." },
+      { tag: "thói quen di chuyển", text: "Mọi người quen đi lại bằng xe cộ thay vì đi bộ, ngay cả khi chỉ đi quãng ngắn." },
+      { tag: "lý do 2 · công nghệ", text: "Một lý do nữa là công nghệ phát triển nên việc mua sắm online hay đặt đồ ăn ngay tại nhà trở nên quá dễ dàng." },
+      { tag: "kết quả", text: "Thành ra trong sinh hoạt hằng ngày, mọi người có ít cơ hội đi bộ hơn hẳn." }
+    ]
+  },
+
+  // 21. YOUR BIGGEST ACHIEVEMENT
+  achievement_q1: {
+    b1: [
+      { tag: "trả lời", text: "Thành tựu lớn nhất của tôi là tốt nghiệp đại học với điểm số tốt." },
+      { tag: "cảm xúc & lý do", text: "Tôi thật sự rất vui và tự hào về bản thân vì mình đã nỗ lực rất nhiều cho tấm bằng này." },
+      { tag: "kỳ vọng", text: "Tôi hy vọng tấm bằng đại học sẽ giúp tôi tìm được một công việc tốt trong tương lai." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tính đến giờ, thành tựu lớn nhất của tôi chắc chắn là tốt nghiệp đại học với thành tích học tập tốt." },
+      { tag: "cảm xúc & lý do", text: "Tôi thấy thật sự hạnh phúc và tự hào vì mọi công sức, cố gắng của mình cuối cùng cũng được đền đáp." },
+      { tag: "kỳ vọng", text: "Tôi hy vọng tấm bằng cử nhân này sẽ mở ra cho mình một công việc lương cao và giúp tôi xây dựng sự nghiệp vững vàng sau này." }
+    ]
+  },
+  achievement_q2: {
+    b1: [
+      { tag: "cảm xúc chính", text: "Lúc đó tôi thấy thật sự rất vui và tự hào về bản thân." },
+      { tag: "nhẹ nhõm", text: "Tôi cũng thở phào nhẹ nhõm vì cuối cùng đã cầm trên tay tấm bằng cử nhân với điểm số đẹp." },
+      { tag: "ý nghĩa", text: "Biết rằng bao nhiêu công sức của mình đã được đền đáp — cảm giác đó thật sự quá tuyệt vời." }
+    ],
+    b2: [
+      { tag: "cảm xúc chính", text: "Lúc đó tôi vừa thấy nhẹ nhõm vừa vô cùng tự hào về chính mình." },
+      { tag: "nhẹ nhõm", text: "Nhẹ nhõm vì sau bao năm đèn sách, cuối cùng tôi cũng hoàn thành chương trình học và tốt nghiệp với kết quả tốt." },
+      { tag: "tự hào & tương lai", text: "Còn tự hào là vì mọi nỗ lực, cố gắng của mình cuối cùng đã ra trái ngọt. Khoảnh khắc đó mang lại cảm giác thành tựu rất lớn và giúp tôi tự tin hơn hẳn vào tương lai phía trước." }
+    ]
+  },
+  achievement_q3: {
+    b1: [
+      { tag: "trả lời", text: "Bố mẹ và bạn bè đã giúp đỡ tôi rất nhiều." },
+      { tag: "sự hỗ trợ", text: "Bố mẹ đã lo toàn bộ học phí suốt bốn năm đại học, còn bạn bè thì luôn kề vai sát cánh mỗi khi tôi gặp khó ở vài môn học." },
+      { tag: "lòng biết ơn", text: "Tôi thật sự vô cùng biết ơn sự ủng hộ của mọi người." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Người góp phần lớn nhất vào thành quả này chắc chắn là bố mẹ và bạn bè tôi." },
+      { tag: "bố mẹ", text: "Bố mẹ luôn ở phía sau ủng hộ và trang trải toàn bộ học phí cho tôi suốt bốn năm đại học." },
+      { tag: "bạn bè & biết ơn", text: "Bạn bè cũng giúp tôi rất nhiều, nhất là những lúc tôi chật vật với mấy môn khó. Tôi thật sự biết ơn tất cả mọi người vì nhờ có sự đồng hành đó mà quãng đời sinh viên của tôi nhẹ nhàng hơn rất nhiều." }
     ]
   },
 
   // 22. SUCCESS
   success_q1: {
     b1: [
-      { tag: "trả lời & thành tựu", text: "Có chứ, chắc chắn rồi. Một trong những thành tựu lớn nhất của tôi là tốt nghiệp đại học với điểm số xuất sắc." },
-      { tag: "nỗ lực học tập", text: "Tôi đã học rất chăm chỉ và luôn cố gắng hết sức để đạt điểm cao." },
-      { tag: "kết quả", text: "Mặc dù đôi lúc cũng khó khăn, tất cả công sức của tôi cuối cùng đã được đền đáp." },
-      { tag: "cảm xúc", text: "Tôi cảm thấy thật sự vui và tự hào về bản thân mình." }
+      { tag: "trả lời & thành tựu", text: "Có chứ, chắc chắn rồi. Một trong những thành tựu lớn nhất của tôi là tốt nghiệp đại học loại xuất sắc." },
+      { tag: "nỗ lực học tập", text: "Tôi đã học rất chăm và luôn cố hết sức để giữ điểm số thật tốt." },
+      { tag: "kết quả", text: "Dù đôi lúc cũng khá khó khăn, nhưng cuối cùng mọi công sức đều được đền đáp." },
+      { tag: "cảm xúc", text: "Lúc đó tôi thấy thật sự hạnh phúc và tự hào về bản thân." }
     ],
     b2: [
-      { tag: "trả lời & thành tựu", text: "Có chứ, chắc chắn rồi. Một trong những thành tựu lớn nhất của tôi tính đến hiện tại là tốt nghiệp đại học với điểm số xuất sắc." },
-      { tag: "nỗ lực học tập", text: "Suốt quãng thời gian học đại học, tôi đã dồn rất nhiều công sức vào việc học và cố gắng hết mình để duy trì thành tích học tập tốt." },
-      { tag: "vượt khó & kết quả", text: "Mặc dù đôi lúc khá đầy thử thách, tất cả sự chăm chỉ của tôi cuối cùng cũng đã được đền đáp." },
-      { tag: "cảm nhận", text: "Tôi cho rằng tốt nghiệp loại xuất sắc là một trong những cột mốc cuộc đời khiến tôi tự hào nhất, và nó mang lại cho tôi một cảm giác thành tựu to lớn." }
+      { tag: "trả lời & thành tựu", text: "Có chứ, chắc chắn rồi. Một trong những thành tựu lớn nhất của tôi đến bây giờ là tốt nghiệp đại học với bảng điểm xuất sắc." },
+      { tag: "nỗ lực học tập", text: "Suốt mấy năm đại học, tôi dồn rất nhiều tâm sức vào việc học và luôn cố gắng hết mình để giữ vững thành tích." },
+      { tag: "vượt khó & kết quả", text: "Dù đôi lúc cũng khá chật vật, thử thách, nhưng cuối cùng mọi nỗ lực của tôi cũng được đền đáp xứng đáng." },
+      { tag: "cảm nhận", text: "Với tôi, tốt nghiệp loại xuất sắc là một trong những cột mốc đáng tự hào nhất trong đời, mang lại cảm giác thành tựu rất lớn." }
     ]
   },
   success_q2: {
     b1: [
-      { tag: "định nghĩa", text: "Tôi nghĩ thành công có ý nghĩa khác nhau với mỗi người, nhưng đối với tôi, thành công nghĩa là đạt được những mục tiêu cá nhân của mình." },
-      { tag: "ví dụ · mục tiêu cấp 3", text: "Chẳng hạn, hồi còn học cấp 3, mục tiêu lớn nhất của tôi là thi đậu kỳ thi tuyển sinh đại học và vào ngôi trường mơ ước." },
-      { tag: "nỗ lực & kết quả", text: "Tôi đã học rất chăm chỉ và cố gắng hết sức để đạt điểm tốt. Dù đôi lúc khó khăn, cuối cùng mọi nỗ lực của tôi cũng được đền đáp." },
-      { tag: "chốt lại", text: "Và với tôi, đó là một trong những thành tựu lớn nhất tính đến nay." }
+      { tag: "định nghĩa", text: "Tôi nghĩ với mỗi người, thành công lại mang một ý nghĩa khác nhau, còn với tôi, thành công là đạt được những mục tiêu cá nhân của mình." },
+      { tag: "ví dụ · mục tiêu cấp 3", text: "Chẳng hạn hồi học cấp 3, mục tiêu lớn nhất của tôi là thi đậu đại học và bước vào ngôi trường mơ ước." },
+      { tag: "nỗ lực & kết quả", text: "Tôi đã học rất chăm và cố hết sức để đạt điểm cao. Dù đôi lúc cũng khó khăn, cuối cùng công sức của tôi vẫn được đền đáp." },
+      { tag: "chốt lại", text: "Và với tôi, đó là một trong những thành tựu lớn nhất tính đến giờ." }
     ],
     b2: [
-      { tag: "định nghĩa", text: "Tôi nghĩ ý nghĩa của sự thành công thay đổi rất nhiều từ người này sang người khác, nhưng với tôi, thành công nghĩa là hoàn thành những mục tiêu mình tự đặt ra." },
-      { tag: "ví dụ · mục tiêu cấp 3", text: "Chẳng hạn, khi còn học trung học phổ thông, mục tiêu lớn nhất của tôi là vượt qua kỳ thi tuyển sinh đại học quốc gia và bước vào trường đại học mơ ước." },
-      { tag: "nỗ lực học tập", text: "Tôi đã dồn nhiều tâm sức cho việc học và cố gắng hết mình để duy trì thành tích học tập tốt." },
-      { tag: "kết quả & chốt", text: "Dù đôi lúc khá thử thách, công sức của tôi cuối cùng đã được đền đáp và tôi đã trúng tuyển vào ngôi trường mơ ước. Tôi xem đó là một trong những thành tựu lớn nhất của mình cho tới nay." }
+      { tag: "định nghĩa", text: "Tôi nghĩ định nghĩa về thành công ở mỗi người mỗi khác, nhưng riêng với tôi, thành công là chinh phục được những mục tiêu mình tự đặt ra." },
+      { tag: "ví dụ · mục tiêu cấp 3", text: "Chẳng hạn hồi cấp 3, mục tiêu lớn nhất của tôi là vượt qua kỳ thi đại học quốc gia và vào được ngôi trường mơ ước." },
+      { tag: "nỗ lực học tập", text: "Tôi đã dồn rất nhiều tâm sức cho việc học và luôn cố hết mình để giữ phong độ học tập thật tốt." },
+      { tag: "kết quả & chốt", text: "Dù đôi lúc cũng đầy áp lực, thử thách, cuối cùng mọi công sức đã được đền đáp và tôi chính thức trúng tuyển trường mơ ước. Đến giờ tôi vẫn xem đó là một trong những thành tựu lớn nhất của mình." }
     ]
   },
   success_q3: {
     b1: [
-      { tag: "trả lời & lý do", text: "Tôi sẽ chọn ông của tôi là người thành công nhất mà tôi biết, vì ông đã đạt được hầu hết các mục tiêu cá nhân của mình." },
-      { tag: "sức khỏe & gia đình", text: "Ông năm nay đã 70 tuổi nhưng vẫn còn khỏe mạnh, và nhiều người con của ông đều có công việc tốt cùng cuộc sống ổn định." },
-      { tag: "cuộc sống hiện tại", text: "Ông không phải lo lắng về tiền bạc và có thể dành thời gian rảnh để làm vườn." },
-      { tag: "kết luận", text: "Tôi nghĩ việc có thể tận hưởng cuộc sống mà không quá nhiều hối tiếc chính là một dạng thành công. Đó là lý do tôi nghĩ ông là một người thành công." }
+      { tag: "trả lời & lý do", text: "Nếu hỏi người thành công nhất tôi biết, chắc chắn là ông tôi vì ông đã đạt được hầu hết các mục tiêu cá nhân của mình." },
+      { tag: "sức khỏe & gia đình", text: "Năm nay ông đã 70 tuổi mà vẫn khỏe mạnh, các con của ông nhiều người đều có công việc tốt và cuộc sống ổn định." },
+      { tag: "cuộc sống hiện tại", text: "Ông không phải lo nghĩ chuyện tiền bạc nữa và có thể thoải mái dành thời gian rảnh để làm vườn." },
+      { tag: "kết luận", text: "Tôi nghĩ sống vui và tận hưởng cuộc đời mà không quá nhiều hối tiếc chính là một dạng thành công. Vì thế tôi thấy ông là một người rất thành công." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Tôi nghĩ người thành công nhất mà tôi biết có lẽ là ông tôi, vì ông đã hoàn thành hầu hết các mục tiêu mà ông tự đặt ra cho bản thân." },
-      { tag: "sức khỏe & gia đình", text: "Hiện ông đã 70 tuổi nhưng vẫn giữ được sức khỏe tốt, và nhiều người con của ông đều thành đạt và có cuộc sống ổn định của riêng mình." },
-      { tag: "cuộc sống hiện tại", text: "Ông không còn phải lo lắng về chuyện tiền bạc nữa và có thể dành thời gian làm điều mình yêu thích, đó là làm vườn." },
-      { tag: "kết luận", text: "Với tôi, có thể tận hưởng cuộc sống mà không mang quá nhiều hối tiếc chính là định nghĩa của thành công. Đó là lý do tôi coi ông là người thành công nhất mà tôi biết." }
+      { tag: "trả lời & lý do", text: "Người thành công nhất tôi biết có lẽ là ông tôi, vì ông đã hoàn thành hầu hết những mục tiêu mình đặt ra trong đời." },
+      { tag: "sức khỏe & gia đình", text: "Giờ ông đã 70 tuổi nhưng sức khỏe vẫn rất tốt, con cái nhiều người thành đạt và đều có cuộc sống ổn định của riêng mình." },
+      { tag: "cuộc sống hiện tại", text: "Ông chẳng còn phải bận tâm chuyện tiền nong nữa mà cứ thong thả dành thời gian làm điều mình thích, đó là chăm vườn." },
+      { tag: "kết luận", text: "Với tôi, tận hưởng cuộc sống trọn vẹn mà không mang nhiều hối tiếc chính là định nghĩa của thành công. Đó là lý do tôi luôn xem ông là người thành công nhất mình từng biết." }
     ]
   },
 
   // 23. COMPETITIONS
   competitions_q1: {
     b1: [
-      { tag: "trả lời", text: "Lần gần nhất tôi tham gia một cuộc thi là khi tôi dự kỳ thi tuyển sinh đại học quốc gia." },
-      { tag: "mức độ cạnh tranh", text: "Kỳ thi đó rất cạnh tranh vì tôi phải thi đấu với hàng triệu học sinh trên khắp cả nước." },
-      { tag: "điểm chuẩn & ngành", text: "Bên cạnh đó, tôi cần khoảng 26 trên 30 điểm để vào được chuyên ngành đã chọn là Sư phạm tiếng Anh." },
-      { tag: "áp lực & nỗ lực", text: "Lúc đó tôi chịu rất nhiều áp lực, nên tôi đã học rất chăm chỉ để chuẩn bị cho kỳ thi." },
-      { tag: "kết quả", text: "May mắn là mọi công sức của tôi cuối cùng đã được đền đáp, và tôi đã vào được trường đại học mơ ước." }
+      { tag: "trả lời", text: "Lần gần nhất tôi tham gia một cuộc thi là kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "mức độ cạnh tranh", text: "Kỳ thi đó cạnh tranh rất gay gắt vì tôi phải đua điểm với hàng triệu học sinh trên cả nước." },
+      { tag: "điểm chuẩn & ngành", text: "Hơn nữa, tôi cần tầm 26 trên 30 điểm mới vào được ngành mình chọn là Sư phạm tiếng Anh." },
+      { tag: "áp lực & nỗ lực", text: "Hồi đó tôi áp lực lắm, nên phải cắm đầu học thật chăm để chuẩn bị cho kỳ thi." },
+      { tag: "kết quả", text: "May mắn là cuối cùng công sức cũng được đền đáp, và tôi đã đậu vào trường đại học mơ ước." }
     ],
     b2: [
-      { tag: "trả lời", text: "Lần gần nhất tôi tham gia một cuộc thi là khi tôi dự kỳ thi tuyển sinh đại học quốc gia." },
-      { tag: "mức độ cạnh tranh", text: "Tôi cho rằng đó là một trong những cuộc thi cạnh tranh khốc liệt nhất tôi từng trải qua vì tôi phải cạnh tranh với hàng triệu thí sinh trên khắp cả nước." },
-      { tag: "điểm chuẩn & ngành", text: "Bên cạnh đó, mức chuẩn để vào chuyên ngành đã chọn của tôi — ngành Sư phạm tiếng Anh — khá cao, rơi vào khoảng 26/30 điểm." },
-      { tag: "áp lực & nỗ lực", text: "Lúc đó tôi chịu rất nhiều áp lực, nên tôi đã dồn rất nhiều tâm sức vào việc học và cố gắng hết mình để ôn thi." },
-      { tag: "kết quả", text: "May mắn thay, tất cả sự chăm chỉ của tôi cuối cùng cũng được đền đáp, và tôi đã trúng tuyển vào trường đại học nguyện vọng 1." }
+      { tag: "trả lời", text: "Lần gần nhất tôi bước vào một cuộc thi là khi tham dự kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "mức độ cạnh tranh", text: "Phải nói đó là một trong những cuộc cạnh tranh khốc liệt nhất tôi từng trải qua vì có đến hàng triệu thí sinh trên khắp cả nước cùng thi." },
+      { tag: "điểm chuẩn & ngành", text: "Chưa kể, điểm chuẩn vào ngành Sư phạm tiếng Anh tôi chọn cũng khá cao, khoảng 26 trên 30 điểm." },
+      { tag: "áp lực & nỗ lực", text: "Thời điểm đó tôi chịu áp lực kinh khủng, nên đã dồn toàn bộ tâm sức vào việc học và cố hết mình để ôn thi." },
+      { tag: "kết quả", text: "May thay, mọi sự chăm chỉ cuối cùng cũng được đền đáp xứng đáng và tôi đã trúng tuyển đại học nguyện vọng 1." }
     ]
   },
   competitions_q2: {
     b1: [
-      { tag: "nội dung", text: "Như tôi đã đề cập trước đó, đó là kỳ thi tuyển sinh đại học quốc gia." },
-      { tag: "cảm xúc & lý do 1", text: "Tôi cảm thấy thật sự căng thẳng vì phải cạnh tranh với rất nhiều học sinh trên khắp cả nước." },
-      { tag: "lý do 2", text: "Bên cạnh đó, tôi cần mức điểm khá cao để vào được ngành học mình đã chọn." },
-      { tag: "nỗ lực & kết quả", text: "Tôi đã phải học rất chăm chỉ để đậu đại học mơ ước. May mắn là cuối cùng mọi công sức đều được đền đáp." }
+      { tag: "nội dung", text: "Như tôi vừa kể ở trên, đó là kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "cảm xúc & lý do 1", text: "Lúc đó tôi thấy căng thẳng thật sự vì phải cạnh tranh với rất nhiều học sinh trên cả nước." },
+      { tag: "lý do 2", text: "Thêm nữa, ngành tôi chọn lại đòi hỏi mức điểm khá cao." },
+      { tag: "nỗ lực & kết quả", text: "Tôi đã phải học rất chăm để đậu đại học mơ ước. May mà cuối cùng công sức cũng được đền đáp." }
     ],
     b2: [
-      { tag: "nội dung", text: "Như tôi đã đề cập trước đó, đó là kỳ thi tuyển sinh đại học quốc gia." },
-      { tag: "cảm xúc & lý do 1", text: "Lúc ấy tôi cảm thấy rất căng thẳng và chịu nhiều áp lực vì phải cạnh tranh với quá nhiều học sinh trên cả nước." },
-      { tag: "lý do 2", text: "Một lý do khác là mức điểm chuẩn để vào chuyên ngành tôi chọn khá cao." },
-      { tag: "nỗ lực & kết quả", text: "Vì vậy, tôi đã phải học cực kỳ chăm chỉ và dồn rất nhiều công sức vào việc học để đậu đại học nguyện vọng 1. May mắn thay, mọi nỗ lực cuối cùng cũng được đền đáp." }
+      { tag: "nội dung", text: "Như tôi đã chia sẻ trước đó, đó chính là kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "cảm xúc & lý do 1", text: "Hồi đó tôi vừa căng thẳng vừa chịu áp lực nặng nề vì phải cạnh tranh với quá đông thí sinh trên khắp cả nước." },
+      { tag: "lý do 2", text: "Một lý do nữa là điểm chuẩn đầu vào ngành tôi chọn khá cao." },
+      { tag: "nỗ lực & kết quả", text: "Bởi vậy tôi phải học cực kỳ chăm chỉ và dồn hết sức vào việc ôn luyện để vào được nguyện vọng 1. May thay, mọi nỗ lực cuối cùng cũng được đền đáp." }
     ]
   },
   competitions_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Các cuộc thi khá phổ biến ở thành phố của tôi, đặc biệt là trong giới học sinh và người trẻ." },
-      { tag: "ví dụ", text: "Chẳng hạn, nhiều trường học trong khu phố tôi tổ chức nhiều loại cuộc thi khác nhau mỗi năm, như các cuộc thi học thuật và thể thao." },
-      { tag: "lý do thu hút", text: "Nhiều người tham gia các cuộc thi này vì họ có thể giành giải thưởng giá trị, thể hiện tài năng và nhận được sự công nhận từ mọi người." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Các cuộc thi khá phổ biến ở thành phố tôi, nhất là với học sinh và người trẻ." },
+      { tag: "ví dụ", text: "Chẳng hạn, năm nào nhiều trường quanh khu tôi ở cũng tổ chức đủ kiểu cuộc thi, từ thi học thuật đến thi thể thao." },
+      { tag: "lý do thu hút", text: "Nhiều người hào hứng tham gia vì vừa có cơ hội rinh giải thưởng giá trị, vừa thể hiện được tài năng và được mọi người công nhận." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Các cuộc thi khá phổ biến ở thành phố của tôi, đặc biệt là giữa học sinh và giới trẻ." },
-      { tag: "ví dụ", text: "Chẳng hạn, hằng năm nhiều trường trong khu phố của tôi tổ chức đa dạng các cuộc thi, trải dài từ những cuộc thi học thuật đến các sự kiện thể thao." },
-      { tag: "lý do thu hút", text: "Những cuộc thi này thường thu hút rất đông thí sinh, có lẽ vì chúng mang lại giải thưởng hấp dẫn và cho mọi người cơ hội thể hiện tài năng cũng như nhận được sự ghi nhận từ người khác." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Ở thành phố tôi, các cuộc thi khá quen thuộc, đặc biệt là trong giới học sinh, sinh viên và người trẻ." },
+      { tag: "ví dụ", text: "Chẳng hạn, hằng năm nhiều trường trong khu tôi ở tổ chức đủ loại cuộc thi, trải dài từ các sân chơi học thuật đến những giải đấu thể thao." },
+      { tag: "lý do thu hút", text: "Những cuộc thi này thường hút rất đông người tham gia, có lẽ vì giải thưởng hấp dẫn và cho mọi người cơ hội tỏa sáng tài năng, nhận được sự ghi nhận từ người khác." }
     ]
   },
 
   // 24. DIFFICULTIES IN LIFE
   difficulties_q1: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Một trong những thử thách lớn nhất cuộc đời tôi là tham dự kỳ thi tuyển sinh đại học quốc gia." },
-      { tag: "khó khăn & áp lực", text: "Tôi phải cạnh tranh với nhiều học sinh cả nước và cần khoảng 26/30 điểm để vào ngành đã chọn. Lúc đó tôi thấy rất căng thẳng và chịu nhiều áp lực." },
-      { tag: "nỗ lực & kết quả", text: "Tuy nhiên, tôi đã học rất chăm chỉ và cố gắng hết sức để ôn thi. May mắn là cuối cùng công sức được đền đáp và tôi đã vào được đại học mơ ước." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Một trong những thử thách lớn nhất đời tôi là kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "khó khăn & áp lực", text: "Tôi phải cạnh tranh với rất nhiều học sinh cả nước và cần khoảng 26/30 điểm để vào ngành đã chọn. Lúc đó tôi căng thẳng và áp lực lắm." },
+      { tag: "nỗ lực & kết quả", text: "Nhưng tôi đã học rất chăm và cố hết sức ôn thi. May mắn là cuối cùng công sức cũng được đền đáp và tôi đậu đại học mơ ước." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Một trong những thử thách lớn nhất tôi từng đối mặt trong đời là tham dự kỳ thi tuyển sinh đại học quốc gia." },
-      { tag: "mức độ cạnh tranh", text: "Đó là một trong những trải nghiệm cạnh tranh nhất tôi từng có vì phải thi đấu với rất nhiều học sinh cả nước, hơn nữa mức điểm chuẩn ngành tôi chọn khá cao, tầm 26/30." },
-      { tag: "cảm xúc & nỗ lực", text: "Lúc đó tôi cảm thấy vô cùng căng thẳng và áp lực. Tuy nhiên, tôi đã dồn rất nhiều nỗ lực cho việc học và cố gắng hết mình để ôn thi." },
-      { tag: "kết quả", text: "May mắn thay, tất cả sự chăm chỉ của tôi cuối cùng đã được đền đáp, và tôi đã trúng tuyển trường đại học nguyện vọng 1." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Một trong những thử thách lớn nhất tôi từng đối mặt là kỳ thi tuyển sinh đại học quốc gia." },
+      { tag: "mức độ cạnh tranh", text: "Đó là một trong những trải nghiệm cạnh tranh khốc liệt nhất tôi từng trải qua vì phải đua với bao nhiêu thí sinh cả nước, mà điểm chuẩn ngành tôi chọn lại khá cao, tầm 26/30." },
+      { tag: "cảm xúc & nỗ lực", text: "Hồi đó tôi căng thẳng và áp lực vô cùng. Tuy vậy, tôi vẫn dồn hết tâm sức cho việc học và nỗ lực hết mình để ôn thi." },
+      { tag: "kết quả", text: "May thay, tất cả sự chăm chỉ cuối cùng cũng được đền đáp và tôi đã trúng tuyển trường đại học nguyện vọng 1." }
     ]
   },
   difficulties_q2: {
     b1: [
-      { tag: "bước 1 & 2", text: "Để vượt qua những khó khăn đó, tôi đặt ra mục tiêu rõ ràng cho bản thân và cố gắng hết sức để đạt được. Tôi dành phần lớn thời gian rảnh để ôn bài và làm đề luyện tập." },
-      { tag: "bước 3 · chia nhỏ", text: "Tôi cũng chia mục tiêu lớn thành các mục tiêu nhỏ hơn và cố gắng chinh phục từng bước một." },
-      { tag: "tác dụng & kết quả", text: "Điều này giúp tôi bớt căng thẳng và giữ vững động lực. May mắn là công sức cuối cùng được đền đáp và tôi đậu đại học mơ ước." }
+      { tag: "bước 1 & 2", text: "Để vượt qua giai đoạn khó khăn đó, tôi đặt mục tiêu thật rõ ràng rồi cố hết sức thực hiện. Hầu như cứ có thời gian rảnh là tôi lại ôn bài và làm đề luyện tập." },
+      { tag: "bước 3 · chia nhỏ", text: "Tôi còn chia mục tiêu lớn thành mấy mục tiêu nhỏ hơn rồi giải quyết từng cái một." },
+      { tag: "tác dụng & kết quả", text: "Cách này giúp tôi đỡ căng thẳng và giữ được động lực. May mà cuối cùng công sức được đền đáp và tôi vào được đại học mơ ước." }
     ],
     b2: [
-      { tag: "bước 1 & 2", text: "Để vượt qua những khó khăn đó, tôi đặt ra những mục tiêu cụ thể cho bản thân và dồn nhiều công sức để hoàn thành. Tôi dành phần lớn thời gian rảnh ôn bài và làm đề luyện thi." },
-      { tag: "bước 3 · chia nhỏ", text: "Bên cạnh đó, tôi cũng chia nhỏ mục tiêu cuối cùng thành các bước nhỏ vừa sức hơn và cố gắng hoàn thành từng bước một." },
-      { tag: "tác dụng & kết quả", text: "Điều này giúp tôi tránh cảm giác quá tải hay kiệt sức. May mắn thay, mọi nỗ lực cuối cùng được đền đáp và tôi đã trúng tuyển nguyện vọng 1." }
+      { tag: "bước 1 & 2", text: "Để vượt qua khó khăn đó, tôi đặt ra những mục tiêu cụ thể và dồn rất nhiều công sức theo đuổi. Tôi dành gần hết thời gian rảnh để ôn bài và giải đề luyện thi." },
+      { tag: "bước 3 · chia nhỏ", text: "Bên cạnh đó, tôi còn chia nhỏ mục tiêu cuối cùng thành từng bước nhỏ vừa sức hơn và hoàn thành lần lượt từng bước." },
+      { tag: "tác dụng & kết quả", text: "Nhờ vậy mà tôi tránh được cảm giác quá tải hay kiệt sức. May thay, mọi nỗ lực cuối cùng cũng được đền đáp và tôi trúng tuyển nguyện vọng 1." }
     ]
   },
   difficulties_q3: {
     b1: [
-      { tag: "trả lời & lý do 1", text: "Tôi thường nhờ một người bạn thân giúp đỡ khi gặp vấn đề. Anh ấy lớn tuổi hơn tôi và có nhiều kinh nghiệm sống hơn, nên có thể cho tôi lời khuyên hữu ích." },
-      { tag: "lý do 2", text: "Anh ấy cũng là một người biết lắng nghe, nên tôi thấy thoải mái khi chia sẻ vấn đề của mình với anh." },
-      { tag: "ví dụ thực tế", text: "Chẳng hạn, từng có lần tôi suýt chia tay bạn gái nên đã hỏi lời khuyên của anh ấy. Anh khuyên tôi bình tĩnh lại và giúp tôi giải quyết vấn đề." },
-      { tag: "kết quả", text: "Nhờ có sự hỗ trợ của anh ấy, chúng tôi đã không chia tay." }
+      { tag: "trả lời & lý do 1", text: "Mỗi khi gặp chuyện, tôi thường tìm một người bạn thân nhờ giúp. Anh ấy lớn tuổi hơn, từng trải hơn nên luôn cho tôi những lời khuyên hữu ích." },
+      { tag: "lý do 2", text: "Anh ấy cũng rất biết lắng nghe, nên tôi thấy thoải mái khi tâm sự mọi chuyện với anh." },
+      { tag: "ví dụ thực tế", text: "Chẳng hạn, có một lần tôi suýt chia tay bạn gái nên đã hỏi ý kiến anh ấy. Anh khuyên tôi bình tĩnh lại và giúp tôi tháo gỡ vấn đề." },
+      { tag: "kết quả", text: "Nhờ có anh giúp đỡ mà hai đứa tôi đã không chia tay." }
     ],
     b2: [
-      { tag: "trả lời & lý do 1", text: "Tôi thường tìm đến một người bạn thân bất cứ khi nào gặp vấn đề. Anh ấy lớn hơn tôi vài tuổi và giàu kinh nghiệm sống hơn, nên có thể cho tôi những lời khuyên hữu ích." },
-      { tag: "lý do 2", text: "Anh ấy cũng là người cực kỳ biết lắng nghe, điều đó cho phép tôi thoải mái chia sẻ suy nghĩ mà không sợ bị phán xét." },
-      { tag: "ví dụ thực tế", text: "Chẳng hạn, từng có lúc tôi suýt chia tay bạn gái và không biết phải làm gì, nên tôi đã tìm đến anh nhờ tư vấn như giải pháp cuối cùng. Anh bảo tôi bình tĩnh, lắng nghe câu chuyện và cho tôi vài lời khuyên rất giá trị." },
-      { tag: "kết quả", text: "Nhờ sự hỗ trợ của anh ấy, tôi đã xoay xở tránh được kịch bản tệ nhất." }
+      { tag: "trả lời & lý do 1", text: "Cứ mỗi khi gặp chuyện là tôi hay tìm đến một người bạn thân. Anh lớn hơn tôi vài tuổi, có nhiều trải nghiệm sống hơn nên luôn đưa ra được những lời khuyên rất hữu ích." },
+      { tag: "lý do 2", text: "Anh cũng là người cực kỳ biết lắng nghe, nên tôi có thể thoải mái trải lòng mà chẳng sợ bị phán xét." },
+      { tag: "ví dụ thực tế", text: "Nhớ có lần tôi suýt chia tay bạn gái, rối bời không biết làm sao nên đành tìm đến anh cầu cứu như giải pháp cuối cùng. Anh bảo tôi bình tĩnh, ngồi nghe hết chuyện rồi cho tôi mấy lời khuyên rất sâu sắc." },
+      { tag: "kết quả", text: "Nhờ có anh ở bên gỡ rối mà tôi đã tránh được kết cục tệ nhất." }
     ]
   },
 
   // 25. HAPPINESS
   happiness_q1: {
     b1: [
-      { tag: "trả lời & lý do", text: "Không hẳn vậy. Tôi thường đặt mục tiêu cao cho bản thân, nên không phải lúc nào cũng dễ để tôi cảm thấy vui." },
-      { tag: "ví dụ", text: "Chẳng hạn, hồi còn học cấp 3, tôi chọn một ngành đại học đòi hỏi mức điểm cao mới vào được, nên lúc đó tôi chịu rất nhiều áp lực." },
-      { tag: "hướng thay đổi", text: "Đó là lý do tôi đang cố gắng trân trọng những gì mình có thay vì lúc nào cũng nghĩ về những điều mình chưa đạt được." }
+      { tag: "trả lời & lý do", text: "Cũng không hẳn đâu. Tôi hay đặt mục tiêu cao cho bản thân nên không phải lúc nào cũng dễ thấy vui." },
+      { tag: "ví dụ", text: "Chẳng hạn hồi cấp 3, tôi chọn một ngành đại học đòi hỏi điểm cao mới đậu được, thành ra lúc đó chịu nhiều áp lực lắm." },
+      { tag: "hướng thay đổi", text: "Bởi vậy giờ tôi đang tập trân trọng những gì mình có thay vì cứ mãi nghĩ về mấy thứ chưa đạt được." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Không hẳn vậy. Tôi khá khắt khe với bản thân và có xu hướng đặt tiêu chuẩn cao cho hầu hết mọi việc mình làm." },
-      { tag: "ví dụ", text: "Chẳng hạn, khi còn học cấp 3, tôi chọn một ngành đại học đòi hỏi điểm đầu vào khá cao, nên thời điểm đó tôi chịu rất nhiều áp lực." },
-      { tag: "phân tích & thay đổi", text: "Tôi nghĩ việc kỳ vọng cao ở bản thân đôi khi khiến tôi khó thấy hài lòng với những gì mình đã đạt được. Vì thế tôi đang học cách trân trọng những gì mình đang có thay vì liên tục tập trung vào điều chưa đạt." }
+      { tag: "trả lời & lý do", text: "Không hẳn đâu. Tôi khá khắt khe với bản thân và hay đặt tiêu chuẩn rất cao cho hầu hết mọi việc mình làm." },
+      { tag: "ví dụ", text: "Chẳng hạn hồi cấp 3, tôi chọn một ngành đại học có điểm đầu vào khá cao nên thời điểm đó áp lực vô cùng." },
+      { tag: "phân tích & thay đổi", text: "Tôi nghĩ việc tự đặt kỳ vọng quá cao đôi khi khiến mình khó thấy hài lòng với những gì đã đạt được. Thế nên giờ tôi đang học cách trân trọng những gì mình đang có thay vì cứ mãi xoáy vào điều chưa làm được." }
     ]
   },
   happiness_q2: {
     b1: [
-      { tag: "trả lời", text: "Tôi thường cảm thấy hạnh phúc khi đạt được những mục tiêu mình tự đặt ra." },
-      { tag: "ví dụ · áp lực", text: "Chẳng hạn, hồi cấp 3 tôi tham gia kỳ thi tuyển sinh đại học quốc gia. Tôi thấy rất căng thẳng vì phải cạnh tranh với nhiều học sinh trên cả nước." },
-      { tag: "nỗ lực & kết quả", text: "Tuy nhiên, tôi đã học rất chăm chỉ và cố gắng hết mình để ôn thi. May mắn là công sức cuối cùng được đền đáp và tôi đã đậu đại học mơ ước." },
-      { tag: "cảm xúc", text: "Lúc đó tôi cảm thấy thật sự hạnh phúc và tự hào về bản thân." }
+      { tag: "trả lời", text: "Tôi thường thấy vui nhất khi đạt được những mục tiêu mình tự đặt ra." },
+      { tag: "ví dụ · áp lực", text: "Chẳng hạn hồi cấp 3, tôi thi tuyển sinh đại học quốc gia. Lúc đó căng thẳng lắm vì phải cạnh tranh với rất nhiều học sinh trên cả nước." },
+      { tag: "nỗ lực & kết quả", text: "Nhưng tôi đã học rất chăm và cố hết sức ôn thi. May mà cuối cùng công sức được đền đáp và tôi đậu vào đại học mơ ước." },
+      { tag: "cảm xúc", text: "Khoảnh khắc đó tôi thấy thật sự hạnh phúc và tự hào về bản thân." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi thường cảm thấy hạnh phúc khi xoay xở đạt được những mục tiêu mình tự đặt ra." },
-      { tag: "ví dụ · áp lực", text: "Chẳng hạn, hồi còn học cấp 3, tôi tham dự kỳ thi tuyển sinh đại học quốc gia. Lúc đó tôi cảm thấy rất căng thẳng và chịu nhiều áp lực vì phải cạnh tranh với quá nhiều học sinh cả nước." },
-      { tag: "nỗ lực & kết quả", text: "Tuy nhiên, tôi đã dồn rất nhiều công sức cho việc học và cố gắng hết mình ôn thi. May mắn thay, nỗ lực cuối cùng cũng được đền đáp và tôi trúng tuyển vào trường đại học nguyện vọng 1." },
-      { tag: "cảm xúc", text: "Điều đó mang lại cho tôi một cảm giác thành tựu to lớn và khiến tôi thật sự vui sướng, tự hào về bản thân." }
+      { tag: "trả lời", text: "Tôi thường cảm thấy hạnh phúc nhất mỗi khi chinh phục được những mục tiêu mình tự đặt ra." },
+      { tag: "ví dụ · áp lực", text: "Chẳng hạn hồi cấp 3, tôi tham dự kỳ thi tuyển sinh đại học quốc gia. Hồi đó tôi vừa căng thẳng vừa áp lực nặng nề vì phải cạnh tranh với quá đông thí sinh cả nước." },
+      { tag: "nỗ lực & kết quả", text: "Tuy vậy, tôi vẫn dồn hết sức vào việc học và cố gắng hết mình ôn luyện. May thay, cuối cùng mọi công sức đã được đền đáp và tôi trúng tuyển trường đại học nguyện vọng 1." },
+      { tag: "cảm xúc", text: "Điều đó mang lại cho tôi cảm giác thành tựu rất lớn, khiến tôi thật sự vỡ òa hạnh phúc và tự hào về chính mình." }
     ]
   },
   happiness_q3: {
     b1: [
-      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ giữ tinh thần tích cực rất quan trọng vì những suy nghĩ tiêu cực có thể khiến chúng ta căng thẳng và mệt mỏi." },
-      { tag: "ví dụ · quá khứ", text: "Chẳng hạn, trước đây tôi thường đặt mục tiêu cao cho bản thân, nên chịu rất nhiều áp lực và thấy khó vui với những gì mình đã đạt được." },
-      { tag: "thay đổi & lợi ích", text: "Tuy nhiên, giờ tôi đã học cách suy nghĩ tích cực và trân trọng những gì mình đang có. Điều này giúp tôi thấy thư giãn hơn và tận hưởng cuộc sống hơn." }
+      { tag: "trả lời & lý do", text: "Chắc chắn rồi. Tôi nghĩ giữ tinh thần tích cực rất quan trọng vì suy nghĩ tiêu cực dễ làm mình căng thẳng, mệt mỏi." },
+      { tag: "ví dụ · quá khứ", text: "Chẳng hạn trước đây tôi hay tự đặt mục tiêu quá cao, nên lúc nào cũng áp lực và khó thấy vui với những gì mình đã đạt được." },
+      { tag: "thay đổi & lợi ích", text: "Nhưng bây giờ tôi đã học cách nghĩ tích cực và trân trọng những gì mình đang có. Nhờ vậy tôi thấy nhẹ nhàng và tận hưởng cuộc sống hơn nhiều." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ việc giữ thái độ tích cực trong cuộc sống thật sự quan trọng vì liên tục tập trung vào điều tiêu cực có thể khiến ta kiệt sức và ảnh hưởng xấu đến sức khỏe tinh thần." },
-      { tag: "ví dụ · quá khứ", text: "Chẳng hạn, trước đây tôi từng khá khắt khe với bản thân và hay đặt tiêu chuẩn cao cho hầu hết mọi thứ mình làm. Kết quả là tôi luôn ở trong trạng thái áp lực và khó thấy hài lòng với những gì mình đạt được." },
-      { tag: "thay đổi & lợi ích", text: "Tuy nhiên, hiện nay tôi đã học cách nghĩ tích cực hơn và trân trọng những gì mình đang có sẵn. Điều này giúp tôi cảm thấy nhẹ nhõm hơn và tận hưởng cuộc sống nhiều hơn." }
+      { tag: "trả lời & lý do", text: "Chắc chắn rồi. Tôi thấy giữ tinh thần tích cực trong cuộc sống cực kỳ quan trọng, vì cứ mãi tập trung vào chuyện tiêu cực rất dễ khiến ta kiệt sức và ảnh hưởng xấu đến sức khỏe tinh thần." },
+      { tag: "ví dụ · quá khứ", text: "Nhớ hồi trước, tôi từng khá khắt khe với bản thân và hay đặt tiêu chuẩn cao cho gần như mọi việc. Thành ra lúc nào tôi cũng ở trong trạng thái áp lực, khó mà hài lòng với những gì mình đạt được." },
+      { tag: "thay đổi & lợi ích", text: "Tuy nhiên, giờ tôi đã học cách suy nghĩ tích cực hơn và biết trân trọng những gì mình đang có. Nhờ đó tôi thấy lòng nhẹ nhõm hơn và tận hưởng cuộc sống trọn vẹn hơn." }
     ]
   },
 
   // 26. YOUR MEMORIES
   memories_q1: {
     b1: [
-      { tag: "trả lời", text: "Kỷ niệm tuổi thơ vui nhất của tôi là chuyến đi sở thú cùng gia đình năm tôi bảy tuổi." },
-      { tag: "trải nghiệm", text: "Đó là một trải nghiệm thật sự thú vị vì tôi có cơ hội nhìn thấy nhiều loài động vật khác nhau như khỉ, hươu cao cổ và voi." },
-      { tag: "điểm đặc biệt", text: "Tôi hiếm khi được thấy những loài vật này ngoài đời thực." },
-      { tag: "thời tiết & cảm nhận", text: "Thời tiết hôm đó khô ráo và có nắng, nên chúng tôi đã có một khoảng thời gian thật sự tuyệt vời ở đó." }
+      { tag: "trả lời", text: "Kỷ niệm tuổi thơ vui nhất của tôi là chuyến đi sở thú cùng cả nhà hồi tôi 7 tuổi." },
+      { tag: "trải nghiệm", text: "Hôm đó thật sự rất thú vị vì tôi được tận mắt nhìn thấy đủ loài động vật như khỉ, hươu cao cổ và voi." },
+      { tag: "điểm đặc biệt", text: "Ngoài đời tôi hiếm khi nào được thấy mấy con vật đó." },
+      { tag: "thời tiết & cảm nhận", text: "Trời hôm ấy lại khô ráo, nắng đẹp nên cả nhà tôi đã có khoảng thời gian thật sự rất vui." }
     ],
     b2: [
-      { tag: "trả lời", text: "Một trong những kỷ niệm tuổi thơ hạnh phúc nhất của tôi là lần tôi đi Thảo Cầm Viên cùng gia đình lúc lên bảy tuổi." },
-      { tag: "trải nghiệm", text: "Đó là một trải nghiệm rất thú vị vì tôi có cơ hội ngắm nhìn nhiều loài động vật khác nhau mà hiếm khi có dịp thấy ngoài đời thực, chẳng hạn như khỉ, hươu cao cổ và voi." },
-      { tag: "thời tiết & cảm nhận", text: "May mắn thay, thời tiết ngày hôm đó khô ráo và nắng đẹp, nên chúng tôi đã có khoảng thời gian thật tuyệt vời khi dạo quanh và ngắm các loài thú. Chúng tôi đã thật sự rất vui ở đó." }
+      { tag: "trả lời", text: "Một trong những kỷ niệm tuổi thơ hạnh phúc nhất của tôi là lần đi Thảo Cầm Viên cùng gia đình hồi lên 7." },
+      { tag: "trải nghiệm", text: "Đó là trải nghiệm cực kỳ thú vị vì tôi được ngắm tận mắt bao nhiêu loài động vật mà ngoài đời hiếm khi có dịp gặp, như khỉ, hươu cao cổ hay voi." },
+      { tag: "thời tiết & cảm nhận", text: "May sao hôm đó trời khô ráo, nắng đẹp nên cả nhà tha hồ dạo quanh ngắm thú. Thật sự hôm đó vui ơi là vui." }
     ]
   },
   memories_q2: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi thường giữ lại những món đồ gợi nhớ về các kỷ niệm đặc biệt." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi vẫn giữ một tấm ảnh chụp cùng gia đình khi chúng tôi đi sở thú ở TP. Hồ Chí Minh. Trong ảnh, gia đình tôi đang đứng cạnh một chú hươu cao cổ." },
-      { tag: "cảm xúc", text: "Mỗi khi nhìn lại tấm ảnh đó, tôi cảm thấy thật sự hạnh phúc vì nó gợi nhắc về khoảng thời gian tuyệt vời tôi đã có bên gia đình." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi hay giữ lại mấy món đồ gắn với kỷ niệm đặc biệt." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi vẫn giữ tấm hình chụp chung với gia đình hồi đi sở thú ở TP. Hồ Chí Minh. Trong ảnh, cả nhà tôi đang đứng ngay cạnh một chú hươu cao cổ." },
+      { tag: "cảm xúc", text: "Cứ mỗi lần nhìn lại tấm ảnh đó, tôi lại thấy ấm áp, vui vẻ vì nhớ về khoảng thời gian tuyệt vời bên gia đình." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi thường lưu giữ những món đồ gợi nhớ kỷ niệm đặc biệt vì chúng mang rất nhiều giá trị tinh thần đối với tôi." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi vẫn giữ một bức ảnh chụp cùng gia đình khi chúng tôi ghé thăm Thảo Cầm Viên ở TP. Hồ Chí Minh. Đó là bức ảnh gia đình tôi đang đứng cạnh một trong những chú hươu cao cổ ở sở thú." },
-      { tag: "cảm xúc", text: "Bất cứ khi nào ngắm lại bức ảnh ấy, tôi đều thấy rất vui vì nó gợi lại những ký ức về trải nghiệm tuyệt vời đó." }
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi rất hay giữ lại những kỷ vật gợi nhớ kỷ niệm đặc biệt vì với tôi chúng mang giá trị tinh thần rất lớn." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi vẫn cất kỹ bức ảnh chụp cùng cả nhà hôm đi Thảo Cầm Viên ở TP. Hồ Chí Minh — bức ảnh cả gia đình đứng cạnh một chú hươu cao cổ trong sở thú." },
+      { tag: "cảm xúc", text: "Cứ hễ ngắm lại bức ảnh ấy là lòng tôi lại rộn ràng niềm vui, bao nhiêu ký ức về chuyến đi tuyệt vời hôm đó lại ùa về." }
     ]
   },
   memories_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ việc nhớ cả những trải nghiệm tốt lẫn xấu từ quá khứ là rất quan trọng." },
-      { tag: "kỷ niệm đẹp", text: "Những kỷ niệm vui có thể giúp chúng ta cảm thấy tích cực hơn và biết trân trọng những gì mình đang có." },
-      { tag: "sai lầm quá khứ", text: "Bên cạnh đó, chúng ta có thể học hỏi từ sai lầm trong quá khứ và tránh lặp lại những sai lầm tương tự trong tương lai." },
-      { tag: "kết luận", text: "Tôi nghĩ cả trải nghiệm tốt lẫn xấu đều giúp chúng ta trở thành những người tốt đẹp hơn." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi nghĩ việc nhớ cả chuyện vui lẫn chuyện buồn trong quá khứ đều rất quan trọng." },
+      { tag: "kỷ niệm đẹp", text: "Kỷ niệm đẹp giúp mình sống tích cực hơn và biết trân trọng những gì đang có." },
+      { tag: "sai lầm quá khứ", text: "Còn từ những sai lầm đã qua, mình rút ra được bài học để sau này không lặp lại nữa." },
+      { tag: "kết luận", text: "Tôi nghĩ cả trải nghiệm tốt lẫn xấu đều giúp chúng ta trưởng thành và trở nên tốt hơn." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ việc ghi nhớ những trải nghiệm quá khứ — dù tốt hay xấu — thật sự rất quan trọng." },
-      { tag: "kỷ niệm đẹp", text: "Khi nhìn lại những kỷ niệm vui vẻ, chúng ta có xu hướng cảm thấy tích cực hơn, và những ký ức này giúp ta trân trọng những gì mình đang có sẵn." },
-      { tag: "sai lầm quá khứ", text: "Mặt khác, ghi nhớ những sai lầm đã qua cho phép chúng ta rút ra bài học và tránh mắc lại chúng trong tương lai." },
-      { tag: "kết luận", text: "Tôi tin rằng cả trải nghiệm tốt lẫn xấu đều đóng vai trò quan trọng trong việc định hình con người chúng ta ngày hôm nay." }
+      { tag: "trả lời", text: "Chắc chắn rồi. Tôi nghĩ việc lưu giữ những trải nghiệm quá khứ — dù vui hay buồn — thật sự rất quan trọng." },
+      { tag: "kỷ niệm đẹp", text: "Mỗi khi nhìn lại những kỷ niệm đẹp, tâm trạng ta thường tích cực hơn và càng biết trân trọng những gì mình đang có." },
+      { tag: "sai lầm quá khứ", text: "Ngược lại, nhớ về những vấp ngã cũ giúp ta rút kinh nghiệm và tránh đi vào vết xe đổ trong tương lai." },
+      { tag: "kết luận", text: "Tôi tin cả trải nghiệm đẹp lẫn chưa đẹp đều góp phần quan trọng tạo nên con người chúng ta hôm nay." }
     ]
   },
 
   // 27. MAKING PLANS
   making_plans_q1: {
     b1: [
-      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi thường đặt mục tiêu cao cho bản thân nên có nhiều điều tôi muốn đạt được. Đó là lý do tôi hay lập kế hoạch chi tiết để đạt mục tiêu." },
-      { tag: "cách làm", text: "Tôi thường chia một mục tiêu lớn thành các mục tiêu nhỏ hơn và cố gắng hoàn thành từng bước một." },
-      { tag: "lợi ích", text: "Điều này giúp tôi cảm thấy bớt căng thẳng và giữ được sự tập trung." }
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi hay đặt mục tiêu cao nên có khá nhiều thứ muốn làm được. Bởi vậy tôi thường lên kế hoạch chi tiết để đạt mục tiêu." },
+      { tag: "cách làm", text: "Tôi hay chia mục tiêu lớn thành những mục tiêu nhỏ hơn rồi giải quyết từng cái một." },
+      { tag: "lợi ích", text: "Làm vậy giúp tôi đỡ căng thẳng hơn và luôn giữ được sự tập trung." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi khá khắt khe với bản thân nên có rất nhiều mục tiêu muốn chinh phục. Vì thế tôi có xu hướng lập kế hoạch chi tiết để giúp mình hoàn thành các mục tiêu tự đặt ra." },
-      { tag: "cách làm", text: "Tôi thường chia nhỏ mỗi mục tiêu lớn thành các bước nhỏ vừa sức hơn và cố gắng hoàn thành từng bước một." },
-      { tag: "lợi ích", text: "Điều này giúp tôi duy trì sự tập trung và động lực mà không cảm thấy quá tải hay kiệt sức." }
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi khá khắt khe với bản thân nên có rất nhiều mục tiêu muốn chinh phục. Bởi vậy tôi hay lên kế hoạch chi tiết để bám sát những gì mình tự đặt ra." },
+      { tag: "cách làm", text: "Tôi thường chia nhỏ từng mục tiêu lớn thành các bước nhỏ vừa sức hơn rồi hoàn thành lần lượt từng bước." },
+      { tag: "lợi ích", text: "Cách này giúp tôi giữ vững sự tập trung và động lực mà không bị quá tải hay kiệt sức." }
     ]
   },
   making_plans_q2: {
     b1: [
-      { tag: "trả lời & bối cảnh", text: "Có, tôi từng làm vậy rồi. Tuần trước, tôi đang dự định đi uống cà phê với bạn bè." },
-      { tag: "sự cố thời tiết", text: "Lúc đó trời đang nắng, nhưng vài phút sau bất ngờ đổ mưa rất to. Tôi không muốn bị ướt nên đã phải hủy kế hoạch với bạn vào phút chót." },
-      { tag: "cảm xúc", text: "Tôi cảm thấy khá thất vọng." }
+      { tag: "trả lời & bối cảnh", text: "Có rồi đấy. Ngay tuần trước thôi, tôi đang định đi uống cà phê với mấy người bạn." },
+      { tag: "sự cố thời tiết", text: "Lúc đó trời vẫn nắng đẹp, thế mà vài phút sau bất ngờ đổ mưa như trút. Ngại bị ướt nên tôi đành hủy hẹn với bạn vào phút chót." },
+      { tag: "cảm xúc", text: "Lúc ấy thấy tiếc và hụt hẫng ghê." }
     ],
     b2: [
-      { tag: "trả lời & bối cảnh", text: "Có, tôi từng gặp rồi. Thực tế là ngay tuần trước thôi, tôi đang dự định ra ngoài uống cà phê với bạn bè." },
-      { tag: "sự cố thời tiết", text: "Lúc ấy trời còn nắng, nhưng chỉ vài phút sau lại đổ cơn mưa rào bất chợt. Tôi không muốn bị mắc mưa và ướt sũng hoàn toàn, nên đành phải hủy kế hoạch với bạn vào phút chót." },
-      { tag: "cảm xúc", text: "Tôi thấy điều đó khá đáng thất vọng vì tôi đã thật sự rất mong chờ được dành thời gian bên họ." }
+      { tag: "trả lời & bối cảnh", text: "Có chứ. Thật ra ngay tuần trước thôi, tôi đã hẹn ra ngoài uống cà phê với nhóm bạn." },
+      { tag: "sự cố thời tiết", text: "Lúc ấy trời còn nắng, vậy mà chỉ vài phút sau lại đổ cơn mưa rào bất chợt. Không muốn bị mắc mưa ướt sũng cả người nên tôi đành phải hủy kèo vào phút chót." },
+      { tag: "cảm xúc", text: "Tôi thấy hụt hẫng lắm vì đã háo hức mong chờ buổi gặp mặt đó từ trước rồi." }
     ]
   },
   making_plans_q3: {
     b1: [
-      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ lập kế hoạch trước rất quan trọng vì nó giúp chúng ta đạt mục tiêu dễ dàng hơn." },
-      { tag: "lợi ích 1", text: "Khi có một kế hoạch rõ ràng, ta biết chính xác mình cần làm gì." },
-      { tag: "lợi ích 2", text: "Chúng ta cũng có thể chia mục tiêu lớn thành các mục tiêu nhỏ hơn và hoàn thành từng bước một." },
-      { tag: "kết quả", text: "Điều này giúp chúng ta giữ tập trung và có động lực mà không cảm thấy quá căng thẳng." }
+      { tag: "trả lời & lý do", text: "Chắc chắn rồi. Tôi nghĩ lên kế hoạch trước rất quan trọng vì nó giúp mình đạt mục tiêu dễ dàng hơn nhiều." },
+      { tag: "lợi ích 1", text: "Khi có kế hoạch rõ ràng, mình biết ngay việc gì cần làm." },
+      { tag: "lợi ích 2", text: "Mình cũng dễ chia mục tiêu lớn thành mấy việc nhỏ rồi hoàn thành từng bước một." },
+      { tag: "kết quả", text: "Nhờ đó mình luôn tập trung và giữ được động lực mà không thấy quá áp lực." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ việc lên kế hoạch trước thật sự rất quan trọng vì nó giúp chúng ta đạt được những mục tiêu tự đặt ra dễ dàng hơn nhiều." },
-      { tag: "lợi ích 1", text: "Khi có kế hoạch chi tiết, ta biết chính xác mình cần phải làm những gì." },
-      { tag: "lợi ích 2", text: "Bên cạnh đó, chúng ta có thể chia nhỏ mục tiêu thành các bước nhỏ vừa sức hơn và cố gắng hoàn thành từng bước một." },
-      { tag: "kết quả", text: "Điều này giúp ta duy trì sự tập trung và động lực mà không cảm thấy quá tải hay kiệt sức." }
+      { tag: "trả lời & lý do", text: "Chắc chắn rồi. Tôi thấy việc chuẩn bị kế hoạch trước cực kỳ quan trọng vì nó giúp ta chinh phục những mục tiêu tự đặt ra nhẹ nhàng hơn nhiều." },
+      { tag: "lợi ích 1", text: "Có kế hoạch chi tiết trong tay, ta biết chính xác mình cần phải làm gì tiếp theo." },
+      { tag: "lợi ích 2", text: "Hơn nữa, ta có thể chia nhỏ mục tiêu thành những bước vừa sức hơn và hoàn thành lần lượt từng bước một." },
+      { tag: "kết quả", text: "Nhờ vậy ta luôn giữ được sự tập trung và động lực mà không bị quá tải hay kiệt sức." }
     ]
   },
 
   // 28. YOUR FRIENDS
   friends_q1: {
     b1: [
-      { tag: "trả lời & lý do 1", text: "Không hẳn vậy. Tôi chỉ có một vài người bạn thân vì tôi thường coi trọng chất lượng hơn số lượng khi nói đến tình bạn." },
-      { tag: "lý do 2", text: "Tôi mất khá nhiều thời gian để tin tưởng ai đó và cảm thấy thoải mái chia sẻ suy nghĩ, cảm xúc với họ." },
-      { tag: "lý do 3", text: "Bên cạnh đó, tôi khá bận rộn với công việc nên không có nhiều thời gian gặp gỡ người mới." }
+      { tag: "trả lời & lý do 1", text: "Không hẳn đâu. Tôi chỉ có vài người bạn thân thôi vì trong tình bạn, tôi coi trọng chất lượng hơn số lượng." },
+      { tag: "lý do 2", text: "Tôi mất khá lâu mới thật sự tin tưởng ai đó và thấy thoải mái chia sẻ suy nghĩ, cảm xúc của mình." },
+      { tag: "lý do 3", text: "Thêm nữa, tôi khá bận việc nên cũng không có nhiều thời gian gặp gỡ, làm quen người mới." }
     ],
     b2: [
-      { tag: "trả lời & lý do 1", text: "Không hẳn vậy. Tôi chỉ có một vòng bạn thân nhỏ vì tôi có xu hướng coi trọng chất lượng hơn số lượng trong tình bạn." },
-      { tag: "lý do 2", text: "Tôi thường mất khá lâu để xây dựng niềm tin và cảm thấy thoải mái khi mở lòng với ai đó." },
-      { tag: "lý do 3 & chốt", text: "Bên cạnh đó, tôi thường bận việc nên không có nhiều thời gian giao lưu. Vì thế tôi hay tập trung duy trì những tình bạn hiện có hơn là mở rộng vòng quan hệ xã hội." }
+      { tag: "trả lời & lý do 1", text: "Không hẳn đâu. Tôi chỉ chơi thân với một nhóm bạn nhỏ thôi vì trong tình bạn, tôi luôn đặt chất lượng lên trên số lượng." },
+      { tag: "lý do 2", text: "Tôi thường cần khá nhiều thời gian mới xây dựng được lòng tin và thấy thoải mái mở lòng với một ai đó." },
+      { tag: "lý do 3 & chốt", text: "Chưa kể bình thường tôi hay bận công việc nên chẳng có mấy thời gian giao lưu. Thế nên tôi thường dành tâm sức giữ gìn những tình bạn sẵn có hơn là cố mở rộng các mối quan hệ xã giao." }
     ]
   },
   friends_q2: {
     b1: [
-      { tag: "trả lời & tần suất", text: "Tôi thường đi chơi cùng bạn bè. Chúng tôi hay đi du lịch chung mỗi năm một lần." },
-      { tag: "địa điểm", text: "Chúng tôi đã đến vài thành phố du lịch nổi tiếng như Đà Lạt, Nha Trang và Vũng Tàu." },
-      { tag: "hoạt động & ý nghĩa", text: "Khi đi du lịch cùng nhau, chúng tôi thường chụp ảnh, thử món ăn địa phương và thăm các địa điểm nổi tiếng. Tôi nghĩ đó là cách tuyệt vời để dành thời gian chất lượng bên nhau." }
+      { tag: "trả lời & tần suất", text: "Tôi hay đi chơi với bạn bè, và mỗi năm cả nhóm lại rủ nhau đi du lịch một lần." },
+      { tag: "địa điểm", text: "Chúng tôi đã đi mấy thành phố du lịch nổi tiếng như Đà Lạt, Nha Trang với Vũng Tàu." },
+      { tag: "hoạt động & ý nghĩa", text: "Mỗi lần đi chung, tụi tôi hay chụp ảnh, ăn đặc sản địa phương và ghé các điểm nổi tiếng. Tôi thấy đó là cách quá tuyệt để có những giây phút thật chất lượng bên nhau." }
     ],
     b2: [
-      { tag: "trả lời & tần suất", text: "Tôi thường đi chơi cùng bạn bè. Chẳng hạn, tôi và nhóm bạn hay đi du lịch cùng nhau mỗi năm một lần." },
-      { tag: "địa điểm", text: "Tính đến nay, chúng tôi đã ghé qua vài điểm đến du lịch nổi tiếng như Đà Lạt, Nha Trang và Vũng Tàu." },
-      { tag: "hoạt động & ý nghĩa", text: "Bất cứ khi nào đi du lịch chung, chúng tôi đều thích làm nhiều hoạt động như chụp ảnh, thưởng thức món địa phương và tham quan các điểm nổi tiếng. Đó là cách tuyệt vời để dành thời gian chất lượng bên nhau và tạo nên những kỷ niệm đẹp." }
+      { tag: "trả lời & tần suất", text: "Tôi hay tụ tập đi chơi với bạn bè, điển hình là năm nào cả nhóm cũng làm một chuyến du lịch cùng nhau." },
+      { tag: "địa điểm", text: "Tính đến giờ, tụi tôi đã đi qua mấy điểm du lịch nổi tiếng như Đà Lạt, Nha Trang và Vũng Tàu." },
+      { tag: "hoạt động & ý nghĩa", text: "Cứ mỗi lần đi chung là cả nhóm lại tham gia đủ hoạt động, từ chụp ảnh, thưởng thức đặc sản địa phương đến tham quan các điểm nổi tiếng. Với tôi, đó là cách tuyệt vời để tận hưởng thời gian bên nhau và lưu giữ thật nhiều kỷ niệm đẹp." }
     ]
   },
   friends_q3: {
     b1: [
-      { tag: "trả lời", text: "Tôi nghĩ một người bạn tốt nên là người biết lắng nghe và là người chúng ta có thể tin tưởng." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi có một người bạn thân lớn tuổi hơn và nhiều kinh nghiệm sống hơn. Từng có lần tôi suýt chia tay bạn gái và không biết làm sao, nên tôi đã hỏi lời khuyên của anh ấy." },
-      { tag: "kết quả", text: "Anh bảo tôi bình tĩnh, lắng nghe câu chuyện và cho tôi vài lời khuyên hữu ích. Nhờ sự hỗ trợ của anh ấy, chúng tôi đã không chia tay. Vì thế tôi nghĩ anh ấy là một người bạn thật sự tốt." }
+      { tag: "trả lời", text: "Tôi nghĩ một người bạn tốt cần biết lắng nghe và là người mình có thể tin tưởng." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có một người bạn thân lớn tuổi hơn và nhiều kinh nghiệm sống hơn. Có lần tôi suýt chia tay bạn gái, bối rối không biết làm sao nên đã hỏi lời khuyên của anh." },
+      { tag: "kết quả", text: "Anh bảo tôi bình tĩnh, lắng nghe hết câu chuyện rồi cho tôi lời khuyên rất hữu ích. Nhờ anh mà hai đứa tôi không chia tay. Vì thế tôi luôn thấy anh là một người bạn cực kỳ tốt." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi nghĩ một người bạn tốt nên biết lắng nghe và là người đáng tin cậy để bạn có thể tìm đến bất cứ khi nào gặp vấn đề." },
-      { tag: "ví dụ", text: "Chẳng hạn, tôi có một người bạn thân lớn hơn vài tuổi, giàu kinh nghiệm sống và rất biết lắng nghe. Từng có lúc tôi suýt chia tay bạn gái và không biết phải làm gì, nên tôi đã tìm đến anh nhờ tư vấn như cứu cánh cuối cùng." },
-      { tag: "kết quả", text: "Anh khuyên tôi bình tĩnh lại, lắng nghe câu chuyện và cho tôi vài lời khuyên quý giá. Nhờ sự hỗ trợ của anh ấy, tôi đã xoay xở tránh được kịch bản tệ nhất." }
+      { tag: "trả lời", text: "Tôi nghĩ một người bạn tốt trước hết phải biết lắng nghe và đủ đáng tin cậy để mình có thể tìm đến bất cứ khi nào gặp chuyện." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có một anh bạn thân lớn hơn vài tuổi, vừa từng trải vừa rất biết lắng nghe. Nhớ có lần tôi suýt chia tay bạn gái, bế tắc không biết làm gì nên đành tìm đến anh cầu cứu như giải pháp cuối cùng." },
+      { tag: "kết quả", text: "Anh khuyên tôi bình tĩnh lại, kiên nhẫn lắng nghe rồi cho tôi những lời khuyên vô cùng quý giá. Nhờ có anh gỡ rối mà tôi đã tránh được kết cục tệ nhất." }
     ]
   },
 
   // 29. YOUR NEIGHBORS
   neighbors_q1: {
     b1: [
-      { tag: "trả lời", text: "Tôi biết một vài người hàng xóm, nhưng không thân lắm." },
-      { tag: "lý do 1", text: "Mặc dù sống khá gần nhau, tôi thường bận rộn với công việc và không dành nhiều thời gian ở nhà." },
-      { tag: "lý do 2 & hệ quả", text: "Khi về đến nhà, tôi thường thấy mệt và chỉ muốn nghỉ ngơi một chút. Vì vậy tôi hiếm khi có dịp giao lưu với hàng xóm." }
+      { tag: "trả lời", text: "Tôi cũng biết vài người hàng xóm, nhưng không thân lắm." },
+      { tag: "lý do 1", text: "Dù ở khá gần nhau nhưng tôi hay bận công việc nên chẳng ở nhà được bao nhiêu." },
+      { tag: "lý do 2 & hệ quả", text: "Mỗi lúc về tới nhà là người đã mệt rã rời, chỉ muốn nghỉ ngơi thôi. Thành ra tôi hiếm khi có dịp trò chuyện, giao lưu với hàng xóm." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi cho rằng mình biết vài người hàng xóm, nhưng không thật sự rõ lắm." },
-      { tag: "lý do 1", text: "Mặc dù nhà ở khá sát nhau, tôi thường bận làm việc và dành phần lớn thời gian ở bên ngoài." },
-      { tag: "lý do 2 & hệ quả", text: "Đến lúc tôi về tới nhà thì đã thấy mệt và chỉ muốn nghỉ ngơi. Đó là lý do tôi hiếm khi có dịp tương tác với hàng xóm." }
+      { tag: "trả lời", text: "Thật ra tôi cũng biết mặt vài người hàng xóm, nhưng không thân thiết gì mấy." },
+      { tag: "lý do 1", text: "Dù nhà ở sát vách nhau nhưng tôi thường bận việc, hầu hết thời gian đều ở bên ngoài." },
+      { tag: "lý do 2 & hệ quả", text: "Đến lúc về tới nhà thì tôi đã mệt lử, chỉ muốn nghỉ ngơi một chút. Bởi vậy tôi hiếm khi có dịp tương tác với hàng xóm." }
     ]
   },
   neighbors_q2: {
     b1: [
-      { tag: "trả lời", text: "Tôi hiếm khi nói chuyện với hàng xóm vì tôi khá bận rộn với công việc. Tuy nhiên, tôi đã giúp họ vài lần." },
-      { tag: "ví dụ", text: "Chẳng hạn, từng có lần một người hàng xóm quên mang quần áo vào nhà trước khi trời đổ mưa." },
-      { tag: "hành động", text: "Tôi đã giúp họ thu quần áo vào để đồ không bị ướt." }
+      { tag: "trả lời", text: "Tôi hiếm khi nói chuyện với hàng xóm vì khá bận việc, nhưng cũng từng giúp họ vài lần." },
+      { tag: "ví dụ", text: "Chẳng hạn, có lần một nhà hàng xóm quên thu quần áo trước lúc trời đổ mưa." },
+      { tag: "hành động", text: "Tôi thấy vậy nên chạy qua thu đồ vào giúp họ để quần áo khỏi bị ướt." }
     ],
     b2: [
-      { tag: "trả lời", text: "Tôi hiếm có dịp nói chuyện với hàng xóm vì thường bận làm việc và dành phần lớn thời gian ở ngoài. Tuy nhiên, tôi cũng đã giúp họ vài lần." },
-      { tag: "ví dụ", text: "Chẳng hạn, từng có lần một người hàng xóm vắng nhà và quên mang đồ phơi vào trước lúc trời mưa." },
-      { tag: "hành động", text: "Tôi để ý thấy nên đã mang quần áo của họ vào trong nhà để chúng không bị ướt." }
+      { tag: "trả lời", text: "Tôi ít có dịp trò chuyện với hàng xóm vì bận việc và đa phần thời gian đều ở ngoài. Dù vậy, tôi cũng từng giúp họ vài lần rồi." },
+      { tag: "ví dụ", text: "Nhớ có lần một người hàng xóm đi vắng mà quên cất đồ phơi trước khi trời đổ mưa." },
+      { tag: "hành động", text: "Tôi để ý thấy nên đã nhanh tay mang quần áo vào trong giúp họ để khỏi bị ướt." }
     ]
   },
   neighbors_q3: {
     b1: [
-      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ có mối quan hệ tốt với hàng xóm rất quan trọng vì họ có thể giúp đỡ khi ta gặp vấn đề." },
-      { tag: "ví dụ", text: "Chẳng hạn, từng có lần tôi đi vắng và quên mang quần áo vào nhà. Trời bất ngờ đổ mưa, nhưng may mắn là một người hàng xóm đã giúp tôi thu quần áo vào để không bị ướt." },
-      { tag: "cảm xúc", text: "Tôi cảm thấy thật sự biết ơn sự giúp đỡ của họ." }
+      { tag: "trả lời & lý do", text: "Chắc chắn rồi. Tôi nghĩ giữ mối quan hệ tốt với hàng xóm rất quan trọng vì những lúc gặp chuyện họ có thể giúp đỡ mình." },
+      { tag: "ví dụ", text: "Chẳng hạn, có lần tôi đi vắng mà quên cất quần áo. Trời bất ngờ đổ mưa, may sao có một người hàng xóm tốt bụng thu vào giúp để đồ không bị ướt." },
+      { tag: "cảm xúc", text: "Lúc đó tôi thấy thật sự biết ơn họ lắm." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ duy trì mối quan hệ tốt với hàng xóm thật sự rất quan trọng vì họ có thể giúp chúng ta bất cứ khi nào gặp sự cố." },
-      { tag: "ví dụ", text: "Chẳng hạn, từng có lần tôi vắng nhà và quên mang đồ phơi vào. Trời bất chợt đổ mưa, nhưng may mắn thay, một người hàng xóm đã để ý thấy và mang quần áo của tôi vào trong để khỏi bị ướt." },
-      { tag: "cảm xúc", text: "Tôi cảm thấy vô cùng biết ơn nghĩa cử tử tế nhỏ bé đó." }
+      { tag: "trả lời & lý do", text: "Chắc chắn rồi. Tôi nghĩ duy trì tình làng nghĩa xóm tốt đẹp rất quan trọng vì hàng xóm là người ở gần nhất, có thể hỗ trợ mình bất cứ khi nào gặp sự cố." },
+      { tag: "ví dụ", text: "Chẳng hạn, có lần tôi ra ngoài mà quên thu đồ phơi. Trời bỗng đổ mưa bất chợt, nhưng may thay có một người hàng xóm để ý thấy nên đã cất quần áo vào giúp tôi khỏi bị ướt." },
+      { tag: "cảm xúc", text: "Hành động tuy nhỏ thôi nhưng làm tôi cảm kích và biết ơn vô cùng." }
     ]
   },
 
   // 30. YOUR NEIGHBORHOOD
   neighborhood_q1: {
     b1: [
-      { tag: "tổng quan & hàng xóm", text: "Khu phố tôi khá an toàn và tiện lợi. Hầu hết hàng xóm đều thân thiện và hay giúp đỡ." },
-      { tag: "tiện ích", text: "Gần nhà tôi cũng có nhiều cửa hàng tiện lợi, nhà hàng, phòng gym và công viên." },
-      { tag: "lợi ích & chốt", text: "Vì vậy, tôi có thể dễ dàng mua đồ ăn, tập thể dục hay đi bộ mà không cần đi xa. Tôi nghĩ đây là một nơi rất tốt để sống." }
+      { tag: "tổng quan & hàng xóm", text: "Khu tôi ở khá an toàn và tiện lợi, hàng xóm xung quanh đa số đều thân thiện, hay giúp đỡ nhau." },
+      { tag: "tiện ích", text: "Gần nhà tôi cũng có đủ cửa hàng tiện lợi, quán ăn, phòng gym với cả công viên." },
+      { tag: "lợi ích & chốt", text: "Bởi vậy tôi mua đồ ăn, tập thể dục hay đi dạo đều rất dễ mà chẳng cần đi đâu xa. Tôi thấy đây là nơi sống rất dễ chịu." }
     ],
     b2: [
-      { tag: "tổng quan & hàng xóm", text: "Theo tôi thì khu phố mình khá an toàn và tiện lợi. Phần lớn hàng xóm thân thiện và hay hỗ trợ, điều đó khiến tôi cảm thấy thoải mái và yên tâm." },
-      { tag: "tiện ích", text: "Một điều nữa tôi thích là có rất nhiều tiện ích hữu dụng trong tầm đi bộ như cửa hàng tiện lợi, quán ăn và công viên công cộng." },
-      { tag: "lợi ích & chốt", text: "Điều này giúp cuộc sống hằng ngày của tôi dễ dàng hơn nhiều vì có thể mua thực phẩm, ghé ăn nhanh hay đi dạo mà không phải đi xa. Tôi thấy đây là một nơi đáng sống." }
+      { tag: "tổng quan & hàng xóm", text: "Khu tôi ở nói chung khá an toàn và tiện lợi. Hầu hết hàng xóm đều thân thiện, nhiệt tình hỗ trợ nên tôi luôn thấy thoải mái và yên tâm." },
+      { tag: "tiện ích", text: "Một điểm nữa tôi rất ưng là quanh đây có đủ tiện ích hữu dụng chỉ cách vài bước đi bộ, từ cửa hàng tiện lợi, quán ăn đến công viên công cộng." },
+      { tag: "lợi ích & chốt", text: "Nhờ vậy sinh hoạt hằng ngày của tôi nhẹ nhàng hơn hẳn — muốn mua thực phẩm, ghé ăn vội hay ra công viên đi dạo đều không phải đi xa. Thật sự là một nơi rất đáng sống." }
     ]
   },
   neighborhood_q2: {
     b1: [
-      { tag: "điểm thích nhất", text: "Điều tôi thích nhất ở khu phố mình là có nhiều tiện ích hữu dụng gần nhà như cửa hàng tiện lợi, nhà hàng, phòng gym và công viên." },
-      { tag: "lợi ích", text: "Tôi có thể dễ dàng mua đồ ăn, tập thể dục hay đi bộ mà không cần đi xa." },
-      { tag: "liên hệ bản thân", text: "Điều này thật sự rất tiện cho tôi vì tôi khá bận rộn với công việc." }
+      { tag: "điểm thích nhất", text: "Điều tôi thích nhất ở khu mình sống là gần nhà có đầy đủ tiện ích như cửa hàng tiện lợi, quán ăn, phòng gym và công viên." },
+      { tag: "lợi ích", text: "Tôi cứ bước ra là mua được đồ ăn, đi tập hay đi bộ mà chẳng cần đi xa." },
+      { tag: "liên hệ bản thân", text: "Với người khá bận việc như tôi thì điều này thật sự quá tiện." }
     ],
     b2: [
-      { tag: "điểm thích nhất", text: "Điều tôi thích nhất về khu phố mình là có rất nhiều tiện ích hữu dụng trong khoảng cách đi bộ như cửa hàng tiện lợi, nhà hàng, phòng gym và công viên công cộng." },
-      { tag: "lợi ích", text: "Điều này giúp sinh hoạt hằng ngày của tôi nhẹ nhàng hơn nhiều vì có thể dễ dàng mua thực phẩm, ăn nhanh, tập gym hay đi dạo mà không cần đi xa." },
-      { tag: "liên hệ bản thân", text: "Tôi thấy khía cạnh này cực kỳ tiện lợi vì tôi thường khá bận rộn với công việc." }
+      { tag: "điểm thích nhất", text: "Điều tôi ưng nhất về khu phố mình là có rất nhiều tiện ích ngay trong tầm đi bộ, như cửa hàng tiện lợi, quán ăn, phòng gym và công viên công cộng." },
+      { tag: "lợi ích", text: "Nhờ đó cuộc sống hằng ngày của tôi đỡ vất vả hơn nhiều vì dễ dàng đi mua thực phẩm, ghé ăn nhanh, tập gym hay đi bộ mà không cần di chuyển xa." },
+      { tag: "liên hệ bản thân", text: "Điểm này cực kỳ tiện lợi, nhất là vì bình thường tôi khá bận rộn với công việc." }
     ]
   },
   neighborhood_q3: {
     b1: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Khu phố tôi đã trở nên hiện đại hơn trong những năm gần đây." },
-      { tag: "quá khứ vs hiện tại", text: "Trước đây có nhiều cây xanh và ít tòa nhà cao tầng hơn. Tuy nhiên, nay đã có nhiều cửa hàng, trung tâm thương mại, khách sạn và nhà hàng." },
-      { tag: "2 mặt", text: "Khu vực trở nên nhộn nhịp và tiện lợi hơn, nhưng cũng có nhiều xe cộ hơn, đặc biệt là vào giờ cao điểm." }
+      { tag: "trả lời", text: "Có chứ, thay đổi rõ luôn. Mấy năm gần đây khu tôi sống hiện đại hơn nhiều." },
+      { tag: "quá khứ vs hiện tại", text: "Hồi trước ở đây nhiều cây cối và ít nhà cao tầng hơn, còn bây giờ thì mọc lên đủ cửa hàng, trung tâm thương mại, khách sạn với nhà hàng." },
+      { tag: "2 mặt", text: "Khu phố nhộn nhịp và tiện lợi hơn hẳn, nhưng xe cộ cũng đông đúc hơn, nhất là vào giờ cao điểm." }
     ],
     b2: [
-      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Khu phố tôi đã trở nên hiện đại hơn nhiều trong suốt vài năm qua." },
-      { tag: "quá khứ", text: "Trước đây có nhiều mảng xanh và ít tòa nhà cao tầng hơn, nên khu vực yên tĩnh hơn nhiều." },
-      { tag: "hiện tại & nhược điểm", text: "Tuy nhiên, nay có rất nhiều tiện ích như cửa hàng tiện lợi, trung tâm thương mại, khách sạn và nhà hàng, khiến nơi đây sôi động và tiện lợi hơn. Nhược điểm duy nhất là giao thông đông đúc hơn hẳn, nhất là vào giờ cao điểm." }
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Trong vài năm trở lại đây, khu tôi sống trở nên hiện đại hơn rất nhiều." },
+      { tag: "quá khứ", text: "Ngày trước quanh đây nhiều mảng xanh và ít chung cư cao tầng hơn, nên không gian cũng yên tĩnh hơn hẳn." },
+      { tag: "hiện tại & nhược điểm", text: "Nhưng giờ thì tiện ích đủ đầy từ cửa hàng tiện lợi, trung tâm thương mại đến khách sạn, nhà hàng, khiến cả khu sống động và tiện nghi hơn nhiều. Điểm trừ duy nhất là đường sá đông xe hơn hẳn, đặc biệt vào giờ cao điểm." }
     ]
   },
 
   // 31. PARTIES
   parties_q1: {
     b1: [
-      { tag: "trả lời & lý do", text: "Không hẳn vậy. Tôi thường không thích đi tiệc vì tôi không thích những nơi đông đúc. Bị vây quanh bởi quá nhiều người khiến tôi thấy mệt mỏi và không thoải mái." },
-      { tag: "ngoại lệ", text: "Tuy nhiên, nếu không có quá nhiều người và phần lớn là bạn bè tôi, tôi lại thật sự thích dành thời gian bên họ." }
+      { tag: "trả lời & lý do", text: "Không hẳn đâu. Tôi ít khi thích đi tiệc vì vốn không ưa chỗ đông đúc. Ở giữa quá nhiều người khiến tôi thấy mệt mỏi và không thoải mái chút nào." },
+      { tag: "ngoại lệ", text: "Tuy nhiên, nếu buổi gặp không quá đông và đa phần là bạn bè quen thì tôi lại rất thích ở bên mọi người." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Không hẳn vậy. Đa phần tôi không thích đi tiệc vì tôi không phải người mê những nơi đông đúc. Thật lòng mà nói, ở giữa quá nhiều người thường khiến tôi cảm thấy kiệt sức về tinh thần." },
-      { tag: "ngoại lệ & cảm nhận", text: "Tuy nhiên, nếu đó là một buổi tụ tập nhỏ và hầu hết mọi người đều là bạn mình thì tôi thật sự thích dành thời gian cùng họ. Tôi thấy thoải mái và tự nhiên hơn nhiều khi ở cạnh những người mình quen thân." }
+      { tag: "trả lời & lý do", text: "Không hẳn đâu. Đa phần tôi không mặn mà chuyện đi tiệc lắm vì chẳng hợp mấy chỗ đông đúc. Nói thật là cứ ở giữa đám đông quá nhiều người là đầu óc tôi hay thấy kiệt sức." },
+      { tag: "ngoại lệ & cảm nhận", text: "Nhưng nếu chỉ là buổi tụ tập nhỏ với đa số là bạn bè mình thì tôi lại rất thích. Ở cạnh những người mình quen thân, tôi luôn thấy thoải mái và tự nhiên hơn nhiều." }
     ]
   },
   parties_q2: {
     b1: [
-      { tag: "bối cảnh", text: "Bữa tiệc gần nhất tôi đi là tiệc sinh nhật bạn thân vào tuần trước. Cậu ấy tổ chức tại nhà cùng vài người bạn thân." },
-      { tag: "hoạt động", text: "Chúng tôi hát bài Chúc mừng sinh nhật, thưởng thức vài món ăn ngon, trò chuyện và chơi vài trò chơi cùng nhau." },
-      { tag: "cảm nhận", text: "Chúng tôi đã có một khoảng thời gian thật sự tuyệt vời." }
+      { tag: "bối cảnh", text: "Bữa tiệc gần nhất tôi đi là sinh nhật đứa bạn thân tuần trước. Cậu ấy tổ chức ngay tại nhà cùng vài người bạn thân." },
+      { tag: "hoạt động", text: "Tụi tôi hát chúc mừng sinh nhật, ăn mấy món ngon, trò chuyện rôm rả rồi chơi vài trò chơi cùng nhau." },
+      { tag: "cảm nhận", text: "Hôm đó cả nhóm đã có khoảng thời gian thật sự rất vui." }
     ],
     b2: [
-      { tag: "bối cảnh", text: "Bữa tiệc gần nhất tôi tham dự là tiệc sinh nhật của một người bạn thân tuần trước. Buổi tiệc được tổ chức tại nhà cậu ấy cùng một nhóm bạn thân nhỏ." },
-      { tag: "không khí & hoạt động", text: "Bữa tiệc cực kỳ vui. Chúng tôi hát chúc mừng sinh nhật, thưởng thức đồ ăn ngon, tán gẫu và chơi vài trò chơi cùng nhau." },
-      { tag: "cảm nhận", text: "Đó thật sự là một trải nghiệm tuyệt vời." }
+      { tag: "bối cảnh", text: "Bữa tiệc gần nhất tôi dự là tiệc sinh nhật của một người bạn thân tuần trước, tổ chức ấm cúng tại nhà cậu ấy cùng nhóm bạn thân nhỏ." },
+      { tag: "không khí & hoạt động", text: "Bữa tiệc hôm đó vui hết nấc luôn. Cả nhóm hát chúc mừng sinh nhật, thưởng thức đồ ăn ngon, tán gẫu đủ chuyện rồi chơi vài trò chơi cùng nhau." },
+      { tag: "cảm nhận", text: "Thật sự là một kỷ niệm quá tuyệt vời." }
     ]
   },
   parties_q3: {
     b1: [
-      { tag: "trả lời & lý do", text: "Tôi thích các buổi tụ tập nhỏ hơn vì tôi không thích những nơi đông đúc. Bị vây quanh bởi quá nhiều người khiến tôi mệt mỏi và không thoải mái." },
-      { tag: "mặt tích cực", text: "Tuy nhiên, tôi rất thích tụ tập nhỏ với bạn thân vì tôi cảm thấy thoải mái hơn nhiều bên những người mình quen rõ." }
+      { tag: "trả lời & lý do", text: "Tôi thích mấy buổi tụ tập nhỏ hơn vì không ưa chỗ đông đúc. Ở giữa quá nhiều người khiến tôi thấy mệt và ngột ngạt." },
+      { tag: "mặt tích cực", text: "Còn tụ tập nhỏ với nhóm bạn thân thì tôi rất thích vì thấy thoải mái hơn nhiều khi ở cạnh những người mình quen rõ." }
     ],
     b2: [
-      { tag: "trả lời & lý do", text: "Tôi chắc chắn thích các buổi tụ tập nhỏ hơn vì tôi không thích chỗ đông đúc. Ở giữa quá nhiều người thường khiến tôi thấy kiệt sức tinh thần." },
-      { tag: "đối chiếu", text: "Mặt khác, tôi rất thích tụ tập nhỏ cùng vòng bạn bè của mình vì tôi cảm thấy thoải mái và nhẹ nhõm hơn nhiều khi ở bên những người mình quen thân." }
+      { tag: "trả lời & lý do", text: "Tôi chắc chắn chọn những buổi tụ tập nhỏ vì không thích chỗ quá đông đúc. Ở giữa quá nhiều người thường khiến tinh thần tôi nhanh kiệt sức." },
+      { tag: "đối chiếu", text: "Ngược lại, tôi rất mê những buổi gặp gỡ nhỏ cùng nhóm bạn thân vì ở bên những người hiểu rõ mình luôn mang lại cảm giác thoải mái, nhẹ nhõm hơn hẳn." }
     ]
   },
 
   // 32. TEAMWORK
   teamwork_q1: {
     b1: [
-      { tag: "trả lời & làm một mình", text: "Tôi nghĩ còn tùy vào việc tôi đang làm. Tôi thường thích làm một mình vì có thể làm theo cách riêng và theo nhịp độ của mình." },
-      { tag: "làm nhóm", text: "Tuy nhiên, nếu có một dự án lớn thì tôi nghĩ làm việc nhóm sẽ tốt hơn. Chúng tôi có thể chia dự án thành các việc nhỏ và mỗi thành viên phụ trách một việc." },
-      { tag: "lợi ích", text: "Làm như vậy chúng tôi có thể hoàn thành dự án nhanh hơn." }
+      { tag: "trả lời & làm một mình", text: "Còn tùy vào việc tôi đang làm nữa. Thường thì tôi thích làm một mình vì được làm theo cách riêng và đúng nhịp độ của mình." },
+      { tag: "làm nhóm", text: "Nhưng nếu gặp dự án lớn thì làm nhóm sẽ ổn hơn, vì cả nhóm có thể chia nhỏ đầu việc ra để mỗi người phụ trách một phần." },
+      { tag: "lợi ích", text: "Làm như vậy sẽ xong dự án nhanh hơn nhiều." }
     ],
     b2: [
-      { tag: "trả lời & làm một mình", text: "Theo tôi thì còn tùy vào việc tôi đang làm. Đa phần tôi thích làm một mình vì có thể làm theo cách riêng và đúng nhịp độ của mình mà không bị ai quấy rầy." },
-      { tag: "làm nhóm", text: "Tuy nhiên, nếu đang làm một dự án lớn thì làm việc nhóm sẽ hiệu quả hơn, vì chúng tôi có thể chia nhỏ dự án thành các đầu việc vừa sức hơn và phân công cho từng thành viên." },
-      { tag: "lợi ích", text: "Bằng cách đó, chúng tôi giảm bớt khối lượng công việc cho mỗi người và hoàn thành dự án hiệu quả hơn." }
+      { tag: "trả lời & làm một mình", text: "Còn tùy xem tôi đang làm việc gì. Đa phần tôi thích làm độc lập vì có thể xoay xở theo cách riêng, đúng nhịp độ của mình mà không sợ ai làm phiền." },
+      { tag: "làm nhóm", text: "Tuy nhiên, với những dự án lớn thì làm việc nhóm sẽ hiệu quả hơn nhiều, vì mình có thể chia nhỏ dự án thành các đầu việc vừa sức rồi phân công cho từng thành viên." },
+      { tag: "lợi ích", text: "Nhờ vậy khối lượng việc của mỗi người nhẹ đi hẳn mà cả nhóm lại hoàn thành dự án năng suất hơn." }
     ]
   },
   teamwork_q2: {
     b1: [
-      { tag: "vấn đề 1", text: "Tôi nghĩ vấn đề phổ biến nhất là mọi người có những ý kiến và cách làm khác nhau. Kết quả là họ khó đồng ý với nhau." },
-      { tag: "vấn đề 2", text: "Một vấn đề nữa là vài thành viên không nghiêm túc với trách nhiệm của mình, nên người khác phải làm thay phần việc cho họ." },
-      { tag: "hệ quả", text: "Điều này có thể khiến các thành viên khác bực bội và làm giảm năng suất của nhóm." }
+      { tag: "vấn đề 1", text: "Tôi thấy rắc rối hay gặp nhất là mỗi người một ý kiến, một cách làm khác nhau nên rất khó đi đến thống nhất." },
+      { tag: "vấn đề 2", text: "Một chuyện nữa là có vài thành viên không làm tròn trách nhiệm của mình, khiến người khác phải gánh thay phần việc của họ." },
+      { tag: "hệ quả", text: "Điều đó dễ làm các thành viên khác bực bội và kéo giảm năng suất cả nhóm." }
     ],
     b2: [
-      { tag: "vấn đề 1", text: "Tôi nghĩ vấn đề phổ biến nhất là mọi người thường có quan điểm và cách làm khác nhau, dẫn đến rất khó đạt được sự thống nhất." },
-      { tag: "vấn đề 2", text: "Một vấn đề khác là vài thành viên không nghiêm túc với trách nhiệm của họ, nên người khác rốt cuộc phải làm thay phần việc của họ." },
-      { tag: "hệ quả", text: "Điều này có thể khiến những người làm việc chăm chỉ cảm thấy ức chế và ảnh hưởng tiêu cực đến hiệu suất chung của cả nhóm." }
+      { tag: "vấn đề 1", text: "Tôi nghĩ vấn đề phổ biến nhất là mọi người thường bất đồng quan điểm và khác cách làm, nên rất khó tìm được tiếng nói chung." },
+      { tag: "vấn đề 2", text: "Thêm nữa là đôi khi có vài người không coi trọng trách nhiệm của mình, thành ra người khác cuối cùng phải ôm luôn phần việc của họ." },
+      { tag: "hệ quả", text: "Chuyện đó dễ khiến những người làm việc chăm chỉ thấy ức chế và làm ảnh hưởng xấu đến hiệu quả chung của cả nhóm." }
     ]
   },
   teamwork_q3: {
     b1: [
-      { tag: "trả lời", text: "Tôi nghĩ một thành viên nhóm tốt nên có trách nhiệm và sẵn sàng lắng nghe người khác." },
-      { tag: "phẩm chất 1", text: "Họ nên hoàn thành nhiệm vụ đúng hạn để các thành viên khác không phải làm thay phần việc của họ." },
-      { tag: "phẩm chất 2", text: "Bên cạnh đó, họ nên lắng nghe và tôn trọng ý kiến của người khác vì điều này giúp cả nhóm phối hợp ăn ý cùng nhau." }
+      { tag: "trả lời", text: "Tôi nghĩ một thành viên nhóm tốt cần có trách nhiệm và sẵn sàng lắng nghe người khác." },
+      { tag: "phẩm chất 1", text: "Họ nên hoàn thành phần việc của mình đúng hạn để đồng đội không phải làm thay." },
+      { tag: "phẩm chất 2", text: "Bên cạnh đó, biết lắng nghe và tôn trọng ý kiến của nhau cũng rất quan trọng để cả nhóm phối hợp ăn ý." }
     ],
     b2: [
-      { tag: "trả lời", text: "Theo ý kiến của tôi, một thành viên nhóm tốt nên có trách nhiệm và sẵn lòng lắng nghe ý kiến của người khác." },
-      { tag: "phẩm chất 1", text: "Thứ nhất, họ nên nghiêm túc với trách nhiệm của mình và hoàn thành đúng hạn các việc được giao để đồng đội không phải gánh thay." },
-      { tag: "phẩm chất 2", text: "Bên cạnh đó, họ nên tôn trọng những cách làm khác nhau thay vì lúc nào cũng muốn làm theo ý riêng của mình." }
+      { tag: "trả lời", text: "Theo tôi, một thành viên nhóm tốt trước hết phải có trách nhiệm và sẵn lòng lắng nghe ý kiến của mọi người." },
+      { tag: "phẩm chất 1", text: "Đầu tiên là phải nghiêm túc với trách nhiệm của mình, hoàn thành đúng hạn các đầu việc được giao để người khác không phải gánh thay." },
+      { tag: "phẩm chất 2", text: "Ngoài ra, họ cũng cần tôn trọng những cách làm khác nhau thay vì lúc nào cũng khăng khăng muốn làm theo ý riêng." }
     ]
   }
 };
