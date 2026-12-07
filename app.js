@@ -3719,7 +3719,7 @@
                     : [];
               const formattedModelAnswer = String((levelData && levelData.modelAnswer) || "").replace(
                 /<span\s+class="p1-reused"\s+data-p1-ref="([^"]+)"/g,
-                '<sub class="p1-ref" aria-hidden="true">$1</sub><span class="p1-reused" data-p1-ref="$1"'
+                '<sup class="p1-ref" aria-hidden="true">$1</sup><span class="p1-reused" data-p1-ref="$1"'
               );
 
               return `

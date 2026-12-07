@@ -1148,12 +1148,14 @@ button, input, select, textarea {
 
 .sample-answer-blockquote .p1-ref {
   font-family: var(--font-mono, monospace);
-  font-size: 10.5px;
+  font-size: 9px;
   font-weight: 700;
   color: #2563EB;
-  vertical-align: sub;
+  vertical-align: super;
+  position: relative;
+  top: -0.15em;
   line-height: 0;
-  margin-right: 2px;
+  margin-right: 1.5px;
   user-select: none;
 }
 
