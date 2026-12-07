@@ -2099,7 +2099,7 @@ window.SPEAKING_TOPICS = [
   // ==========================================================================
   {
     id: "topic-ai-tools",
-    number: "05",
+    number: "07",
     title: "AI tools",
     titleVi: "Công cụ AI & Ứng dụng trí tuệ nhân tạo",
     description:
@@ -2621,7 +2621,7 @@ window.SPEAKING_TOPICS = [
   // ==========================================================================
   {
     id: "topic-mobile-phones",
-    number: "06",
+    number: "08",
     title: "Mobile phones",
     titleVi: "Điện thoại di động & Thói quen sử dụng",
     description:
@@ -3143,7 +3143,7 @@ window.SPEAKING_TOPICS = [
   // ==========================================================================
   {
     id: "topic-email",
-    number: "07",
+    number: "09",
     title: "Email",
     titleVi: "Thư điện tử & Giao tiếp trực tuyến",
     description:
@@ -3665,7 +3665,7 @@ window.SPEAKING_TOPICS = [
   // ==========================================================================
   {
     id: "topic-advertising",
-    number: "08",
+    number: "11",
     title: "Advertising",
     titleVi: "Quảng cáo & Thói quen mua sắm",
     description:
@@ -4187,7 +4187,7 @@ window.SPEAKING_TOPICS = [
   // ==========================================================================
   {
     id: "topic-biggest-achievement",
-    number: "09",
+    number: "21",
     title: "Your biggest achievement",
     titleVi: "Thành tựu lớn nhất của bản thân",
     description:
@@ -4709,7 +4709,7 @@ window.SPEAKING_TOPICS = [
   // ==========================================================================
   {
     id: "topic-success",
-    number: "10",
+    number: "22",
     title: "Success",
     titleVi: "Sự thành công",
     description: "Luyện 3 câu hỏi về trải nghiệm thành công, định nghĩa sự thành công và người thành công nhất bạn biết.",
@@ -4745,7 +4745,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-colors",
-    number: "11",
+    number: "33",
     title: "Colors",
     titleVi: "Màu sắc",
     description: "Luyện 3 câu hỏi về màu sắc yêu thích, màu không thích và tác động của màu sắc đến tâm trạng.",
@@ -5299,7 +5299,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-numbers",
-    number: "13",
+    number: "40",
     title: "Numbers",
     titleVi: "Những con số",
     description: "Luyện 3 câu hỏi về khả năng ghi nhớ số, con số may mắn và việc sử dụng con số hằng ngày.",
@@ -5335,7 +5335,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-inventions",
-    number: "14",
+    number: "10",
     title: "Inventions",
     titleVi: "Những phát minh",
     description: "Luyện 3 câu hỏi về phát minh điện thoại di động, tác động đến cuộc sống và ý tưởng phát minh của bạn.",
@@ -5853,7 +5853,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-fashion",
-    number: "15",
+    number: "13",
     title: "Fashion",
     titleVi: "Thời trang",
     description: "Luyện 3 câu hỏi về thương hiệu quần áo thường mặc, xu hướng thời trang và vai trò với người trẻ.",
@@ -6371,7 +6371,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-competitions",
-    number: "16",
+    number: "23",
     title: "Competitions",
     titleVi: "Các cuộc thi",
     description: "Luyện 3 câu hỏi về cuộc thi gần nhất bạn tham gia, cảm xúc khi thi và mức độ phổ biến ở địa phương.",
@@ -6407,7 +6407,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-happiness",
-    number: "17",
+    number: "25",
     title: "Happiness",
     titleVi: "Hạnh phúc & Tinh thần tích cực",
     description: "Luyện 3 câu hỏi về sự vui vẻ trong cuộc sống, điều làm bạn hạnh phúc và tầm quan trọng của thái độ tích cực.",
@@ -6443,7 +6443,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-foreign-languages",
-    number: "18",
+    number: "39",
     title: "Foreign languages",
     titleVi: "Ngoại ngữ",
     description: "Luyện 3 câu hỏi về ngoại ngữ bạn biết nói, động lực học ngoại ngữ và ngôn ngữ muốn học trong tương lai.",
@@ -6479,7 +6479,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-breakfast",
-    number: "19",
+    number: "17",
     title: "Breakfast",
     titleVi: "Bữa sáng",
     description: "Luyện 3 câu hỏi về món ăn sáng quen thuộc, ăn ở nhà hay bên ngoài và tầm quan trọng của bữa sáng.",
@@ -6997,7 +6997,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-home-decoration",
-    number: "20",
+    number: "34",
     title: "Home decoration",
     titleVi: "Trang trí nhà cửa & Phòng ở",
     description: "Luyện 3 câu hỏi về cách trang trí phòng, màu sắc yêu thích khi trang trí nhà và màu phổ biến ở nước bạn.",
@@ -7033,7 +7033,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-zoos",
-    number: "21",
+    number: "06",
     title: "Zoos",
     titleVi: "Sở thú",
     description: "Luyện 3 câu hỏi về lần gần nhất đi sở thú, loài vật yêu thích và lợi ích của sở thú đối với trẻ em.",
@@ -7551,7 +7551,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-walking",
-    number: "22",
+    number: "20",
     title: "Walking",
     titleVi: "Đi bộ",
     description: "Luyện 3 câu hỏi về thói quen đi bộ, địa điểm thích đi bộ và xu hướng đi bộ ít hơn hiện nay.",
@@ -7587,7 +7587,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-bags",
-    number: "23",
+    number: "15",
     title: "Bags",
     titleVi: "Túi xách & Túi tái sử dụng",
     description: "Luyện 3 câu hỏi về loại túi mang hằng ngày, thói quen dùng túi ni-lông và sử dụng túi tái sử dụng.",
@@ -8105,7 +8105,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-farming-in-vietnam",
-    number: "24",
+    number: "38",
     title: "Farming in Vietnam",
     titleVi: "Nông nghiệp ở Việt Nam",
     description: "Luyện 3 câu hỏi về vai trò của nông nghiệp, trải nghiệm làm nông và sự quan tâm của giới trẻ hiện nay.",
@@ -8141,7 +8141,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-clothes",
-    number: "25",
+    number: "14",
     title: "Clothes",
     titleVi: "Quần áo & Trang phục",
     description: "Luyện 3 câu hỏi về màu sắc trang phục yêu thích, quần áo mặc hằng ngày và mối liên hệ với tính cách.",
@@ -8659,7 +8659,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-saving-money",
-    number: "26",
+    number: "16",
     title: "Saving money",
     titleVi: "Tiết kiệm tiền",
     description: "Luyện 3 câu hỏi về thói quen tiết kiệm tiền hồi nhỏ, mục đích tiết kiệm và giáo dục trẻ em tiết kiệm.",
@@ -9177,7 +9177,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-difficulties-in-life",
-    number: "27",
+    number: "24",
     title: "Difficulties in life",
     titleVi: "Khó khăn trong cuộc sống",
     description: "Luyện 3 câu hỏi về khó khăn lớn từng trải qua, cách vượt qua và người bạn thường tìm đến nhờ giúp đỡ.",
@@ -9213,7 +9213,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-making-plans",
-    number: "28",
+    number: "27",
     title: "Making plans",
     titleVi: "Lập kế hoạch",
     description: "Luyện 3 câu hỏi về thói quen lập kế hoạch hằng ngày, việc thay đổi kế hoạch phút chót và ích lợi của việc chuẩn bị trước.",
@@ -9249,7 +9249,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-outdoor-activities",
-    number: "29",
+    number: "05",
     title: "Outdoor activities",
     titleVi: "Hoạt động ngoài trời",
     description: "Luyện 3 câu hỏi về các hoạt động ngoài trời yêu thích, chơi một mình hay cùng mọi người và tần suất tham gia.",
@@ -9803,7 +9803,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-cartoons",
-    number: "31",
+    number: "35",
     title: "Cartoons",
     titleVi: "Phim hoạt hình",
     description: "Luyện 3 câu hỏi về thói quen xem hoạt hình, thể loại yêu thích và cảm giác khi xem hoạt hình.",
@@ -9839,7 +9839,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-your-neighbors",
-    number: "32",
+    number: "29",
     title: "Your neighbors",
     titleVi: "Hàng xóm của bạn",
     description: "Luyện 3 câu hỏi về mức độ quen biết hàng xóm, tần suất trò chuyện/giúp đỡ và tầm quan trọng của tình làng nghĩa xóm.",
@@ -9875,7 +9875,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-teamwork",
-    number: "33",
+    number: "32",
     title: "Teamwork",
     titleVi: "Làm việc nhóm",
     description: "Luyện 3 câu hỏi về làm việc độc lập hay theo nhóm, khó khăn khi làm nhóm và tố chất của một thành viên tốt.",
@@ -9911,7 +9911,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-balanced-diet",
-    number: "34",
+    number: "18",
     title: "A balanced diet",
     titleVi: "Chế độ ăn cân bằng",
     description: "Luyện 3 câu hỏi về chế độ ăn hằng ngày và việc duy trì ăn uống lành mạnh của giới trẻ hiện nay.",
@@ -10429,7 +10429,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-parties",
-    number: "35",
+    number: "31",
     title: "Parties",
     titleVi: "Các bữa tiệc",
     description: "Luyện 3 câu hỏi về sở thích đi tiệc, bữa tiệc gần nhất bạn tham dự và tiệc lớn hay buổi tụ tập nhỏ.",
@@ -10465,7 +10465,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-recycling",
-    number: "36",
+    number: "37",
     title: "Recycling",
     titleVi: "Tái chế rác thải",
     description: "Luyện 3 câu hỏi về thói quen tái chế hằng ngày, các vật dụng thường tái chế và cách khuyến khích mọi người tái chế.",
@@ -10501,7 +10501,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-your-friends",
-    number: "37",
+    number: "28",
     title: "Your friends",
     titleVi: "Bạn bè của bạn",
     description: "Luyện 3 câu hỏi về những người bạn thân, hoạt động thường làm cùng nhau và phẩm chất của một người bạn tốt.",
@@ -10537,7 +10537,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-your-memories",
-    number: "38",
+    number: "26",
     title: "Your memories",
     titleVi: "Kỷ niệm của bạn",
     description: "Luyện 3 câu hỏi về ký ức tuổi thơ vui nhất, thói quen lưu giữ kỷ vật và ý nghĩa của việc nhớ về quá khứ.",
@@ -10573,7 +10573,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-public-places",
-    number: "39",
+    number: "36",
     title: "Public places",
     titleVi: "Địa điểm công cộng",
     description: "Luyện 3 câu hỏi về nơi công cộng bạn hay đến, nơi bạn tránh đến và một trải nghiệm đáng nhớ.",
@@ -10609,7 +10609,7 @@ window.SPEAKING_TOPICS = [
 
   {
     id: "topic-cooking",
-    number: "40",
+    number: "19",
     title: "Cooking",
     titleVi: "Nấu ăn",
     description: "Luyện 3 câu hỏi về thói quen nấu ăn ở nhà, món ăn nấu ngon nhất và việc người trẻ nên học nấu ăn.",
@@ -12851,4 +12851,9 @@ window.PART1_LEVEL_PITFALLS = {
       if (q.levels.b2 && Array.isArray(entry.b2)) q.levels.b2.pitfalls = entry.b2;
     });
   });
+})();
+
+(function sortPart1TopicsByNumber() {
+  if (!Array.isArray(window.SPEAKING_TOPICS)) return;
+  window.SPEAKING_TOPICS.sort((a, b) => Number(a.number) - Number(b.number));
 })();

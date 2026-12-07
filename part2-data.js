@@ -2630,33 +2630,33 @@ window.SPEAKING_PART2_TOPICS = [
           },
           {
             topicId: "topic-fashion",
-            number: "15",
+            number: "13",
             title: "Fashion",
             note: "well-known brands"
           },
           {
-            topicId: "topic-breakfast",
-            number: "19",
-            title: "Breakfast",
-            note: "hectic schedule"
-          },
-          {
-            topicId: "topic-bags",
-            number: "23",
-            title: "Bags",
-            note: "shopping mall, local market"
-          },
-          {
             topicId: "topic-clothes",
-            number: "25",
+            number: "14",
             title: "Clothes",
             note: "feel comfortable"
           },
           {
+            topicId: "topic-bags",
+            number: "15",
+            title: "Bags",
+            note: "shopping mall, local market"
+          },
+          {
             topicId: "topic-saving-money",
-            number: "26",
+            number: "16",
             title: "Saving money",
             note: "save money, smartphone"
+          },
+          {
+            topicId: "topic-breakfast",
+            number: "17",
+            title: "Breakfast",
+            note: "hectic schedule"
           },
           {
             topicId: "topic-travelling",
@@ -2716,20 +2716,20 @@ window.SPEAKING_PART2_TOPICS = [
                 note: "shopping online, more convenient, anytime and anywhere, without leaving my house, save a lot of time and effort, save money, compare prices, discount codes"
               },
               {
-                topicId: "topic-bags",
-                number: "23",
-                title: "Bags",
-                note: "shopping mall, local market"
-              },
-              {
                 topicId: "topic-clothes",
-                number: "25",
+                number: "14",
                 title: "Clothes",
                 note: "feel comfortable"
               },
               {
+                topicId: "topic-bags",
+                number: "15",
+                title: "Bags",
+                note: "shopping mall, local market"
+              },
+              {
                 topicId: "topic-saving-money",
-                number: "26",
+                number: "16",
                 title: "Saving money",
                 note: "save money"
               }
@@ -2782,7 +2782,7 @@ window.SPEAKING_PART2_TOPICS = [
               "Số nhiều: Nhớ phát âm âm cuối /s/, /z/ ở 'prices', 'codes', 'products', 'markets'."
             ],
             modelAnswer:
-              "The situation here is that I'm considering the best place to go shopping. If I were in this situation, I think I would choose to shop online. I believe it's the best option because of the following reasons.<br><br>First of all, <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> is <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">more convenient</span>. I can shop <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">anytime and anywhere</span> <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">without leaving my house</span>. This helps me <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">save a lot of time and effort</span>.<br><br>Another reason is that <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> helps me <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping, 26. Saving money\">save money</span>. I can easily <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">compare prices</span> and use <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">discount codes</span> to <strong>buy products at lower prices</strong>.<br><br>Regarding the other two options, although shopping at a <span class=\"p1-reused\" title=\"Speaking Part 1 · 23. Bags\">shopping mall</span> is a good option, products there are often <strong>quite expensive</strong>. As for shopping at a <span class=\"p1-reused\" title=\"Speaking Part 1 · 23. Bags\">local market</span>, I don't think it's a good idea because local markets are often <strong>crowded, hot and noisy</strong>. I don't <span class=\"p1-reused\" title=\"Speaking Part 1 · 25. Clothes\">feel comfortable</span> shopping there.<br><br>In conclusion, I believe shopping online is <strong>the most suitable option</strong> in this situation.",
+              "The situation here is that I'm considering the best place to go shopping. If I were in this situation, I think I would choose to shop online. I believe it's the best option because of the following reasons.<br><br>First of all, <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> is <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">more convenient</span>. I can shop <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">anytime and anywhere</span> <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">without leaving my house</span>. This helps me <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">save a lot of time and effort</span>.<br><br>Another reason is that <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> helps me <span class=\"p1-reused\" data-p1-ref=\"16\" title=\"Speaking Part 1 · 16. Saving money, 12. Shopping\">save money</span>. I can easily <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">compare prices</span> and use <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">discount codes</span> to <strong>buy products at lower prices</strong>.<br><br>Regarding the other two options, although shopping at a <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">shopping mall</span> is a good option, products there are often <strong>quite expensive</strong>. As for shopping at a <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">local market</span>, I don't think it's a good idea because local markets are often <strong>crowded, hot and noisy</strong>. I don't <span class=\"p1-reused\" data-p1-ref=\"14\" title=\"Speaking Part 1 · 14. Clothes\">feel comfortable</span> shopping there.<br><br>In conclusion, I believe shopping online is <strong>the most suitable option</strong> in this situation.",
             vocab: [
               {
                 word: "buy products at lower prices",
@@ -2852,27 +2852,27 @@ window.SPEAKING_PART2_TOPICS = [
               },
               {
                 topicId: "topic-fashion",
-                number: "15",
+                number: "13",
                 title: "Fashion",
                 note: "well-known brands"
               },
               {
-                topicId: "topic-breakfast",
-                number: "19",
-                title: "Breakfast",
-                note: "hectic schedule"
-              },
-              {
                 topicId: "topic-bags",
-                number: "23",
+                number: "15",
                 title: "Bags",
                 note: "shopping mall, local market"
               },
               {
                 topicId: "topic-saving-money",
-                number: "26",
+                number: "16",
                 title: "Saving money",
                 note: "save money, smartphone"
+              },
+              {
+                topicId: "topic-breakfast",
+                number: "17",
+                title: "Breakfast",
+                note: "hectic schedule"
               },
               {
                 topicId: "topic-travelling",
@@ -2901,7 +2901,7 @@ window.SPEAKING_PART2_TOPICS = [
               "Mệnh đề quan hệ: Dùng ', which makes + O + adj' để nối hệ quả cho cả vế trước (', which makes the shopping experience less enjoyable')."
             ],
             modelAnswer:
-              "The situation here is that I'm considering the best place to go shopping. If I were in this situation, I think I would choose to shop online. I believe it's the best option because of the following reasons.<br><br>First of all, <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> is much <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">more convenient</span>. I can shop <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">anytime and anywhere</span> <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">without having to travel to physical stores</span>. For example, I can simply use my <span class=\"p1-reused\" title=\"Speaking Part 1 · 26. Saving money\">smartphone</span> to order whatever I need <strong>from the comfort of my own home</strong>. This <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">saves me a lot of time and effort</span>, especially when I have a <span class=\"p1-reused\" title=\"Speaking Part 1 · 19. Breakfast\">hectic schedule</span>.<br><br>Another reason is that <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> helps me <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping, 26. Saving money\">save money</span>. I can easily <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">compare prices across different stores</span> and <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">take advantage of discounts</span> or <strong>special offers</strong> to <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">get better deals</span>. This allows me to <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">manage my budget</span> <strong>more effectively</strong>.<br><br>Regarding the other two options, although shopping at a <span class=\"p1-reused\" title=\"Speaking Part 1 · 23. Bags\">shopping mall</span> is <strong>worth considering</strong>, products there <strong>tend to be quite expensive</strong>, especially those from <span class=\"p1-reused\" title=\"Speaking Part 1 · 15. Fashion\">well-known brands</span>. As for shopping at a <span class=\"p1-reused\" title=\"Speaking Part 1 · 23. Bags\">local market</span>, I don't think it's a good idea because local markets can be quite <strong>crowded, hot and noisy</strong>, which makes the <strong>shopping experience</strong> less <span class=\"p1-reused\" title=\"Speaking Part 1 · 01. Travelling\">enjoyable</span>.<br><br>In conclusion, I believe shopping online is <strong>the most suitable option</strong> in this situation.",
+              "The situation here is that I'm considering the best place to go shopping. If I were in this situation, I think I would choose to shop online. I believe it's the best option because of the following reasons.<br><br>First of all, <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> is much <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">more convenient</span>. I can shop <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">anytime and anywhere</span> <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">without having to travel to physical stores</span>. For example, I can simply use my <span class=\"p1-reused\" data-p1-ref=\"16\" title=\"Speaking Part 1 · 16. Saving money\">smartphone</span> to order whatever I need <strong>from the comfort of my own home</strong>. This <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">saves me a lot of time and effort</span>, especially when I have a <span class=\"p1-reused\" data-p1-ref=\"17\" title=\"Speaking Part 1 · 17. Breakfast\">hectic schedule</span>.<br><br>Another reason is that <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> helps me <span class=\"p1-reused\" data-p1-ref=\"16\" title=\"Speaking Part 1 · 16. Saving money, 12. Shopping\">save money</span>. I can easily <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">compare prices across different stores</span> and <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">take advantage of discounts</span> or <strong>special offers</strong> to <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">get better deals</span>. This allows me to <span class=\"p1-reused\" data-p1-ref=\"12\" title=\"Speaking Part 1 · 12. Shopping\">manage my budget</span> <strong>more effectively</strong>.<br><br>Regarding the other two options, although shopping at a <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">shopping mall</span> is <strong>worth considering</strong>, products there <strong>tend to be quite expensive</strong>, especially those from <span class=\"p1-reused\" data-p1-ref=\"13\" title=\"Speaking Part 1 · 13. Fashion\">well-known brands</span>. As for shopping at a <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">local market</span>, I don't think it's a good idea because local markets can be quite <strong>crowded, hot and noisy</strong>, which makes the <strong>shopping experience</strong> less <span class=\"p1-reused\" data-p1-ref=\"01\" title=\"Speaking Part 1 · 01. Travelling\">enjoyable</span>.<br><br>In conclusion, I believe shopping online is <strong>the most suitable option</strong> in this situation.",
             vocab: [
               {
                 word: "from the comfort of my own home",

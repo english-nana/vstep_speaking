@@ -3717,8 +3717,9 @@
                   : Array.isArray(question.part1Links)
                     ? question.part1Links
                     : [];
-              const hasP1ReusedMarkup = Boolean(
-                levelData && typeof levelData.modelAnswer === "string" && levelData.modelAnswer.includes("p1-reused")
+              const formattedModelAnswer = String((levelData && levelData.modelAnswer) || "").replace(
+                /<span\s+class="p1-reused"\s+data-p1-ref="([^"]+)"/g,
+                '<sub class="p1-ref" aria-hidden="true">$1</sub><span class="p1-reused" data-p1-ref="$1"'
               );
 
               return `
@@ -3746,15 +3747,13 @@
                 ${activePart1Links
                   .map(
                     link => `
-                  <button
-                    type="button"
-                    class="p2-part1-tag-btn"
-                    data-open-topic="${escapeHtml(link.topicId)}"
-                    title="${escapeHtml(link.note ? `Part 1 · ${link.number}. ${link.title}: ${link.note}` : `Mở chủ đề Part 1 · ${link.number}. ${link.title}`)}"
+                  <span
+                    class="p2-part1-tag-pill"
+                    title="${escapeHtml(link.note ? `Part 1 · ${link.number}. ${link.title}: ${link.note}` : `Part 1 · ${link.number}. ${link.title}`)}"
                   >
                     <span class="p2-part1-tag-num">${escapeHtml(link.number)}</span>
                     <span>${escapeHtml(link.title)}</span>
-                  </button>
+                  </span>
                 `
                   )
                   .join("")}
@@ -3909,19 +3908,8 @@
                 </button>
               </div>
               <blockquote class="sample-answer-blockquote ${isPart2 || isPart3 ? "part2-sample" : ""}">
-                ${levelData.modelAnswer}
+                ${formattedModelAnswer}
               </blockquote>
-              ${
-                hasP1ReusedMarkup
-                  ? `
-                <div class="sample-answer-legend">
-                  <span class="sample-legend-item"><strong>In đậm</strong>: từ vựng, collocations mới / đáng chú ý</span>
-                  <span class="sample-legend-sep">·</span>
-                  <span class="sample-legend-item"><span class="p1-reused">Gạch chân đứt khúc</span>: cụm từ đã học ở Speaking Part 1</span>
-                </div>
-              `
-                  : ""
-              }
             </section>
 
             ${
