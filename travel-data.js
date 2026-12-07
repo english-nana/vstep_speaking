@@ -11628,31 +11628,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Lập kế hoạch",
     description: "Luyện 3 câu hỏi về thói quen lập kế hoạch hằng ngày, việc thay đổi kế hoạch phút chót và ích lợi của việc chuẩn bị trước.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "making_plans_q1",
         num: 1,
         prompt: "Do you often make plans for your daily life?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tần suất Yes/No ('Do you often make plans for your daily life?'). Khẳng định rõ ràng ('Yes, definitely'), giải thích lý do do có nhiều mục tiêu cần chinh phục, mô tả cách lập kế hoạch chi tiết & chia nhỏ mục tiêu rồi chốt lợi ích giữ tập trung và tránh quá tải.",
+          tense: "Hiện tại đơn diễn tả thói quen hằng ngày ('set / I'm demanding', 'tend to make', 'divide / break down', 'helps') kết hợp Hiện tại hoàn thành ('the goals I've set for myself').",
+          length: "4 câu mạch lạc (B1 ~57 từ | B2 ~70 từ), tái sử dụng mượt 100% kho từ vựng Nhóm 05 ('demanding of myself', 'manageable steps', 'overwhelmed or burned out')."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'demanding' (/dɪˈmændɪŋ/ — nhấn âm 2), 'detailed' (/ˈdiːteɪld/), 'accomplish' (/əˈkɑːmplɪʃ/ — nhấn âm 2), 'manageable' (/ˈmænɪdʒəbl/) và 'overwhelmed' (/ˌoʊvərˈwelmd/).",
+          "Ngữ pháp: Dùng V-ing sau giới từ 'without' ('without feeling overwhelmed or burned out') và động từ nguyên mẫu sau 'helps me' ('helps me stay focused and motivated').",
+          "Ngữ pháp: Chú ý tách tân ngữ trong cụm động từ 'break each major goal down into smaller, more manageable steps' và giữ 'one at a time'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Yes, definitely + set high goals for myself → make detailed plans)",
+                text: "Có, vì thường đặt mục tiêu cao và có nhiều thứ muốn đạt được nên hay lập kế hoạch chi tiết."
+              },
+              {
+                label: "Cách làm (divide a big goal into smaller goals → achieve them one at a time)",
+                text: "Thường chia mục tiêu lớn thành các mục tiêu nhỏ hơn và hoàn thành từng bước một."
+              },
+              {
+                label: "Lợi ích (helps me feel less stressed and stay focused)",
+                text: "Cách này giúp bớt căng thẳng và giữ sự tập trung."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I often <strong>set high goals</strong> for myself, so there are many things I <strong>want to achieve</strong>. That's why I usually <strong>make detailed plans</strong> to <strong>achieve my goals</strong>. I often <strong>divide a big goal</strong> into smaller goals and try to achieve them <strong>one at a time</strong>. This helps me <strong>feel less stressed</strong> and <strong>stay focused</strong>.",
+            vocab: [
+              {
+                word: "set high goals",
+                ipa: "/set haɪ ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đặt ra các mục tiêu cao",
+                example: "Because I <strong>set high goals</strong>, I need to organize my time carefully."
+              },
+              {
+                word: "want to achieve",
+                ipa: "/wɑːnt tuː əˈtʃiːv/",
+                pos: "v. phr.",
+                meaning: "muốn đạt được",
+                example: "I write down every skill I <strong>want to achieve</strong> this year."
+              },
+              {
+                word: "make detailed plans",
+                ipa: "/meɪk ˈdiːteɪld plænz/",
+                pos: "v. phr.",
+                meaning: "lập các kế hoạch chi tiết",
+                example: "Before exam month, I always <strong>make detailed plans</strong> for each week."
+              },
+              {
+                word: "achieve my goals",
+                ipa: "/əˈtʃiːv maɪ ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đạt được các mục tiêu của tôi",
+                example: "Following a daily checklist helps me <strong>achieve my goals</strong> faster."
+              },
+              {
+                word: "divide a big goal",
+                ipa: "/dɪˈvaɪd ə bɪɡ ɡoʊl/",
+                pos: "v. phr.",
+                meaning: "chia nhỏ một mục tiêu lớn",
+                example: "It's smart to <strong>divide a big goal</strong> into simple weekly tasks."
+              },
+              {
+                word: "one at a time",
+                ipa: "/wʌn æt ə taɪm/",
+                pos: "adv. phr.",
+                meaning: "từng cái một, từng bước một",
+                example: "I finish my assignments <strong>one at a time</strong> so I don't panic."
+              },
+              {
+                word: "feel less stressed",
+                ipa: "/fiːl les strest/",
+                pos: "v. phr.",
+                meaning: "cảm thấy bớt căng thẳng hơn",
+                example: "Knowing my schedule clearly helps me <strong>feel less stressed</strong>."
+              },
+              {
+                word: "stay focused",
+                ipa: "/steɪ ˈfoʊkəst/",
+                pos: "v. phr.",
+                meaning: "giữ sự tập trung",
+                example: "A clear to-do list helps me <strong>stay focused</strong> all morning."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (Yes, definitely + demanding of myself → tend to make detailed plans to accomplish goals)",
+                text: "Có, vì khá khắt khe với bản thân và có nhiều mục tiêu nên hay lập kế hoạch chi tiết để hoàn thành mục tiêu tự đặt ra."
+              },
+              {
+                label: "Cách làm (break each major goal down into smaller, more manageable steps → complete one at a time)",
+                text: "Thường chia mỗi mục tiêu lớn thành từng bước nhỏ dễ quản lý hơn và hoàn thành lần lượt từng bước."
+              },
+              {
+                label: "Lợi ích (stay focused and motivated without feeling overwhelmed or burned out)",
+                text: "Giúp duy trì sự tập trung và động lực mà không bị quá tải hay kiệt sức."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I'm quite <strong>demanding of myself</strong>, so there are a lot of goals I want to achieve. That's why I <strong>tend to</strong> make detailed plans to help me <strong>accomplish the goals</strong> I've set for myself. I usually <strong>break each major goal down into</strong> smaller, more <strong>manageable steps</strong> and try to complete them one at a time. This helps me <strong>stay focused and motivated</strong> <strong>without feeling overwhelmed</strong> or <strong>burned out</strong>.",
+            vocab: [
+              {
+                word: "demanding of myself",
+                ipa: "/dɪˈmændɪŋ əv maɪˈself/",
+                pos: "adj. phr.",
+                meaning: "khắt khe / đòi hỏi cao với bản thân",
+                example: "I'm quite <strong>demanding of myself</strong> when it comes to study targets."
+              },
+              {
+                word: "tend to",
+                ipa: "/tend tuː/",
+                pos: "v. phr.",
+                meaning: "có xu hướng, thường hay",
+                example: "I <strong>tend to</strong> plan my entire week every Sunday evening."
+              },
+              {
+                word: "accomplish the goals",
+                ipa: "/əˈkɑːmplɪʃ ðə ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "hoàn thành các mục tiêu",
+                example: "Good time management helps me <strong>accomplish the goals</strong> I set."
+              },
+              {
+                word: "break each major goal down into",
+                ipa: "/breɪk iːtʃ ˈmeɪdʒər ɡoʊl daʊn ˈɪntuː/",
+                pos: "phr. v.",
+                meaning: "chia nhỏ mỗi mục tiêu lớn thành",
+                example: "I always <strong>break each major goal down into</strong> clear daily habits."
+              },
+              {
+                word: "manageable steps",
+                ipa: "/ˈmænɪdʒəbl steps/",
+                pos: "n. phr.",
+                meaning: "các bước nhỏ vừa sức / dễ kiểm soát",
+                example: "Turning a thesis into <strong>manageable steps</strong> saves a lot of stress."
+              },
+              {
+                word: "stay focused and motivated",
+                ipa: "/steɪ ˈfoʊkəst ænd ˈmoʊtɪveɪtɪd/",
+                pos: "v. phr.",
+                meaning: "giữ tập trung và duy trì động lực",
+                example: "Tracking small milestones helps me <strong>stay focused and motivated</strong>."
+              },
+              {
+                word: "without feeling overwhelmed",
+                ipa: "/wɪˈðaʊt ˈfiːlɪŋ ˌoʊvərˈwelmd/",
+                pos: "prep. phr.",
+                meaning: "mà không cảm thấy quá tải / choáng ngợp",
+                example: "A realistic routine lets me study <strong>without feeling overwhelmed</strong>."
+              },
+              {
+                word: "burned out",
+                ipa: "/bɜːrnd aʊt/",
+                pos: "adj. phr.",
+                meaning: "kiệt sức, cạn kiệt tinh thần",
+                example: "Working nonstop without breaks will leave anyone <strong>burned out</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "making_plans_q2",
         num: 2,
         prompt: "Have you ever changed your plans at the last minute? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi trải nghiệm quá khứ ('Have you ever changed your plans at the last minute? Why?'). Khẳng định ngắn gọn ('Yes, I have'), kể ngay tình huống thực tế tuần trước hẹn đi cà phê với bạn thì gặp mưa rào bất chợt nên phải hủy phút chót rồi chốt cảm giác tiếc nuối.",
+          tense: "Quá khứ tiếp diễn cho dự định bị gián đoạn ('was planning to', 'was really looking forward to') kết hợp Quá khứ đơn cho sự cố thời tiết ('was sunny', 'started / had', 'had to cancel', 'felt / found').",
+          length: "4–5 câu mạch lạc (B1 ~55 từ | B2 ~76 từ), tái sử dụng mượt cụm từ thời tiết Nhóm 01 ('sudden shower', 'get caught in the rain', 'get completely soaked')."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'suddenly' (/ˈsʌdnli/), 'heavily' (/ˈhevɪli/), 'soaked' (/soʊkt/ — 1 âm tiết, đuôi /t/), 'cancel' (/ˈkænsl/) và 'disappointing' (/ˌdɪsəˈpɔɪntɪŋ/).",
+          "Ngữ pháp: Phân biệt tính từ đuôi '-ed' cho cảm xúc người ('I felt quite disappointed') với đuôi '-ing' cho sự việc ('I found it quite disappointing', tránh nhầm ngược).",
+          "Ngữ pháp: Sau 'look forward to' phải dùng V-ing ('was really looking forward to spending time with them', tránh 'to spend') và dùng đúng cụm 'at the last minute'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + Bối cảnh (Yes, I have + Last week, was planning to go out for coffee with my friends)",
+                text: "Có; tuần trước dự định đi uống cà phê với bạn bè."
+              },
+              {
+                label: "Sự cố thời tiết (sunny at the time → suddenly started raining heavily → didn't want to get wet)",
+                text: "Lúc đó đang nắng nhưng vài phút sau bất ngờ mưa to, không muốn bị ướt nên phải hủy hẹn phút chót."
+              },
+              {
+                label: "Cảm xúc (I felt quite disappointed)",
+                text: "Cảm thấy khá thất vọng."
+              }
+            ],
+            modelAnswer:
+              "Yes, I have. Last week, I <strong>was planning to</strong> <strong>go out for coffee</strong> with my friends. It was sunny <strong>at the time</strong>, but <strong>a few minutes later</strong>, it suddenly started <strong>raining heavily</strong>. I didn't want to <strong>get wet</strong>, so I had to <strong>cancel my plans</strong> with my friends <strong>at the last minute</strong>. I felt quite disappointed.",
+            vocab: [
+              {
+                word: "was planning to",
+                ipa: "/wəz ˈplænɪŋ tuː/",
+                pos: "v. phr.",
+                meaning: "đã đang dự định làm gì",
+                example: "I <strong>was planning to</strong> visit the park before the rain started."
+              },
+              {
+                word: "go out for coffee",
+                ipa: "/ɡoʊ aʊt fɔːr ˈkɔːfi/",
+                pos: "v. phr.",
+                meaning: "ra ngoài uống cà phê",
+                example: "We love to <strong>go out for coffee</strong> on Sunday mornings."
+              },
+              {
+                word: "at the time",
+                ipa: "/æt ðə taɪm/",
+                pos: "adv. phr.",
+                meaning: "vào lúc đó",
+                example: "The sky looked completely clear <strong>at the time</strong>."
+              },
+              {
+                word: "a few minutes later",
+                ipa: "/ə fjuː ˈmɪnɪts ˈleɪtər/",
+                pos: "adv. phr.",
+                meaning: "vài phút sau đó",
+                example: "Everything seemed calm, but <strong>a few minutes later</strong> the wind picked up."
+              },
+              {
+                word: "raining heavily",
+                ipa: "/ˈreɪnɪŋ ˈhevɪli/",
+                pos: "v. phr.",
+                meaning: "mưa rất to",
+                example: "We stayed indoors because it was <strong>raining heavily</strong> outside."
+              },
+              {
+                word: "get wet",
+                ipa: "/ɡet wet/",
+                pos: "v. phr.",
+                meaning: "bị ướt (mưa)",
+                example: "Bring a raincoat on your motorbike so you don't <strong>get wet</strong>."
+              },
+              {
+                word: "cancel my plans",
+                ipa: "/ˈkænsl maɪ plænz/",
+                pos: "v. phr.",
+                meaning: "hủy bỏ kế hoạch của tôi",
+                example: "When I caught a cold, I had to <strong>cancel my plans</strong> for the weekend."
+              },
+              {
+                word: "at the last minute",
+                ipa: "/æt ðə læst ˈmɪnɪt/",
+                pos: "adv. phr.",
+                meaning: "vào phút chót",
+                example: "I hate changing appointments <strong>at the last minute</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + Bối cảnh (Yes, I have. In fact, just last week, was planning to go out for coffee)",
+                text: "Có; thật ra ngay tuần trước đã dự định ra ngoài uống cà phê với bạn."
+              },
+              {
+                label: "Sự cố (a sudden shower → didn't want to get caught in the rain and get completely soaked → cancel at the last minute)",
+                text: "Trời đang nắng thì vài phút sau đổ mưa rào bất chợt; sợ mắc mưa ướt sũng nên đành hủy hẹn phút chót."
+              },
+              {
+                label: "Cảm xúc (found it quite disappointing because I was really looking forward to spending time with them)",
+                text: "Thấy khá hụt hẫng vì đã rất mong chờ được gặp gỡ, dành thời gian bên bạn bè."
+              }
+            ],
+            modelAnswer:
+              "Yes, I have. <strong>In fact</strong>, <strong>just last week</strong>, I was planning to go out for coffee with my friends. It was sunny at the time, but just a few minutes later, we had <strong>a sudden shower</strong>. I didn't want to <strong>get caught in the rain</strong> and <strong>get completely soaked</strong>, so I had to cancel my plans with my friends at the last minute. I <strong>found it quite disappointing</strong> because I was really <strong>looking forward to</strong> <strong>spending time with them</strong>.",
+            vocab: [
+              {
+                word: "in fact",
+                ipa: "/ɪn fækt/",
+                pos: "adv. phr.",
+                meaning: "thực tế là, thật ra thì",
+                example: "<strong>In fact</strong>, bad weather made me reschedule two meetings this month."
+              },
+              {
+                word: "just last week",
+                ipa: "/dʒʌst læst wiːk/",
+                pos: "adv. phr.",
+                meaning: "ngay tuần trước thôi",
+                example: "<strong>Just last week</strong>, we had to move our picnic indoors."
+              },
+              {
+                word: "a sudden shower",
+                ipa: "/ə ˈsʌdn ˈʃaʊər/",
+                pos: "n. phr.",
+                meaning: "một cơn mưa rào bất chợt",
+                example: "In the rainy season, <strong>a sudden shower</strong> can ruin outdoor plans."
+              },
+              {
+                word: "get caught in the rain",
+                ipa: "/ɡet kɔːt ɪn ðə reɪn/",
+                pos: "v. phr.",
+                meaning: "bị mắc mưa",
+                example: "I forgot my umbrella and didn't want to <strong>get caught in the rain</strong>."
+              },
+              {
+                word: "get completely soaked",
+                ipa: "/ɡet kəmˈpliːtli soʊkt/",
+                pos: "v. phr.",
+                meaning: "bị ướt sũng hoàn toàn",
+                example: "Riding through a storm makes you <strong>get completely soaked</strong>."
+              },
+              {
+                word: "found it quite disappointing",
+                ipa: "/faʊnd ɪt kwaɪt ˌdɪsəˈpɔɪntɪŋ/",
+                pos: "v. phr.",
+                meaning: "thấy điều đó khá đáng thất vọng",
+                example: "We <strong>found it quite disappointing</strong> when the concert was delayed."
+              },
+              {
+                word: "looking forward to",
+                ipa: "/ˈlʊkɪŋ ˈfɔːrwərd tuː/",
+                pos: "phr. v.",
+                meaning: "mong chờ, hào hứng đón đợi",
+                example: "I was really <strong>looking forward to</strong> catching up with my classmates."
+              },
+              {
+                word: "spending time with them",
+                ipa: "/ˈspendɪŋ taɪm wɪð ðem/",
+                pos: "v. phr.",
+                meaning: "dành thời gian ở bên họ",
+                example: "Even after a busy week, I always enjoy <strong>spending time with them</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "making_plans_q3",
         num: 3,
         prompt: "Do you think it is important to plan ahead? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think it is important to plan ahead? Why or why not?'). Khẳng định tầm quan trọng của việc lên kế hoạch trước, nêu 3 lợi ích rõ ràng (đạt mục tiêu dễ hơn, biết chính xác cần làm gì, chia nhỏ mục tiêu để giữ tập trung & tránh quá tải).",
+          tense: "Hiện tại đơn diễn tả quan điểm và lợi ích chung ('is', 'helps', 'have', 'know', 'can divide / break down').",
+          length: "4 câu mạch lạc (B1 ~57 từ | B2 ~69 từ), liên kết nhịp nhàng với Câu 1 để học viên thuộc một khung ý dùng cho nhiều câu."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'ahead' (/əˈhed/ — nhấn âm 2), 'exactly' (/ɪɡˈzæktli/), 'ourselves' (/ˌaʊərˈselvz/), 'manageable' (/ˈmænɪdʒəbl/) và 'overwhelmed' (/ˌoʊvərˈwelmd/).",
+          "Ngữ pháp: Dùng đại từ phản thân số nhiều 'ourselves' khớp với chủ ngữ 'we' ('the goals we've set for ourselves') và dùng V-ing sau 'without' ('without feeling too stressed / overwhelmed').",
+          "Ngữ pháp: Dùng động từ nguyên mẫu sau 'helps us' ('helps us achieve...', 'helps us stay focused and motivated') và giữ trật tự trần thuật trong 'know exactly what we need to do'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R1 (Yes, definitely + plan ahead → achieve our goals more easily)",
+                text: "Rất quan trọng vì lên kế hoạch trước giúp đạt mục tiêu dễ dàng hơn."
+              },
+              {
+                label: "R2 (clear plan → know exactly what to do + divide a big goal into smaller goals)",
+                text: "Khi có kế hoạch rõ ràng sẽ biết chính xác phải làm gì và có thể chia mục tiêu lớn thành từng bước nhỏ."
+              },
+              {
+                label: "Lợi ích (helps us stay focused and motivated without feeling too stressed)",
+                text: "Giúp giữ tập trung và động lực mà không cảm thấy quá căng thẳng."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think it's important to <strong>plan ahead</strong> because it helps us <strong>achieve our goals</strong> <strong>more easily</strong>. When we have <strong>a clear plan</strong>, we <strong>know exactly what to do</strong>. We can also <strong>divide a big goal</strong> into smaller goals and try to achieve them <strong>one at a time</strong>. This helps us <strong>stay focused and motivated</strong> without feeling too stressed.",
+            vocab: [
+              {
+                word: "plan ahead",
+                ipa: "/plæn əˈhed/",
+                pos: "v. phr.",
+                meaning: "lên kế hoạch trước",
+                example: "If you <strong>plan ahead</strong>, you won't rush at the last minute."
+              },
+              {
+                word: "achieve our goals",
+                ipa: "/əˈtʃiːv aʊər ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đạt được các mục tiêu của chúng ta",
+                example: "Clear daily steps help us <strong>achieve our goals</strong> step by step."
+              },
+              {
+                word: "more easily",
+                ipa: "/mɔːr ˈiːzəli/",
+                pos: "adv. phr.",
+                meaning: "một cách dễ dàng hơn",
+                example: "Preparing early helps students pass exams <strong>more easily</strong>."
+              },
+              {
+                word: "a clear plan",
+                ipa: "/ə klɪr plæn/",
+                pos: "n. phr.",
+                meaning: "một kế hoạch rõ ràng",
+                example: "Starting the day with <strong>a clear plan</strong> saves a lot of time."
+              },
+              {
+                word: "know exactly what to do",
+                ipa: "/noʊ ɪɡˈzæktli wʌt tuː duː/",
+                pos: "v. phr.",
+                meaning: "biết chính xác phải làm gì",
+                example: "With a checklist, I <strong>know exactly what to do</strong> each morning."
+              },
+              {
+                word: "divide a big goal",
+                ipa: "/dɪˈvaɪd ə bɪɡ ɡoʊl/",
+                pos: "v. phr.",
+                meaning: "chia nhỏ một mục tiêu lớn",
+                example: "We can <strong>divide a big goal</strong> into smaller tasks every week."
+              },
+              {
+                word: "one at a time",
+                ipa: "/wʌn æt ə taɪm/",
+                pos: "adv. phr.",
+                meaning: "từng việc một, từng bước một",
+                example: "Doing tasks <strong>one at a time</strong> improves our results."
+              },
+              {
+                word: "stay focused and motivated",
+                ipa: "/steɪ ˈfoʊkəst ænd ˈmoʊtɪveɪtɪd/",
+                pos: "v. phr.",
+                meaning: "giữ sự tập trung và có động lực",
+                example: "Small achievements help learners <strong>stay focused and motivated</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (important to plan ahead → achieve the goals we've set for ourselves much easier)",
+                text: "Lập kế hoạch trước rất quan trọng vì giúp ta đạt các mục tiêu tự đặt ra dễ dàng hơn nhiều."
+              },
+              {
+                label: "R2 (detailed plan → know exactly what we need to do + break our goal down into manageable steps)",
+                text: "Khi có kế hoạch chi tiết, ta biết rõ việc cần làm và chia nhỏ mục tiêu thành từng bước vừa sức để hoàn thành lần lượt."
+              },
+              {
+                label: "Lợi ích (stay focused and motivated without feeling overwhelmed or burned out)",
+                text: "Giúp giữ tập trung và động lực mà không bị quá tải hay kiệt sức."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think it's really important to plan ahead because it helps us <strong>achieve the goals</strong> we've <strong>set for ourselves</strong> much easier. When we have <strong>a detailed plan</strong>, we know exactly <strong>what we need to do</strong>. Besides, we can <strong>break our goal down into</strong> smaller, more <strong>manageable steps</strong> and try to complete them one at a time. This helps us stay focused and motivated <strong>without feeling overwhelmed</strong> or <strong>burned out</strong>.",
+            vocab: [
+              {
+                word: "achieve the goals",
+                ipa: "/əˈtʃiːv ðə ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đạt được những mục tiêu",
+                example: "Planning early makes it easier to <strong>achieve the goals</strong> we care about."
+              },
+              {
+                word: "set for ourselves",
+                ipa: "/set fɔːr ˌaʊərˈselvz/",
+                pos: "v. phr.",
+                meaning: "tự đặt ra cho chính chúng ta",
+                example: "We feel proud when we reach the targets we've <strong>set for ourselves</strong>."
+              },
+              {
+                word: "a detailed plan",
+                ipa: "/ə ˈdiːteɪld plæn/",
+                pos: "n. phr.",
+                meaning: "một kế hoạch chi tiết",
+                example: "Having <strong>a detailed plan</strong> keeps our group project right on track."
+              },
+              {
+                word: "what we need to do",
+                ipa: "/wʌt wiː niːd tuː duː/",
+                pos: "n. phr.",
+                meaning: "những gì chúng ta cần làm",
+                example: "Writing a schedule shows us <strong>what we need to do</strong> first."
+              },
+              {
+                word: "break our goal down into",
+                ipa: "/breɪk aʊər ɡoʊl daʊn ˈɪntuː/",
+                pos: "phr. v.",
+                meaning: "chia nhỏ mục tiêu của chúng ta thành",
+                example: "We can <strong>break our goal down into</strong> short weekly milestones."
+              },
+              {
+                word: "manageable steps",
+                ipa: "/ˈmænɪdʒəbl steps/",
+                pos: "n. phr.",
+                meaning: "những bước nhỏ dễ kiểm soát",
+                example: "Even difficult exams feel doable in <strong>manageable steps</strong>."
+              },
+              {
+                word: "without feeling overwhelmed",
+                ipa: "/wɪˈðaʊt ˈfiːlɪŋ ˌoʊvərˈwelmd/",
+                pos: "prep. phr.",
+                meaning: "mà không cảm thấy quá tải",
+                example: "Planning ahead lets us meet tight deadlines <strong>without feeling overwhelmed</strong>."
+              },
+              {
+                word: "burned out",
+                ipa: "/bɜːrnd aʊt/",
+                pos: "adj. phr.",
+                meaning: "kiệt sức, mệt mỏi tinh thần",
+                example: "Balancing study and rest prevents students from getting <strong>burned out</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -12952,31 +13434,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Kỷ niệm của bạn",
     description: "Luyện 3 câu hỏi về ký ức tuổi thơ vui nhất, thói quen lưu giữ kỷ vật và ý nghĩa của việc nhớ về quá khứ.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "memories_q1",
         num: 1,
         prompt: "What is your happiest childhood memory?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi kể kỷ niệm tuổi thơ ('What is your happiest childhood memory?'). Tái sử dụng cực khéo câu chuyện đi Thảo Cầm Viên từ chủ đề 06 (Zoos) kèm các loài vật ấn tượng và thời tiết khô ráo có nắng từ chủ đề 03–04.",
+          tense: "Hiện tại đơn giới thiệu kỷ niệm ('is visiting / is the time') kết hợp Quá khứ đơn kể chi tiết chuyến đi ('visited', 'was', 'had', 'saw / got to see').",
+          length: "4 câu mạch lạc (B1 ~62 từ | B2 ~82 từ), liên kết chéo mượt giữa Nhóm 01 (Zoos & Weather) và Nhóm 05 (Your memories)."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'childhood' (/ˈtʃaɪldhʊd/), 'botanical' (/bəˈtænɪkl/ — nhấn âm 2), 'giraffes' (/dʒəˈræfs/), 'rarely' (/ˈrerli/) và 'fortunately' (/ˈfɔːrtʃənətli/).",
+          "Ngữ pháp: Sau 'One of my happiest + danh từ số nhiều' chia động từ số ít 'is' ('One of my happiest childhood memories is the time I visited...').",
+          "Ngữ pháp: Dùng V-ing sau 'had a really great time' ('had a really great time walking around and watching the animals', tránh 'to walk') và giữ Quá khứ đơn đồng nhất."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (My happiest childhood memory is visiting the zoo with my family at age 7)",
+                text: "Kỷ niệm tuổi thơ vui nhất là chuyến đi sở thú cùng gia đình năm lên 7 tuổi."
+              },
+              {
+                label: "Trải nghiệm (interesting experience + see many different kinds of animals: monkeys, giraffes, elephants)",
+                text: "Trải nghiệm rất thú vị vì có cơ hội tận mắt thấy khỉ, hươu cao cổ, voi mà ngoài đời hiếm gặp."
+              },
+              {
+                label: "Thời tiết & Cảm nhận (dry and sunny → had a really great time there)",
+                text: "Hôm đó trời khô ráo và có nắng nên cả nhà đã có khoảng thời gian thật sự tuyệt vời."
+              }
+            ],
+            modelAnswer:
+              "My happiest <strong>childhood memory</strong> is <strong>visiting the zoo</strong> with my family when I was seven years old. It was a really <strong>interesting experience</strong> because I <strong>had a chance to see</strong> many <strong>different kinds of animals</strong>, such as monkeys, giraffes and elephants. I <strong>rarely saw</strong> these animals <strong>in real life</strong>. The weather was <strong>dry and sunny</strong>, so we had a really great time there.",
+            vocab: [
+              {
+                word: "childhood memory",
+                ipa: "/ˈtʃaɪldhʊd ˈmeməri/",
+                pos: "n. phr.",
+                meaning: "ký ức / kỷ niệm tuổi thơ",
+                example: "Flying kites with my cousins is my favorite <strong>childhood memory</strong>."
+              },
+              {
+                word: "visiting the zoo",
+                ipa: "/ˈvɪzɪtɪŋ ðə zuː/",
+                pos: "v. phr.",
+                meaning: "đi tham quan sở thú",
+                example: "As a kid, I always felt excited about <strong>visiting the zoo</strong>."
+              },
+              {
+                word: "interesting experience",
+                ipa: "/ˈɪntrəstɪŋ ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "trải nghiệm thú vị",
+                example: "Feeding a giraffe for the first time was a really <strong>interesting experience</strong>."
+              },
+              {
+                word: "had a chance to see",
+                ipa: "/hæd ə tʃæns tuː siː/",
+                pos: "v. phr.",
+                meaning: "đã có cơ hội nhìn thấy",
+                example: "During the trip, I <strong>had a chance to see</strong> many wild animals."
+              },
+              {
+                word: "different kinds of animals",
+                ipa: "/ˈdɪfrənt kaɪndz əv ˈænɪmlz/",
+                pos: "n. phr.",
+                meaning: "nhiều loài động vật khác nhau",
+                example: "The park is home to <strong>different kinds of animals</strong> and birds."
+              },
+              {
+                word: "rarely saw",
+                ipa: "/ˈrerli sɔː/",
+                pos: "v. phr.",
+                meaning: "hiếm khi nhìn thấy",
+                example: "Living in the city, I <strong>rarely saw</strong> elephants or giraffes."
+              },
+              {
+                word: "in real life",
+                ipa: "/ɪn riːl laɪf/",
+                pos: "prep. phr.",
+                meaning: "ngoài đời thực",
+                example: "Seeing wild animals <strong>in real life</strong> is much cooler than on TV."
+              },
+              {
+                word: "dry and sunny",
+                ipa: "/draɪ ænd ˈsʌni/",
+                pos: "adj. phr.",
+                meaning: "khô ráo và có nắng",
+                example: "Because it was <strong>dry and sunny</strong>, we could walk around comfortably."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (One of my happiest childhood memories + zoo and botanical garden with family at age 7)",
+                text: "Một trong những kỷ niệm tuổi thơ vui nhất là lần đi Thảo Cầm Viên cùng gia đình hồi 7 tuổi."
+              },
+              {
+                label: "Trải nghiệm (many different kinds of animals that I rarely got to see in real life)",
+                text: "Trải nghiệm thú vị vì được thấy nhiều loài vật hiếm khi gặp ngoài đời thực như khỉ, hươu cao cổ và voi."
+              },
+              {
+                label: "Thời tiết & Chốt (Fortunately, dry and sunny that day → great time walking around & watching the animals)",
+                text: "May mắn là hôm đó trời khô ráo và nắng đẹp nên cả nhà có khoảng thời gian tuyệt vời dạo quanh ngắm thú."
+              }
+            ],
+            modelAnswer:
+              "<strong>One of my happiest childhood memories</strong> is <strong>the time I visited</strong> the <strong>zoo and botanical garden</strong> with my family when I was seven years old. It was a really interesting experience because I had a chance to see many different kinds of animals that I <strong>rarely got to see</strong> in real life, such as monkeys, giraffes and elephants. <strong>Fortunately</strong>, the weather was dry and sunny <strong>that day</strong>, so we had a really great time <strong>walking around</strong> and <strong>watching the animals</strong>. We had a really great time there.",
+            vocab: [
+              {
+                word: "one of my happiest childhood memories",
+                ipa: "/wʌn əv maɪ ˈhæpiɪst ˈtʃaɪldhʊd ˈmeməriz/",
+                pos: "n. phr.",
+                meaning: "một trong những kỷ niệm tuổi thơ vui nhất của tôi",
+                example: "<strong>One of my happiest childhood memories</strong> is a family trip to the beach."
+              },
+              {
+                word: "the time I visited",
+                ipa: "/ðə taɪm aɪ ˈvɪzɪtɪd/",
+                pos: "n. phr.",
+                meaning: "lần tôi đi tham quan",
+                example: "I still clearly remember <strong>the time I visited</strong> my grandparents' farm."
+              },
+              {
+                word: "zoo and botanical garden",
+                ipa: "/zuː ænd bəˈtænɪkl ˈɡɑːrdn/",
+                pos: "n. phr.",
+                meaning: "Thảo Cầm Viên (sở thú và vườn bách thảo)",
+                example: "Families often spend Sunday mornings at the <strong>zoo and botanical garden</strong>."
+              },
+              {
+                word: "rarely got to see",
+                ipa: "/ˈrerli ɡɑːt tuː siː/",
+                pos: "v. phr.",
+                meaning: "hiếm khi có dịp nhìn thấy",
+                example: "I saw exotic birds that I <strong>rarely got to see</strong> in daily life."
+              },
+              {
+                word: "fortunately",
+                ipa: "/ˈfɔːrtʃənətli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Fortunately</strong>, it didn't rain at all during our family outing."
+              },
+              {
+                word: "that day",
+                ipa: "/ðæt deɪ/",
+                pos: "adv. phr.",
+                meaning: "vào ngày hôm đó",
+                example: "Everyone in my family was in a great mood <strong>that day</strong>."
+              },
+              {
+                word: "walking around",
+                ipa: "/ˈwɔːkɪŋ əˈraʊnd/",
+                pos: "v. phr.",
+                meaning: "đi dạo quanh",
+                example: "We spent hours <strong>walking around</strong> the shady paths together."
+              },
+              {
+                word: "watching the animals",
+                ipa: "/ˈwɑːtʃɪŋ ði ˈænɪmlz/",
+                pos: "v. phr.",
+                meaning: "ngắm nhìn các loài động vật",
+                example: "Children love standing by the fence and <strong>watching the animals</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "memories_q2",
         num: 2,
         prompt: "Do you often keep things that remind you of special memories? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi thói quen Yes/No kèm lý do ('Do you often keep things that remind you of special memories? Why?'). Khẳng định dứt khoát, nêu lý do mang giá trị tinh thần lớn (sentimental value), dẫn ví dụ tấm ảnh chụp cùng gia đình bên hươu cao cổ ở Thảo Cầm Viên (nối trực tiếp Câu 1) rồi chốt cảm xúc mỗi khi xem lại.",
+          tense: "Hiện tại đơn cho thói quen và cảm xúc ('keep', 'hold', 'look at', 'feel', 'reminds / brings back') kết hợp Quá khứ đơn cho bối cảnh chụp ảnh ('took', 'visited', 'had').",
+          length: "4–5 câu mạch lạc (B1 ~64 từ | B2 ~82 từ), ghi điểm B2 với collocation 'hold a lot of sentimental value' và cụm động từ 'brings back memories'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'remind' (/rɪˈmaɪnd/ — nhấn âm 2), 'sentimental' (/ˌsentɪˈmentl/ — nhấn âm 3), 'value' (/ˈvæljuː/), 'botanical' (/bəˈtænɪkl/) và 'giraffes' (/dʒəˈræfs/).",
+          "Ngữ pháp: Nhớ giới từ 'of' trong 'remind + O + of + N' ('remind me of special memories', 'reminds me of the great time') và 'brings back memories of + N'.",
+          "Ngữ pháp: Sau 'one of the' luôn dùng danh từ số nhiều ('one of the giraffes at the zoo', không dùng 'one of the giraffe') và dùng Hiện tại đơn sau 'Whenever'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Yes, definitely + often keep things that remind me of special memories)",
+                text: "Có, thường giữ lại những đồ vật gợi nhớ kỷ niệm đặc biệt."
+              },
+              {
+                label: "E (still keep a photo from the zoo in Ho Chi Minh City — family standing next to a giraffe)",
+                text: "Ví dụ vẫn giữ tấm ảnh chụp cùng gia đình khi đi sở thú ở TP. HCM, đứng cạnh một con hươu cao cổ."
+              },
+              {
+                label: "Cảm xúc (Whenever I look at it, feel really happy → reminds me of the great time)",
+                text: "Mỗi khi nhìn lại ảnh đều thấy rất vui vì nó gợi nhớ khoảng thời gian tuyệt vời bên gia đình."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I often <strong>keep things</strong> that <strong>remind me of</strong> <strong>special memories</strong>. For example, I <strong>still keep a photo</strong> that I <strong>took with my family</strong> when we visited the zoo in Ho Chi Minh City. In the photo, my family is <strong>standing next to</strong> a giraffe. <strong>Whenever I look at it</strong>, I feel really happy because it reminds me of <strong>the great time</strong> I had with my family.",
+            vocab: [
+              {
+                word: "keep things",
+                ipa: "/kiːp θɪŋz/",
+                pos: "v. phr.",
+                meaning: "giữ lại những món đồ / kỷ vật",
+                example: "I like to <strong>keep things</strong> like old tickets and handwritten letters."
+              },
+              {
+                word: "remind me of",
+                ipa: "/rɪˈmaɪnd miː əv/",
+                pos: "v. phr.",
+                meaning: "gợi tôi nhớ về",
+                example: "Old photos always <strong>remind me of</strong> happy school days."
+              },
+              {
+                word: "special memories",
+                ipa: "/ˈspeʃl ˈmeməriz/",
+                pos: "n. phr.",
+                meaning: "những kỷ niệm đặc biệt",
+                example: "Small souvenirs help us keep <strong>special memories</strong> alive."
+              },
+              {
+                word: "still keep a photo",
+                ipa: "/stɪl kiːp ə ˈfoʊtoʊ/",
+                pos: "v. phr.",
+                meaning: "vẫn còn giữ một tấm ảnh",
+                example: "I <strong>still keep a photo</strong> from my graduation ceremony on my desk."
+              },
+              {
+                word: "took with my family",
+                ipa: "/tʊk wɪð maɪ ˈfæməli/",
+                pos: "v. phr.",
+                meaning: "đã chụp cùng gia đình tôi",
+                example: "My favorite picture is the one I <strong>took with my family</strong> in Da Lat."
+              },
+              {
+                word: "standing next to",
+                ipa: "/ˈstændɪŋ nekst tuː/",
+                pos: "v. phr.",
+                meaning: "đang đứng ngay cạnh",
+                example: "In that picture, my little sister is <strong>standing next to</strong> my dad."
+              },
+              {
+                word: "whenever I look at it",
+                ipa: "/wenˈevər aɪ lʊk æt ɪt/",
+                pos: "phr.",
+                meaning: "bất cứ khi nào tôi nhìn vào nó",
+                example: "<strong>Whenever I look at it</strong>, I can't help smiling."
+              },
+              {
+                word: "the great time",
+                ipa: "/ðə ɡreɪt taɪm/",
+                pos: "n. phr.",
+                meaning: "khoảng thời gian tuyệt vời",
+                example: "That postcard reminds me of <strong>the great time</strong> we spent together."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (Yes, definitely + hold a lot of sentimental value for me)",
+                text: "Có, thường giữ kỷ vật vì chúng mang rất nhiều giá trị tinh thần đối với mình."
+              },
+              {
+                label: "E (photo from zoo and botanical garden in HCMC — family standing next to one of the giraffes)",
+                text: "Ví dụ vẫn giữ tấm ảnh chụp cùng gia đình khi đi Thảo Cầm Viên ở TP. HCM, đứng cạnh một trong những chú hươu cao cổ."
+              },
+              {
+                label: "Cảm xúc (Whenever I look at that photo → brings back memories of that wonderful experience)",
+                text: "Bất cứ khi nào ngắm lại bức ảnh ấy đều thấy rất vui vì nó gợi lại ký ức về trải nghiệm tuyệt vời đó."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I often keep things that remind me of special memories because they <strong>hold a lot of sentimental value</strong> for me. For example, I still keep a photo that I took with my family when we visited the <strong>zoo and botanical garden</strong> in Ho Chi Minh City. It's <strong>a photo of my family</strong> standing next to <strong>one of the giraffes</strong> <strong>at the zoo</strong>. <strong>Whenever I look at that photo</strong>, I feel really happy because it <strong>brings back memories</strong> of <strong>that wonderful experience</strong>.",
+            vocab: [
+              {
+                word: "hold a lot of sentimental value",
+                ipa: "/hoʊld ə lɑːt əv ˌsentɪˈmentl ˈvæljuː/",
+                pos: "v. phr.",
+                meaning: "mang rất nhiều giá trị tinh thần / tình cảm",
+                example: "Handwritten birthday cards <strong>hold a lot of sentimental value</strong> for me."
+              },
+              {
+                word: "zoo and botanical garden",
+                ipa: "/zuː ænd bəˈtænɪkl ˈɡɑːrdn/",
+                pos: "n. phr.",
+                meaning: "Thảo Cầm Viên (sở thú và vườn bách thảo)",
+                example: "We took dozens of photos at the <strong>zoo and botanical garden</strong>."
+              },
+              {
+                word: "a photo of my family",
+                ipa: "/ə ˈfoʊtoʊ əv maɪ ˈfæməli/",
+                pos: "n. phr.",
+                meaning: "một tấm ảnh của gia đình tôi",
+                example: "I keep <strong>a photo of my family</strong> inside my wallet."
+              },
+              {
+                word: "one of the giraffes",
+                ipa: "/wʌn əv ðə dʒəˈræfs/",
+                pos: "n. phr.",
+                meaning: "một trong những con hươu cao cổ",
+                example: "My brother laughed as <strong>one of the giraffes</strong> leaned down for leaves."
+              },
+              {
+                word: "at the zoo",
+                ipa: "/æt ðə zuː/",
+                pos: "prep. phr.",
+                meaning: "ở sở thú",
+                example: "We spent the whole sunny morning taking pictures <strong>at the zoo</strong>."
+              },
+              {
+                word: "whenever I look at that photo",
+                ipa: "/wenˈevər aɪ lʊk æt ðæt ˈfoʊtoʊ/",
+                pos: "phr.",
+                meaning: "bất cứ khi nào tôi ngắm bức ảnh đó",
+                example: "<strong>Whenever I look at that photo</strong>, I feel warm inside."
+              },
+              {
+                word: "brings back memories",
+                ipa: "/brɪŋz bæk ˈmeməriz/",
+                pos: "phr. v.",
+                meaning: "gợi lại những ký ức",
+                example: "That old song always <strong>brings back memories</strong> of high school."
+              },
+              {
+                word: "that wonderful experience",
+                ipa: "/ðæt ˈwʌndərfl ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "trải nghiệm tuyệt vời đó",
+                example: "Looking at our travel album reminds me of <strong>that wonderful experience</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "memories_q3",
         num: 3,
         prompt: "Do you think it is important to remember the past? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm cân bằng 2 mặt ('Do you think it is important to remember the past? Why or why not?'). Khẳng định cần nhớ cả trải nghiệm tốt lẫn xấu: kỷ niệm đẹp giúp tích cực và biết trân trọng hiện tại, sai lầm quá khứ giúp rút kinh nghiệm tránh lặp lại, cả hai đều định hình con người hôm nay.",
+          tense: "Hiện tại đơn diễn tả chân lý và quan điểm chung ('is', 'look back on', 'tend to feel', 'allows', 'believe', 'play').",
+          length: "4 câu mạch lạc (B1 ~56 từ | B2 ~76 từ), đối chiếu cực đẹp giữa 2 mặt bằng 'On the other hand' và chốt ý sâu sắc 'play an important role in shaping who we are today' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'experiences' (/ɪkˈspɪriənsɪz/), 'whether' (/ˈweðər/ — đọc giống 'weather'), 'appreciate' (/əˈpriːʃieɪt/), 'mistakes' (/mɪˈsteɪks/) và 'shaping' (/ˈʃeɪpɪŋ/).",
+          "Ngữ pháp: Dùng V-ing sau 'avoid' ('avoid making the same mistakes', tránh 'avoid to make') và sau giới từ 'in' ('play an important role in shaping who we are today').",
+          "Ngữ pháp: Phân biệt 'allow + O + to V' ('allows us to learn from them', có 'to') với 'make/help + O + V nguyên mẫu' ('make us feel more positive', 'help us appreciate')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Yes, definitely + important to remember both good and bad experiences from the past)",
+                text: "Có, rất quan trọng khi nhớ cả những trải nghiệm tốt lẫn xấu trong quá khứ."
+              },
+              {
+                label: "2 khía cạnh (happy memories → feel positive & appreciate; past mistakes → learn & avoid)",
+                text: "Kỷ niệm đẹp giúp sống tích cực và trân trọng hiện tại; sai lầm quá khứ giúp rút bài học và tránh lặp lại."
+              },
+              {
+                label: "Kết luận (both good and bad experiences help us become better people)",
+                text: "Cả trải nghiệm vui lẫn buồn đều giúp chúng ta trở thành người tốt hơn."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think it's important to remember <strong>both good and bad experiences</strong> <strong>from the past</strong>. <strong>Happy memories</strong> can make us <strong>feel more positive</strong> and help us <strong>appreciate what we have</strong>. Besides, we can <strong>learn from our past mistakes</strong> and <strong>avoid making the same mistakes</strong> in the future. I think both good and bad experiences help us <strong>become better people</strong>.",
+            vocab: [
+              {
+                word: "both good and bad experiences",
+                ipa: "/boʊθ ɡʊd ænd bæd ɪkˈspɪriənsɪz/",
+                pos: "n. phr.",
+                meaning: "cả những trải nghiệm tốt lẫn xấu",
+                example: "We grow stronger through <strong>both good and bad experiences</strong>."
+              },
+              {
+                word: "from the past",
+                ipa: "/frʌm ðə pæst/",
+                pos: "prep. phr.",
+                meaning: "từ quá khứ, trong quá khứ",
+                example: "Stories <strong>from the past</strong> often teach us valuable lessons."
+              },
+              {
+                word: "happy memories",
+                ipa: "/ˈhæpi ˈmeməriz/",
+                pos: "n. phr.",
+                meaning: "những kỷ niệm vui vẻ / hạnh phúc",
+                example: "Thinking about <strong>happy memories</strong> cheers me up on hard days."
+              },
+              {
+                word: "feel more positive",
+                ipa: "/fiːl mɔːr ˈpɑːzətɪv/",
+                pos: "v. phr.",
+                meaning: "cảm thấy tích cực hơn",
+                example: "Recalling past achievements helps me <strong>feel more positive</strong>."
+              },
+              {
+                word: "appreciate what we have",
+                ipa: "/əˈpriːʃieɪt wʌt wiː hæv/",
+                pos: "v. phr.",
+                meaning: "trân trọng những gì chúng ta có",
+                example: "Remembering hard times helps us <strong>appreciate what we have</strong> now."
+              },
+              {
+                word: "learn from our past mistakes",
+                ipa: "/lɜːrn frʌm aʊər pæst mɪˈsteɪks/",
+                pos: "v. phr.",
+                meaning: "học hỏi từ những sai lầm trong quá khứ",
+                example: "It's wise to <strong>learn from our past mistakes</strong> instead of hiding them."
+              },
+              {
+                word: "avoid making the same mistakes",
+                ipa: "/əˈvɔɪd ˈmeɪkɪŋ ðə seɪm mɪˈsteɪks/",
+                pos: "v. phr.",
+                meaning: "tránh lặp lại những sai lầm tương tự",
+                example: "Reviewing old exams helps students <strong>avoid making the same mistakes</strong>."
+              },
+              {
+                word: "become better people",
+                ipa: "/bɪˈkʌm ˈbetər ˈpiːpl/",
+                pos: "v. phr.",
+                meaning: "trở thành những người tốt đẹp hơn",
+                example: "Reflecting on our actions helps us <strong>become better people</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (important to remember our past experiences, whether they're good or bad)",
+                text: "Rất quan trọng khi ghi nhớ trải nghiệm quá khứ, dù chúng tốt hay xấu."
+              },
+              {
+                label: "2 khía cạnh đối chiếu (look back on happy memories → tend to feel positive; On the other hand, past mistakes → learn & avoid)",
+                text: "Nhìn lại kỷ niệm vui giúp tích cực và trân trọng hiện tại; mặt khác, nhớ sai lầm quá khứ giúp học hỏi và tránh lặp lại."
+              },
+              {
+                label: "Kết luận (both good and bad experiences play an important role in shaping who we are today)",
+                text: "Cả trải nghiệm tốt lẫn xấu đều đóng vai trò quan trọng trong việc định hình con người chúng ta hôm nay."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think it's really important to remember our <strong>past experiences</strong>, <strong>whether they're good or bad</strong>. When we <strong>look back on</strong> happy memories, we <strong>tend to</strong> feel more positive, and these memories can help us <strong>appreciate what we already have</strong>. <strong>On the other hand</strong>, remembering our past mistakes allows us to learn from them and avoid making the same mistakes in the future. I believe both good and bad experiences <strong>play an important role</strong> in <strong>shaping who we are today</strong>.",
+            vocab: [
+              {
+                word: "past experiences",
+                ipa: "/pæst ɪkˈspɪriənsɪz/",
+                pos: "n. phr.",
+                meaning: "những trải nghiệm trong quá khứ",
+                example: "Our <strong>past experiences</strong> guide how we make decisions today."
+              },
+              {
+                word: "whether they're good or bad",
+                ipa: "/ˈweðər ðer ɡʊd ɔːr bæd/",
+                pos: "phr.",
+                meaning: "cho dù chúng tốt hay xấu",
+                example: "All memories teach us something, <strong>whether they're good or bad</strong>."
+              },
+              {
+                word: "look back on",
+                ipa: "/lʊk bæk ɑːn/",
+                pos: "phr. v.",
+                meaning: "nhìn lại, hồi tưởng về",
+                example: "I love to <strong>look back on</strong> my university years with a smile."
+              },
+              {
+                word: "tend to",
+                ipa: "/tend tuː/",
+                pos: "v. phr.",
+                meaning: "có xu hướng, thường hay",
+                example: "When we remember joyful moments, we <strong>tend to</strong> feel calmer."
+              },
+              {
+                word: "appreciate what we already have",
+                ipa: "/əˈpriːʃieɪt wʌt wiː ɔːlˈredi hæv/",
+                pos: "v. phr.",
+                meaning: "trân trọng những gì chúng ta đang có sẵn",
+                example: "Family memories remind us to <strong>appreciate what we already have</strong>."
+              },
+              {
+                word: "on the other hand",
+                ipa: "/ɑːn ði ˈʌðər hænd/",
+                pos: "adv. phr.",
+                meaning: "mặt khác",
+                example: "<strong>On the other hand</strong>, painful lessons make us much wiser."
+              },
+              {
+                word: "play an important role",
+                ipa: "/pleɪ ən ɪmˈpɔːrtnt roʊl/",
+                pos: "v. phr.",
+                meaning: "đóng một vai trò quan trọng",
+                example: "Early challenges <strong>play an important role</strong> in building confidence."
+              },
+              {
+                word: "shaping who we are today",
+                ipa: "/ˈʃeɪpɪŋ huː wiː ɑːr təˈdeɪ/",
+                pos: "v. phr.",
+                meaning: "định hình con người chúng ta ngày hôm nay",
+                example: "Every choice we make contributes to <strong>shaping who we are today</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -14681,6 +15645,87 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "ví dụ · quá khứ", text: "Chẳng hạn, trước đây tôi từng khá khắt khe với bản thân và hay đặt tiêu chuẩn cao cho hầu hết mọi thứ mình làm. Kết quả là tôi luôn ở trong trạng thái áp lực và khó thấy hài lòng với những gì mình đạt được." },
       { tag: "thay đổi & lợi ích", text: "Tuy nhiên, hiện nay tôi đã học cách nghĩ tích cực hơn và trân trọng những gì mình đang có sẵn. Điều này giúp tôi cảm thấy nhẹ nhõm hơn và tận hưởng cuộc sống nhiều hơn." }
     ]
+  },
+
+  // 26. YOUR MEMORIES
+  memories_q1: {
+    b1: [
+      { tag: "trả lời", text: "Kỷ niệm tuổi thơ vui nhất của tôi là chuyến đi sở thú cùng gia đình năm tôi bảy tuổi." },
+      { tag: "trải nghiệm", text: "Đó là một trải nghiệm thật sự thú vị vì tôi có cơ hội nhìn thấy nhiều loài động vật khác nhau như khỉ, hươu cao cổ và voi." },
+      { tag: "điểm đặc biệt", text: "Tôi hiếm khi được thấy những loài vật này ngoài đời thực." },
+      { tag: "thời tiết & cảm nhận", text: "Thời tiết hôm đó khô ráo và có nắng, nên chúng tôi đã có một khoảng thời gian thật sự tuyệt vời ở đó." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Một trong những kỷ niệm tuổi thơ hạnh phúc nhất của tôi là lần tôi đi Thảo Cầm Viên cùng gia đình lúc lên bảy tuổi." },
+      { tag: "trải nghiệm", text: "Đó là một trải nghiệm rất thú vị vì tôi có cơ hội ngắm nhìn nhiều loài động vật khác nhau mà hiếm khi có dịp thấy ngoài đời thực, chẳng hạn như khỉ, hươu cao cổ và voi." },
+      { tag: "thời tiết & cảm nhận", text: "May mắn thay, thời tiết ngày hôm đó khô ráo và nắng đẹp, nên chúng tôi đã có khoảng thời gian thật tuyệt vời khi dạo quanh và ngắm các loài thú. Chúng tôi đã thật sự rất vui ở đó." }
+    ]
+  },
+  memories_q2: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi thường giữ lại những món đồ gợi nhớ về các kỷ niệm đặc biệt." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi vẫn giữ một tấm ảnh chụp cùng gia đình khi chúng tôi đi sở thú ở TP. Hồ Chí Minh. Trong ảnh, gia đình tôi đang đứng cạnh một chú hươu cao cổ." },
+      { tag: "cảm xúc", text: "Mỗi khi nhìn lại tấm ảnh đó, tôi cảm thấy thật sự hạnh phúc vì nó gợi nhắc về khoảng thời gian tuyệt vời tôi đã có bên gia đình." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi thường lưu giữ những món đồ gợi nhớ kỷ niệm đặc biệt vì chúng mang rất nhiều giá trị tinh thần đối với tôi." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi vẫn giữ một bức ảnh chụp cùng gia đình khi chúng tôi ghé thăm Thảo Cầm Viên ở TP. Hồ Chí Minh. Đó là bức ảnh gia đình tôi đang đứng cạnh một trong những chú hươu cao cổ ở sở thú." },
+      { tag: "cảm xúc", text: "Bất cứ khi nào ngắm lại bức ảnh ấy, tôi đều thấy rất vui vì nó gợi lại những ký ức về trải nghiệm tuyệt vời đó." }
+    ]
+  },
+  memories_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ việc nhớ cả những trải nghiệm tốt lẫn xấu từ quá khứ là rất quan trọng." },
+      { tag: "kỷ niệm đẹp", text: "Những kỷ niệm vui có thể giúp chúng ta cảm thấy tích cực hơn và biết trân trọng những gì mình đang có." },
+      { tag: "sai lầm quá khứ", text: "Bên cạnh đó, chúng ta có thể học hỏi từ sai lầm trong quá khứ và tránh lặp lại những sai lầm tương tự trong tương lai." },
+      { tag: "kết luận", text: "Tôi nghĩ cả trải nghiệm tốt lẫn xấu đều giúp chúng ta trở thành những người tốt đẹp hơn." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ việc ghi nhớ những trải nghiệm quá khứ — dù tốt hay xấu — thật sự rất quan trọng." },
+      { tag: "kỷ niệm đẹp", text: "Khi nhìn lại những kỷ niệm vui vẻ, chúng ta có xu hướng cảm thấy tích cực hơn, và những ký ức này giúp ta trân trọng những gì mình đang có sẵn." },
+      { tag: "sai lầm quá khứ", text: "Mặt khác, ghi nhớ những sai lầm đã qua cho phép chúng ta rút ra bài học và tránh mắc lại chúng trong tương lai." },
+      { tag: "kết luận", text: "Tôi tin rằng cả trải nghiệm tốt lẫn xấu đều đóng vai trò quan trọng trong việc định hình con người chúng ta ngày hôm nay." }
+    ]
+  },
+
+  // 27. MAKING PLANS
+  making_plans_q1: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi thường đặt mục tiêu cao cho bản thân nên có nhiều điều tôi muốn đạt được. Đó là lý do tôi hay lập kế hoạch chi tiết để đạt mục tiêu." },
+      { tag: "cách làm", text: "Tôi thường chia một mục tiêu lớn thành các mục tiêu nhỏ hơn và cố gắng hoàn thành từng bước một." },
+      { tag: "lợi ích", text: "Điều này giúp tôi cảm thấy bớt căng thẳng và giữ được sự tập trung." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi khá khắt khe với bản thân nên có rất nhiều mục tiêu muốn chinh phục. Vì thế tôi có xu hướng lập kế hoạch chi tiết để giúp mình hoàn thành các mục tiêu tự đặt ra." },
+      { tag: "cách làm", text: "Tôi thường chia nhỏ mỗi mục tiêu lớn thành các bước nhỏ vừa sức hơn và cố gắng hoàn thành từng bước một." },
+      { tag: "lợi ích", text: "Điều này giúp tôi duy trì sự tập trung và động lực mà không cảm thấy quá tải hay kiệt sức." }
+    ]
+  },
+  making_plans_q2: {
+    b1: [
+      { tag: "trả lời & bối cảnh", text: "Có, tôi từng làm vậy rồi. Tuần trước, tôi đang dự định đi uống cà phê với bạn bè." },
+      { tag: "sự cố thời tiết", text: "Lúc đó trời đang nắng, nhưng vài phút sau bất ngờ đổ mưa rất to. Tôi không muốn bị ướt nên đã phải hủy kế hoạch với bạn vào phút chót." },
+      { tag: "cảm xúc", text: "Tôi cảm thấy khá thất vọng." }
+    ],
+    b2: [
+      { tag: "trả lời & bối cảnh", text: "Có, tôi từng gặp rồi. Thực tế là ngay tuần trước thôi, tôi đang dự định ra ngoài uống cà phê với bạn bè." },
+      { tag: "sự cố thời tiết", text: "Lúc ấy trời còn nắng, nhưng chỉ vài phút sau lại đổ cơn mưa rào bất chợt. Tôi không muốn bị mắc mưa và ướt sũng hoàn toàn, nên đành phải hủy kế hoạch với bạn vào phút chót." },
+      { tag: "cảm xúc", text: "Tôi thấy điều đó khá đáng thất vọng vì tôi đã thật sự rất mong chờ được dành thời gian bên họ." }
+    ]
+  },
+  making_plans_q3: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ lập kế hoạch trước rất quan trọng vì nó giúp chúng ta đạt mục tiêu dễ dàng hơn." },
+      { tag: "lợi ích 1", text: "Khi có một kế hoạch rõ ràng, ta biết chính xác mình cần làm gì." },
+      { tag: "lợi ích 2", text: "Chúng ta cũng có thể chia mục tiêu lớn thành các mục tiêu nhỏ hơn và hoàn thành từng bước một." },
+      { tag: "kết quả", text: "Điều này giúp chúng ta giữ tập trung và có động lực mà không cảm thấy quá căng thẳng." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ việc lên kế hoạch trước thật sự rất quan trọng vì nó giúp chúng ta đạt được những mục tiêu tự đặt ra dễ dàng hơn nhiều." },
+      { tag: "lợi ích 1", text: "Khi có kế hoạch chi tiết, ta biết chính xác mình cần phải làm những gì." },
+      { tag: "lợi ích 2", text: "Bên cạnh đó, chúng ta có thể chia nhỏ mục tiêu thành các bước nhỏ vừa sức hơn và cố gắng hoàn thành từng bước một." },
+      { tag: "kết quả", text: "Điều này giúp ta duy trì sự tập trung và động lực mà không cảm thấy quá tải hay kiệt sức." }
+    ]
   }
 };
 
@@ -15647,6 +16692,82 @@ window.PART1_LEVEL_PITFALLS = {
       "Phát âm: Dễ đọc sai 'constantly' (/ˈkɑːnstəntli/), 'exhausted' (/ɪɡˈzɔːstɪd/ — âm 'h' câm), 'negatively' (/ˈneɡətɪvli/), 'demanding' (/dɪˈmændɪŋ/) và 'ease' (/iːz/ — âm /z/).",
       "Ngữ pháp: Phân biệt động từ 'affect' ('negatively affect our mental health', không dùng 'effect') và dùng 'used to + V nguyên mẫu' cho thói quen quá khứ ('used to be quite demanding').",
       "Ngữ pháp: Dùng cấu trúc 'find it + adj + to V' ('found it difficult to feel satisfied with what I'd achieved') và 'feel more at ease' (có giới từ 'at')."
+    ]
+  },
+
+  // 26. YOUR MEMORIES
+  memories_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'childhood' (/ˈtʃaɪldhʊd/), 'experience' (/ɪkˈspɪriəns/), 'giraffes' (/dʒəˈræfs/) và 'rarely' (/ˈrerli/).",
+      "Ngữ pháp: Dùng V-ing sau 'is' khi nói về một kỷ niệm dạng hành động ('My happiest childhood memory is visiting the zoo', tránh 'is visit').",
+      "Ngữ pháp: Giữ Quá khứ đơn đồng nhất suốt câu chuyện ('was', 'had', 'saw', 'was', 'had') và giữ dạng số nhiều ở 'different kinds of animals', 'monkeys, giraffes and elephants'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'memories' (/ˈmeməriz/), 'botanical' (/bəˈtænɪkl/ — nhấn âm 2), 'giraffes' (/dʒəˈræfs/), 'rarely' (/ˈrerli/) và 'fortunately' (/ˈfɔːrtʃənətli/).",
+      "Ngữ pháp: Sau 'One of my happiest + danh từ số nhiều' chia động từ số ít 'is' ('One of my happiest childhood memories is the time I visited...').",
+      "Ngữ pháp: Dùng V-ing sau 'had a really great time' ('had a really great time walking around and watching the animals') và giữ quá khứ 'got to see'."
+    ]
+  },
+  memories_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'remind' (/rɪˈmaɪnd/ — nhấn âm 2), 'special' (/ˈspeʃl/), 'giraffe' (/dʒəˈræf/) và 'whenever' (/wenˈevər/).",
+      "Ngữ pháp: Nhớ giới từ 'of' sau 'remind' ('remind me of special memories', 'reminds me of the great time') và chia 'reminds' số ít sau 'it'.",
+      "Ngữ pháp: Dùng Hiện tại tiếp diễn khi miêu tả ảnh ('In the photo, my family is standing next to a giraffe') và Hiện tại đơn sau 'Whenever'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'sentimental' (/ˌsentɪˈmentl/ — nhấn âm 3), 'value' (/ˈvæljuː/), 'botanical' (/bəˈtænɪkl/) và 'giraffes' (/dʒəˈræfs/).",
+      "Ngữ pháp: Sau 'one of the' luôn dùng danh từ số nhiều ('one of the giraffes at the zoo', không dùng 'one of the giraffe') và nhớ giới từ 'of' trong 'brings back memories of...'.",
+      "Ngữ pháp: Dùng cụm 'hold a lot of sentimental value for me' ('value' không đếm được) và chia động từ số ít 'brings' khớp với chủ ngữ 'it'."
+    ]
+  },
+  memories_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'experiences' (/ɪkˈspɪriənsɪz/), 'positive' (/ˈpɑːzətɪv/), 'appreciate' (/əˈpriːʃieɪt/ — nhấn âm 2) và 'mistakes' (/mɪˈsteɪks/).",
+      "Ngữ pháp: Dùng V-ing sau 'avoid' ('avoid making the same mistakes', tránh 'avoid to make') và động từ nguyên mẫu sau 'make/help + O' ('make us feel', 'help us appreciate / become').",
+      "Ngữ pháp: Dùng cấu trúc song song 'both good and bad experiences' và giữ mạo từ 'the' trong 'from the past', 'the same mistakes', 'in the future'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'whether' (/ˈweðər/), 'appreciate' (/əˈpriːʃieɪt/), 'allows' (/əˈlaʊz/) và 'shaping' (/ˈʃeɪpɪŋ/).",
+      "Ngữ pháp: Phân biệt 'allow + O + to V' ('allows us to learn from them', có 'to') với 'help + O + V nguyên mẫu' ('help us appreciate') và dùng V-ing sau 'avoid' ('avoid making').",
+      "Ngữ pháp: Dùng V-ing sau giới từ 'in' ('play an important role in shaping who we are today') và giữ trật tự trần thuật trong 'who we are today'."
+    ]
+  },
+
+  // 27. MAKING PLANS
+  making_plans_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'achieve' (/əˈtʃiːv/ — nhấn âm 2), 'detailed' (/ˈdiːteɪld/), 'divide' (/dɪˈvaɪd/) và 'focused' (/ˈfoʊkəst/ — đuôi /t/).",
+      "Ngữ pháp: Chia 'there are' trước danh từ số nhiều ('there are many things I want to achieve') và giữ động từ nguyên mẫu sau 'helps me' ('helps me feel less stressed and stay focused').",
+      "Ngữ pháp: Dùng giới từ 'into' trong 'divide a big goal into smaller goals' và cụm cố định 'one at a time'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'demanding' (/dɪˈmændɪŋ/ — nhấn âm 2), 'accomplish' (/əˈkɑːmplɪʃ/ — nhấn âm 2), 'manageable' (/ˈmænɪdʒəbl/) và 'overwhelmed' (/ˌoʊvərˈwelmd/).",
+      "Ngữ pháp: Dùng giới từ 'of' trong 'demanding of myself', tách tân ngữ trong 'break each major goal down into smaller, more manageable steps' và dùng V-ing sau 'without' ('without feeling overwhelmed or burned out').",
+      "Ngữ pháp: Dùng 'tend to + V nguyên mẫu' ('tend to make detailed plans') và Hiện tại hoàn thành trong 'the goals I've set for myself'."
+    ]
+  },
+  making_plans_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'minutes' (/ˈmɪnɪts/), 'suddenly' (/ˈsʌdnli/), 'heavily' (/ˈhevɪli/), 'cancel' (/ˈkænsl/) và 'disappointed' (/ˌdɪsəˈpɔɪntɪd/).",
+      "Ngữ pháp: Dùng tính từ đuôi '-ed' cho cảm xúc người ('I felt quite disappointed', tránh 'felt disappointing') và trạng từ 'heavily' sau 'raining' ('raining heavily').",
+      "Ngữ pháp: Dùng Quá khứ tiếp diễn 'was planning to + V' cho dự định bị gián đoạn và cụm cố định 'at the last minute'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'shower' (/ˈʃaʊər/), 'caught' (/kɔːt/), 'soaked' (/soʊkt/ — 1 âm tiết, đuôi /t/), 'cancel' (/ˈkænsl/) và 'disappointing' (/ˌdɪsəˈpɔɪntɪŋ/).",
+      "Ngữ pháp: Dùng tính từ đuôi '-ing' cho sự việc ('I found it quite disappointing', khác với 'I felt disappointed') và dùng V-ing sau 'look forward to' ('looking forward to spending time with them').",
+      "Ngữ pháp: Dùng 'get + V3' cho bị động ('get caught in the rain and get completely soaked') và giữ cụm 'at the last minute'."
+    ]
+  },
+  making_plans_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'ahead' (/əˈhed/ — nhấn âm 2), 'easily' (/ˈiːzəli/), 'exactly' (/ɪɡˈzæktli/), 'focused' (/ˈfoʊkəst/) và 'motivated' (/ˈmoʊtɪveɪtɪd/).",
+      "Ngữ pháp: Dùng trạng từ 'more easily' để bổ nghĩa cho động từ 'achieve' ('achieve our goals more easily') và dùng V-ing sau 'without' ('without feeling too stressed').",
+      "Ngữ pháp: Dùng động từ nguyên mẫu sau 'helps us' ('helps us achieve...', 'helps us stay focused and motivated') và giữ giới từ 'into' trong 'divide a big goal into smaller goals'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'ahead' (/əˈhed/), 'ourselves' (/ˌaʊərˈselvz/), 'exactly' (/ɪɡˈzæktli/), 'manageable' (/ˈmænɪdʒəbl/) và 'overwhelmed' (/ˌoʊvərˈwelmd/).",
+      "Ngữ pháp: Dùng đại từ phản thân số nhiều 'ourselves' khớp chủ ngữ 'we' ('the goals we've set for ourselves') và giữ trật tự trần thuật trong 'know exactly what we need to do'.",
+      "Ngữ pháp: Dùng cụm động từ 'break our goal down into smaller, more manageable steps' và V-ing sau 'without' ('without feeling overwhelmed or burned out')."
     ]
   }
 };

@@ -78,6 +78,8 @@
     "overwhelmed", "burned", "listener", "judged", "girlfriend", "resort", "worst-case", "scenario",
     "demanding", "expectations", "satisfied", "appreciate", "constantly", "focusing", "positive",
     "positively", "negative", "negatively", "thoughts", "exhausted", "ease",
+    "childhood", "sentimental", "value", "remind", "reminds", "shaping", "ahead", "cancel",
+    "disappointed", "disappointing", "shower", "accomplish", "divide", "complete",
     "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
@@ -147,7 +149,8 @@
     "all in all", "to sum up", "ultimately", "generally speaking",
     "apart from that", "to some extent", "not only that", "another reason is that",
     "that way", "another thing i like is that", "one reason is that", "besides",
-    "most of the time", "more importantly", "besides that", "eventually", "as for"
+    "most of the time", "more importantly", "besides that", "eventually", "as for",
+    "fortunately", "in fact"
   ];
   const GENERAL_HIGHER_LEXIS = [
     "in the long run", "from my perspective", "as far as i'm concerned",
@@ -282,6 +285,11 @@
     "demanding of myself", "set the bar high", "high expectations of myself", "feel satisfied with",
     "constantly focusing on", "manage to achieve", "feel exhausted", "negatively affect our mental health",
     "feel more at ease",
+    "zoo and botanical garden", "hold a lot of sentimental value", "sentimental value", "brings back memories",
+    "look back on", "play an important role", "shaping who we are today", "accomplish the goals",
+    "break each major goal down into", "break our goal down into", "without feeling overwhelmed",
+    "a sudden shower", "get caught in the rain", "get completely soaked", "found it quite disappointing",
+    "looking forward to",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",
