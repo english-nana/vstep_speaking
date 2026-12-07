@@ -2952,7 +2952,7 @@ window.SPEAKING_PART2_TOPICS = [
   },
 
   // ==========================================================================
-  // DẠNG 6: CHỌN GIẢI PHÁP / ĐƯA LỜI KHUYÊN (CHOOSING A SOLUTION) — 2 TÌNH HUỐNG
+  // DẠNG 6: CHỌN GIẢI PHÁP / ĐƯA LỜI KHUYÊN (CHOOSING A SOLUTION) — 3 TÌNH HUỐNG
   // ==========================================================================
   {
     part: "part2",
@@ -2961,8 +2961,8 @@ window.SPEAKING_PART2_TOPICS = [
     title: "Choosing a Solution",
     titleVi: "Chọn giải pháp & Đưa lời khuyên",
     description:
-      "Luyện các tình huống chọn giải pháp thực tế và đưa lời khuyên về thói quen sử dụng mạng xã hội và sức khỏe, kết hợp tái sử dụng từ vựng từ Speaking Part 1.",
-    questionsCount: 2,
+      "Luyện các tình huống chọn giải pháp thực tế và đưa lời khuyên về thói quen dùng mạng xã hội, sức khỏe và bảo vệ môi trường, kết hợp tái sử dụng từ vựng từ Speaking Part 1.",
+    questionsCount: 3,
     questions: [
       {
         part: "part2",
@@ -3581,6 +3581,311 @@ window.SPEAKING_PART2_TOPICS = [
                 pos: "n. phr.",
                 meaning: "những tác dụng phụ không mong muốn",
                 example: "Weight-loss medicine may cause <strong>unwanted side effects</strong> without medical advice."
+              }
+            ]
+          }
+        }
+      },
+      {
+        part: "part2",
+        id: "p2_solution_q3",
+        num: 3,
+        situationTitle: "Reducing plastic waste at school (reusable bottles, no plastic day, posters)",
+        prompt:
+          "Your school is trying to reduce the amount of plastic waste. Three solutions are suggested: encouraging students to bring reusable bottles, organizing a “no plastic day” every week, or putting up educational posters around the campus. Which one do you think is the most effective solution?",
+        promptHtml:
+          "Your school is trying to reduce the amount of plastic waste. Three solutions are suggested: <strong>encouraging students to bring reusable bottles</strong>, <strong>organizing a “no plastic day” every week</strong>, or <strong>putting up educational posters around the campus</strong>. Which one do you think is the most effective solution?",
+        promptSentences: [
+          {
+            enHtml: "Your school is trying to reduce the amount of plastic waste.",
+            vi: "Trường của bạn đang cố gắng giảm lượng rác thải nhựa."
+          },
+          {
+            enHtml:
+              "Three solutions are suggested: <strong>encouraging students to bring reusable bottles</strong>, <strong>organizing a “no plastic day” every week</strong>, or <strong>putting up educational posters around the campus</strong>.",
+            vi: "Ba giải pháp được đề xuất: khuyến khích học sinh mang theo chai tái sử dụng, tổ chức “ngày không đồ nhựa” mỗi tuần, hoặc dán áp phích giáo dục quanh khuôn viên trường."
+          },
+          {
+            enHtml: "Which one do you think is the most effective solution?",
+            vi: "Bạn nghĩ giải pháp nào là hiệu quả nhất?"
+          }
+        ],
+        promptVi:
+          "Trường của bạn đang cố gắng giảm lượng rác thải nhựa. Ba giải pháp được đề xuất: khuyến khích học sinh mang chai tái sử dụng, tổ chức “ngày không đồ nhựa” mỗi tuần hoặc dán áp phích giáo dục quanh trường. Bạn nghĩ giải pháp nào hiệu quả nhất?",
+        part1Links: [
+          {
+            topicId: "topic-bags",
+            number: "15",
+            title: "Bags",
+            note: "plastic waste, reduce plastic waste, reusable, instead of, throwing it away, many times"
+          },
+          {
+            topicId: "topic-clothes",
+            number: "14",
+            title: "Clothes",
+            note: "hanging out"
+          },
+          {
+            topicId: "topic-saving-money",
+            number: "16",
+            title: "Saving money",
+            note: "good habits"
+          },
+          {
+            topicId: "topic-seasons",
+            number: "03",
+            title: "Seasons",
+            note: "go out with friends"
+          }
+        ],
+        optionGuide: {
+          easiestOptions: [
+            {
+              option: "Khuyến khích học sinh mang chai nước tái sử dụng (Encouraging students to bring reusable bottles)",
+              reasons: [
+                "Khá thực tế và dễ triển khai: học sinh chỉ cần mua chai thủy tinh hoặc mang chai tái sử dụng từ nhà; thay vì mua chai nhựa mỗi ngày rồi vứt đi sau khi dùng, các em có thể tái sử dụng chai của mình nhiều lần, giúp giảm đáng kể lượng rác thải nhựa ở trường.",
+                "Giúp học sinh hình thành thói quen bền vững hơn: theo thời gian sẽ dần quen dùng chai nước tái sử dụng thay cho chai nhựa dùng một lần và duy trì cả ngoài khuôn viên trường (ở nhà, khi đi chơi với bạn bè), nên hiệu quả hơn nhiều về lâu dài."
+              ]
+            }
+          ],
+          rejectReasons: [
+            {
+              option: "Tổ chức “ngày không đồ nhựa” hằng tuần (Organizing a “no plastic day” every week)",
+              whyNot: "Dù đáng cân nhắc, học sinh vẫn có thể sử dụng nhiều sản phẩm nhựa vào những ngày còn lại."
+            },
+            {
+              option: "Dán áp phích giáo dục quanh khuôn viên trường (Putting up educational posters around the campus)",
+              whyNot: "Nâng cao nhận thức không nhất thiết dẫn đến sự thay đổi trong hành vi."
+            }
+          ]
+        },
+        analysis: {
+          questionType:
+            "Speaking Part 2 — Thảo luận giải pháp (Chọn 1 trong 3 giải pháp giảm rác thải nhựa: reusable bottles / no plastic day / educational posters).",
+          tense:
+            "Hiện tại đơn kết hợp câu điều kiện loại 2 ('If I were in this situation, I think I would encourage students to bring reusable water bottles.').",
+          length: "B1: ~223 từ (75–90s) · B2: ~250 từ (90–105s)."
+        },
+        pitfalls: [
+          "Phát âm: Chú ý 'reusable' (/ˌriːˈjuːzəbl/), 'sustainable' (/səˈsteɪnəbl/ — nhấn âm 2), 'implement' (/ˈɪmplɪment/), 'awareness' (/əˈwernəs/) và 'behaviour' (/bɪˈheɪvjər/).",
+          "Ngữ pháp: Sau 'instead of' và 'get used to / get into the habit of' phải dùng V-ing ('instead of buying', 'get used to using', 'get into the habit of using'); sau 'encourage + O' dùng 'to V' ('encourage students to bring').",
+          "Từ vựng: 'plastic waste' là danh từ không đếm được (dùng 'the amount of plastic waste', không dùng 'number of'); chú ý cấu trúc 'not only... but also...'."
+        ],
+        levels: {
+          b1: {
+            part1Links: [
+              {
+                topicId: "topic-bags",
+                number: "15",
+                title: "Bags",
+                note: "plastic waste, reduce plastic waste, reusable, instead of, throwing it away, many times"
+              },
+              {
+                topicId: "topic-saving-money",
+                number: "16",
+                title: "Saving money",
+                note: "good habits"
+              },
+              {
+                topicId: "topic-seasons",
+                number: "03",
+                title: "Seasons",
+                note: "go out with friends"
+              }
+            ],
+            optionGuide: {
+              easiestOptions: [
+                {
+                  option: "Khuyến khích học sinh mang chai nước tái sử dụng (Encouraging students to bring reusable bottles)",
+                  reasons: [
+                    "Thực tế và dễ làm theo: học sinh có thể mua chai nước thủy tinh hoặc mang chai từ nhà; thay vì mua chai nhựa mỗi ngày rồi vứt đi sau khi dùng, các em có thể dùng chai của mình nhiều lần, giúp giảm rác thải nhựa ở trường.",
+                    "Giúp học sinh xây dựng thói quen tốt: theo thời gian sẽ quen dùng chai tái sử dụng thay cho chai nhựa chỉ dùng một lần và giữ thói quen này ở nhà hoặc khi đi chơi với bạn bè, nên hiệu quả hơn về lâu dài."
+                  ]
+                }
+              ],
+              rejectReasons: [
+                {
+                  option: "Tổ chức “ngày không đồ nhựa” hằng tuần (Organizing a “no plastic day” every week)",
+                  whyNot: "Dù là một lựa chọn tốt, học sinh vẫn có thể dùng sản phẩm nhựa vào những ngày khác."
+                },
+                {
+                  option: "Dán áp phích giáo dục (Putting up educational posters)",
+                  whyNot: "Học sinh có thể đọc áp phích nhưng vẫn không thay đổi thói quen của mình."
+                }
+              ]
+            },
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that my school wants to reduce the amount of plastic waste. If I were in this situation, I think I would encourage students to bring reusable water bottles."
+              },
+              {
+                label: "2. Thân bài (2 lý do ngắn gọn + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Thực tế và dễ làm theo (mua chai thủy tinh hoặc mang chai từ nhà; dùng nhiều lần thay vì mua chai nhựa mỗi ngày rồi vứt đi → giảm rác thải nhựa ở trường). Lý do 2: Xây dựng thói quen tốt (dần quen dùng chai tái sử dụng, duy trì cả ở nhà hay khi đi chơi với bạn bè → hiệu quả hơn về lâu dài). Phản biện: Ngày không đồ nhựa (các ngày khác vẫn dùng nhựa); Áp phích giáo dục (đọc nhưng vẫn không đổi thói quen)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe encouraging students to bring reusable bottles is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Đọc đúng 'reusable' (/ˌriːˈjuːzəbl/), 'practical' (/ˈpræktɪkl/), 'bottles' (/ˈbɑːtlz/) và 'posters' (/ˈpoʊstərz/).",
+              "Ngữ pháp: Sau 'get used to' và 'instead of' phải dùng V-ing ('get used to using', 'instead of buying', tránh 'get used to use'); sau 'encourage + O' có 'to' ('encourage students to bring').",
+              "Từ vựng: 'waste' không đếm được nên dùng 'the amount of plastic waste' (không thêm 's' vào 'waste')."
+            ],
+            modelAnswer:
+              "The situation here is that my school wants to reduce the amount of <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">plastic waste</span>. If I were in this situation, I think I would encourage students to bring <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">reusable</span> water bottles. I believe it's the best option because of the following reasons.<br><br>First of all, this solution is <strong>practical and easy to follow</strong>. Students can buy a <strong>glass water bottle</strong> or bring their own bottle from home. <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">Instead of</span> buying a plastic water bottle every day and <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">throwing it away</span> after use, they can use their own bottles <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">many times</span>. This helps <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">reduce plastic waste</span> at school.<br><br>Another reason is that this solution can help students develop <span class=\"p1-reused\" data-p1-ref=\"16\" title=\"Speaking Part 1 · 16. Saving money\">good habits</span>. <strong>Over time</strong>, they can <strong>get used to using</strong> <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">reusable</span> bottles <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">instead of</span> plastic bottles that they only use once. They can also keep this habit at home or when they <span class=\"p1-reused\" data-p1-ref=\"03\" title=\"Speaking Part 1 · 03. Seasons\">go out with friends</span>. So, I think it's more effective <strong>in the long run</strong>.<br><br>Regarding the other two options, although organizing a “no plastic day” every week is a good option, students may still use <strong>plastic products</strong> on other days. As for putting up <strong>educational posters</strong>, I don't think it's a good idea because students may read the posters but still not <strong>change their habits</strong>.<br><br>In conclusion, I believe encouraging students to bring reusable bottles is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "practical and easy to follow",
+                ipa: "/ˈpræktɪkl ænd ˈiːzi tu ˈfɑːloʊ/",
+                pos: "adj. phr.",
+                meaning: "thực tế và dễ làm theo",
+                example: "Bringing reusable bottles is <strong>practical and easy to follow</strong>."
+              },
+              {
+                word: "glass water bottle",
+                ipa: "/ɡlæs ˈwɔːtər ˈbɑːtl/",
+                pos: "n. phr.",
+                meaning: "chai nước bằng thủy tinh",
+                example: "Students can buy a <strong>glass water bottle</strong> or bring one from home."
+              },
+              {
+                word: "over time",
+                ipa: "/ˈoʊvər taɪm/",
+                pos: "adv. phr.",
+                meaning: "theo thời gian, dần dần",
+                example: "<strong>Over time</strong>, students can get used to using reusable bottles."
+              },
+              {
+                word: "get used to using",
+                ipa: "/ɡet juːst tu ˈjuːzɪŋ/",
+                pos: "v. phr.",
+                meaning: "dần quen với việc sử dụng",
+                example: "They can <strong>get used to using</strong> reusable bottles every day."
+              },
+              {
+                word: "in the long run",
+                ipa: "/ɪn ðə lɔːŋ rʌn/",
+                pos: "prep. phr.",
+                meaning: "về lâu dài",
+                example: "I think this solution is more effective <strong>in the long run</strong>."
+              },
+              {
+                word: "plastic products",
+                ipa: "/ˈplæstɪk ˈprɑːdʌkts/",
+                pos: "n. phr.",
+                meaning: "các sản phẩm bằng nhựa",
+                example: "Students may still use <strong>plastic products</strong> on other days."
+              },
+              {
+                word: "educational posters",
+                ipa: "/ˌedʒuˈkeɪʃənl ˈpoʊstərz/",
+                pos: "n. phr.",
+                meaning: "áp phích tuyên truyền, giáo dục",
+                example: "Students may read <strong>educational posters</strong> without changing their habits."
+              },
+              {
+                word: "change their habits",
+                ipa: "/tʃeɪndʒ ðer ˈhæbɪts/",
+                pos: "v. phr.",
+                meaning: "thay đổi thói quen của họ",
+                example: "Reading posters alone may not make students <strong>change their habits</strong>."
+              }
+            ]
+          },
+          b2: {
+            part1Links: [
+              {
+                topicId: "topic-bags",
+                number: "15",
+                title: "Bags",
+                note: "plastic waste, reusable, instead of, throwing it away, many times"
+              },
+              {
+                topicId: "topic-clothes",
+                number: "14",
+                title: "Clothes",
+                note: "hanging out"
+              }
+            ],
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that my school is trying to reduce the amount of plastic waste. If I were in this situation, I think I would encourage students to bring reusable water bottles."
+              },
+              {
+                label: "2. Thân bài (2 lý do nâng cao + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Khá thực tế và dễ triển khai (mua chai thủy tinh hoặc mang chai tái sử dụng từ nhà; tái sử dụng nhiều lần thay vì mua chai nhựa mỗi ngày rồi vứt đi → giảm đáng kể lượng rác nhựa tại trường). Lý do 2: Xây dựng thói quen bền vững hơn (dần tạo thói quen dùng chai tái sử dụng thay cho đồ nhựa dùng một lần, duy trì cả ngoài trường như ở nhà/đi chơi bạn bè → hiệu quả lâu dài). Phản biện: Ngày không đồ nhựa (các ngày còn lại vẫn dùng nhiều đồ nhựa); Áp phích giáo dục (nâng cao nhận thức không nhất thiết dẫn đến thay đổi hành vi)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe encouraging students to bring reusable bottles is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Chú ý 'implement' (/ˈɪmplɪment/), 'significantly' (/sɪɡˈnɪfɪkəntli/ — nhấn âm 2), 'sustainable' (/səˈsteɪnəbl/), 'necessarily' (/ˌnesəˈserəli/) và 'behaviour' (/bɪˈheɪvjər/).",
+              "Ngữ pháp: Dùng V-ing sau 'get into the habit of' ('get into the habit of using'), sau 'instead of' ('instead of buying') và cấu trúc song song 'not only at school but also outside the campus'.",
+              "Collocation: Dùng chính xác 'significantly reduce', 'single-use plastic', 'raising awareness' và 'lead to a change in behaviour'."
+            ],
+            modelAnswer:
+              "The situation here is that my school is trying to reduce the amount of <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">plastic waste</span>. If I were in this situation, I think I would encourage students to bring <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">reusable</span> water bottles. I believe it's the best option because of the following reasons.<br><br>First of all, this solution is <strong>quite practical and easy to implement</strong>. Students can simply buy a <strong>glass water bottle</strong> or bring their own <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">reusable</span> bottle from home. <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">Instead of</span> buying a plastic water bottle every day and <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">throwing it away</span> after use, they can reuse their own bottles <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">many times</span>. This can <strong>significantly reduce</strong> the amount of <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">plastic waste</span> produced at school.<br><br>Another reason is that this solution can help students <strong>develop more sustainable habits</strong>. <strong>Over time</strong>, they can gradually <strong>get into the habit of using</strong> <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">reusable</span> water bottles <span class=\"p1-reused\" data-p1-ref=\"15\" title=\"Speaking Part 1 · 15. Bags\">instead of</span> <strong>single-use plastic</strong> ones. They may continue this habit not only at school but also outside the campus, such as at home or when <span class=\"p1-reused\" data-p1-ref=\"14\" title=\"Speaking Part 1 · 14. Clothes\">hanging out</span> with friends. I think this makes the solution much more effective <strong>in the long run</strong>.<br><br>Regarding the other two options, although organizing a “no plastic day” every week is <strong>worth considering</strong>, students might still use a lot of <strong>plastic products</strong> on the <strong>remaining days</strong>. As for putting up <strong>educational posters</strong> around the campus, I don't think it's the best option because <strong>raising awareness</strong> doesn't necessarily <strong>lead to a change in behaviour</strong>.<br><br>In conclusion, I believe encouraging students to bring reusable bottles is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "easy to implement",
+                ipa: "/ˈiːzi tu ˈɪmplɪment/",
+                pos: "adj. phr.",
+                meaning: "dễ triển khai, dễ thực hiện",
+                example: "This solution is quite practical and <strong>easy to implement</strong>."
+              },
+              {
+                word: "significantly reduce",
+                ipa: "/sɪɡˈnɪfɪkəntli rɪˈduːs/",
+                pos: "v. phr.",
+                meaning: "giảm đáng kể",
+                example: "Using reusable bottles can <strong>significantly reduce</strong> plastic waste at school."
+              },
+              {
+                word: "develop more sustainable habits",
+                ipa: "/dɪˈveləp mɔːr səˈsteɪnəbl ˈhæbɪts/",
+                pos: "v. phr.",
+                meaning: "xây dựng những thói quen bền vững hơn",
+                example: "This solution helps students <strong>develop more sustainable habits</strong>."
+              },
+              {
+                word: "get into the habit of",
+                ipa: "/ɡet ˈɪntu ðə ˈhæbɪt əv/",
+                pos: "v. phr.",
+                meaning: "hình thành thói quen làm gì",
+                example: "Over time, they can gradually <strong>get into the habit of</strong> using reusable bottles."
+              },
+              {
+                word: "single-use plastic",
+                ipa: "/ˌsɪŋɡl juːs ˈplæstɪk/",
+                pos: "n. phr.",
+                meaning: "đồ nhựa dùng một lần",
+                example: "Students should avoid <strong>single-use plastic</strong> bottles at school."
+              },
+              {
+                word: "remaining days",
+                ipa: "/rɪˈmeɪnɪŋ deɪz/",
+                pos: "n. phr.",
+                meaning: "những ngày còn lại",
+                example: "Students might still use plastic products on the <strong>remaining days</strong>."
+              },
+              {
+                word: "raising awareness",
+                ipa: "/ˈreɪzɪŋ əˈwernəs/",
+                pos: "n. phr.",
+                meaning: "nâng cao nhận thức",
+                example: "<strong>Raising awareness</strong> alone doesn't always change students' habits."
+              },
+              {
+                word: "lead to a change in behaviour",
+                ipa: "/liːd tu ə tʃeɪndʒ ɪn bɪˈheɪvjər/",
+                pos: "v. phr.",
+                meaning: "dẫn đến sự thay đổi trong hành vi",
+                example: "Posters don't necessarily <strong>lead to a change in behaviour</strong>."
               }
             ]
           }

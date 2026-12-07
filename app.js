@@ -2853,14 +2853,17 @@
           <p class="tej-card-desc">${escapeHtml(topic.titleVi)}</p>
 
           <ul class="tej-sp-q-preview">
-            ${topic.questions
+            ${(isPart2 ? topic.questions.slice(0, 3) : topic.questions)
               .map((q, idx) => {
                 const qd = currentAccount.questionsData && currentAccount.questionsData[q.id];
                 const qDone = Boolean(qd && qd.submittedTakeId);
-                const labelText =
+                const rawLabelText =
                   (isPart2 || isPart3) && (q.topicStatement || q.situationTitle)
                     ? q.topicStatement || q.situationTitle
                     : q.prompt;
+                const labelText = isPart2
+                  ? String(rawLabelText || "").replace(/\s*\([^)]*\)\s*$/, "").trim()
+                  : rawLabelText;
                 const prefixText = isPart2 ? `S${idx + 1}` : isPart3 ? `T${idx + 1}` : `Q${idx + 1}`;
                 return `
                   <li
