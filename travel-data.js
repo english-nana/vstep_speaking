@@ -4714,31 +4714,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Sự thành công",
     description: "Luyện 3 câu hỏi về trải nghiệm thành công, định nghĩa sự thành công và người thành công nhất bạn biết.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "success_q1",
         num: 1,
         prompt: "Have you ever been successful at something? Can you tell me about it?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi trải nghiệm ('Have you ever been successful at something?') kèm yêu cầu kể lại. Khẳng định dứt khoát ('Yes, definitely'), chọn thành tựu tốt nghiệp đại học loại giỏi, kể nỗ lực học tập vượt khó rồi chốt cảm xúc tự hào.",
+          tense: "Hiện tại đơn giới thiệu thành tựu ('is graduating') kết hợp Quá khứ đơn kể quá trình và kết quả ('studied / put', 'tried', 'was', 'paid off', 'felt / gave').",
+          length: "4 câu mạch lạc (B1 ~49 từ | B2 ~81 từ), tái sử dụng mượt ý tưởng & cụm từ 'graduating from university', 'hard work paid off', 'sense of achievement' từ chủ đề 21."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'achievements' (/əˈtʃiːvmənts/ — nhấn âm 2), 'graduating' (/ˈɡrædʒueɪtɪŋ/), 'excellent' (/ˈeksələnt/), 'academic' (/ˌækəˈdemɪk/ — nhấn âm 3), 'eventually' (/ɪˈventʃuəli/) và 'milestones' (/ˈmaɪlstoʊnz/).",
+          "Ngữ pháp: Sau 'One of my biggest/greatest + danh từ số nhiều' động từ chính chia số ít ('One of my greatest achievements so far is graduating...'), và sau 'is' dùng V-ing ('graduating').",
+          "Ngữ pháp: Không thêm 'but' sau 'Although' ('Although it was quite challenging at times, all my hard work eventually paid off') và dùng giới từ 'into' trong 'put a lot of effort into my studies'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Yes, definitely + graduating from university with excellent grades)",
+                text: "Khẳng định và nêu thành tựu lớn nhất là tốt nghiệp đại học với điểm số xuất sắc."
+              },
+              {
+                label: "Quá trình nỗ lực (studied very hard + tried my best + Although difficult → paid off)",
+                text: "Học tập rất chăm chỉ, luôn cố gắng hết sức; dù đôi lúc khó khăn nhưng nỗ lực cuối cùng cũng được đền đáp."
+              },
+              {
+                label: "Cảm xúc (felt really happy and proud of myself)",
+                text: "Cảm thấy rất vui và tự hào về bản thân."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. One of my <strong>biggest achievements</strong> is <strong>graduating from university</strong> with <strong>excellent grades</strong>. I <strong>studied very hard</strong> and always <strong>tried my best</strong> to get good grades. Although it was sometimes difficult, all my <strong>hard work</strong> <strong>paid off in the end</strong>. I felt really happy and <strong>proud of myself</strong>.",
+            vocab: [
+              {
+                word: "biggest achievements",
+                ipa: "/ˈbɪɡɪst əˈtʃiːvmənts/",
+                pos: "n. phr.",
+                meaning: "những thành tựu lớn nhất",
+                example: "Passing that tough exam is one of my <strong>biggest achievements</strong>."
+              },
+              {
+                word: "graduating from university",
+                ipa: "/ˈɡrædʒueɪtɪŋ frʌm ˌjuːnɪˈvɜːrsəti/",
+                pos: "v. phr.",
+                meaning: "tốt nghiệp đại học",
+                example: "After <strong>graduating from university</strong>, I started looking for a job."
+              },
+              {
+                word: "excellent grades",
+                ipa: "/ˈeksələnt ɡreɪdz/",
+                pos: "n. phr.",
+                meaning: "điểm số xuất sắc",
+                example: "She worked hard all semester to earn <strong>excellent grades</strong>."
+              },
+              {
+                word: "studied very hard",
+                ipa: "/ˈstʌdid ˈveri hɑːrd/",
+                pos: "v. phr.",
+                meaning: "học tập rất chăm chỉ",
+                example: "I <strong>studied very hard</strong> for months before the final test."
+              },
+              {
+                word: "tried my best",
+                ipa: "/traɪd maɪ best/",
+                pos: "v. phr.",
+                meaning: "đã cố gắng hết sức mình",
+                example: "Even when the course was tough, I always <strong>tried my best</strong>."
+              },
+              {
+                word: "hard work",
+                ipa: "/hɑːrd wɜːrk/",
+                pos: "n. phr.",
+                meaning: "sự chăm chỉ, công sức nỗ lực",
+                example: "Success usually comes from patience and <strong>hard work</strong>."
+              },
+              {
+                word: "paid off in the end",
+                ipa: "/peɪd ɔːf ɪn ði end/",
+                pos: "v. phr.",
+                meaning: "cuối cùng đã được đền đáp xứng đáng",
+                example: "All those late nights of studying <strong>paid off in the end</strong>."
+              },
+              {
+                word: "proud of myself",
+                ipa: "/praʊd əv maɪˈself/",
+                pos: "adj. phr.",
+                meaning: "tự hào về bản thân mình",
+                example: "When I saw my results, I felt really <strong>proud of myself</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Yes, definitely + one of my greatest achievements so far)",
+                text: "Khẳng định và giới thiệu việc tốt nghiệp đại học loại giỏi là một trong những thành tựu lớn nhất tính đến hiện tại."
+              },
+              {
+                label: "Quá trình nỗ lực (put a lot of effort into + maintain good academic performance + eventually paid off)",
+                text: "Suốt thời đại học đã dồn nhiều công sức để duy trì thành tích học tập tốt; dù đôi lúc khá thử thách nhưng cuối cùng công sức cũng được đền đáp."
+              },
+              {
+                label: "Ý nghĩa & Cảm xúc (one of the milestones + most proud of + a great sense of achievement)",
+                text: "Đó là một trong những cột mốc đáng tự hào nhất cuộc đời và mang lại cảm giác thành tựu to lớn."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. One of my <strong>greatest achievements so far</strong> is graduating from university with excellent grades. Throughout my time at university, I <strong>put a lot of effort into</strong> my studies and tried my best to <strong>maintain good academic performance</strong>. Although it was <strong>quite challenging at times</strong>, all my hard work <strong>eventually paid off</strong>. I'd say graduating with excellent grades was <strong>one of the milestones</strong> in my life that I'm <strong>most proud of</strong>, and it gave me <strong>a great sense of achievement</strong>.",
+            vocab: [
+              {
+                word: "greatest achievements so far",
+                ipa: "/ˈɡreɪtɪst əˈtʃiːvmənts soʊ fɑːr/",
+                pos: "n. phr.",
+                meaning: "những thành tựu lớn nhất tính đến lúc này",
+                example: "Winning a scholarship is one of my <strong>greatest achievements so far</strong>."
+              },
+              {
+                word: "put a lot of effort into",
+                ipa: "/pʊt ə lɑːt əv ˈefərt ˈɪntuː/",
+                pos: "v. phr.",
+                meaning: "đặt rất nhiều công sức / nỗ lực vào",
+                example: "I <strong>put a lot of effort into</strong> preparing my graduation thesis."
+              },
+              {
+                word: "maintain good academic performance",
+                ipa: "/meɪnˈteɪn ɡʊd ˌækəˈdemɪk pərˈfɔːrməns/",
+                pos: "v. phr.",
+                meaning: "duy trì thành tích học tập tốt",
+                example: "Balancing a part-time job while trying to <strong>maintain good academic performance</strong> isn't easy."
+              },
+              {
+                word: "quite challenging at times",
+                ipa: "/kwaɪt ˈtʃælɪndʒɪŋ æt taɪmz/",
+                pos: "adj. phr.",
+                meaning: "đôi lúc khá đầy thử thách / khó khăn",
+                example: "Learning a new language can be <strong>quite challenging at times</strong>."
+              },
+              {
+                word: "eventually paid off",
+                ipa: "/ɪˈventʃuəli peɪd ɔːf/",
+                pos: "v. phr.",
+                meaning: "cuối cùng cũng được đền đáp",
+                example: "After years of practice, his patience <strong>eventually paid off</strong>."
+              },
+              {
+                word: "one of the milestones",
+                ipa: "/wʌn əv ðə ˈmaɪlstoʊnz/",
+                pos: "n. phr.",
+                meaning: "một trong những cột mốc quan trọng",
+                example: "Landing my first full-time job was <strong>one of the milestones</strong> in my career."
+              },
+              {
+                word: "most proud of",
+                ipa: "/moʊst praʊd əv/",
+                pos: "adj. phr.",
+                meaning: "tự hào nhất về",
+                example: "Graduating on time is the goal that I'm <strong>most proud of</strong>."
+              },
+              {
+                word: "a great sense of achievement",
+                ipa: "/ə ɡreɪt sens əv əˈtʃiːvmənt/",
+                pos: "n. phr.",
+                meaning: "một cảm giác thành tựu to lớn",
+                example: "Finishing my first marathon gave me <strong>a great sense of achievement</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "success_q2",
         num: 2,
         prompt: "What does success mean to you?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm / định nghĩa cá nhân ('What does success mean to you?'). Mở ý linh hoạt (thành công có ý nghĩa khác nhau với mỗi người), nêu định nghĩa của riêng mình (đạt được mục tiêu cá nhân), rồi chứng minh bằng ví dụ thi đậu đại học mơ ước.",
+          tense: "Hiện tại đơn cho định nghĩa chung ('means', 'varies', 'consider') kết hợp Quá khứ đơn khi kể ví dụ thời cấp ba ('was', 'studied / put', 'paid off', 'got admitted').",
+          length: "5 câu mạch lạc (B1 ~80 từ | B2 ~101 từ), tái sử dụng trọn khối nỗ lực học tập từ Câu 1 sang bối cảnh thi đại học cực mượt."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'varies' (/ˈveriz/), 'accomplishing' (/əˈkɑːmplɪʃɪŋ/ — nhấn âm 2), 'national' (/ˈnæʃnəl/ — vần /æ/, KHÔNG đọc 'nây-sần-nồ'), 'entrance' (/ˈentrəns/) và 'admitted' (/ədˈmɪtɪd/ — đuôi /ɪd/).",
+          "Ngữ pháp: Sau 'mean' dùng V-ing khi giải thích ý nghĩa ('success means achieving / accomplishing...'), và chia động từ số ít sau 'the meaning of success' ('varies greatly').",
+          "Ngữ pháp: Giữ cấu trúc bị động với 'get' và giới từ 'to' ('got admitted to my dream university') và không thêm 'but' sau 'Although'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Định nghĩa - different things to different people → achieving my personal goals)",
+                text: "Thành công có ý nghĩa khác nhau với mỗi người; với mình đó là đạt được mục tiêu cá nhân."
+              },
+              {
+                label: "E (Ví dụ cấp 3 - pass the university entrance exam & get into dream university)",
+                text: "Ví dụ hồi cấp 3, mục tiêu lớn nhất là đậu kỳ thi đại học và vào ngôi trường mơ ước."
+              },
+              {
+                label: "Nỗ lực & Chốt (studied hard + Although difficult → paid off → greatest achievements so far)",
+                text: "Học chăm chỉ, cố gắng hết sức, cuối cùng được đền đáp và đó là một trong những thành tựu lớn nhất tới giờ."
+              }
+            ],
+            modelAnswer:
+              "I think success means <strong>different things to different people</strong>, but to me, success means <strong>achieving my personal goals</strong>. For example, when I was <strong>in high school</strong>, my biggest goal was to pass the <strong>university entrance exam</strong> and get into my <strong>dream university</strong>. I studied very hard and <strong>tried my best</strong> to get good grades. Although it was sometimes difficult, all my hard work <strong>paid off in the end</strong>. And to me, it is one of my <strong>greatest achievements so far</strong>.",
+            vocab: [
+              {
+                word: "different things to different people",
+                ipa: "/ˈdɪfrənt θɪŋz tuː ˈdɪfrənt ˈpiːpl/",
+                pos: "n. phr.",
+                meaning: "những điều khác nhau đối với những người khác nhau",
+                example: "Happiness means <strong>different things to different people</strong>."
+              },
+              {
+                word: "achieving my personal goals",
+                ipa: "/əˈtʃiːvɪŋ maɪ ˈpɜːrsənl ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đạt được các mục tiêu cá nhân của tôi",
+                example: "I feel most satisfied when I'm <strong>achieving my personal goals</strong>."
+              },
+              {
+                word: "in high school",
+                ipa: "/ɪn haɪ skuːl/",
+                pos: "prep. phr.",
+                meaning: "hồi học cấp ba / trung học phổ thông",
+                example: "When I was <strong>in high school</strong>, I loved studying English."
+              },
+              {
+                word: "university entrance exam",
+                ipa: "/ˌjuːnɪˈvɜːrsəti ˈentrəns ɪɡˈzæm/",
+                pos: "n. phr.",
+                meaning: "kỳ thi tuyển sinh đại học",
+                example: "Students review carefully for the <strong>university entrance exam</strong>."
+              },
+              {
+                word: "dream university",
+                ipa: "/driːm ˌjuːnɪˈvɜːrsəti/",
+                pos: "n. phr.",
+                meaning: "trường đại học mơ ước",
+                example: "She studied day and night to get into her <strong>dream university</strong>."
+              },
+              {
+                word: "tried my best",
+                ipa: "/traɪd maɪ best/",
+                pos: "v. phr.",
+                meaning: "đã cố gắng hết sức",
+                example: "I <strong>tried my best</strong> on every practice test before the exam."
+              },
+              {
+                word: "paid off in the end",
+                ipa: "/peɪd ɔːf ɪn ði end/",
+                pos: "v. phr.",
+                meaning: "cuối cùng đã được đền đáp",
+                example: "All my effort <strong>paid off in the end</strong> when I passed."
+              },
+              {
+                word: "greatest achievements so far",
+                ipa: "/ˈɡreɪtɪst əˈtʃiːvmənts soʊ fɑːr/",
+                pos: "n. phr.",
+                meaning: "những thành tựu lớn nhất tính đến nay",
+                example: "Winning that prize is one of my <strong>greatest achievements so far</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (varies greatly from one person to another → accomplishing the goals I've set for myself)",
+                text: "Ý nghĩa của thành công thay đổi rất nhiều tùy từng người; với mình là hoàn thành các mục tiêu tự đặt ra."
+              },
+              {
+                label: "E (Ví dụ cấp 3 - national university entrance exam + put effort + maintain academic performance)",
+                text: "Ví dụ hồi cấp 3 đặt mục tiêu thi đậu kỳ thi THPT/tuyển sinh đại học quốc gia vào trường mơ ước và dồn sức duy trì học lực tốt."
+              },
+              {
+                label: "Kết quả & Chốt (Although challenging → eventually paid off + got admitted → consider that...)",
+                text: "Dù đôi lúc thử thách nhưng cuối cùng nỗ lực được đền đáp và đậu vào trường mơ ước — coi đó là một trong những thành tựu lớn nhất tới giờ."
+              }
+            ],
+            modelAnswer:
+              "I think the meaning of success <strong>varies greatly</strong> <strong>from one person to another</strong>, but to me, success means <strong>accomplishing the goals</strong> I've set for myself. For example, when I was in high school, my biggest goal was to pass the <strong>national university entrance exam</strong> and get into my dream university. I <strong>put a lot of effort into</strong> my studies and tried my best to <strong>maintain good academic performance</strong>. Although it was <strong>quite challenging at times</strong>, all my hard work eventually paid off, and I finally <strong>got admitted to</strong> my dream university. I consider that one of my greatest achievements so far.",
+            vocab: [
+              {
+                word: "varies greatly",
+                ipa: "/ˈveriz ˈɡreɪtli/",
+                pos: "v. phr.",
+                meaning: "thay đổi rất nhiều, khác nhau rõ rệt",
+                example: "The cost of living <strong>varies greatly</strong> between big cities and small towns."
+              },
+              {
+                word: "from one person to another",
+                ipa: "/frʌm wʌn ˈpɜːrsn tuː əˈnʌðər/",
+                pos: "prep. phr.",
+                meaning: "từ người này sang người khác, tùy từng người",
+                example: "What makes people happy differs <strong>from one person to another</strong>."
+              },
+              {
+                word: "accomplishing the goals",
+                ipa: "/əˈkɑːmplɪʃɪŋ ðə ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "hoàn thành / chinh phục các mục tiêu",
+                example: "<strong>Accomplishing the goals</strong> I set gives me more confidence."
+              },
+              {
+                word: "national university entrance exam",
+                ipa: "/ˈnæʃnəl ˌjuːnɪˈvɜːrsəti ˈentrəns ɪɡˈzæm/",
+                pos: "n. phr.",
+                meaning: "kỳ thi tuyển sinh đại học quốc gia",
+                example: "Every June, Grade 12 students take the <strong>national university entrance exam</strong>."
+              },
+              {
+                word: "put a lot of effort into",
+                ipa: "/pʊt ə lɑːt əv ˈefərt ˈɪntuː/",
+                pos: "v. phr.",
+                meaning: "dồn nhiều công sức vào",
+                example: "I <strong>put a lot of effort into</strong> revising math and English."
+              },
+              {
+                word: "maintain good academic performance",
+                ipa: "/meɪnˈteɪn ɡʊd ˌækəˈdemɪk pərˈfɔːrməns/",
+                pos: "v. phr.",
+                meaning: "duy trì thành tích học tập tốt",
+                example: "A clear study schedule helped me <strong>maintain good academic performance</strong>."
+              },
+              {
+                word: "quite challenging at times",
+                ipa: "/kwaɪt ˈtʃælɪndʒɪŋ æt taɪmz/",
+                pos: "adj. phr.",
+                meaning: "đôi lúc khá thử thách",
+                example: "Preparing for major exams can feel <strong>quite challenging at times</strong>."
+              },
+              {
+                word: "got admitted to",
+                ipa: "/ɡɑːt ədˈmɪtɪd tuː/",
+                pos: "v. phr.",
+                meaning: "được nhận vào / trúng tuyển vào",
+                example: "My sister was overjoyed when she <strong>got admitted to</strong> medical school."
+              }
+            ]
+          }
+        }
       },
       {
         id: "success_q3",
         num: 3,
         prompt: "Who is the most successful person you know? Why do you think so?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi miêu tả một người cụ thể kèm lý do ('Who is the most successful person you know? Why do you think so?'). Chọn nhân vật gần gũi giàu cảm xúc (ông nội/ông ngoại 70 tuổi), nêu 3 khía cạnh thành công trọn vẹn (sức khỏe tốt, con cái ổn định, tự do tài chính & tận hưởng sở thích làm vườn) rồi chốt triết lý sống không hối tiếc.",
+          tense: "Hiện tại đơn mô tả cuộc sống hiện tại ('is', 'have', 'doesn't have to / no longer has to', 'consider') kết hợp Hiện tại hoàn thành cho thành tựu đạt được ('has achieved / accomplished', 'has set').",
+          length: "5 câu mạch lạc (B1 ~78 từ | B2 ~97 từ), liên kết chặt định nghĩa 'accomplishing goals' từ Câu 2 và dùng mệnh đề quan hệ ', which is gardening' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'accomplished' (/əˈkɑːmplɪʃt/ — đuôi /t/), 'stable' (/ˈsteɪbl/), 'lives' (/laɪvz/ — vần /aɪvz/, KHÔNG đọc 'líp'), 'gardening' (/ˈɡɑːrdnɪŋ/), 'regrets' (/rɪˈɡrets/) và 'definition' (/ˌdefɪˈnɪʃn/).",
+          "Ngữ pháp: Dùng V-ing sau 'spend + thời gian' ('spend his free time gardening', 'spend his time doing what he loves') và chủ ngữ V-ing đi với động từ số ít ('being able to enjoy life ... is the definition of success').",
+          "Ngữ pháp: Khi dùng 'no longer' không dùng thêm 'not' ('He no longer has to worry about money', tránh 'doesn't no longer'); dùng 'too many' trước danh từ đếm được số nhiều ('too many regrets')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (my grandfather + achieved most of his personal goals)",
+                text: "Người thành công nhất mình biết là ông vì ông đã đạt được hầu hết các mục tiêu cá nhân."
+              },
+              {
+                label: "3 minh chứng (70 & healthy + children have good jobs/stable lives + no money worries, gardening)",
+                text: "Đã 70 tuổi nhưng vẫn khỏe mạnh, con cái có việc tốt và cuộc sống ổn định; ông không phải lo chuyện tiền bạc và có thể dành thời gian rảnh làm vườn."
+              },
+              {
+                label: "Chốt quan điểm (enjoy life without too many regrets = a kind of success)",
+                text: "Có thể tận hưởng cuộc sống mà không quá nhiều hối tiếc chính là một dạng thành công."
+              }
+            ],
+            modelAnswer:
+              "I'd say the most successful person that I know is <strong>my grandfather</strong> because he's <strong>achieved most of his personal goals</strong>. He's 70 years old now, but he's <strong>still healthy</strong>, and many of his children have <strong>good jobs and stable lives</strong>. He doesn't have to <strong>worry about money</strong> and can <strong>spend his free time gardening</strong>. I think <strong>being able to enjoy life</strong> <strong>without too many regrets</strong> is a kind of success. That's why I think he's a successful person.",
+            vocab: [
+              {
+                word: "my grandfather",
+                ipa: "/maɪ ˈɡrænfɑːðər/",
+                pos: "n. phr.",
+                meaning: "ông tôi (ông nội / ông ngoại)",
+                example: "I always admire <strong>my grandfather</strong> for his calm and positive attitude."
+              },
+              {
+                word: "achieved most of his personal goals",
+                ipa: "/əˈtʃiːvd moʊst əv hɪz ˈpɜːrsənl ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đạt được hầu hết các mục tiêu cá nhân của ông",
+                example: "Before retiring, he had <strong>achieved most of his personal goals</strong>."
+              },
+              {
+                word: "still healthy",
+                ipa: "/stɪl ˈhelθi/",
+                pos: "adj. phr.",
+                meaning: "vẫn khỏe mạnh",
+                example: "Because he walks every morning, he is <strong>still healthy</strong> at 70."
+              },
+              {
+                word: "good jobs and stable lives",
+                ipa: "/ɡʊd dʒɑːbz ænd ˈsteɪbl laɪvz/",
+                pos: "n. phr.",
+                meaning: "công việc tốt và cuộc sống ổn định",
+                example: "Parents feel proud when their children have <strong>good jobs and stable lives</strong>."
+              },
+              {
+                word: "worry about money",
+                ipa: "/ˈwɜːri əˈbaʊt ˈmʌni/",
+                pos: "v. phr.",
+                meaning: "lo lắng về chuyện tiền bạc",
+                example: "Saving early helps people not to <strong>worry about money</strong> later."
+              },
+              {
+                word: "spend his free time gardening",
+                ipa: "/spend hɪz friː taɪm ˈɡɑːrdnɪŋ/",
+                pos: "v. phr.",
+                meaning: "dành thời gian rảnh để làm vườn",
+                example: "My grandpa loves to <strong>spend his free time gardening</strong> behind the house."
+              },
+              {
+                word: "being able to enjoy life",
+                ipa: "/ˈbiːɪŋ ˈeɪbl tuː ɪnˈdʒɔɪ laɪf/",
+                pos: "n. phr.",
+                meaning: "việc có thể tận hưởng cuộc sống",
+                example: "To me, <strong>being able to enjoy life</strong> peacefully is priceless."
+              },
+              {
+                word: "without too many regrets",
+                ipa: "/wɪˈðaʊt tuː ˈmeni rɪˈɡrets/",
+                pos: "prep. phr.",
+                meaning: "không có quá nhiều điều hối tiếc",
+                example: "Trying your best lets you look back <strong>without too many regrets</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (probably my grandfather + accomplished most of the goals he's set for himself)",
+                text: "Người thành công nhất mình biết có lẽ là ông vì ông đã hoàn thành hầu hết các mục tiêu tự đặt ra."
+              },
+              {
+                label: "3 minh chứng (in good health + stable lives of their own + no longer worry, doing what he loves, which is gardening)",
+                text: "70 tuổi vẫn giữ sức khỏe tốt, con cái thành đạt và ổn định; ông không còn phải lo tiền bạc mà có thể dành thời gian làm điều mình thích là làm vườn."
+              },
+              {
+                label: "Chốt quan điểm (enjoy life without having too many regrets = definition of success → consider him...)",
+                text: "Tận hưởng cuộc sống mà không có quá nhiều hối tiếc chính là định nghĩa của thành công, vì thế mình xem ông là người thành công nhất."
+              }
+            ],
+            modelAnswer:
+              "I'd say the most successful person that I know is probably my grandfather because he's <strong>accomplished most of the goals</strong> he's <strong>set for himself</strong>. He's 70 years old now, but he's still <strong>in good health</strong>, and many of his children are successful and have <strong>stable lives of their own</strong>. He <strong>no longer</strong> has to worry about money and can spend his time <strong>doing what he loves</strong>, which is gardening. To me, being able to enjoy life without having too many regrets is <strong>the definition of success</strong>. That's why I <strong>consider him</strong> the most successful person I know.",
+            vocab: [
+              {
+                word: "accomplished most of the goals",
+                ipa: "/əˈkɑːmplɪʃt moʊst əv ðə ɡoʊlz/",
+                pos: "v. phr.",
+                meaning: "đã hoàn thành hầu hết các mục tiêu",
+                example: "By the age of 60, he had <strong>accomplished most of the goals</strong> in his life."
+              },
+              {
+                word: "set for himself",
+                ipa: "/set fɔːr hɪmˈself/",
+                pos: "v. phr.",
+                meaning: "tự đặt ra cho bản thân ông ấy",
+                example: "He worked patiently to reach every target he had <strong>set for himself</strong>."
+              },
+              {
+                word: "in good health",
+                ipa: "/ɪn ɡʊd helθ/",
+                pos: "prep. phr.",
+                meaning: "có sức khỏe tốt, khỏe mạnh",
+                example: "Staying active every day helps older people remain <strong>in good health</strong>."
+              },
+              {
+                word: "stable lives of their own",
+                ipa: "/ˈsteɪbl laɪvz əv ðer oʊn/",
+                pos: "n. phr.",
+                meaning: "cuộc sống ổn định của riêng họ",
+                example: "All of his children have built <strong>stable lives of their own</strong>."
+              },
+              {
+                word: "no longer",
+                ipa: "/noʊ ˈlɔːŋɡər/",
+                pos: "adv. phr.",
+                meaning: "không còn ... nữa",
+                example: "After retiring, he <strong>no longer</strong> has to deal with daily work stress."
+              },
+              {
+                word: "doing what he loves",
+                ipa: "/ˈduːɪŋ wʌt hiː lʌvz/",
+                pos: "v. phr.",
+                meaning: "làm điều mà ông ấy yêu thích",
+                example: "He feels happiest when he spends each morning <strong>doing what he loves</strong>."
+              },
+              {
+                word: "the definition of success",
+                ipa: "/ðə ˌdefɪˈnɪʃn əv səkˈses/",
+                pos: "n. phr.",
+                meaning: "định nghĩa của sự thành công",
+                example: "Living happily with family is <strong>the definition of success</strong> to me."
+              },
+              {
+                word: "consider him",
+                ipa: "/kənˈsɪdər hɪm/",
+                pos: "v. phr.",
+                meaning: "xem / coi ông ấy là",
+                example: "Because of his wisdom and kindness, I <strong>consider him</strong> my role model."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -7556,31 +8038,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Đi bộ",
     description: "Luyện 3 câu hỏi về thói quen đi bộ, địa điểm thích đi bộ và xu hướng đi bộ ít hơn hiện nay.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "walking_q1",
         num: 1,
         prompt: "Do you often go for a walk? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tần suất Yes/No kèm lý do ('Do you often go for a walk? Why or why not?'). Trả lời thực tế 'Yes, but not very often' do bận học, nêu ngoại lệ buổi sáng không có tiết sẽ đi bộ ở công viên gần nhà rồi chốt lợi ích thư giãn và tràn đầy năng lượng.",
+          tense: "Hiện tại đơn diễn tả thói quen và cảm nhận ('I'm quite busy', 'don't have', 'usually go for a walk', 'helps me feel').",
+          length: "3 câu mạch lạc (B1 ~50 từ | B2 ~62 từ), tái sử dụng mượt cụm từ 'not very often', 'busy with my studies', 'feel relaxed' từ chủ đề Nấu ăn & Thời tiết."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'often' (/ˈɔːfn/ — âm 't' thường câm), 'walk' (/wɔːk/ — âm 'l' câm), 'exercise' (/ˈeksərsaɪz/ — nhấn âm 1), 'refreshed' (/rɪˈfreʃt/ — đuôi /t/) và 'energetic' (/ˌenərˈdʒetɪk/ — nhấn âm 3).",
+          "Ngữ pháp: Giữ mạo từ 'a' trong 'go for a walk' và phân biệt tính từ đuôi '-ing' cho hoạt động ('find walking quite relaxing') với đuôi '-ed' cho cảm xúc người ('feel relaxed / feel refreshed').",
+          "Ngữ pháp: Dùng động từ nguyên mẫu sau 'helps me' ('helps me feel relaxed / refreshed', tránh 'helps me feeling') và giữ 'much' trước danh từ không đếm được 'free time' ('don't have much free time')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Yes, but not very often + busy with my studies)",
+                text: "Có nhưng không thường xuyên lắm vì khá bận rộn với việc học."
+              },
+              {
+                label: "Ngoại lệ buổi sáng (However, when I don't have any classes → park near my house)",
+                text: "Tuy nhiên, khi không có tiết học buổi sáng thì thường đi bộ ở công viên gần nhà."
+              },
+              {
+                label: "Lợi ích (a good way to exercise + feel relaxed and full of energy)",
+                text: "Đó là cách tập thể dục hay, giúp cảm thấy thư giãn và tràn đầy năng lượng."
+              }
+            ],
+            modelAnswer:
+              "Yes, but <strong>not very often</strong> because I'm quite <strong>busy with my studies</strong>. However, when I don't have any classes <strong>in the morning</strong>, I usually <strong>go for a walk</strong> in the park <strong>near my house</strong>. It's <strong>a good way to exercise</strong>, and it helps me <strong>feel relaxed</strong> and <strong>full of energy</strong>.",
+            vocab: [
+              {
+                word: "not very often",
+                ipa: "/nɑːt ˈveri ˈɔːfn/",
+                pos: "adv. phr.",
+                meaning: "không thường xuyên lắm",
+                example: "I go jogging, but <strong>not very often</strong> during exam week."
+              },
+              {
+                word: "busy with my studies",
+                ipa: "/ˈbɪzi wɪð maɪ ˈstʌdiz/",
+                pos: "adj. phr.",
+                meaning: "bận rộn với việc học",
+                example: "On weekdays, I'm usually <strong>busy with my studies</strong> at university."
+              },
+              {
+                word: "in the morning",
+                ipa: "/ɪn ðə ˈmɔːrnɪŋ/",
+                pos: "adv. phr.",
+                meaning: "vào buổi sáng",
+                example: "Walking <strong>in the morning</strong> feels cool and peaceful."
+              },
+              {
+                word: "go for a walk",
+                ipa: "/ɡoʊ fɔːr ə wɔːk/",
+                pos: "v. phr.",
+                meaning: "đi dạo, đi bộ",
+                example: "After dinner, my parents often <strong>go for a walk</strong> together."
+              },
+              {
+                word: "near my house",
+                ipa: "/nɪr maɪ haʊs/",
+                pos: "prep. phr.",
+                meaning: "gần nhà tôi",
+                example: "There is a quiet small park <strong>near my house</strong>."
+              },
+              {
+                word: "a good way to exercise",
+                ipa: "/ə ɡʊd weɪ tuː ˈeksərsaɪz/",
+                pos: "n. phr.",
+                meaning: "một cách tập thể dục tốt",
+                example: "Cycling to school is <strong>a good way to exercise</strong> every day."
+              },
+              {
+                word: "feel relaxed",
+                ipa: "/fiːl rɪˈlækst/",
+                pos: "v. phr.",
+                meaning: "cảm thấy thư giãn",
+                example: "Listening to soft music helps me <strong>feel relaxed</strong> after class."
+              },
+              {
+                word: "full of energy",
+                ipa: "/fʊl əv ˈenərdʒi/",
+                pos: "adj. phr.",
+                meaning: "tràn đầy năng lượng",
+                example: "After a good night's sleep, I wake up <strong>full of energy</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (not very often + usually quite busy + don't have much free time)",
+                text: "Có nhưng không thường xuyên lắm vì thường khá bận học và không có nhiều thời gian rảnh."
+              },
+              {
+                label: "Ngoại lệ (However, whenever I don't have any classes → as a form of exercise)",
+                text: "Tuy nhiên, bất cứ khi nào buổi sáng không có lớp thì hay đi bộ ở công viên gần nhà như một hình thức tập thể dục."
+              },
+              {
+                label: "Cảm nhận & Lợi ích (find walking quite relaxing + feel refreshed and energetic throughout the day)",
+                text: "Thấy đi bộ khá thư giãn, giúp cảm thấy sảng khoái và tràn đầy năng lượng suốt cả ngày."
+              }
+            ],
+            modelAnswer:
+              "Yes, but not very often because I'm <strong>usually quite busy</strong> with my studies and don't have <strong>much free time</strong>. However, <strong>whenever I don't have any classes</strong> in the morning, I usually go for a walk in the park near my house <strong>as a form of exercise</strong>. I <strong>find walking quite relaxing</strong>, and it helps me <strong>feel refreshed</strong> and <strong>energetic</strong> <strong>throughout the day</strong>.",
+            vocab: [
+              {
+                word: "usually quite busy",
+                ipa: "/ˈjuːʒuəli kwaɪt ˈbɪzi/",
+                pos: "adj. phr.",
+                meaning: "thường khá bận rộn",
+                example: "I'm <strong>usually quite busy</strong> with assignments from Monday to Friday."
+              },
+              {
+                word: "much free time",
+                ipa: "/mʌtʃ friː taɪm/",
+                pos: "n. phr.",
+                meaning: "nhiều thời gian rảnh",
+                example: "University students don't have <strong>much free time</strong> before final exams."
+              },
+              {
+                word: "whenever I don't have any classes",
+                ipa: "/wenˈevər aɪ doʊnt hæv ˈeni ˈklæsɪz/",
+                pos: "phr.",
+                meaning: "bất cứ khi nào tôi không có tiết học",
+                example: "<strong>Whenever I don't have any classes</strong>, I spend an hour outdoors."
+              },
+              {
+                word: "as a form of exercise",
+                ipa: "/æz ə fɔːrm əv ˈeksərsaɪz/",
+                pos: "prep. phr.",
+                meaning: "như một hình thức tập thể dục",
+                example: "Many older people walk daily <strong>as a form of exercise</strong>."
+              },
+              {
+                word: "find walking quite relaxing",
+                ipa: "/faɪnd ˈwɔːkɪŋ kwaɪt rɪˈlæksɪŋ/",
+                pos: "v. phr.",
+                meaning: "thấy việc đi bộ khá thư giãn",
+                example: "After staring at screens all day, I <strong>find walking quite relaxing</strong>."
+              },
+              {
+                word: "feel refreshed",
+                ipa: "/fiːl rɪˈfreʃt/",
+                pos: "v. phr.",
+                meaning: "cảm thấy tỉnh táo, sảng khoái",
+                example: "A short morning walk makes me <strong>feel refreshed</strong> before studying."
+              },
+              {
+                word: "energetic",
+                ipa: "/ˌenərˈdʒetɪk/",
+                pos: "adj.",
+                meaning: "tràn đầy năng lượng, năng động",
+                example: "Regular exercise helps me stay active and <strong>energetic</strong>."
+              },
+              {
+                word: "throughout the day",
+                ipa: "/θruːˈaʊt ðə deɪ/",
+                pos: "adv. phr.",
+                meaning: "suốt cả ngày",
+                example: "Drinking enough water keeps my mind clear <strong>throughout the day</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "walking_q2",
         num: 2,
         prompt: "Where do you usually like to walk?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi địa điểm quen thuộc ('Where do you usually like to walk?'). Nêu ngay địa điểm cụ thể (công viên gần nhà / trong khu phố), mô tả không gian xanh rộng rãi rồi bổ sung khung giờ đi buổi sáng (6–7 giờ) để tận hưởng nắng nhẹ và không khí trong lành.",
+          tense: "Hiện tại đơn diễn tả địa điểm và thói quen ('usually go for walks', 'is', 'makes', 'tend to go', 'enjoy', 'find').",
+          length: "3–4 câu mạch lạc (B1 ~54 từ | B2 ~77 từ), sử dụng mệnh đề quan hệ nối ý ', which makes it...' và cụm tự nhiên 'tend to', 'breathing in the fresh air' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'neighbourhood' (/ˈneɪbərhʊd/ — âm 'gh' câm), 'spaces' (/ˈspeɪsɪz/), 'gentle' (/ˈdʒentl/ — âm /dʒ/), 'sunlight' (/ˈsʌnlaɪt/) và 'breathing' (/ˈbriːðɪŋ/ — âm /ð/).",
+          "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which makes it...' để chỉ cả vế trước (tránh ', that makes') và chia động từ số ít 'makes'.",
+          "Ngữ pháp: Dùng V-ing song song sau 'enjoy' ('enjoy the gentle morning sunlight and breathing in the fresh air') và giữ 'the fresh air' không đếm được (không thêm 'a')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Địa điểm - park near my house)",
+                text: "Thường đi bộ ở công viên gần nhà."
+              },
+              {
+                label: "Mô tả công viên (a large park + a lot of green spaces → great place)",
+                text: "Công viên rộng, có nhiều mảng xanh nên là nơi tuyệt vời để đi bộ và tập thể dục."
+              },
+              {
+                label: "Khung giờ & Lý do (early in the morning, 6–7 a.m. + morning sunlight & fresh air)",
+                text: "Hay đi vào sáng sớm tầm 6–7 giờ vì thích nắng sáng và không khí trong lành."
+              }
+            ],
+            modelAnswer:
+              "I usually <strong>go for walks</strong> in the park <strong>near my house</strong>. It's <strong>a large park</strong> with a lot of <strong>green spaces</strong>, so it's <strong>a great place</strong> to walk and exercise. I usually go there <strong>early in the morning</strong>, around 6 or 7 a.m. because I enjoy the <strong>morning sunlight</strong> and <strong>the fresh air</strong>.",
+            vocab: [
+              {
+                word: "go for walks",
+                ipa: "/ɡoʊ fɔːr wɔːks/",
+                pos: "v. phr.",
+                meaning: "đi bộ, đi dạo (thói quen)",
+                example: "Many local people <strong>go for walks</strong> around the lake every morning."
+              },
+              {
+                word: "near my house",
+                ipa: "/nɪr maɪ haʊs/",
+                pos: "prep. phr.",
+                meaning: "gần nhà tôi",
+                example: "It only takes five minutes to reach the park <strong>near my house</strong>."
+              },
+              {
+                word: "a large park",
+                ipa: "/ə lɑːrdʒ pɑːrk/",
+                pos: "n. phr.",
+                meaning: "một công viên rộng lớn",
+                example: "We're lucky to live next to <strong>a large park</strong> with shady trees."
+              },
+              {
+                word: "green spaces",
+                ipa: "/ɡriːn ˈspeɪsɪz/",
+                pos: "n. phr.",
+                meaning: "không gian xanh, mảng xanh",
+                example: "Big cities need more <strong>green spaces</strong> for people to relax."
+              },
+              {
+                word: "a great place",
+                ipa: "/ə ɡreɪt pleɪs/",
+                pos: "n. phr.",
+                meaning: "một địa điểm tuyệt vời",
+                example: "The riverside is <strong>a great place</strong> to walk and take photos."
+              },
+              {
+                word: "early in the morning",
+                ipa: "/ˈɜːrli ɪn ðə ˈmɔːrnɪŋ/",
+                pos: "adv. phr.",
+                meaning: "vào sáng sớm",
+                example: "The streets are quiet and cool <strong>early in the morning</strong>."
+              },
+              {
+                word: "morning sunlight",
+                ipa: "/ˈmɔːrnɪŋ ˈsʌnlaɪt/",
+                pos: "n. phr.",
+                meaning: "ánh nắng buổi sáng",
+                example: "I feel happier when I enjoy the warm <strong>morning sunlight</strong>."
+              },
+              {
+                word: "the fresh air",
+                ipa: "/ðə freʃ er/",
+                pos: "n. phr.",
+                meaning: "bầu không khí trong lành",
+                example: "Walking under the trees lets me enjoy <strong>the fresh air</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Địa điểm - the park in my neighbourhood)",
+                text: "Thường đi bộ ở công viên trong khu phố nơi mình sống."
+              },
+              {
+                label: "Mô tả + Mệnh đề quan hệ (huge park + plenty of green spaces, which makes it...)",
+                text: "Công viên rất rộng với nhiều mảng xanh, khiến nơi đây trở thành địa điểm hoàn hảo để đi bộ và tập thể dục."
+              },
+              {
+                label: "Khung giờ & Cảm nhận (tend to go 6–7 a.m. + gentle sunlight & fresh air → great way to start my day)",
+                text: "Thường đi vào sáng sớm 6–7 giờ để tận hưởng nắng sáng dịu nhẹ, hít thở không khí trong lành — cách tuyệt vời để bắt đầu ngày mới."
+              }
+            ],
+            modelAnswer:
+              "I usually go for walks in the park <strong>in my neighbourhood</strong>. It's a huge park with <strong>plenty of green spaces</strong>, which makes it <strong>a perfect place</strong> to go for a walk and <strong>get some exercise</strong>. I <strong>tend to</strong> go there early in the morning, usually around 6 or 7 a.m. because I really enjoy the <strong>gentle morning sunlight</strong> and <strong>breathing in the fresh air</strong> while walking. I find it <strong>a great way to start my day</strong>.",
+            vocab: [
+              {
+                word: "in my neighbourhood",
+                ipa: "/ɪn maɪ ˈneɪbərhʊd/",
+                pos: "prep. phr.",
+                meaning: "trong khu phố của tôi",
+                example: "There are several quiet parks and cafes <strong>in my neighbourhood</strong>."
+              },
+              {
+                word: "plenty of green spaces",
+                ipa: "/ˈplenti əv ɡriːn ˈspeɪsɪz/",
+                pos: "n. phr.",
+                meaning: "rất nhiều không gian xanh",
+                example: "I love walking in areas with <strong>plenty of green spaces</strong> and tall trees."
+              },
+              {
+                word: "a perfect place",
+                ipa: "/ə ˈpɜːrfɪkt pleɪs/",
+                pos: "n. phr.",
+                meaning: "một nơi hoàn hảo / lý tưởng",
+                example: "That quiet lakeside path is <strong>a perfect place</strong> to unwind."
+              },
+              {
+                word: "get some exercise",
+                ipa: "/ɡet sʌm ˈeksərsaɪz/",
+                pos: "v. phr.",
+                meaning: "tập thể dục một chút, vận động",
+                example: "Even a twenty-minute walk helps me <strong>get some exercise</strong>."
+              },
+              {
+                word: "tend to",
+                ipa: "/tend tuː/",
+                pos: "v. phr.",
+                meaning: "có xu hướng, thường hay",
+                example: "I <strong>tend to</strong> walk early before the weather gets too hot."
+              },
+              {
+                word: "gentle morning sunlight",
+                ipa: "/ˈdʒentl ˈmɔːrnɪŋ ˈsʌnlaɪt/",
+                pos: "n. phr.",
+                meaning: "ánh nắng ban mai dịu nhẹ",
+                example: "Walking in the <strong>gentle morning sunlight</strong> puts me in a good mood."
+              },
+              {
+                word: "breathing in the fresh air",
+                ipa: "/ˈbriːðɪŋ ɪn ðə freʃ er/",
+                pos: "v. phr.",
+                meaning: "hít thở bầu không khí trong lành",
+                example: "I love <strong>breathing in the fresh air</strong> at the park before class."
+              },
+              {
+                word: "a great way to start my day",
+                ipa: "/ə ɡreɪt weɪ tuː stɑːrt maɪ deɪ/",
+                pos: "n. phr.",
+                meaning: "một cách tuyệt vời để bắt đầu ngày mới",
+                example: "A peaceful morning walk is <strong>a great way to start my day</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "walking_q3",
         num: 3,
         prompt: "Do you think people walk less nowadays than in the past? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi so sánh xu hướng hiện tại – quá khứ kèm lý do ('Do you think people walk less nowadays than in the past? Why?'). Đồng tình rõ ràng ('Yes, I think so'), nêu 2 nguyên nhân sát thực tế (phương tiện cá nhân xe máy/ô tô + công nghệ mua sắm/đặt đồ ăn online) rồi chốt hệ quả.",
+          tense: "Hiện tại đơn cho xu hướng hiện nay ('seem to walk', 'have / own', 'tend to use', 'can easily shop') kết hợp Quá khứ đơn để so sánh ở B2 ('than they did in the past').",
+          length: "4–5 câu mạch lạc (B1 ~60 từ | B2 ~82 từ), kết nối mượt từ vựng chủ đề Mua sắm ('shop online', 'without leaving their homes', 'from the comfort of their own homes')."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'vehicles' (/ˈviːəklz/ — âm 'h' câm), 'distances' (/ˈdɪstənsɪz/), 'technology' (/tekˈnɑːlədʒi/ — nhấn âm 2), 'comfort' (/ˈkʌmfərt/) và 'opportunities' (/ˌɑːpərˈtuːnətiz/).",
+          "Ngữ pháp: Sau giới từ 'instead of' và 'without' phải dùng V-ing ('instead of walking', 'without leaving their homes'); dùng 'fewer' trước danh từ đếm được số nhiều ('fewer opportunities', tránh 'less opportunities').",
+          "Ngữ pháp: Giữ đúng cấu trúc 'seem to + V nguyên mẫu' ('seem to walk less'), 'tend to + V' ('tend to use') và 'even when + V-ing' ('even when travelling short distances')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R1 (Yes, I think so + motorbike or car → vehicles for short distances)",
+                text: "Đồng tình vì hầu hết mọi người có xe máy hoặc ô tô và hay dùng chúng thay vì đi bộ, kể cả quãng đường ngắn."
+              },
+              {
+                label: "R2 (Besides + shop online & order food without leaving their homes)",
+                text: "Bên cạnh đó, mọi người dễ dàng mua sắm online và đặt đồ ăn mà không cần ra khỏi nhà."
+              },
+              {
+                label: "Hệ quả (As a result, don't need to walk as much as before)",
+                text: "Kết quả là họ không cần đi bộ nhiều như trước nữa."
+              }
+            ],
+            modelAnswer:
+              "Yes, I think so. People nowadays <strong>seem to</strong> walk less than in the past because most people have <strong>a motorbike or a car</strong>. They often use these <strong>vehicles</strong> <strong>instead of</strong> walking, even for <strong>short distances</strong>. Besides, people can easily <strong>shop online</strong> and <strong>order food</strong> <strong>without leaving their homes</strong>. As a result, they don't need to walk as much as before.",
+            vocab: [
+              {
+                word: "seem to",
+                ipa: "/siːm tuː/",
+                pos: "v. phr.",
+                meaning: "có vẻ như, dường như",
+                example: "Young people today <strong>seem to</strong> spend more time indoors."
+              },
+              {
+                word: "a motorbike or a car",
+                ipa: "/ə ˈmoʊtərbaɪk ɔːr ə kɑːr/",
+                pos: "n. phr.",
+                meaning: "một chiếc xe máy hoặc ô tô",
+                example: "Almost every family in my city has <strong>a motorbike or a car</strong>."
+              },
+              {
+                word: "vehicles",
+                ipa: "/ˈviːəklz/",
+                pos: "n.",
+                meaning: "các phương tiện giao thông",
+                example: "People rely on personal <strong>vehicles</strong> to go to work and school."
+              },
+              {
+                word: "instead of",
+                ipa: "/ɪnˈsted ʌv/",
+                pos: "prep.",
+                meaning: "thay vì",
+                example: "Many students ride motorbikes <strong>instead of</strong> walking to nearby shops."
+              },
+              {
+                word: "short distances",
+                ipa: "/ʃɔːrt ˈdɪstənsɪz/",
+                pos: "n. phr.",
+                meaning: "những quãng đường ngắn",
+                example: "Walking is healthier and faster for <strong>short distances</strong>."
+              },
+              {
+                word: "shop online",
+                ipa: "/ʃɑːp ˌɑːnˈlaɪn/",
+                pos: "v. phr.",
+                meaning: "mua sắm trực tuyến",
+                example: "Busy people prefer to <strong>shop online</strong> to save time."
+              },
+              {
+                word: "order food",
+                ipa: "/ˈɔːrdər fuːd/",
+                pos: "v. phr.",
+                meaning: "đặt đồ ăn (giao tận nơi)",
+                example: "When it rains heavily, I usually <strong>order food</strong> through an app."
+              },
+              {
+                word: "without leaving their homes",
+                ipa: "/wɪˈðaʊt ˈliːvɪŋ ðer hoʊmz/",
+                pos: "prep. phr.",
+                meaning: "mà không cần rời khỏi nhà",
+                example: "People can buy groceries <strong>without leaving their homes</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (walk less than they did + own at least a motorbike/car → get around)",
+                text: "Đồng tình vì hầu hết mọi người sở hữu ít nhất một chiếc xe máy hay ô tô và hay dùng chúng để di chuyển ngay cả quãng đường ngắn."
+              },
+              {
+                label: "R2 (Another reason is that + development of technology → from the comfort of their own homes)",
+                text: "Lý do nữa là nhờ công nghệ phát triển, mọi người dễ dàng mua sắm online hay đặt đồ ăn ngay tại nhà."
+              },
+              {
+                label: "Hệ quả (As a result, fewer opportunities to walk in their daily lives)",
+                text: "Kết quả là họ có ít cơ hội đi bộ hơn trong cuộc sống hằng ngày."
+              }
+            ],
+            modelAnswer:
+              "Yes, I think so. People nowadays seem to walk less than they did in the past, probably because most people <strong>own at least</strong> a motorbike or a car. They tend to use these vehicles to <strong>get around</strong> instead of walking, even when <strong>travelling short distances</strong>. <strong>Another reason is that</strong> with <strong>the development of technology</strong>, people can easily shop online or order food <strong>from the comfort of their own homes</strong>. As a result, they have <strong>fewer opportunities</strong> to walk <strong>in their daily lives</strong>.",
+            vocab: [
+              {
+                word: "own at least",
+                ipa: "/oʊn æt liːst/",
+                pos: "v. phr.",
+                meaning: "sở hữu ít nhất",
+                example: "Most urban households <strong>own at least</strong> one motorbike nowadays."
+              },
+              {
+                word: "get around",
+                ipa: "/ɡet əˈraʊnd/",
+                pos: "phr. v.",
+                meaning: "di chuyển, đi lại quanh khu vực",
+                example: "A motorbike makes it quick to <strong>get around</strong> a crowded city."
+              },
+              {
+                word: "travelling short distances",
+                ipa: "/ˈtrævəlɪŋ ʃɔːrt ˈdɪstənsɪz/",
+                pos: "v. phr.",
+                meaning: "di chuyển những quãng đường ngắn",
+                example: "People still drive even when <strong>travelling short distances</strong> to the market."
+              },
+              {
+                word: "another reason is that",
+                ipa: "/əˈnʌðər ˈriːzn ɪz ðæt/",
+                pos: "phr.",
+                meaning: "một lý do khác là...",
+                example: "<strong>Another reason is that</strong> food delivery apps are extremely convenient."
+              },
+              {
+                word: "the development of technology",
+                ipa: "/ðə dɪˈveləpmənt əv tekˈnɑːlədʒi/",
+                pos: "n. phr.",
+                meaning: "sự phát triển của công nghệ",
+                example: "With <strong>the development of technology</strong>, daily tasks require less physical effort."
+              },
+              {
+                word: "from the comfort of their own homes",
+                ipa: "/frʌm ðə ˈkʌmfərt əv ðer oʊn hoʊmz/",
+                pos: "prep. phr.",
+                meaning: "ngay tại sự thoải mái trong chính ngôi nhà của họ",
+                example: "Shoppers can buy almost anything <strong>from the comfort of their own homes</strong>."
+              },
+              {
+                word: "fewer opportunities",
+                ipa: "/ˈfjuːər ˌɑːpərˈtuːnətiz/",
+                pos: "n. phr.",
+                meaning: "ít cơ hội hơn",
+                example: "Office workers have <strong>fewer opportunities</strong> to stay active during the week."
+              },
+              {
+                word: "in their daily lives",
+                ipa: "/ɪn ðer ˈdeɪli laɪvz/",
+                pos: "prep. phr.",
+                meaning: "trong cuộc sống hằng ngày của họ",
+                example: "People should add a short walk <strong>in their daily lives</strong> to stay healthy."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -12061,6 +13025,91 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "lợi ích 2", text: "Kỹ năng này đặc biệt hữu ích khi bạn sống tự lập vì bạn không phải phụ thuộc vào đồ ăn mang về suốt." },
       { tag: "ví dụ & kết quả", text: "Chẳng hạn, là một sinh viên đại học, tôi biết chế biến vài món đơn giản. Nhờ vậy, tôi có thể chăm sóc sức khỏe và duy trì lối sống lành mạnh." }
     ]
+  },
+
+  // 20. WALKING
+  walking_q1: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Có, nhưng không thường xuyên lắm vì tôi khá bận rộn với việc học." },
+      { tag: "ngoại lệ buổi sáng", text: "Tuy nhiên, khi không có tiết học vào buổi sáng, tôi thường đi bộ ở công viên gần nhà." },
+      { tag: "lợi ích", text: "Đó là một cách tập thể dục tốt, và nó giúp tôi cảm thấy thư giãn cũng như tràn đầy năng lượng." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Có, nhưng không thường xuyên lắm vì tôi thường khá bận rộn với việc học và không có nhiều thời gian rảnh." },
+      { tag: "ngoại lệ buổi sáng", text: "Tuy nhiên, bất cứ khi nào không có tiết học vào buổi sáng, tôi thường đi bộ ở công viên gần nhà như một hình thức tập thể dục." },
+      { tag: "cảm nhận & lợi ích", text: "Tôi thấy đi bộ khá thư giãn, và nó giúp tôi cảm thấy tỉnh táo, tràn đầy năng lượng suốt cả ngày." }
+    ]
+  },
+  walking_q2: {
+    b1: [
+      { tag: "địa điểm", text: "Tôi thường đi bộ ở công viên gần nhà." },
+      { tag: "mô tả", text: "Đó là một công viên rộng với nhiều không gian xanh, nên là nơi rất tuyệt để đi bộ và tập thể dục." },
+      { tag: "thời gian & lý do", text: "Tôi hay đến đó vào sáng sớm, khoảng 6 hoặc 7 giờ sáng vì tôi thích ánh nắng buổi sáng và không khí trong lành." }
+    ],
+    b2: [
+      { tag: "địa điểm", text: "Tôi thường đi bộ ở công viên trong khu phố của mình." },
+      { tag: "mô tả", text: "Đó là một công viên rất lớn với nhiều không gian xanh, điều này khiến nó trở thành một nơi hoàn hảo để đi bộ và tập thể dục." },
+      { tag: "thời gian & lý do", text: "Tôi thường có xu hướng đến đó vào sáng sớm, tầm 6 hoặc 7 giờ sáng vì tôi rất thích ánh nắng ban mai dịu nhẹ và hít thở không khí trong lành trong lúc đi bộ." },
+      { tag: "cảm nhận", text: "Tôi thấy đó là một cách tuyệt vời để bắt đầu ngày mới." }
+    ]
+  },
+  walking_q3: {
+    b1: [
+      { tag: "trả lời & lý do 1", text: "Có, tôi nghĩ vậy. Người ngày nay có vẻ đi bộ ít hơn trước đây vì hầu hết mọi người đều có xe máy hoặc ô tô." },
+      { tag: "thói quen di chuyển", text: "Họ thường dùng những phương tiện này thay vì đi bộ, ngay cả cho những quãng đường ngắn." },
+      { tag: "lý do 2 · online", text: "Bên cạnh đó, mọi người có thể dễ dàng mua sắm trực tuyến và đặt đồ ăn mà không cần rời khỏi nhà." },
+      { tag: "kết quả", text: "Kết quả là họ không cần phải đi bộ nhiều như trước nữa." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do 1", text: "Có, tôi nghĩ vậy. Mọi người ngày nay có vẻ đi bộ ít hơn so với trước kia, có lẽ vì đa số đều sở hữu ít nhất một chiếc xe máy hoặc ô tô." },
+      { tag: "thói quen di chuyển", text: "Họ có xu hướng dùng những phương tiện này để đi lại thay vì đi bộ, ngay cả khi di chuyển quãng đường ngắn." },
+      { tag: "lý do 2 · công nghệ", text: "Một lý do khác là cùng với sự phát triển của công nghệ, mọi người có thể dễ dàng mua sắm online hay đặt đồ ăn ngay tại chính ngôi nhà thoải mái của mình." },
+      { tag: "kết quả", text: "Kết quả là họ có ít cơ hội đi bộ hơn trong cuộc sống hằng ngày." }
+    ]
+  },
+
+  // 22. SUCCESS
+  success_q1: {
+    b1: [
+      { tag: "trả lời & thành tựu", text: "Có chứ, chắc chắn rồi. Một trong những thành tựu lớn nhất của tôi là tốt nghiệp đại học với điểm số xuất sắc." },
+      { tag: "nỗ lực học tập", text: "Tôi đã học rất chăm chỉ và luôn cố gắng hết sức để đạt điểm cao." },
+      { tag: "kết quả", text: "Mặc dù đôi lúc cũng khó khăn, tất cả công sức của tôi cuối cùng đã được đền đáp." },
+      { tag: "cảm xúc", text: "Tôi cảm thấy thật sự vui và tự hào về bản thân mình." }
+    ],
+    b2: [
+      { tag: "trả lời & thành tựu", text: "Có chứ, chắc chắn rồi. Một trong những thành tựu lớn nhất của tôi tính đến hiện tại là tốt nghiệp đại học với điểm số xuất sắc." },
+      { tag: "nỗ lực học tập", text: "Suốt quãng thời gian học đại học, tôi đã dồn rất nhiều công sức vào việc học và cố gắng hết mình để duy trì thành tích học tập tốt." },
+      { tag: "vượt khó & kết quả", text: "Mặc dù đôi lúc khá đầy thử thách, tất cả sự chăm chỉ của tôi cuối cùng cũng đã được đền đáp." },
+      { tag: "cảm nhận", text: "Tôi cho rằng tốt nghiệp loại xuất sắc là một trong những cột mốc cuộc đời khiến tôi tự hào nhất, và nó mang lại cho tôi một cảm giác thành tựu to lớn." }
+    ]
+  },
+  success_q2: {
+    b1: [
+      { tag: "định nghĩa", text: "Tôi nghĩ thành công có ý nghĩa khác nhau với mỗi người, nhưng đối với tôi, thành công nghĩa là đạt được những mục tiêu cá nhân của mình." },
+      { tag: "ví dụ · mục tiêu cấp 3", text: "Chẳng hạn, hồi còn học cấp 3, mục tiêu lớn nhất của tôi là thi đậu kỳ thi tuyển sinh đại học và vào ngôi trường mơ ước." },
+      { tag: "nỗ lực & kết quả", text: "Tôi đã học rất chăm chỉ và cố gắng hết sức để đạt điểm tốt. Dù đôi lúc khó khăn, cuối cùng mọi nỗ lực của tôi cũng được đền đáp." },
+      { tag: "chốt lại", text: "Và với tôi, đó là một trong những thành tựu lớn nhất tính đến nay." }
+    ],
+    b2: [
+      { tag: "định nghĩa", text: "Tôi nghĩ ý nghĩa của sự thành công thay đổi rất nhiều từ người này sang người khác, nhưng với tôi, thành công nghĩa là hoàn thành những mục tiêu mình tự đặt ra." },
+      { tag: "ví dụ · mục tiêu cấp 3", text: "Chẳng hạn, khi còn học trung học phổ thông, mục tiêu lớn nhất của tôi là vượt qua kỳ thi tuyển sinh đại học quốc gia và bước vào trường đại học mơ ước." },
+      { tag: "nỗ lực học tập", text: "Tôi đã dồn nhiều tâm sức cho việc học và cố gắng hết mình để duy trì thành tích học tập tốt." },
+      { tag: "kết quả & chốt", text: "Dù đôi lúc khá thử thách, công sức của tôi cuối cùng đã được đền đáp và tôi đã trúng tuyển vào ngôi trường mơ ước. Tôi xem đó là một trong những thành tựu lớn nhất của mình cho tới nay." }
+    ]
+  },
+  success_q3: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Tôi sẽ chọn ông của tôi là người thành công nhất mà tôi biết, vì ông đã đạt được hầu hết các mục tiêu cá nhân của mình." },
+      { tag: "sức khỏe & gia đình", text: "Ông năm nay đã 70 tuổi nhưng vẫn còn khỏe mạnh, và nhiều người con của ông đều có công việc tốt cùng cuộc sống ổn định." },
+      { tag: "cuộc sống hiện tại", text: "Ông không phải lo lắng về tiền bạc và có thể dành thời gian rảnh để làm vườn." },
+      { tag: "kết luận", text: "Tôi nghĩ việc có thể tận hưởng cuộc sống mà không quá nhiều hối tiếc chính là một dạng thành công. Đó là lý do tôi nghĩ ông là một người thành công." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Tôi nghĩ người thành công nhất mà tôi biết có lẽ là ông tôi, vì ông đã hoàn thành hầu hết các mục tiêu mà ông tự đặt ra cho bản thân." },
+      { tag: "sức khỏe & gia đình", text: "Hiện ông đã 70 tuổi nhưng vẫn giữ được sức khỏe tốt, và nhiều người con của ông đều thành đạt và có cuộc sống ổn định của riêng mình." },
+      { tag: "cuộc sống hiện tại", text: "Ông không còn phải lo lắng về chuyện tiền bạc nữa và có thể dành thời gian làm điều mình yêu thích, đó là làm vườn." },
+      { tag: "kết luận", text: "Với tôi, có thể tận hưởng cuộc sống mà không mang quá nhiều hối tiếc chính là định nghĩa của thành công. Đó là lý do tôi coi ông là người thành công nhất mà tôi biết." }
+    ]
   }
 };
 
@@ -12837,6 +13886,82 @@ window.PART1_LEVEL_PITFALLS = {
       "Phát âm: Dễ đọc sai 'essential' (/ɪˈsenʃl/ — nhấn âm 2), 'independently' (/ˌɪndɪˈpendəntli/), 'rely' (/rɪˈlaɪ/ — nhấn âm 2), 'maintain' (/meɪnˈteɪn/) và 'lifestyle' (/ˈlaɪfstaɪl/).",
       "Ngữ pháp: Nhớ giới từ 'on' sau 'rely' ('rely on takeaway food all the time') và 'after' trong 'look after my health'; dùng câu điều kiện loại 1 ('If you know how to cook, you can...').",
       "Ngữ pháp: Dùng 'know how to + V nguyên mẫu' ('know how to prepare some simple dishes') và giữ đại từ phản thân 'yourself' khớp với chủ ngữ 'you'."
+    ]
+  },
+
+  // 20. WALKING
+  walking_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'often' (/ˈɔːfn/ — âm 't' thường câm), 'walk' (/wɔːk/ — âm 'l' câm), 'exercise' (/ˈeksərsaɪz/ — nhấn âm 1) và 'relaxed' (/rɪˈlækst/ — đuôi /t/).",
+      "Ngữ pháp: Giữ mạo từ 'a' trong 'go for a walk' và dùng động từ nguyên mẫu sau 'helps me' ('helps me feel relaxed', tránh 'helps me feeling').",
+      "Ngữ pháp: Dùng 'any' với danh từ số nhiều trong câu phủ định ('don't have any classes') và giữ giới từ 'of' trong 'full of energy'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'whenever' (/wenˈevər/), 'exercise' (/ˈeksərsaɪz/), 'refreshed' (/rɪˈfreʃt/ — đuôi /t/), 'energetic' (/ˌenərˈdʒetɪk/ — nhấn âm 3) và 'throughout' (/θruːˈaʊt/ — âm /θ/).",
+      "Ngữ pháp: Phân biệt tính từ đuôi '-ing' cho hoạt động ('find walking quite relaxing') với đuôi '-ed' cho cảm xúc người ('helps me feel refreshed', tránh nhầm ngược).",
+      "Ngữ pháp: Dùng 'much' trước danh từ không đếm được 'free time' ('don't have much free time') và giữ Hiện tại đơn sau 'whenever' ('whenever I don't have any classes')."
+    ]
+  },
+  walking_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'large' (/lɑːrdʒ/ — âm cuối /dʒ/), 'spaces' (/ˈspeɪsɪz/ — 2 âm tiết), 'exercise' (/ˈeksərsaɪz/) và 'sunlight' (/ˈsʌnlaɪt/).",
+      "Ngữ pháp: Không dùng giới từ 'to' trước trạng từ 'there' ('go there early in the morning', tránh 'go to there') và giữ 'a great place to + V nguyên mẫu'.",
+      "Ngữ pháp: 'sunlight' và 'fresh air' là danh từ không đếm được nên không thêm '-s' hay 'a' ('the morning sunlight and the fresh air')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'neighbourhood' (/ˈneɪbərhʊd/ — âm 'gh' câm), 'huge' (/hjuːdʒ/), 'gentle' (/ˈdʒentl/ — âm /dʒ/) và 'breathing' (/ˈbriːðɪŋ/ — âm /ð/).",
+      "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which makes it...' để chỉ cả ý trước (tránh ', that makes') và chia động từ số ít 'makes'.",
+      "Ngữ pháp: Dùng 'tend to + V nguyên mẫu' ('tend to go there') và rút gọn mệnh đề cùng chủ ngữ với 'while + V-ing' ('breathing in the fresh air while walking')."
+    ]
+  },
+  walking_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'vehicles' (/ˈviːəklz/ — âm 'h' câm), 'instead' (/ɪnˈsted/ — vần /e/), 'distances' (/ˈdɪstənsɪz/) và 'besides' (/bɪˈsaɪdz/ — có âm /z/ cuối).",
+      "Ngữ pháp: Sau giới từ 'instead of' và 'without' phải dùng V-ing ('instead of walking', 'without leaving their homes', tránh 'without leave').",
+      "Ngữ pháp: Giữ cấu trúc 'seem to + V nguyên mẫu' ('seem to walk less') và so sánh bằng với 'as much as before' (không bỏ chữ 'as' thứ hai)."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'vehicles' (/ˈviːəklz/ — âm 'h' câm), 'development' (/dɪˈveləpmənt/ — nhấn âm 2), 'technology' (/tekˈnɑːlədʒi/ — nhấn âm 2), 'opportunities' (/ˌɑːpərˈtuːnətiz/) và 'lives' (/laɪvz/ — vần /aɪvz/).",
+      "Ngữ pháp: Dùng 'fewer' trước danh từ đếm được số nhiều ('fewer opportunities', tránh 'less opportunities') và dùng trợ động từ quá khứ 'did' để tránh lặp động từ ('less than they did in the past').",
+      "Ngữ pháp: Giữ đúng 'tend to + V nguyên mẫu' ('tend to use these vehicles to get around') và rút gọn 'even when + V-ing' ('even when travelling short distances')."
+    ]
+  },
+
+  // 22. SUCCESS
+  success_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'achievements' (/əˈtʃiːvmənts/ — nhấn âm 2), 'graduating' (/ˈɡrædʒueɪtɪŋ/), 'excellent' (/ˈeksələnt/) và 'proud' (/praʊd/ — âm cuối /d/).",
+      "Ngữ pháp: Sau 'One of my biggest + danh từ số nhiều' chia động từ số ít 'is' và dùng V-ing cho hành động ('One of my biggest achievements is graduating from university').",
+      "Ngữ pháp: Không dùng thêm 'but' sau 'Although' ('Although it was sometimes difficult, all my hard work paid off in the end') và nhớ giới từ 'of' trong 'proud of myself'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'throughout' (/θruːˈaʊt/ — âm /θ/), 'academic' (/ˌækəˈdemɪk/ — nhấn âm 3), 'performance' (/pərˈfɔːrməns/), 'eventually' (/ɪˈventʃuəli/) và 'milestones' (/ˈmaɪlstoʊnz/).",
+      "Ngữ pháp: Dùng giới từ 'into' trong 'put a lot of effort into my studies' và chia số nhiều sau 'one of the' ('one of the milestones in my life that I'm most proud of').",
+      "Ngữ pháp: Giữ Quá khứ đơn đồng nhất khi kể lại quá trình ('put', 'tried', 'was', 'paid off', 'was', 'gave') và không thêm 'but' sau 'Although'."
+    ]
+  },
+  success_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'achieving' (/əˈtʃiːvɪŋ/ — nhấn âm 2), 'personal' (/ˈpɜːrsənl/), 'entrance' (/ˈentrəns/) và 'achievements' (/əˈtʃiːvmənts/).",
+      "Ngữ pháp: Dùng V-ing sau 'means' khi định nghĩa hành động ('success means achieving my personal goals') và chia 'means' số ít theo chủ ngữ không đếm được 'success'.",
+      "Ngữ pháp: Dùng 'to V' sau 'my biggest goal was' ('was to pass ... and get into my dream university') và giữ Quá khứ đơn nhất quán cho câu chuyện hồi cấp 3."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'varies' (/ˈveriz/), 'accomplishing' (/əˈkɑːmplɪʃɪŋ/ — nhấn âm 2), 'national' (/ˈnæʃnəl/ — vần /æ/), 'academic' (/ˌækəˈdemɪk/) và 'admitted' (/ədˈmɪtɪd/ — đuôi /ɪd/).",
+      "Ngữ pháp: Chia động từ số ít 'varies' theo 'the meaning of success' và dùng V-ing sau 'means' ('means accomplishing the goals I've set for myself').",
+      "Ngữ pháp: Dùng bị động 'got admitted to + trường' ('got admitted to my dream university') và cấu trúc 'consider + O + N' ('consider that one of my greatest achievements so far')."
+    ]
+  },
+  success_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'achieved' (/əˈtʃiːvd/ — đuôi /d/), 'healthy' (/ˈhelθi/ — âm /θ/), 'stable' (/ˈsteɪbl/), 'lives' (/laɪvz/ — vần /aɪvz/) và 'regrets' (/rɪˈɡrets/).",
+      "Ngữ pháp: Dùng V-ing sau 'spend + thời gian' ('spend his free time gardening', tránh 'spend time to garden') và chia động từ số ít cho chủ ngữ V-ing ('being able to enjoy life ... is a kind of success').",
+      "Ngữ pháp: Dùng 'too many' trước danh từ đếm được số nhiều ('without too many regrets', tránh 'too much regrets') và Hiện tại hoàn thành cho kết quả tích lũy ('he's achieved')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'accomplished' (/əˈkɑːmplɪʃt/ — đuôi /t/), 'lives' (/laɪvz/), 'gardening' (/ˈɡɑːrdnɪŋ/), 'regrets' (/rɪˈɡrets/) và 'definition' (/ˌdefɪˈnɪʃn/ — nhấn âm 3).",
+      "Ngữ pháp: Khi dùng 'no longer' không thêm 'not' ('He no longer has to worry about money') và dùng mệnh đề quan hệ không xác định ', which is gardening' sau dấu phẩy.",
+      "Ngữ pháp: Dùng V-ing sau giới từ 'without' ('without having too many regrets') và sau 'spend his time' ('spend his time doing what he loves')."
     ]
   }
 };

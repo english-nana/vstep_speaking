@@ -68,6 +68,10 @@
     "bottle", "bottles", "reuse", "campus", "implement", "significantly", "sustainable", "single-use", "remaining", "awareness", "necessarily", "behaviour", "behavior",
     "cook", "cooking", "cooked", "dish", "fried", "eggs", "egg", "ingredients", "oil", "frying", "pan", "crack",
     "fry", "heat", "medium", "taste", "tastes", "rice", "skill", "healthily", "rely", "health",
+    "park", "exercise", "refreshed", "neighbourhood", "spaces", "sunlight", "gentle", "breathing",
+    "nowadays", "motorbike", "car", "vehicles", "distances", "order", "development", "opportunities", "lives",
+    "excellent", "performance", "challenging", "milestones", "varies", "accomplishing", "accomplished",
+    "national", "entrance", "admitted", "dream", "grandfather", "gardening", "regrets", "definition",
     "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
@@ -175,7 +179,8 @@
     "beautiful", "beaches", "mountains", "spending", "enjoying", "outdoors",
     "walking", "animals", "monkeys", "elephants", "giraffes", "interesting", "children",
     "wearing", "looking", "expensive", "important", "comfortable", "trousers", "friendly", "serious", "clothes", "confident", "situation", "someone",
-    "shopping", "throwing", "healthy", "difficult", "university", "teenagers", "they're", "cooking", "themselves"
+    "shopping", "throwing", "healthy", "difficult", "university", "teenagers", "they're", "cooking", "themselves",
+    "motorbike", "leaving", "biggest", "greatest", "studied", "different", "personal", "doesn't", "grandfather", "success", "gardening"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -248,6 +253,16 @@
     "too busy to prepare", "a real challenge",
     "prepare home-cooked meals", "all i have to do is", "heat a little cooking oil", "over medium heat",
     "essential life skill", "rely on takeaway food", "look after my health", "maintain a healthy lifestyle",
+    "as a form of exercise", "find walking quite relaxing", "feel refreshed", "throughout the day",
+    "in my neighbourhood", "plenty of green spaces", "get some exercise", "gentle morning sunlight",
+    "breathing in the fresh air", "great way to start my day", "own at least", "get around",
+    "travelling short distances", "the development of technology", "from the comfort of their own homes",
+    "fewer opportunities", "in their daily lives",
+    "greatest achievements so far", "put a lot of effort into", "maintain good academic performance",
+    "quite challenging at times", "eventually paid off", "one of the milestones", "a great sense of achievement",
+    "varies greatly", "from one person to another", "accomplishing the goals", "national university entrance exam",
+    "got admitted to", "accomplished most of the goals", "in good health", "stable lives of their own",
+    "no longer", "the definition of success",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",
@@ -1334,13 +1349,19 @@
       });
     }
 
-    // Từ/cụm từ vựng mức B2 ngoài câu hỏi
-    const b2LexisHits = B2_LEXIS_PHRASES.filter(
-      p => !promptTokens.has(p) && !b1VocabSet.has(p) && hasWholeWordOrPhrase(lower, p)
-    );
+    // Từ/cụm từ vựng mức B2 ngoài câu hỏi (loại trừ nhầm cụm cơ bản "go for a walk / walks" với idiom B2 "go for = chọn")
+    const lowerForGoForIdiom = lower.replace(/\bgo\s+for\s+(?:a\s+)?walks?\b/g, "walk");
+    const b2LexisHits = B2_LEXIS_PHRASES.filter(p => {
+      if (promptTokens.has(p) || b1VocabSet.has(p)) return false;
+      const targetText = p === "go for" || p === "usually go for" ? lowerForGoForIdiom : lower;
+      return hasWholeWordOrPhrase(targetText, p);
+    });
     const allB2Lexis = Array.from(new Set([...b2SampleHits, ...b2LexisHits]));
 
-    const usedDiscourse = B2_DISCOURSE_MARKERS.filter(m => hasWholeWordOrPhrase(lower, m));
+    const usedDiscourse = B2_DISCOURSE_MARKERS.filter(m => {
+      const targetText = m === "i usually go for" ? lowerForGoForIdiom : lower;
+      return hasWholeWordOrPhrase(targetText, m);
+    });
     const usedComplex = COMPLEX_MARKERS.filter(m => hasWholeWordOrPhrase(lower, m));
     const usedRelative = RELATIVE_MARKERS.filter(m => hasWholeWordOrPhrase(lower, m));
     const usedCompound = COMPOUND_MARKERS.filter(m => hasWholeWordOrPhrase(lower, m));
