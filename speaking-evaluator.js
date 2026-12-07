@@ -63,6 +63,8 @@
     "minutes", "preparing", "skip", "concentrate", "concentrating", "miss", "classes", "studies", "cup", "outside",
     "balanced", "diet", "fruit", "vegetables", "healthy", "takeaway", "home-cooked", "proper", "teenagers",
     "maintain", "maintaining", "nutrition", "adults", "challenge", "altogether", "improve", "eating", "dinner",
+    "treadmill", "cycling", "weights", "lifting", "calories", "fat", "appearance", "strict", "medicine", "doctor",
+    "expert", "trainer", "professor", "specialized", "expertise", "purchasing", "ordinary", "disciplined", "gradually", "extreme",
     "cook", "cooking", "cooked", "dish", "fried", "eggs", "egg", "ingredients", "oil", "frying", "pan", "crack",
     "fry", "heat", "medium", "taste", "tastes", "rice", "skill", "healthily", "rely", "health",
     "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
@@ -222,6 +224,9 @@
     "buy groceries", "manage my budget better", "avoid making unnecessary purchases", "unnecessary purchases",
     "take advantage of discounts", "get better deals", "physical stores", "time and effort",
     "from the comfort of my own home", "special offers", "manage my budget", "more effectively", "worth considering", "shopping experience", "well-known brands",
+    "break this habit", "develop healthier habits", "daily time limit", "gradually reduce", "keep up with the latest news", "access useful information", "a bit extreme", "disciplined enough",
+    "running on a treadmill", "working out regularly", "reduce body fat", "physical health", "mental well-being", "relieve stress", "clear her head", "in the long run", "unwanted side effects", "medical advice",
+    "specialized knowledge", "practical advice", "healthier eating habits", "purchasing decisions", "potential benefits", "proper use", "individual needs", "build customer trust", "expertise", "ordinary customers",
     "pretty well-known clothing brand", "caught my attention", "mostly positive", "turned out to be",
     "stylish and durable", "suit my personal style", "make a good impression on others",
     "mix and match", "neat and simple look", "have an appointment", "more presentable",
@@ -628,6 +633,12 @@
       if (
         /^food$/i.test(m[2]) &&
         /^\s+(?:stall|court|truck|market|shop|stand|vendor|store|item|chain|delivery|place|cart|festival|blogger)\b/i.test(afterMatch)
+      ) {
+        continue;
+      }
+      if (
+        /^time$/i.test(m[2]) &&
+        /^\s+(?:limit|frame|slot|period|zone|span|window|table|machine|saver|capsule|schedule)\b/i.test(afterMatch)
       ) {
         continue;
       }

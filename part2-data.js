@@ -2949,6 +2949,963 @@ window.SPEAKING_PART2_TOPICS = [
         }
       }
     ]
+  },
+
+  // ==========================================================================
+  // DẠNG 6: CHỌN GIẢI PHÁP / ĐƯA LỜI KHUYÊN (CHOOSING A SOLUTION) — 2 TÌNH HUỐNG
+  // ==========================================================================
+  {
+    part: "part2",
+    id: "part2-solution",
+    number: "06",
+    title: "Choosing a Solution",
+    titleVi: "Chọn giải pháp & Đưa lời khuyên",
+    description:
+      "Luyện các tình huống chọn giải pháp thực tế và đưa lời khuyên về thói quen sử dụng mạng xã hội và sức khỏe, kết hợp tái sử dụng từ vựng từ Speaking Part 1.",
+    questionsCount: 2,
+    questions: [
+      {
+        part: "part2",
+        id: "p2_solution_q1",
+        num: 1,
+        situationTitle: "Reducing social media use (deleting apps, limiting screen time, outdoor activities)",
+        prompt:
+          "Your friend spends too much time on social media and wants to stop. She is thinking of: deleting the apps, limiting screen time, or doing more outdoor activities. Which one would you suggest?",
+        promptHtml:
+          "Your friend spends too much time on social media and wants to stop. She is thinking of: <strong>deleting the apps</strong>, <strong>limiting screen time</strong>, or <strong>doing more outdoor activities</strong>. Which one would you suggest?",
+        promptSentences: [
+          {
+            enHtml: "Your friend spends too much time on social media and wants to stop.",
+            vi: "Bạn của bạn dành quá nhiều thời gian cho mạng xã hội và muốn dừng lại."
+          },
+          {
+            enHtml:
+              "She is thinking of: <strong>deleting the apps</strong>, <strong>limiting screen time</strong>, or <strong>doing more outdoor activities</strong>.",
+            vi: "Cô ấy đang cân nhắc: xóa các ứng dụng, giới hạn thời gian dùng màn hình, hoặc tham gia nhiều hoạt động ngoài trời hơn."
+          },
+          {
+            enHtml: "Which one would you suggest?",
+            vi: "Bạn sẽ gợi ý phương án nào?"
+          }
+        ],
+        promptVi:
+          "Bạn của bạn dành quá nhiều thời gian cho mạng xã hội và muốn dừng lại. Cô ấy đang cân nhắc: xóa các ứng dụng, giới hạn thời gian dùng màn hình hoặc tham gia nhiều hoạt động ngoài trời hơn. Bạn sẽ gợi ý phương án nào?",
+        part1Links: [
+          {
+            topicId: "topic-mobile-phones",
+            number: "08",
+            title: "Mobile phones",
+            note: "social media, screen time, stay in touch with, family and friends, outdoor activities, spend hours scrolling through social media"
+          },
+          {
+            topicId: "topic-advertising",
+            number: "11",
+            title: "Advertising",
+            note: "platforms"
+          },
+          {
+            topicId: "topic-breakfast",
+            number: "17",
+            title: "Breakfast",
+            note: "work or studies"
+          }
+        ],
+        optionGuide: {
+          easiestOptions: [
+            {
+              option: "Giới hạn thời gian dùng màn hình (Limiting screen time)",
+              reasons: [
+                "Giúp cô ấy xây dựng thói quen lành mạnh hơn: ví dụ đặt giới hạn 30 phút mỗi ngày cho mạng xã hội để giảm dần thời gian online và tập trung hơn vào công việc hoặc học tập.",
+                "Vẫn tận hưởng được lợi ích của mạng xã hội mà không tốn quá nhiều thời gian: giữ liên lạc với gia đình và bạn bè, cập nhật tin tức mới nhất và tiếp cận thông tin hữu ích."
+              ]
+            }
+          ],
+          rejectReasons: [
+            {
+              option: "Xóa các ứng dụng (Deleting the apps)",
+              whyNot: "Dù đáng cân nhắc nhưng hơi cực đoan; cô ấy có thể lại tải chúng về nếu không đủ kỷ luật."
+            },
+            {
+              option: "Tham gia hoạt động ngoài trời nhiều hơn (Doing more outdoor activities)",
+              whyNot: "Cô ấy vẫn có thể dành hàng giờ lướt mạng xã hội khi về đến nhà."
+            }
+          ]
+        },
+        analysis: {
+          questionType:
+            "Speaking Part 2 — Thảo luận giải pháp (Chọn 1 trong 3 cách hạn chế mạng xã hội: deleting the apps / limiting screen time / doing more outdoor activities).",
+          tense:
+            "Hiện tại đơn kết hợp câu điều kiện loại 2 ('If I were her, I think I would limit my screen time.').",
+          length: "B1: ~171 từ (60–70s) · B2: ~209 từ (80–90s)."
+        },
+        pitfalls: [
+          "Phát âm: Chú ý 'social' (/ˈsoʊʃl/), 'gradually' (/ˈɡrædʒuəli/), 'disciplined' (/ˈdɪsəplɪnd/) và âm cuối /s/ ở 'habits', 'benefits', 'platforms'.",
+          "Ngữ pháp: Câu điều kiện loại 2 dùng 'If I were her, I think I would limit my screen time'; sau 'end up' dùng V-ing ('end up downloading'); sau 'without' dùng V-ing ('without spending too much time').",
+          "Từ vựng: 'information' là danh từ không đếm được (không thêm 's'); dùng đúng cụm 'keep/stay in touch with' và 'focus more on'."
+        ],
+        levels: {
+          b1: {
+            part1Links: [
+              {
+                topicId: "topic-mobile-phones",
+                number: "08",
+                title: "Mobile phones",
+                note: "social media, screen time, family and friends, outdoor activities"
+              },
+              {
+                topicId: "topic-breakfast",
+                number: "17",
+                title: "Breakfast",
+                note: "work or studies"
+              }
+            ],
+            optionGuide: {
+              easiestOptions: [
+                {
+                  option: "Giới hạn thời gian dùng màn hình (Limiting screen time)",
+                  reasons: [
+                    "Giúp cô ấy xây dựng thói quen tốt hơn: ví dụ chỉ dùng mạng xã hội 30 phút mỗi ngày để có thêm thời gian cho công việc hoặc học tập.",
+                    "Vẫn tận hưởng được lợi ích của mạng xã hội: giữ liên lạc với gia đình và bạn bè, đọc tin tức và tìm thông tin hữu ích."
+                  ]
+                }
+              ],
+              rejectReasons: [
+                {
+                  option: "Xóa các ứng dụng (Deleting the apps)",
+                  whyNot: "Dù là một lựa chọn tốt, cô ấy có thể tải lại các ứng dụng đó sau này."
+                },
+                {
+                  option: "Tham gia hoạt động ngoài trời nhiều hơn (Doing more outdoor activities)",
+                  whyNot: "Cô ấy vẫn có thể dành quá nhiều thời gian cho mạng xã hội khi về nhà."
+                }
+              ]
+            },
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that my friend spends too much time on social media and wants to change this habit. If I were her, I think I would limit my screen time."
+              },
+              {
+                label: "2. Thân bài (2 lý do ngắn gọn + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Giúp tạo thói quen tốt hơn (chỉ dùng 30 phút/ngày → có thêm thời gian cho công việc/học tập). Lý do 2: Vẫn hưởng lợi ích của mạng xã hội (giữ liên lạc gia đình/bạn bè, đọc tin tức, tìm thông tin hữu ích). Phản biện: Xóa app (có thể tải lại sau); Hoạt động ngoài trời (về nhà vẫn dùng quá nhiều)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe limiting screen time is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Chú ý 'social media' (/ˈsoʊʃl ˈmiːdiə/), 'benefits' (/ˈbenɪfɪts/) và âm cuối /s/ ở 'habits', 'apps', 'studies'.",
+              "Ngữ pháp: 'information' không có số nhiều (tránh 'informations'); dùng đúng giới từ 'on' trong 'spend time on social media' và 'spend more time on her work or studies'.",
+              "Cấu trúc: Dùng 'If I were her, I think I would limit my screen time' (tránh 'If I am her')."
+            ],
+            modelAnswer:
+              "The situation here is that my friend spends too much time on <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">social media</span> and wants to change this habit. If I were her, I think I would limit my <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">screen time</span>. I believe it's the best option because of the following reasons.<br><br>First of all, limiting <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">screen time</span> can help her <strong>develop better habits</strong>. For example, she can use <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">social media</span> for only 30 minutes a day. This helps her spend more time on her <span class=\"p1-reused\" data-p1-ref=\"17\" title=\"Speaking Part 1 · 17. Breakfast\">work or studies</span>.<br><br>Another reason is that she can still <strong>enjoy the benefits</strong> of <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">social media</span>. She can <strong>keep in touch with</strong> her <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">family and friends</span>, read the news and find <strong>useful information</strong>.<br><br>Regarding the other two options, although deleting the apps is a good option, she may download them again later. As for doing more <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">outdoor activities</span>, I don't think it's the best option because she may still spend too much time on <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">social media</span> when she gets home.<br><br>In conclusion, I believe limiting screen time is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "develop better habits",
+                ipa: "/dɪˈveləp ˈbetər ˈhæbɪts/",
+                pos: "v. phr.",
+                meaning: "xây dựng những thói quen tốt hơn",
+                example: "Limiting screen time can help her <strong>develop better habits</strong>."
+              },
+              {
+                word: "enjoy the benefits",
+                ipa: "/ɪnˈdʒɔɪ ðə ˈbenɪfɪts/",
+                pos: "v. phr.",
+                meaning: "tận hưởng những lợi ích",
+                example: "She can still <strong>enjoy the benefits</strong> of social media."
+              },
+              {
+                word: "keep in touch with",
+                ipa: "/kiːp ɪn tʌtʃ wɪð/",
+                pos: "v. phr.",
+                meaning: "giữ liên lạc với",
+                example: "She can <strong>keep in touch with</strong> her family and friends online."
+              },
+              {
+                word: "useful information",
+                ipa: "/ˈjuːsfl ˌɪnfərˈmeɪʃn/",
+                pos: "n. phr.",
+                meaning: "thông tin hữu ích",
+                example: "Social media helps her read the news and find <strong>useful information</strong>."
+              },
+              {
+                word: "limit screen time",
+                ipa: "/ˈlɪmɪt skriːn taɪm/",
+                pos: "v. phr.",
+                meaning: "giới hạn thời gian dùng màn hình",
+                example: "If I were her, I think I would <strong>limit my screen time</strong>."
+              },
+              {
+                word: "change this habit",
+                ipa: "/tʃeɪndʒ ðɪs ˈhæbɪt/",
+                pos: "v. phr.",
+                meaning: "thay đổi thói quen này",
+                example: "My friend wants to <strong>change this habit</strong> soon."
+              },
+              {
+                word: "download them again",
+                ipa: "/ˌdaʊnˈloʊd ðəm əˈɡen/",
+                pos: "v. phr.",
+                meaning: "tải chúng về lại",
+                example: "Even if she deletes the apps, she may <strong>download them again</strong> later."
+              },
+              {
+                word: "the most suitable option",
+                ipa: "/ðə moʊst ˈsuːtəbl ˈɑːpʃn/",
+                pos: "n. phr.",
+                meaning: "lựa chọn phù hợp nhất",
+                example: "Limiting screen time is <strong>the most suitable option</strong> in this situation."
+              }
+            ]
+          },
+          b2: {
+            part1Links: [
+              {
+                topicId: "topic-mobile-phones",
+                number: "08",
+                title: "Mobile phones",
+                note: "social media, screen time, stay in touch with, family and friends, outdoor activities, spend hours scrolling through social media"
+              },
+              {
+                topicId: "topic-advertising",
+                number: "11",
+                title: "Advertising",
+                note: "platforms"
+              },
+              {
+                topicId: "topic-breakfast",
+                number: "17",
+                title: "Breakfast",
+                note: "work or studies"
+              }
+            ],
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that my friend spends too much time on social media and wants to break this habit. If I were her, I think I would limit my screen time."
+              },
+              {
+                label: "2. Thân bài (2 lý do nâng cao + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Xây dựng thói quen lành mạnh hơn (đặt giới hạn 30 phút/ngày → giảm dần thời gian online, tập trung hơn vào công việc/học tập). Lý do 2: Vẫn tận hưởng lợi ích của mạng xã hội (giữ liên lạc, cập nhật tin mới, tiếp cận thông tin hữu ích). Phản biện: Xóa app (hơi cực đoan, dễ tải lại nếu thiếu kỷ luật); Hoạt động ngoài trời (về nhà vẫn có thể lướt hàng giờ)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe limiting screen time is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Chú ý 'gradually' (/ˈɡrædʒuəli/ — nhấn âm 1), 'extreme' (/ɪkˈstriːm/ — nhấn âm 2) và 'disciplined' (/ˈdɪsəplɪnd/ — không đọc chữ 'c').",
+              "Ngữ pháp: Sau 'end up' phải dùng V-ing ('end up downloading'); tính từ đứng trước 'enough' ('disciplined enough', không nói 'enough disciplined').",
+              "Collocation: Dùng chính xác 'break this habit', 'keep up with the latest news', 'access useful information' (không thêm 'to' sau động từ 'access')."
+            ],
+            modelAnswer:
+              "The situation here is that my friend spends too much time on <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">social media</span> and wants to <strong>break this habit</strong>. If I were her, I think I would limit my <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">screen time</span>. I believe it's the best option because of the following reasons.<br><br>First of all, limiting <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">screen time</span> can help her <strong>develop healthier habits</strong>. For example, she can set a <strong>daily time limit</strong> of 30 minutes for <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">social media</span>. This way, she can <strong>gradually reduce</strong> the amount of time she spends online and focus more on her <span class=\"p1-reused\" data-p1-ref=\"17\" title=\"Speaking Part 1 · 17. Breakfast\">work or studies</span>.<br><br>Another reason is that she can still <strong>enjoy the benefits</strong> of <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">social media</span> without spending too much time on it. She can use these <span class=\"p1-reused\" data-p1-ref=\"11\" title=\"Speaking Part 1 · 11. Advertising\">platforms</span> to <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">stay in touch with</span> her <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">family and friends</span>, <strong>keep up with the latest news</strong> and <strong>access useful information</strong>.<br><br>Regarding the other two options, although deleting the apps is <strong>worth considering</strong>, it seems <strong>a bit extreme</strong> to me. She might <strong>end up downloading</strong> them again if she is not <strong>disciplined enough</strong>. As for doing more <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">outdoor activities</span>, I don't think it's the best option because she might still <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">spend hours scrolling through social media</span> when she gets home.<br><br>In conclusion, I believe limiting screen time is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "break this habit",
+                ipa: "/breɪk ðɪs ˈhæbɪt/",
+                pos: "v. phr.",
+                meaning: "bỏ / phá vỡ thói quen này",
+                example: "My friend spends too much time online and wants to <strong>break this habit</strong>."
+              },
+              {
+                word: "develop healthier habits",
+                ipa: "/dɪˈveləp ˈhelθiər ˈhæbɪts/",
+                pos: "v. phr.",
+                meaning: "xây dựng những thói quen lành mạnh hơn",
+                example: "Limiting screen time helps her <strong>develop healthier habits</strong>."
+              },
+              {
+                word: "daily time limit",
+                ipa: "/ˈdeɪli taɪm ˈlɪmɪt/",
+                pos: "n. phr.",
+                meaning: "giới hạn thời gian hằng ngày",
+                example: "She can set a <strong>daily time limit</strong> of 30 minutes for social media."
+              },
+              {
+                word: "gradually reduce",
+                ipa: "/ˈɡrædʒuəli rɪˈduːs/",
+                pos: "v. phr.",
+                meaning: "giảm dần từng bước",
+                example: "This way, she can <strong>gradually reduce</strong> the time she spends online."
+              },
+              {
+                word: "keep up with the latest news",
+                ipa: "/kiːp ʌp wɪð ðə ˈleɪtɪst nuːz/",
+                pos: "v. phr.",
+                meaning: "cập nhật tin tức mới nhất",
+                example: "She uses these platforms to <strong>keep up with the latest news</strong>."
+              },
+              {
+                word: "access useful information",
+                ipa: "/ˈækses ˈjuːsfl ˌɪnfərˈmeɪʃn/",
+                pos: "v. phr.",
+                meaning: "tiếp cận thông tin hữu ích",
+                example: "Social media lets us <strong>access useful information</strong> quickly."
+              },
+              {
+                word: "a bit extreme",
+                ipa: "/ə bɪt ɪkˈstriːm/",
+                pos: "adj. phr.",
+                meaning: "hơi cực đoan",
+                example: "Deleting all apps completely seems <strong>a bit extreme</strong> to me."
+              },
+              {
+                word: "disciplined enough",
+                ipa: "/ˈdɪsəplɪnd ɪˈnʌf/",
+                pos: "adj. phr.",
+                meaning: "đủ tính kỷ luật",
+                example: "She might end up downloading them again if she is not <strong>disciplined enough</strong>."
+              }
+            ]
+          }
+        }
+      },
+      {
+        part: "part2",
+        id: "p2_solution_q2",
+        num: 2,
+        situationTitle: "Losing weight (going to the gym, going on a diet, weight-loss medicine)",
+        prompt:
+          "Your sister wants to lose weight. There are three options to choose: going to the gym, going on a diet, and taking weight-loss medicine. Which one would you recommend to her?",
+        promptHtml:
+          "Your sister wants to lose weight. There are three options to choose: <strong>going to the gym</strong>, <strong>going on a diet</strong>, and <strong>taking weight-loss medicine</strong>. Which one would you recommend to her?",
+        promptSentences: [
+          {
+            enHtml: "Your sister wants to lose weight.",
+            vi: "Chị/em gái bạn muốn giảm cân."
+          },
+          {
+            enHtml:
+              "There are three options to choose: <strong>going to the gym</strong>, <strong>going on a diet</strong>, and <strong>taking weight-loss medicine</strong>.",
+            vi: "Có ba lựa chọn: đi tập gym, ăn kiêng và uống thuốc giảm cân."
+          },
+          {
+            enHtml: "Which one would you recommend to her?",
+            vi: "Bạn sẽ khuyên chị/em ấy chọn cách nào?"
+          }
+        ],
+        promptVi:
+          "Chị/em gái bạn muốn giảm cân. Có ba lựa chọn: đi tập gym, ăn kiêng và uống thuốc giảm cân. Bạn sẽ khuyên chị/em ấy chọn cách nào?",
+        part1Links: [
+          {
+            topicId: "topic-trips",
+            number: "02",
+            title: "Trips",
+            note: "a great way"
+          },
+          {
+            topicId: "topic-zoos",
+            number: "06",
+            title: "Zoos",
+            note: "have a positive impact on"
+          },
+          {
+            topicId: "topic-mobile-phones",
+            number: "08",
+            title: "Mobile phones",
+            note: "after a long day"
+          },
+          {
+            topicId: "topic-fashion",
+            number: "13",
+            title: "Fashion",
+            note: "feel more confident"
+          },
+          {
+            topicId: "topic-breakfast",
+            number: "17",
+            title: "Breakfast",
+            note: "feel tired"
+          }
+        ],
+        optionGuide: {
+          easiestOptions: [
+            {
+              option: "Đi tập gym (Going to the gym)",
+              reasons: [
+                "Cách tuyệt vời để giảm cân lành mạnh: tập nhiều loại bài tập như chạy máy, đạp xe hoặc nâng tạ; tập đều đặn giúp đốt calo, giảm mỡ cơ thể và cải thiện sức khỏe thể chất.",
+                "Tác động tích cực đến sức khỏe tinh thần: giúp giải tỏa căng thẳng, đầu óc thư thái sau một ngày dài; vóc dáng đẹp hơn cũng giúp chị ấy tự tin hơn về ngoại hình."
+              ]
+            }
+          ],
+          rejectReasons: [
+            {
+              option: "Ăn kiêng (Going on a diet)",
+              whyNot: "Dù đáng cân nhắc, ăn kiêng nghiêm ngặt có thể khiến chị ấy cảm thấy mệt mỏi và đói, khó duy trì lâu dài."
+            },
+            {
+              option: "Uống thuốc giảm cân (Taking weight-loss medicine)",
+              whyNot: "Có thể gây ra các tác dụng phụ không mong muốn, đặc biệt nếu dùng mà không có lời khuyên y tế."
+            }
+          ]
+        },
+        analysis: {
+          questionType:
+            "Speaking Part 2 — Thảo luận giải pháp (Chọn 1 trong 3 cách giảm cân: going to the gym / going on a diet / taking weight-loss medicine).",
+          tense:
+            "Hiện tại đơn kết hợp câu điều kiện loại 2 ('If I were her, I think I would choose to go to the gym.').",
+          length: "B1: ~177 từ (60–75s) · B2: ~221 từ (85–95s)."
+        },
+        pitfalls: [
+          "Phát âm: Chú ý 'lose' (/luːz/ — âm /z/, tránh nhầm 'loose'), 'weight' (/weɪt/), 'treadmill' (/ˈtredmɪl/), 'calories' (/ˈkæləriz/) và 'appearance' (/əˈpɪrəns/).",
+          "Ngữ pháp: Phân biệt danh từ 'weight loss' (sự giảm cân) với động từ 'lose weight' (giảm cân); sau 'make + O' dùng tính từ/V nguyên mẫu ('make her feel tired and hungry').",
+          "Diễn đạt: Dùng giới từ 'about' sau 'confident' ('confident about her appearance') và 'on' sau 'positive impact' ('have a positive impact on her mental well-being')."
+        ],
+        levels: {
+          b1: {
+            part1Links: [
+              {
+                topicId: "topic-fashion",
+                number: "13",
+                title: "Fashion",
+                note: "feel more confident"
+              },
+              {
+                topicId: "topic-breakfast",
+                number: "17",
+                title: "Breakfast",
+                note: "feel tired"
+              }
+            ],
+            optionGuide: {
+              easiestOptions: [
+                {
+                  option: "Đi tập gym (Going to the gym)",
+                  reasons: [
+                    "Giúp giảm cân theo cách lành mạnh: có thể tập nhiều bài khác nhau như chạy bộ, đạp xe và nâng tạ để đốt calo và giữ sức khỏe.",
+                    "Tốt cho sức khỏe tinh thần: giúp giảm căng thẳng, cảm thấy thư giãn hơn sau một ngày bận rộn và tự tin hơn về ngoại hình."
+                  ]
+                }
+              ],
+              rejectReasons: [
+                {
+                  option: "Ăn kiêng (Going on a diet)",
+                  whyNot: "Dù là một lựa chọn tốt, chế độ ăn kiêng nghiêm ngặt có thể khiến chị ấy cảm thấy mệt mỏi và đói."
+                },
+                {
+                  option: "Uống thuốc giảm cân (Taking weight-loss medicine)",
+                  whyNot: "Có thể gây tác dụng phụ nên chị ấy nên hỏi ý kiến bác sĩ trước."
+                }
+              ]
+            },
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that my sister wants to lose weight. If I were her, I think I would choose to go to the gym."
+              },
+              {
+                label: "2. Thân bài (2 lý do ngắn gọn + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Giảm cân lành mạnh (chạy bộ, đạp xe, nâng tạ → đốt calo, giữ sức khỏe). Lý do 2: Tốt cho sức khỏe tinh thần (giảm stress, thư giãn hơn sau ngày bận rộn, tự tin hơn về ngoại hình). Phản biện: Ăn kiêng (ăn kiêng nghiêm ngặt dễ mệt và đói); Thuốc giảm cân (có thể có tác dụng phụ, cần hỏi bác sĩ)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe going to the gym is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Đọc đúng 'lose' (/luːz/), 'cycling' (/ˈsaɪklɪŋ/), 'calories' (/ˈkæləriz/) và 'appearance' (/əˈpɪrəns/ — nhấn âm 2).",
+              "Ngữ pháp: Sau 'choose' dùng 'to V' ('choose to go to the gym'); sau 'help + O' dùng V nguyên mẫu ('help her lose weight', 'help her burn calories').",
+              "Giới từ: Dùng 'about' trong 'confident about her appearance' và 'to' trong 'talk to a doctor'."
+            ],
+            modelAnswer:
+              "The situation here is that my sister wants to lose weight. If I were her, I think I would choose to go to the gym. I believe it's the best option because of the following reasons.<br><br>First of all, going to the gym can help her <strong>lose weight in a healthy way</strong>. She can do different exercises, such as running, cycling and <strong>lifting weights</strong>. These activities can help her <strong>burn calories</strong> and <strong>stay healthy</strong>.<br><br>Another reason is that going to the gym is good for her <strong>mental health</strong>. It can help her <strong>reduce stress</strong> and <strong>feel more relaxed</strong> after a busy day. She may also <span class=\"p1-reused\" data-p1-ref=\"13\" title=\"Speaking Part 1 · 13. Fashion\">feel more confident</span> about her <strong>appearance</strong>.<br><br>Regarding the other two options, although going on a diet is a good option, a <strong>strict diet</strong> may make her <span class=\"p1-reused\" data-p1-ref=\"17\" title=\"Speaking Part 1 · 17. Breakfast\">feel tired</span> and hungry. As for taking weight-loss medicine, I don't think it's a good idea because it may have <strong>side effects</strong>, so she should talk to a doctor first.<br><br>In conclusion, I believe going to the gym is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "lose weight in a healthy way",
+                ipa: "/luːz weɪt ɪn ə ˈhelθi weɪ/",
+                pos: "v. phr.",
+                meaning: "giảm cân theo cách lành mạnh",
+                example: "Going to the gym can help her <strong>lose weight in a healthy way</strong>."
+              },
+              {
+                word: "lifting weights",
+                ipa: "/ˈlɪftɪŋ weɪts/",
+                pos: "n. phr.",
+                meaning: "tập nâng tạ",
+                example: "She can do different exercises like running, cycling and <strong>lifting weights</strong>."
+              },
+              {
+                word: "burn calories",
+                ipa: "/bɜːrn ˈkæləriz/",
+                pos: "v. phr.",
+                meaning: "đốt cháy calo",
+                example: "These activities can help her <strong>burn calories</strong> and stay healthy."
+              },
+              {
+                word: "mental health",
+                ipa: "/ˈmentl helθ/",
+                pos: "n. phr.",
+                meaning: "sức khỏe tinh thần",
+                example: "Going to the gym is also good for her <strong>mental health</strong>."
+              },
+              {
+                word: "reduce stress",
+                ipa: "/rɪˈduːs stres/",
+                pos: "v. phr.",
+                meaning: "giảm căng thẳng",
+                example: "Regular exercise can help her <strong>reduce stress</strong> after a busy day."
+              },
+              {
+                word: "appearance",
+                ipa: "/əˈpɪrəns/",
+                pos: "n.",
+                meaning: "ngoại hình, vẻ bề ngoài",
+                example: "She may also feel more confident about her <strong>appearance</strong>."
+              },
+              {
+                word: "strict diet",
+                ipa: "/strɪkt ˈdaɪət/",
+                pos: "n. phr.",
+                meaning: "chế độ ăn kiêng nghiêm ngặt",
+                example: "A <strong>strict diet</strong> may make her feel tired and hungry."
+              },
+              {
+                word: "side effects",
+                ipa: "/saɪd ɪˈfekts/",
+                pos: "n. phr.",
+                meaning: "tác dụng phụ",
+                example: "Weight-loss medicine may have unwanted <strong>side effects</strong>."
+              }
+            ]
+          },
+          b2: {
+            part1Links: [
+              {
+                topicId: "topic-trips",
+                number: "02",
+                title: "Trips",
+                note: "a great way"
+              },
+              {
+                topicId: "topic-zoos",
+                number: "06",
+                title: "Zoos",
+                note: "have a positive impact on"
+              },
+              {
+                topicId: "topic-mobile-phones",
+                number: "08",
+                title: "Mobile phones",
+                note: "after a long day"
+              },
+              {
+                topicId: "topic-fashion",
+                number: "13",
+                title: "Fashion",
+                note: "feel more confident"
+              },
+              {
+                topicId: "topic-breakfast",
+                number: "17",
+                title: "Breakfast",
+                note: "feel tired"
+              }
+            ],
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that my sister wants to lose weight and is considering the best way to do so. If I were her, I think I would choose to go to the gym."
+              },
+              {
+                label: "2. Thân bài (2 lý do nâng cao + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Giảm cân lành mạnh (chạy máy, đạp xe, nâng tạ; tập đều giúp đốt calo, giảm mỡ cơ thể, cải thiện sức khỏe thể chất). Lý do 2: Tác động tích cực đến tinh thần (giải tỏa stress, thư thái đầu óc sau ngày dài; vóc dáng đẹp hơn giúp tự tin hơn). Phản biện: Ăn kiêng (ăn kiêng nghiêm ngặt dễ mệt, đói, khó duy trì lâu dài); Thuốc giảm cân (dễ gây tác dụng phụ không mong muốn nếu không có lời khuyên y tế)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe going to the gym is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Chú ý 'treadmill' (/ˈtredmɪl/), 'physical' (/ˈfɪzɪkl/), 'well-being' (/ˌwelˈbiːɪŋ/) và 'relieve' (/rɪˈliːv/ — nhấn âm 2).",
+              "Ngữ pháp: Dùng mệnh đề quan hệ nối hệ quả ', which could make it difficult to maintain in the long run' và rút gọn bị động 'if taken without medical advice'.",
+              "Collocation: Dùng chính xác 'get in better shape', 'clear her head', 'unwanted side effects' và 'medical advice' (không đếm được, không thêm 's')."
+            ],
+            modelAnswer:
+              "The situation here is that my sister wants to lose weight and is considering the best way to do so. If I were her, I think I would choose to go to the gym. I believe it's the best option because of the following reasons.<br><br>First of all, going to the gym is <span class=\"p1-reused\" data-p1-ref=\"02\" title=\"Speaking Part 1 · 02. Trips\">a great way</span> to <strong>lose weight in a healthy way</strong>. She can do different types of exercise, such as <strong>running on a treadmill</strong>, cycling or <strong>lifting weights</strong>. <strong>Working out regularly</strong> can help her <strong>burn calories</strong>, <strong>reduce body fat</strong> and improve her <strong>physical health</strong>.<br><br>Another reason is that going to the gym can <span class=\"p1-reused\" data-p1-ref=\"06\" title=\"Speaking Part 1 · 06. Zoos\">have a positive impact on</span> her <strong>mental well-being</strong>. It's <span class=\"p1-reused\" data-p1-ref=\"02\" title=\"Speaking Part 1 · 02. Trips\">a great way</span> for her to <strong>relieve stress</strong> and <strong>clear her head</strong> <span class=\"p1-reused\" data-p1-ref=\"08\" title=\"Speaking Part 1 · 08. Mobile phones\">after a long day</span>. Besides, when she <strong>gets in better shape</strong>, she may <span class=\"p1-reused\" data-p1-ref=\"13\" title=\"Speaking Part 1 · 13. Fashion\">feel more confident</span> about her <strong>appearance</strong>.<br><br>Regarding the other two options, although going on a diet is <strong>worth considering</strong>, following a <strong>strict diet</strong> might make her <span class=\"p1-reused\" data-p1-ref=\"17\" title=\"Speaking Part 1 · 17. Breakfast\">feel tired</span> and hungry, which could make it difficult to maintain <strong>in the long run</strong>. As for taking weight-loss medicine, I don't think it's a good idea because it may cause <strong>unwanted side effects</strong>, especially if taken without <strong>medical advice</strong>.<br><br>In conclusion, I believe going to the gym is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "running on a treadmill",
+                ipa: "/ˈrʌnɪŋ ɑːn ə ˈtredmɪl/",
+                pos: "n. phr.",
+                meaning: "chạy trên máy chạy bộ",
+                example: "She can try different exercises such as <strong>running on a treadmill</strong> or cycling."
+              },
+              {
+                word: "working out regularly",
+                ipa: "/ˈwɜːrkɪŋ aʊt ˈreɡjələrli/",
+                pos: "n. phr.",
+                meaning: "tập luyện thể dục đều đặn",
+                example: "<strong>Working out regularly</strong> helps her burn calories and reduce body fat."
+              },
+              {
+                word: "mental well-being",
+                ipa: "/ˈmentl ˌwelˈbiːɪŋ/",
+                pos: "n. phr.",
+                meaning: "sức khỏe tinh thần",
+                example: "Going to the gym has a positive impact on her <strong>mental well-being</strong>."
+              },
+              {
+                word: "relieve stress",
+                ipa: "/rɪˈliːv stres/",
+                pos: "v. phr.",
+                meaning: "giải tỏa căng thẳng",
+                example: "It's a great way for her to <strong>relieve stress</strong> after a long day."
+              },
+              {
+                word: "clear her head",
+                ipa: "/klɪr hɜːr hed/",
+                pos: "v. phr.",
+                meaning: "làm đầu óc thư thái, tỉnh táo",
+                example: "Exercise helps her relieve stress and <strong>clear her head</strong>."
+              },
+              {
+                word: "get in better shape",
+                ipa: "/ɡet ɪn ˈbetər ʃeɪp/",
+                pos: "v. phr.",
+                meaning: "có vóc dáng săn chắc, khỏe đẹp hơn",
+                example: "When she <strong>gets in better shape</strong>, she may feel more confident."
+              },
+              {
+                word: "in the long run",
+                ipa: "/ɪn ðə lɔːŋ rʌn/",
+                pos: "prep. phr.",
+                meaning: "về lâu dài",
+                example: "A strict diet is often difficult to maintain <strong>in the long run</strong>."
+              },
+              {
+                word: "unwanted side effects",
+                ipa: "/ʌnˈwɑːntɪd saɪd ɪˈfekts/",
+                pos: "n. phr.",
+                meaning: "những tác dụng phụ không mong muốn",
+                example: "Weight-loss medicine may cause <strong>unwanted side effects</strong> without medical advice."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+
+  // ==========================================================================
+  // DẠNG 7: CHỌN NGƯỜI PHÙ HỢP (CHOOSING A PERSON) — 1 TÌNH HUỐNG
+  // ==========================================================================
+  {
+    part: "part2",
+    id: "part2-person",
+    number: "07",
+    title: "Choosing a Person",
+    titleVi: "Chọn người phù hợp",
+    description:
+      "Luyện tình huống chọn diễn giả / khách mời phù hợp cho sự kiện, kết hợp tái sử dụng từ vựng về dinh dưỡng và lối sống lành mạnh từ Speaking Part 1.",
+    questionsCount: 1,
+    questions: [
+      {
+        part: "part2",
+        id: "p2_person_q1",
+        num: 1,
+        situationTitle: "Organizing a nutrition event (nutrition expert, fitness trainer, medical professor)",
+        prompt:
+          "You are the owner of a health product store. You are planning to organize a nutrition event for customers. There are three people you can invite: a nutrition expert, a fitness trainer, and a medical professor. Who do you think is the best person to invite?",
+        promptHtml:
+          "You are the owner of a health product store. You are planning to organize a nutrition event for customers. There are three people you can invite: <strong>a nutrition expert</strong>, <strong>a fitness trainer</strong>, and <strong>a medical professor</strong>. Who do you think is the best person to invite?",
+        promptSentences: [
+          {
+            enHtml: "You are the owner of a health product store.",
+            vi: "Bạn là chủ một cửa hàng sản phẩm chăm sóc sức khỏe."
+          },
+          {
+            enHtml: "You are planning to organize a nutrition event for customers.",
+            vi: "Bạn đang lên kế hoạch tổ chức một sự kiện về dinh dưỡng cho khách hàng."
+          },
+          {
+            enHtml:
+              "There are three people you can invite: <strong>a nutrition expert</strong>, <strong>a fitness trainer</strong>, and <strong>a medical professor</strong>.",
+            vi: "Có ba người bạn có thể mời: một chuyên gia dinh dưỡng, một huấn luyện viên thể hình và một giáo sư y khoa."
+          },
+          {
+            enHtml: "Who do you think is the best person to invite?",
+            vi: "Bạn nghĩ ai là người tốt nhất để mời?"
+          }
+        ],
+        promptVi:
+          "Bạn là chủ một cửa hàng sản phẩm chăm sóc sức khỏe và đang lên kế hoạch tổ chức một sự kiện về dinh dưỡng cho khách hàng. Có ba người bạn có thể mời: chuyên gia dinh dưỡng, huấn luyện viên thể hình và giáo sư y khoa. Bạn nghĩ ai là người tốt nhất để mời?",
+        part1Links: [
+          {
+            topicId: "topic-fashion",
+            number: "13",
+            title: "Fashion",
+            note: "rather than"
+          },
+          {
+            topicId: "topic-balanced-diet",
+            number: "18",
+            title: "A balanced diet",
+            note: "nutrition, maintain a balanced diet, healthy eating habits"
+          },
+          {
+            topicId: "topic-cooking",
+            number: "19",
+            title: "Cooking",
+            note: "maintain a healthy lifestyle, ingredients"
+          }
+        ],
+        optionGuide: {
+          easiestOptions: [
+            {
+              option: "Chuyên gia dinh dưỡng (A nutrition expert)",
+              reasons: [
+                "Có kiến thức chuyên sâu về thực phẩm và dinh dưỡng: đưa ra lời khuyên thực tế về cách duy trì chế độ ăn cân bằng và xây dựng thói quen ăn uống lành mạnh hơn, giúp khách hàng chọn thực phẩm tốt cho sức khỏe và duy trì lối sống lành mạnh.",
+                "Giúp khách hàng đưa ra quyết định mua hàng tốt hơn: giải thích thành phần, lợi ích tiềm năng và cách dùng đúng của các sản phẩm sức khỏe khác nhau để chọn sản phẩm phù hợp nhu cầu cá nhân và xây dựng niềm tin của khách hàng."
+              ]
+            }
+          ],
+          rejectReasons: [
+            {
+              option: "Huấn luyện viên thể hình (A fitness trainer)",
+              whyNot: "Dù đáng cân nhắc, chuyên môn của họ chủ yếu là tập luyện thể chất chứ không phải dinh dưỡng."
+            },
+            {
+              option: "Giáo sư y khoa (A medical professor)",
+              whyNot: "Họ có thể dùng quá nhiều thuật ngữ y khoa khiến khách hàng bình thường khó hiểu."
+            }
+          ]
+        },
+        analysis: {
+          questionType:
+            "Speaking Part 2 — Thảo luận giải pháp (Chọn 1 trong 3 khách mời: a nutrition expert / a fitness trainer / a medical professor).",
+          tense:
+            "Hiện tại đơn kết hợp câu điều kiện loại 2 ('If I were in this situation, I think I would invite a nutrition expert.').",
+          length: "B1: ~184 từ (65–75s) · B2: ~210 từ (80–90s)."
+        },
+        pitfalls: [
+          "Phát âm: Chú ý 'nutrition' (/nuˈtrɪʃn/ — nhấn âm 2), 'specialized' (/ˈspeʃəlaɪzd/), 'expertise' (/ˌekspɜːrˈtiːz/ — nhấn âm 3), 'ingredients' (/ɪnˈɡriːdiənts/) và 'purchasing' (/ˈpɜːrtʃəsɪŋ/).",
+          "Ngữ pháp: 'advice' và 'knowledge' là danh từ không đếm được (không dùng 'an advice' hay 'advices'); dùng 'allow + O + to V' ('allows customers to choose products').",
+          "Diễn đạt: Dùng 'rather than' để đối chiếu tự nhiên ('physical exercise rather than nutrition') và chú ý số nhiều 'medical terms', 'choices', 'decisions'."
+        ],
+        levels: {
+          b1: {
+            part1Links: [
+              {
+                topicId: "topic-fashion",
+                number: "13",
+                title: "Fashion",
+                note: "rather than"
+              },
+              {
+                topicId: "topic-balanced-diet",
+                number: "18",
+                title: "A balanced diet",
+                note: "nutrition, balanced diet, healthy eating habits"
+              }
+            ],
+            optionGuide: {
+              easiestOptions: [
+                {
+                  option: "Chuyên gia dinh dưỡng (A nutrition expert)",
+                  reasons: [
+                    "Có nhiều kiến thức về thực phẩm và dinh dưỡng: đưa ra lời khuyên hữu ích về cách có chế độ ăn cân bằng và xây dựng thói quen ăn uống lành mạnh.",
+                    "Giúp khách hàng chọn sản phẩm sức khỏe phù hợp: giải thích lợi ích và cách dùng đúng của từng sản phẩm, từ đó giúp khách hàng tin tưởng cửa hàng hơn."
+                  ]
+                }
+              ],
+              rejectReasons: [
+                {
+                  option: "Huấn luyện viên thể hình (A fitness trainer)",
+                  whyNot: "Dù là một lựa chọn tốt, họ chủ yếu tập trung vào tập luyện thể chất hơn là dinh dưỡng."
+                },
+                {
+                  option: "Giáo sư y khoa (A medical professor)",
+                  whyNot: "Họ có thể dùng những thuật ngữ y khoa khó mà khách hàng không dễ hiểu."
+                }
+              ]
+            },
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that I'm the owner of a health product store, and I want to organize a nutrition event for my customers. If I were in this situation, I think I would invite a nutrition expert."
+              },
+              {
+                label: "2. Thân bài (2 lý do ngắn gọn + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Có nhiều kiến thức về thực phẩm và dinh dưỡng → cho khách hàng lời khuyên hữu ích về chế độ ăn cân bằng và thói quen ăn uống lành mạnh. Lý do 2: Giúp khách chọn sản phẩm sức khỏe phù hợp (giải thích lợi ích và cách dùng đúng → tăng tin tưởng cửa hàng). Phản biện: HLV thể hình (chủ yếu tập trung thể chất); Giáo sư y khoa (có thể dùng thuật ngữ y khoa khó hiểu)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe inviting a nutrition expert is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Đọc đúng 'nutrition' (/nuˈtrɪʃn/), 'knowledge' (/ˈnɑːlɪdʒ/ — âm 'k' câm), 'properly' (/ˈprɑːpərli/) và 'professor' (/prəˈfesər/).",
+              "Ngữ pháp: 'advice' và 'knowledge' không có số nhiều (tránh 'advices' hay 'knowledges'); sau 'how to' dùng V nguyên mẫu ('how to use them properly').",
+              "Giới từ: Dùng 'on' sau 'focus' ('focus on physical exercise') và 'about' sau 'knowledge' ('knowledge about food and nutrition')."
+            ],
+            modelAnswer:
+              "The situation here is that I'm the owner of a health product store, and I want to organize a <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span> event for my customers. If I were in this situation, I think I would invite a <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span> expert. I believe it's the best option because of the following reasons.<br><br>First of all, a <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span> expert has a lot of knowledge about food and <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span>. They can give my customers <strong>useful advice</strong> on how to have a <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">balanced diet</span> and develop <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">healthy eating habits</span>.<br><br>Another reason is that a <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span> expert can help customers choose <strong>suitable health products</strong>. They can explain the benefits of different products and how to <strong>use them properly</strong>. This can help customers <strong>trust my store more</strong>.<br><br>Regarding the other two options, although inviting a fitness trainer is a good option, they mainly focus on <strong>physical exercise</strong> <span class=\"p1-reused\" data-p1-ref=\"13\" title=\"Speaking Part 1 · 13. Fashion\">rather than</span> <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span>. As for inviting a medical professor, I don't think it's the best option because they may use <strong>difficult medical terms</strong> that my customers cannot easily understand.<br><br>In conclusion, I believe inviting a nutrition expert is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "useful advice",
+                ipa: "/ˈjuːsfl ədˈvaɪs/",
+                pos: "n. phr.",
+                meaning: "lời khuyên hữu ích",
+                example: "They can give my customers <strong>useful advice</strong> on healthy eating."
+              },
+              {
+                word: "suitable health products",
+                ipa: "/ˈsuːtəbl helθ ˈprɑːdʌkts/",
+                pos: "n. phr.",
+                meaning: "sản phẩm chăm sóc sức khỏe phù hợp",
+                example: "A nutrition expert helps customers choose <strong>suitable health products</strong>."
+              },
+              {
+                word: "use them properly",
+                ipa: "/juːz ðəm ˈprɑːpərli/",
+                pos: "v. phr.",
+                meaning: "sử dụng chúng đúng cách",
+                example: "They can explain the benefits of products and how to <strong>use them properly</strong>."
+              },
+              {
+                word: "trust my store more",
+                ipa: "/trʌst maɪ stɔːr mɔːr/",
+                pos: "v. phr.",
+                meaning: "tin tưởng cửa hàng của tôi hơn",
+                example: "Clear advice can help customers <strong>trust my store more</strong>."
+              },
+              {
+                word: "physical exercise",
+                ipa: "/ˈfɪzɪkl ˈeksərsaɪz/",
+                pos: "n. phr.",
+                meaning: "tập luyện thể chất",
+                example: "Fitness trainers mainly focus on <strong>physical exercise</strong> rather than nutrition."
+              },
+              {
+                word: "difficult medical terms",
+                ipa: "/ˈdɪfɪkəlt ˈmedɪkl tɜːrmz/",
+                pos: "n. phr.",
+                meaning: "các thuật ngữ y khoa khó",
+                example: "A professor may use <strong>difficult medical terms</strong> that customers cannot understand."
+              },
+              {
+                word: "balanced diet",
+                ipa: "/ˈbælənst ˈdaɪət/",
+                pos: "n. phr.",
+                meaning: "chế độ ăn cân bằng",
+                example: "They teach customers how to have a <strong>balanced diet</strong>."
+              },
+              {
+                word: "healthy eating habits",
+                ipa: "/ˈhelθi ˈiːtɪŋ ˈhæbɪts/",
+                pos: "n. phr.",
+                meaning: "thói quen ăn uống lành mạnh",
+                example: "The event helps people develop <strong>healthy eating habits</strong>."
+              }
+            ]
+          },
+          b2: {
+            part1Links: [
+              {
+                topicId: "topic-fashion",
+                number: "13",
+                title: "Fashion",
+                note: "rather than"
+              },
+              {
+                topicId: "topic-balanced-diet",
+                number: "18",
+                title: "A balanced diet",
+                note: "nutrition, maintain a balanced diet"
+              },
+              {
+                topicId: "topic-cooking",
+                number: "19",
+                title: "Cooking",
+                note: "maintain a healthy lifestyle, ingredients"
+              }
+            ],
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that I'm the owner of a health product store, and I'm planning to organize a nutrition event for my customers. If I were in this situation, I think I would invite a nutrition expert."
+              },
+              {
+                label: "2. Thân bài (2 lý do nâng cao + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Có kiến thức chuyên sâu về thực phẩm và dinh dưỡng → lời khuyên thực tế về duy trì chế độ ăn cân bằng, thói quen ăn uống lành mạnh hơn → giúp khách chọn thực phẩm tốt và duy trì lối sống lành mạnh. Lý do 2: Giúp khách ra quyết định mua hàng tốt hơn (giải thích thành phần, lợi ích tiềm năng, cách dùng đúng → chọn sản phẩm hợp nhu cầu cá nhân và xây dựng niềm tin). Phản biện: HLV thể hình (chuyên môn tập luyện thể chất hơn là dinh dưỡng); Giáo sư y khoa (dễ dùng quá nhiều thuật ngữ y khoa, khách bình thường khó hiểu)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe inviting a nutrition expert is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Chú ý 'specialized' (/ˈspeʃəlaɪzd/), 'purchasing' (/ˈpɜːrtʃəsɪŋ/), 'expertise' (/ˌekspɜːrˈtiːz/ — nhấn âm 3) và 'ordinary' (/ˈɔːrdneri/).",
+              "Ngữ pháp: Dùng 'allow + O + to V' ('allows customers to choose products that suit their individual needs') và mệnh đề quan hệ ', which could be difficult for ordinary customers to understand'.",
+              "Collocation: Dùng tự nhiên 'offer practical advice on', 'make better purchasing decisions', 'build customer trust' và 'individual needs'."
+            ],
+            modelAnswer:
+              "The situation here is that I'm the owner of a health product store, and I'm planning to organize a <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span> event for my customers. If I were in this situation, I think I would invite a <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span> expert. I believe it's the best option because of the following reasons.<br><br>First of all, a <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span> expert has <strong>specialized knowledge</strong> of food and <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span>. They can offer <strong>practical advice</strong> on how to <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">maintain a balanced diet</span> and develop <strong>healthier eating habits</strong>. This can help my customers <strong>make healthier food choices</strong> and <span class=\"p1-reused\" data-p1-ref=\"19\" title=\"Speaking Part 1 · 19. Cooking\">maintain a healthy lifestyle</span>.<br><br>Another reason is that a <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span> expert can help customers make better <strong>purchasing decisions</strong>. For example, they can explain the <span class=\"p1-reused\" data-p1-ref=\"19\" title=\"Speaking Part 1 · 19. Cooking\">ingredients</span>, <strong>potential benefits</strong> and <strong>proper use</strong> of different health products. This allows customers to choose products that suit their <strong>individual needs</strong> and can also help <strong>build customer trust</strong>.<br><br>Regarding the other two options, although inviting a fitness trainer is <strong>worth considering</strong>, their <strong>expertise</strong> is mainly in <strong>physical exercise</strong> <span class=\"p1-reused\" data-p1-ref=\"13\" title=\"Speaking Part 1 · 13. Fashion\">rather than</span> <span class=\"p1-reused\" data-p1-ref=\"18\" title=\"Speaking Part 1 · 18. A balanced diet\">nutrition</span>. As for inviting a medical professor, I don't think it's the best option because they might use too many <strong>medical terms</strong>, which could be difficult for <strong>ordinary customers</strong> to understand.<br><br>In conclusion, I believe inviting a nutrition expert is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "specialized knowledge",
+                ipa: "/ˈspeʃəlaɪzd ˈnɑːlɪdʒ/",
+                pos: "n. phr.",
+                meaning: "kiến thức chuyên sâu",
+                example: "A nutrition expert has <strong>specialized knowledge</strong> of food and nutrition."
+              },
+              {
+                word: "practical advice",
+                ipa: "/ˈpræktɪkl ədˈvaɪs/",
+                pos: "n. phr.",
+                meaning: "lời khuyên thiết thực, dễ áp dụng",
+                example: "They can offer <strong>practical advice</strong> on how to maintain a balanced diet."
+              },
+              {
+                word: "purchasing decisions",
+                ipa: "/ˈpɜːrtʃəsɪŋ dɪˈsɪʒnz/",
+                pos: "n. phr.",
+                meaning: "quyết định mua hàng",
+                example: "An expert can help customers make better <strong>purchasing decisions</strong>."
+              },
+              {
+                word: "potential benefits",
+                ipa: "/pəˈtenʃl ˈbenɪfɪts/",
+                pos: "n. phr.",
+                meaning: "những lợi ích tiềm năng",
+                example: "They can explain the ingredients and <strong>potential benefits</strong> of each product."
+              },
+              {
+                word: "individual needs",
+                ipa: "/ˌɪndɪˈvɪdʒuəl niːdz/",
+                pos: "n. phr.",
+                meaning: "nhu cầu cá nhân",
+                example: "This allows customers to choose products that suit their <strong>individual needs</strong>."
+              },
+              {
+                word: "build customer trust",
+                ipa: "/bɪld ˈkʌstəmər trʌst/",
+                pos: "v. phr.",
+                meaning: "xây dựng niềm tin nơi khách hàng",
+                example: "Inviting a qualified expert can also help <strong>build customer trust</strong>."
+              },
+              {
+                word: "expertise",
+                ipa: "/ˌekspɜːrˈtiːz/",
+                pos: "n.",
+                meaning: "trình độ chuyên môn",
+                example: "A fitness trainer's <strong>expertise</strong> is mainly in physical exercise."
+              },
+              {
+                word: "medical terms",
+                ipa: "/ˈmedɪkl tɜːrmz/",
+                pos: "n. phr.",
+                meaning: "thuật ngữ y khoa",
+                example: "A professor might use too many <strong>medical terms</strong> for ordinary customers."
+              }
+            ]
+          }
+        }
+      }
+    ]
   }
 ];
 
