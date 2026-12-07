@@ -1208,34 +1208,6 @@ button, input, select, textarea {
   color: #2563EB;
 }
 
-.p2-card-p1-tags {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 5px;
-  margin-top: 8px;
-  padding-top: 8px;
-  border-top: 1px dashed #E4E4E7;
-}
-
-.p2-card-p1-label {
-  font-size: 11px;
-  font-weight: 700;
-  color: #2563EB;
-  margin-right: 2px;
-}
-
-.p2-card-p1-pill {
-  font-size: 11px;
-  font-weight: 600;
-  color: #1E40AF;
-  background: #EFF6FF;
-  border: 1px solid #BFDBFE;
-  border-radius: 999px;
-  padding: 2px 7px;
-  line-height: 1.4;
-}
-
 /* V. TỪ VỰNG NÊN DÙNG — CLICK TO HEAR + IPA + SAVE TO MY VOCAB BANK */
 .vocab-table-wrap {
   border: 1px solid #E4E4E7;

@@ -2668,29 +2668,21 @@ window.SPEAKING_PART2_TOPICS = [
         optionGuide: {
           easiestOptions: [
             {
-              option: "Shopping online (Mua sắm trực tuyến)",
+              option: "Mua sắm trực tuyến (Shopping online)",
               reasons: [
-                "Much more convenient: shop anytime and anywhere without having to travel to physical stores, saving time and effort.",
-                "Helps save money: easily compare prices across different stores and take advantage of discounts or special offers.",
-                "Allows you to manage your budget more effectively, especially when you have a hectic schedule."
-              ]
-            },
-            {
-              option: "In a shopping mall (Trong trung tâm thương mại)",
-              reasons: [
-                "Clean, air-conditioned space with many well-known brands under one roof.",
-                "You can check product quality and try items on directly before buying."
+                "Tiện lợi hơn nhiều: có thể mua sắm mọi lúc mọi nơi mà không cần di chuyển đến cửa hàng trực tiếp; ví dụ chỉ cần dùng điện thoại đặt mọi thứ cần mua ngay tại nhà, giúp tiết kiệm nhiều thời gian và công sức, nhất là khi có lịch trình bận rộn.",
+                "Giúp tiết kiệm tiền: dễ dàng so sánh giá giữa các cửa hàng khác nhau và tận dụng giảm giá hoặc ưu đãi đặc biệt để có mức giá hời hơn, từ đó quản lý ngân sách hiệu quả hơn."
               ]
             }
           ],
           rejectReasons: [
             {
-              option: "In a shopping mall (Trung tâm thương mại)",
-              whyNot: "Products there tend to be quite expensive, especially those from well-known brands."
+              option: "Trung tâm thương mại (Shopping mall)",
+              whyNot: "Dù đáng để cân nhắc, sản phẩm ở đó có xu hướng khá đắt, đặc biệt là các mặt hàng từ những thương hiệu nổi tiếng."
             },
             {
-              option: "At a market (Chợ truyền thống)",
-              whyNot: "Local markets can be quite crowded, hot and noisy, which makes the shopping experience less enjoyable."
+              option: "Chợ địa phương (Local market)",
+              whyNot: "Chợ địa phương có thể khá đông đúc, nóng nực và ồn ào, khiến trải nghiệm mua sắm kém thú vị hơn."
             }
           ]
         },
@@ -2737,28 +2729,21 @@ window.SPEAKING_PART2_TOPICS = [
             optionGuide: {
               easiestOptions: [
                 {
-                  option: "Shopping online (Mua sắm trực tuyến)",
+                  option: "Mua sắm trực tuyến (Shopping online)",
                   reasons: [
-                    "More convenient: shop anytime and anywhere without leaving your house, saving time and effort.",
-                    "Helps save money: easily compare prices and use discount codes to buy products at lower prices."
-                  ]
-                },
-                {
-                  option: "In a shopping mall (Trung tâm thương mại)",
-                  reasons: [
-                    "Clean and cool place with many shops in one building.",
-                    "You can see and try products before you buy them."
+                    "Tiện lợi hơn: có thể mua sắm mọi lúc mọi nơi mà không cần ra khỏi nhà, giúp tiết kiệm nhiều thời gian và công sức.",
+                    "Giúp tiết kiệm tiền: dễ dàng so sánh giá và dùng mã giảm giá để mua sản phẩm với mức giá thấp hơn."
                   ]
                 }
               ],
               rejectReasons: [
                 {
-                  option: "In a shopping mall (Trung tâm thương mại)",
-                  whyNot: "Products there are often quite expensive."
+                  option: "Trung tâm thương mại (Shopping mall)",
+                  whyNot: "Dù là một lựa chọn tốt, các sản phẩm ở đó thường khá đắt."
                 },
                 {
-                  option: "At a market (Chợ truyền thống)",
-                  whyNot: "Local markets are often crowded, hot and noisy, so you don't feel comfortable shopping there."
+                  option: "Chợ địa phương (Local market)",
+                  whyNot: "Chợ địa phương thường đông đúc, nóng nực và ồn ào nên không cảm thấy thoải mái khi mua sắm ở đó."
                 }
               ]
             },

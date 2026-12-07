@@ -2877,32 +2877,6 @@
               .join("")}
           </ul>
 
-          ${(() => {
-            if (!isPart2) return "";
-            const seenP1 = new Set();
-            const cardP1Links = [];
-            (topic.questions || []).forEach(q => {
-              (q.part1Links || []).forEach(link => {
-                if (link && link.topicId && !seenP1.has(link.topicId)) {
-                  seenP1.add(link.topicId);
-                  cardP1Links.push(link);
-                }
-              });
-            });
-            if (!cardP1Links.length) return "";
-            return `
-              <div class="p2-card-p1-tags" title="Các chủ đề Speaking Part 1 được tái sử dụng từ vựng & ý tưởng">
-                <span class="p2-card-p1-label">Part 1:</span>
-                ${cardP1Links
-                  .map(
-                    link =>
-                      `<span class="p2-card-p1-pill">${escapeHtml(link.number)}. ${escapeHtml(link.title)}</span>`
-                  )
-                  .join("")}
-              </div>
-            `;
-          })()}
-
           <div class="tej-card-footer">
             ${statusHtml}
             <span class="tej-card-cta">${ctaHtml}</span>
@@ -3775,17 +3749,20 @@
                   const activeOptionGuide = (levelData && levelData.optionGuide) || question.optionGuide;
                   const activeIdeaGuide = (levelData && levelData.ideaGuide) || question.ideaGuide;
                   if (isPart2 && activeOptionGuide) {
+                    const optList = activeOptionGuide.easiestOptions || [];
+                    const firstColLabel =
+                      optList.length === 1 ? "Lựa chọn trong bài mẫu" : "2 lựa chọn dễ nói nhất";
                     return `
                   <div class="vocab-table-wrap">
                     <table class="vocab-table p2-option-table">
                       <thead>
                         <tr>
-                          <th style="width:34%;">2 lựa chọn dễ nói nhất</th>
+                          <th style="width:34%;">${firstColLabel}</th>
                           <th>Gợi ý lý do</th>
                         </tr>
                       </thead>
                       <tbody>
-                        ${(activeOptionGuide.easiestOptions || [])
+                        ${optList
                           .map(
                             opt => `
                             <tr>
