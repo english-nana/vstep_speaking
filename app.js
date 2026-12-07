@@ -2877,6 +2877,32 @@
               .join("")}
           </ul>
 
+          ${(() => {
+            if (!isPart2) return "";
+            const seenP1 = new Set();
+            const cardP1Links = [];
+            (topic.questions || []).forEach(q => {
+              (q.part1Links || []).forEach(link => {
+                if (link && link.topicId && !seenP1.has(link.topicId)) {
+                  seenP1.add(link.topicId);
+                  cardP1Links.push(link);
+                }
+              });
+            });
+            if (!cardP1Links.length) return "";
+            return `
+              <div class="p2-card-p1-tags" title="Các chủ đề Speaking Part 1 được tái sử dụng từ vựng & ý tưởng">
+                <span class="p2-card-p1-label">Part 1:</span>
+                ${cardP1Links
+                  .map(
+                    link =>
+                      `<span class="p2-card-p1-pill">${escapeHtml(link.number)}. ${escapeHtml(link.title)}</span>`
+                  )
+                  .join("")}
+              </div>
+            `;
+          })()}
+
           <div class="tej-card-footer">
             ${statusHtml}
             <span class="tej-card-cta">${ctaHtml}</span>
@@ -3685,6 +3711,16 @@
                 `;
               }
 
+              const activePart1Links =
+                levelData && Array.isArray(levelData.part1Links) && levelData.part1Links.length > 0
+                  ? levelData.part1Links
+                  : Array.isArray(question.part1Links)
+                    ? question.part1Links
+                    : [];
+              const hasP1ReusedMarkup = Boolean(
+                levelData && typeof levelData.modelAnswer === "string" && levelData.modelAnswer.includes("p1-reused")
+              );
+
               return `
             <div class="guide-top-bar">
               <div class="guide-title">
@@ -3697,6 +3733,36 @@
                 <button type="button" class="level-switch-btn ${lvl === "b2" ? "active" : ""}" data-level="b2">Level B2</button>
               </div>
             </div>
+
+            ${
+              (isPart2 || isPart3) && activePart1Links.length > 0
+                ? `
+            <div class="p2-part1-tags-box" aria-label="Chủ đề Speaking Part 1 liên quan">
+              <div class="p2-part1-tags-label">
+                <i class="fas fa-link" aria-hidden="true"></i>
+                <span>Áp dụng từ vựng &amp; ý tưởng từ Speaking Part 1:</span>
+              </div>
+              <div class="p2-part1-tags-list">
+                ${activePart1Links
+                  .map(
+                    link => `
+                  <button
+                    type="button"
+                    class="p2-part1-tag-btn"
+                    data-open-topic="${escapeHtml(link.topicId)}"
+                    title="${escapeHtml(link.note ? `Part 1 · ${link.number}. ${link.title}: ${link.note}` : `Mở chủ đề Part 1 · ${link.number}. ${link.title}`)}"
+                  >
+                    <span class="p2-part1-tag-num">${escapeHtml(link.number)}</span>
+                    <span>${escapeHtml(link.title)}</span>
+                  </button>
+                `
+                  )
+                  .join("")}
+              </div>
+            </div>
+            `
+                : ""
+            }
 
             ${
               isPart2 || isPart3
@@ -3845,6 +3911,17 @@
               <blockquote class="sample-answer-blockquote ${isPart2 || isPart3 ? "part2-sample" : ""}">
                 ${levelData.modelAnswer}
               </blockquote>
+              ${
+                hasP1ReusedMarkup
+                  ? `
+                <div class="sample-answer-legend">
+                  <span class="sample-legend-item"><strong>In đậm</strong>: từ vựng, collocations mới / đáng chú ý</span>
+                  <span class="sample-legend-sep">·</span>
+                  <span class="sample-legend-item"><span class="p1-reused">Gạch chân đứt khúc</span>: cụm từ đã học ở Speaking Part 1</span>
+                </div>
+              `
+                  : ""
+              }
             </section>
 
             ${

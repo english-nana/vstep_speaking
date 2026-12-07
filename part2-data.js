@@ -2584,6 +2584,386 @@ window.SPEAKING_PART2_TOPICS = [
         }
       }
     ]
+  },
+
+  // ==========================================================================
+  // DẠNG 5: CHỌN ĐỊA ĐIỂM PHÙ HỢP (CHOOSING A PLACE) — 1 TÌNH HUỐNG
+  // ==========================================================================
+  {
+    part: "part2",
+    id: "part2-place",
+    number: "05",
+    title: "Choosing a Place",
+    titleVi: "Chọn địa điểm phù hợp",
+    description:
+      "Luyện tình huống chọn địa điểm phù hợp nhất cho mua sắm và sinh hoạt hằng ngày, kết hợp tái sử dụng từ vựng và ý tưởng từ Speaking Part 1.",
+    questionsCount: 1,
+    questions: [
+      {
+        part: "part2",
+        id: "p2_place_q1",
+        num: 1,
+        situationTitle: "Best place to go shopping (shopping mall, market, online)",
+        prompt:
+          "You are considering the best place to go shopping: in a shopping mall, at a market, or online. What do you think is the best choice?",
+        promptHtml:
+          "You are considering the best place to go shopping: <strong>in a shopping mall</strong>, <strong>at a market</strong>, or <strong>online</strong>. What do you think is the best choice?",
+        promptSentences: [
+          {
+            enHtml:
+              "You are considering the best place to go shopping: <strong>in a shopping mall</strong>, <strong>at a market</strong>, or <strong>online</strong>.",
+            vi: "Bạn đang cân nhắc địa điểm tốt nhất để đi mua sắm: trong trung tâm thương mại, ở chợ hay mua sắm trực tuyến."
+          },
+          {
+            enHtml: "What do you think is the best choice?",
+            vi: "Bạn nghĩ đâu là lựa chọn tốt nhất?"
+          }
+        ],
+        promptVi:
+          "Bạn đang cân nhắc địa điểm tốt nhất để đi mua sắm: trong trung tâm thương mại, ở chợ hay mua sắm trực tuyến. Bạn nghĩ đâu là lựa chọn tốt nhất?",
+        part1Links: [
+          {
+            topicId: "topic-shopping",
+            number: "12",
+            title: "Shopping",
+            note: "shopping online, more convenient, anytime and anywhere, without leaving my house / physical stores, compare prices, discounts, better deals, manage my budget"
+          },
+          {
+            topicId: "topic-fashion",
+            number: "15",
+            title: "Fashion",
+            note: "well-known brands"
+          },
+          {
+            topicId: "topic-breakfast",
+            number: "19",
+            title: "Breakfast",
+            note: "hectic schedule"
+          },
+          {
+            topicId: "topic-bags",
+            number: "23",
+            title: "Bags",
+            note: "shopping mall, local market"
+          },
+          {
+            topicId: "topic-clothes",
+            number: "25",
+            title: "Clothes",
+            note: "feel comfortable"
+          },
+          {
+            topicId: "topic-saving-money",
+            number: "26",
+            title: "Saving money",
+            note: "save money, smartphone"
+          },
+          {
+            topicId: "topic-travelling",
+            number: "01",
+            title: "Travelling",
+            note: "enjoyable"
+          }
+        ],
+        optionGuide: {
+          easiestOptions: [
+            {
+              option: "Shopping online (Mua sắm trực tuyến)",
+              reasons: [
+                "Much more convenient: shop anytime and anywhere without having to travel to physical stores, saving time and effort.",
+                "Helps save money: easily compare prices across different stores and take advantage of discounts or special offers.",
+                "Allows you to manage your budget more effectively, especially when you have a hectic schedule."
+              ]
+            },
+            {
+              option: "In a shopping mall (Trong trung tâm thương mại)",
+              reasons: [
+                "Clean, air-conditioned space with many well-known brands under one roof.",
+                "You can check product quality and try items on directly before buying."
+              ]
+            }
+          ],
+          rejectReasons: [
+            {
+              option: "In a shopping mall (Trung tâm thương mại)",
+              whyNot: "Products there tend to be quite expensive, especially those from well-known brands."
+            },
+            {
+              option: "At a market (Chợ truyền thống)",
+              whyNot: "Local markets can be quite crowded, hot and noisy, which makes the shopping experience less enjoyable."
+            }
+          ]
+        },
+        analysis: {
+          questionType:
+            "Speaking Part 2 — Thảo luận giải pháp (Chọn 1 trong 3 địa điểm mua sắm: in a shopping mall / at a market / online).",
+          tense:
+            "Hiện tại đơn kết hợp câu điều kiện loại 2 ('If I were in this situation, I think I would choose to shop online.'). Tái sử dụng trực tiếp ý và cụm từ từ Speaking Part 1.",
+          length: "B1: ~155 từ (55–65s) · B2: ~206 từ (75–85s)."
+        },
+        pitfalls: [
+          "Phát âm: Chú ý trọng âm của 'convenient' (/kənˈviːniənt/ — nhấn âm 2), 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết, không đọc 'com-for-ta-ble') và âm cuối /d/ ở 'crowded' (/ˈkraʊdɪd/).",
+          "Ngữ pháp: Sau 'choose' dùng 'to + V' ('choose to shop online'); sau 'without' dùng V-ing ('without leaving my house' / 'without having to travel'); sau 'help + O' dùng V nguyên mẫu ('helps me save money').",
+          "Diễn đạt: Tránh dịch từng chữ 'go shopping online' (nên nói gọn là 'shop online' hoặc 'shopping online'); nhớ đọc rõ số nhiều ở 'products', 'prices', 'discounts', 'stores'."
+        ],
+        levels: {
+          b1: {
+            part1Links: [
+              {
+                topicId: "topic-shopping",
+                number: "12",
+                title: "Shopping",
+                note: "shopping online, more convenient, anytime and anywhere, without leaving my house, save a lot of time and effort, save money, compare prices, discount codes"
+              },
+              {
+                topicId: "topic-bags",
+                number: "23",
+                title: "Bags",
+                note: "shopping mall, local market"
+              },
+              {
+                topicId: "topic-clothes",
+                number: "25",
+                title: "Clothes",
+                note: "feel comfortable"
+              },
+              {
+                topicId: "topic-saving-money",
+                number: "26",
+                title: "Saving money",
+                note: "save money"
+              }
+            ],
+            optionGuide: {
+              easiestOptions: [
+                {
+                  option: "Shopping online (Mua sắm trực tuyến)",
+                  reasons: [
+                    "More convenient: shop anytime and anywhere without leaving your house, saving time and effort.",
+                    "Helps save money: easily compare prices and use discount codes to buy products at lower prices."
+                  ]
+                },
+                {
+                  option: "In a shopping mall (Trung tâm thương mại)",
+                  reasons: [
+                    "Clean and cool place with many shops in one building.",
+                    "You can see and try products before you buy them."
+                  ]
+                }
+              ],
+              rejectReasons: [
+                {
+                  option: "In a shopping mall (Trung tâm thương mại)",
+                  whyNot: "Products there are often quite expensive."
+                },
+                {
+                  option: "At a market (Chợ truyền thống)",
+                  whyNot: "Local markets are often crowded, hot and noisy, so you don't feel comfortable shopping there."
+                }
+              ]
+            },
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that I'm considering the best place to go shopping. If I were in this situation, I think I would choose to shop online."
+              },
+              {
+                label: "2. Thân bài (2 lý do ngắn gọn + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Mua sắm online tiện lợi hơn (mua mọi lúc mọi nơi không cần ra khỏi nhà → tiết kiệm thời gian và công sức). Lý do 2: Giúp tiết kiệm tiền (so sánh giá, dùng mã giảm giá để mua giá rẻ hơn). Phản biện: Shopping mall (đồ thường khá đắt); Local market (thường đông, nóng và ồn ào, không thoải mái)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe shopping online is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Đọc đúng trọng âm 'convenient' (/kənˈviːniənt/ — âm 2), 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết) và 'crowded' (/ˈkraʊdɪd/).",
+              "Ngữ pháp: Sau 'without' phải dùng V-ing ('without leaving my house', tránh 'without leave'); sau 'choose' dùng 'to V' ('choose to shop online').",
+              "Số nhiều: Nhớ phát âm âm cuối /s/, /z/ ở 'prices', 'codes', 'products', 'markets'."
+            ],
+            modelAnswer:
+              "The situation here is that I'm considering the best place to go shopping. If I were in this situation, I think I would choose to shop online. I believe it's the best option because of the following reasons.<br><br>First of all, <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> is <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">more convenient</span>. I can shop <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">anytime and anywhere</span> <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">without leaving my house</span>. This helps me <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">save a lot of time and effort</span>.<br><br>Another reason is that <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> helps me <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping, 26. Saving money\">save money</span>. I can easily <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">compare prices</span> and use <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">discount codes</span> to <strong>buy products at lower prices</strong>.<br><br>Regarding the other two options, although shopping at a <span class=\"p1-reused\" title=\"Speaking Part 1 · 23. Bags\">shopping mall</span> is a good option, products there are often <strong>quite expensive</strong>. As for shopping at a <span class=\"p1-reused\" title=\"Speaking Part 1 · 23. Bags\">local market</span>, I don't think it's a good idea because local markets are often <strong>crowded, hot and noisy</strong>. I don't <span class=\"p1-reused\" title=\"Speaking Part 1 · 25. Clothes\">feel comfortable</span> shopping there.<br><br>In conclusion, I believe shopping online is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "buy products at lower prices",
+                ipa: "/baɪ ˈprɑːdʌkts æt ˈloʊər ˈpraɪsɪz/",
+                pos: "v. phr.",
+                meaning: "mua sản phẩm với mức giá thấp hơn",
+                example: "I use discount codes to <strong>buy products at lower prices</strong>."
+              },
+              {
+                word: "quite expensive",
+                ipa: "/kwaɪt ɪkˈspensɪv/",
+                pos: "adj. phr.",
+                meaning: "khá đắt đỏ",
+                example: "Products in a shopping mall are often <strong>quite expensive</strong>."
+              },
+              {
+                word: "crowded, hot and noisy",
+                ipa: "/ˈkraʊdɪd hɑːt ænd ˈnɔɪzi/",
+                pos: "adj. phr.",
+                meaning: "đông đúc, nóng nực và ồn ào",
+                example: "Local markets are often <strong>crowded, hot and noisy</strong>."
+              },
+              {
+                word: "the most suitable option",
+                ipa: "/ðə moʊst ˈsuːtəbl ˈɑːpʃn/",
+                pos: "n. phr.",
+                meaning: "lựa chọn phù hợp nhất",
+                example: "I believe shopping online is <strong>the most suitable option</strong>."
+              },
+              {
+                word: "save a lot of time and effort",
+                ipa: "/seɪv ə lɑːt əv taɪm ænd ˈefərt/",
+                pos: "v. phr.",
+                meaning: "tiết kiệm rất nhiều thời gian và công sức",
+                example: "Shopping online helps me <strong>save a lot of time and effort</strong>."
+              },
+              {
+                word: "compare prices",
+                ipa: "/kəmˈper ˈpraɪsɪz/",
+                pos: "v. phr.",
+                meaning: "so sánh giá cả",
+                example: "I can easily <strong>compare prices</strong> before buying anything."
+              },
+              {
+                word: "discount codes",
+                ipa: "/ˈdɪskaʊnt koʊdz/",
+                pos: "n. phr.",
+                meaning: "mã giảm giá",
+                example: "I often use <strong>discount codes</strong> to save money online."
+              },
+              {
+                word: "feel comfortable",
+                ipa: "/fiːl ˈkʌmftəbl/",
+                pos: "v. phr.",
+                meaning: "cảm thấy thoải mái",
+                example: "I don't <strong>feel comfortable</strong> shopping in a noisy market."
+              }
+            ]
+          },
+          b2: {
+            part1Links: [
+              {
+                topicId: "topic-shopping",
+                number: "12",
+                title: "Shopping",
+                note: "shopping online, more convenient, anytime and anywhere, without having to travel to physical stores, saves me a lot of time and effort, save money, compare prices across different stores, take advantage of discounts, get better deals, manage my budget"
+              },
+              {
+                topicId: "topic-fashion",
+                number: "15",
+                title: "Fashion",
+                note: "well-known brands"
+              },
+              {
+                topicId: "topic-breakfast",
+                number: "19",
+                title: "Breakfast",
+                note: "hectic schedule"
+              },
+              {
+                topicId: "topic-bags",
+                number: "23",
+                title: "Bags",
+                note: "shopping mall, local market"
+              },
+              {
+                topicId: "topic-saving-money",
+                number: "26",
+                title: "Saving money",
+                note: "save money, smartphone"
+              },
+              {
+                topicId: "topic-travelling",
+                number: "01",
+                title: "Travelling",
+                note: "enjoyable"
+              }
+            ],
+            strategy: [
+              {
+                label: "1. Mở bài (Dẫn nhập & Chọn phương án)",
+                text: "The situation here is that I'm considering the best place to go shopping. If I were in this situation, I think I would choose to shop online."
+              },
+              {
+                label: "2. Thân bài (2 lý do tự nhiên, nâng cấp collocation + Phản biện 2 phương án còn lại)",
+                text: "Lý do 1: Tiện lợi hơn nhiều (mua mọi lúc mọi nơi không cần đến cửa hàng vật lý, đặt hàng ngay trên smartphone từ nhà → tiết kiệm thời gian và công sức khi lịch trình bận rộn). Lý do 2: Tiết kiệm tiền (so sánh giá giữa nhiều cửa hàng, tận dụng giảm giá/ưu đãi đặc biệt để có deal hời → quản lý ngân sách hiệu quả hơn). Phản biện: Shopping mall (đồ thường khá đắt, nhất là thương hiệu nổi tiếng); Local market (đông, nóng, ồn → trải nghiệm mua sắm kém thú vị)."
+              },
+              {
+                label: "3. Kết bài (Khẳng định lại lựa chọn)",
+                text: "In conclusion, I believe shopping online is the most suitable option in this situation."
+              }
+            ],
+            pitfalls: [
+              "Phát âm: Chú ý 'physical' (/ˈfɪzɪkl/ — nhấn âm 1), 'hectic schedule' (/ˈhektɪk ˈskedʒuːl/), 'budget' (/ˈbʌdʒɪt/ — âm /dʒ/) và 'enjoyable' (/ɪnˈdʒɔɪəbl/ — nhấn âm 2).",
+              "Ngữ pháp: Sau 'worth' dùng V-ing ('worth considering'); sau 'allow + O' dùng 'to + V' ('allows me to manage my budget'); dùng 'tend to + V' để nói xu hướng tự nhiên ('tend to be quite expensive').",
+              "Mệnh đề quan hệ: Dùng ', which makes + O + adj' để nối hệ quả cho cả vế trước (', which makes the shopping experience less enjoyable')."
+            ],
+            modelAnswer:
+              "The situation here is that I'm considering the best place to go shopping. If I were in this situation, I think I would choose to shop online. I believe it's the best option because of the following reasons.<br><br>First of all, <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> is much <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">more convenient</span>. I can shop <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">anytime and anywhere</span> <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">without having to travel to physical stores</span>. For example, I can simply use my <span class=\"p1-reused\" title=\"Speaking Part 1 · 26. Saving money\">smartphone</span> to order whatever I need <strong>from the comfort of my own home</strong>. This <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">saves me a lot of time and effort</span>, especially when I have a <span class=\"p1-reused\" title=\"Speaking Part 1 · 19. Breakfast\">hectic schedule</span>.<br><br>Another reason is that <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">shopping online</span> helps me <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping, 26. Saving money\">save money</span>. I can easily <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">compare prices across different stores</span> and <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">take advantage of discounts</span> or <strong>special offers</strong> to <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">get better deals</span>. This allows me to <span class=\"p1-reused\" title=\"Speaking Part 1 · 12. Shopping\">manage my budget</span> <strong>more effectively</strong>.<br><br>Regarding the other two options, although shopping at a <span class=\"p1-reused\" title=\"Speaking Part 1 · 23. Bags\">shopping mall</span> is <strong>worth considering</strong>, products there <strong>tend to be quite expensive</strong>, especially those from <span class=\"p1-reused\" title=\"Speaking Part 1 · 15. Fashion\">well-known brands</span>. As for shopping at a <span class=\"p1-reused\" title=\"Speaking Part 1 · 23. Bags\">local market</span>, I don't think it's a good idea because local markets can be quite <strong>crowded, hot and noisy</strong>, which makes the <strong>shopping experience</strong> less <span class=\"p1-reused\" title=\"Speaking Part 1 · 01. Travelling\">enjoyable</span>.<br><br>In conclusion, I believe shopping online is <strong>the most suitable option</strong> in this situation.",
+            vocab: [
+              {
+                word: "from the comfort of my own home",
+                ipa: "/frəm ðə ˈkʌmfərt əv maɪ oʊn hoʊm/",
+                pos: "prep. phr.",
+                meaning: "ngay tại sự thoải mái của chính ngôi nhà mình",
+                example: "I can order whatever I need <strong>from the comfort of my own home</strong>."
+              },
+              {
+                word: "special offers",
+                ipa: "/ˈspeʃl ˈɔːfərz/",
+                pos: "n. phr.",
+                meaning: "các chương trình ưu đãi đặc biệt",
+                example: "I often take advantage of discounts or <strong>special offers</strong> online."
+              },
+              {
+                word: "more effectively",
+                ipa: "/mɔːr ɪˈfektɪvli/",
+                pos: "adv. phr.",
+                meaning: "một cách hiệu quả hơn",
+                example: "This allows me to manage my budget <strong>more effectively</strong>."
+              },
+              {
+                word: "worth considering",
+                ipa: "/wɜːrθ kənˈsɪdərɪŋ/",
+                pos: "adj. phr.",
+                meaning: "đáng để cân nhắc",
+                example: "Although shopping at a mall is <strong>worth considering</strong>, prices are high."
+              },
+              {
+                word: "tend to be quite expensive",
+                ipa: "/tend tu bi kwaɪt ɪkˈspensɪv/",
+                pos: "v. phr.",
+                meaning: "có xu hướng khá đắt đỏ",
+                example: "Products in shopping malls <strong>tend to be quite expensive</strong>."
+              },
+              {
+                word: "shopping experience",
+                ipa: "/ˈʃɑːpɪŋ ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "trải nghiệm mua sắm",
+                example: "Noise and heat make the <strong>shopping experience</strong> less enjoyable."
+              },
+              {
+                word: "hectic schedule",
+                ipa: "/ˈhektɪk ˈskedʒuːl/",
+                pos: "n. phr.",
+                meaning: "lịch trình bận rộn, dày đặc",
+                example: "Online shopping saves time when I have a <strong>hectic schedule</strong>."
+              },
+              {
+                word: "take advantage of discounts",
+                ipa: "/teɪk ədˈvæntɪdʒ əv ˈdɪskaʊnts/",
+                pos: "v. phr.",
+                meaning: "tận dụng các chương trình giảm giá",
+                example: "I can easily <strong>take advantage of discounts</strong> to get better deals."
+              }
+            ]
+          }
+        }
+      }
+    ]
   }
 ];
 

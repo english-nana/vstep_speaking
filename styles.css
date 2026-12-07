@@ -1125,14 +1125,133 @@ button, input, select, textarea {
   border-radius: 6px;
   padding: 14px 16px;
   font-size: 14.5px;
+  font-weight: 400;
   font-style: normal;
-  line-height: 1.7;
+  line-height: 1.75;
   color: #27272A;
 }
 
 .sample-answer-blockquote strong {
   font-weight: 700;
   color: #18181B;
+}
+
+.sample-answer-blockquote .p1-reused,
+.sample-answer-legend .p1-reused {
+  font-weight: 400;
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  text-decoration-color: #2563EB;
+}
+
+.sample-answer-blockquote .p1-reused {
+  cursor: help;
+}
+
+.sample-answer-legend {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  font-size: 12px;
+  color: #52525B;
+  line-height: 1.5;
+}
+
+.sample-answer-legend strong {
+  font-weight: 700;
+  color: #18181B;
+}
+
+.sample-legend-sep {
+  color: #A1A1AA;
+}
+
+/* PART 1 LINKED TOPIC TAGS (SPEAKING PART 2 / PART 3) */
+.p2-part1-tags-box {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.p2-part1-tags-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #1D4ED8;
+}
+
+.p2-part1-tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.p2-part1-tag-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid #93C5FD;
+  background: #FFFFFF;
+  color: #1E40AF;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, transform 0.12s ease;
+}
+
+.p2-part1-tag-btn:hover {
+  background: #DBEAFE;
+  border-color: #3B82F6;
+  transform: translateY(-1px);
+}
+
+.p2-part1-tag-num {
+  font-family: var(--font-mono, monospace);
+  font-size: 11px;
+  font-weight: 700;
+  color: #2563EB;
+}
+
+.p2-card-p1-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #E4E4E7;
+}
+
+.p2-card-p1-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #2563EB;
+  margin-right: 2px;
+}
+
+.p2-card-p1-pill {
+  font-size: 11px;
+  font-weight: 600;
+  color: #1E40AF;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-radius: 999px;
+  padding: 2px 7px;
+  line-height: 1.4;
 }
 
 /* V. TỪ VỰNG NÊN DÙNG — CLICK TO HEAR + IPA + SAVE TO MY VOCAB BANK */
