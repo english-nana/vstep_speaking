@@ -8029,8 +8029,8 @@ window.SPEAKING_TOPICS = [
                 text: "Thường mua vội món gì đó ăn nhanh vì lớp học bắt đầu lúc 7:30 sáng."
               },
               {
-                label: "E (Most of the time + bánh mì & coffee)",
-                text: "Phần lớn thời gian ăn bánh mì và uống một ly cà phê cho bữa sáng."
+                label: "E (For the most part + bánh mì & coffee)",
+                text: "Đa phần ăn bánh mì và uống một ly cà phê cho bữa sáng."
               },
               {
                 label: "Mở rộng từng món (easy to grab on my way to school + As for coffee)",
@@ -8038,7 +8038,7 @@ window.SPEAKING_TOPICS = [
               }
             ],
             modelAnswer:
-              "I usually <strong>grab something quick to eat</strong> because my classes start at 7:30 in the morning. <strong>Most of the time</strong>, I have a bánh mì and a cup of coffee for breakfast. I <strong>really enjoy</strong> bánh mì because it's affordable, delicious and <strong>easy to grab</strong> <strong>on my way to school</strong>. <strong>As for</strong> coffee, it helps me <strong>stay awake and focused</strong> <strong>throughout the morning</strong>.",
+              "I usually <strong>grab something quick to eat</strong> because my classes start at 7:30 in the morning. <strong>For the most part</strong>, I have a bánh mì and a cup of coffee for breakfast. I <strong>really enjoy</strong> bánh mì because it's affordable, delicious and <strong>easy to grab</strong> <strong>on my way to school</strong>. <strong>As for</strong> coffee, it helps me <strong>stay awake and focused</strong> <strong>throughout the morning</strong>.",
             vocab: [
               {
                 word: "grab something quick to eat",
@@ -8048,11 +8048,11 @@ window.SPEAKING_TOPICS = [
                 example: "When I wake up late, I just <strong>grab something quick to eat</strong>."
               },
               {
-                word: "most of the time",
-                ipa: "/moʊst əv ðə taɪm/",
+                word: "for the most part",
+                ipa: "/fɔːr ðə moʊst pɑːrt/",
                 pos: "adv. phr.",
-                meaning: "phần lớn thời gian, hầu hết các ngày",
-                example: "<strong>Most of the time</strong>, I eat breakfast before leaving home."
+                meaning: "đa phần, trong phần lớn trường hợp",
+                example: "<strong>For the most part</strong>, I eat breakfast before leaving home."
               },
               {
                 word: "really enjoy",
@@ -9792,12 +9792,12 @@ window.SPEAKING_TOPICS = [
                 text: "Ở chợ tiểu thương bỏ sẵn vào túi ni-lông; ở siêu thị hoặc TTTM thu ngân hỏi muốn đóng gói bằng túi ni-lông hay thùng các-tông."
               },
               {
-                label: "Lý do (Most of the time + easier to carry around)",
-                text: "Phần lớn thời gian chọn túi ni-lông vì tiện lợi hơn và dễ mang theo xung quanh hơn."
+                label: "Lý do (For the most part + easier to carry around)",
+                text: "Đa phần chọn túi ni-lông vì tiện lợi hơn và dễ mang theo xung quanh hơn."
               }
             ],
             modelAnswer:
-              "Yes, <strong>quite often</strong>. When I go to the local market, <strong>the vendors</strong> usually put the things I buy into plastic bags. When I go to a supermarket or <strong>shopping mall</strong>, the cashiers often ask whether I'd like to <strong>have my purchases packed in</strong> plastic bags or a cardboard box. <strong>Most of the time</strong>, I choose plastic bags because they're <strong>more convenient</strong> and <strong>easier to carry around</strong>.",
+              "Yes, <strong>quite often</strong>. When I go to the local market, <strong>the vendors</strong> usually put the things I buy into plastic bags. When I go to a supermarket or <strong>shopping mall</strong>, the cashiers often ask whether I'd like to <strong>have my purchases packed in</strong> plastic bags or a cardboard box. <strong>For the most part</strong>, I choose plastic bags because they're <strong>more convenient</strong> and <strong>easier to carry around</strong>.",
             vocab: [
               {
                 word: "quite often",
@@ -9828,11 +9828,11 @@ window.SPEAKING_TOPICS = [
                 example: "I usually ask to <strong>have my purchases packed in</strong> one big bag."
               },
               {
-                word: "most of the time",
-                ipa: "/moʊst əv ðə taɪm/",
+                word: "for the most part",
+                ipa: "/fɔːr ðə moʊst pɑːrt/",
                 pos: "adv. phr.",
-                meaning: "phần lớn thời gian, hầu hết mọi lúc",
-                example: "<strong>Most of the time</strong>, I forget to bring a cloth bag with me."
+                meaning: "đa phần, trong phần lớn trường hợp",
+                example: "<strong>For the most part</strong>, I forget to bring a cloth bag with me."
               },
               {
                 word: "more convenient",
@@ -12664,31 +12664,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Khu phố nơi bạn sống",
     description: "Luyện 3 câu hỏi miêu tả khu phố đang sống, điểm bạn thích nhất và những thay đổi trong vài năm gần đây.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "neighborhood_q1",
         num: 1,
         prompt: "Can you describe the neighborhood where you live?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi miêu tả nơi sống ('Can you describe the neighborhood where you live?'). Đưa ngay 2 tính từ tổng quan (an toàn & tiện lợi), miêu tả hàng xóm thân thiện, liệt kê tiện ích ngay gần nhà (cửa hàng tiện lợi, quán ăn, công viên) rồi chốt lý do khiến cuộc sống hằng ngày dễ dàng hơn.",
+          tense: "Hiện tại đơn miêu tả đặc điểm khu phố và sinh hoạt ('is', 'are', 'makes', 'can easily buy / grab / go').",
+          length: "5 câu mạch lạc (B1 ~52 từ | B2 ~82 từ), ghi điểm B2 với mệnh đề quan hệ ', which makes me feel comfortable and at ease' và cụm 'plenty of useful amenities within walking distance'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'neighbourhood' (/ˈneɪbərhʊd/), 'convenient' (/kənˈviːniənt/ — nhấn âm 2), 'supportive' (/səˈpɔːrtɪv/), 'amenities' (/əˈmenətiz/ — nhấn âm 2) và 'groceries' (/ˈɡroʊsəriz/).",
+          "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which makes me feel...' (chia 'makes' số ít cho cả mệnh đề trước) và V-ing sau 'without' ('without travelling far').",
+          "Ngữ pháp: Chia 'there are' trước danh từ số nhiều ('there are plenty of useful amenities', 'there are also many convenience stores') và giữ 'at ease' có giới từ 'at'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + Hàng xóm (safe and convenient + neighbours are friendly and helpful)",
+                text: "Khu phố khá an toàn và tiện lợi; hầu hết hàng xóm đều thân thiện và sẵn lòng giúp đỡ."
+              },
+              {
+                label: "Tiện ích (convenience stores, restaurants, a gym and a park near my house)",
+                text: "Có nhiều cửa hàng tiện lợi, nhà hàng, phòng gym và công viên gần nhà."
+              },
+              {
+                label: "Lợi ích & Chốt (buy food, exercise or go for a walk without travelling far → nice place to live)",
+                text: "Nhờ vậy dễ mua đồ ăn, tập thể dục hay đi bộ mà không phải đi xa — nơi sống rất tuyệt."
+              }
+            ],
+            modelAnswer:
+              "My neighbourhood is quite safe and <strong>convenient</strong>. Most of my neighbours are <strong>friendly and helpful</strong>. There are also many <strong>convenience stores</strong>, restaurants, a gym and a park <strong>near my house</strong>. Therefore, I can <strong>easily buy food</strong>, exercise or <strong>go for a walk</strong> <strong>without travelling far</strong>. I think it's <strong>a nice place to live</strong>.",
+            vocab: [
+              {
+                word: "convenient",
+                ipa: "/kənˈviːniənt/",
+                pos: "adj.",
+                meaning: "tiện lợi, thuận tiện",
+                example: "Living close to the city center is really <strong>convenient</strong>."
+              },
+              {
+                word: "friendly and helpful",
+                ipa: "/ˈfrendli ænd ˈhelpfl/",
+                pos: "adj. phr.",
+                meaning: "thân thiện và hay giúp đỡ",
+                example: "People in my area are very <strong>friendly and helpful</strong> to newcomers."
+              },
+              {
+                word: "convenience stores",
+                ipa: "/kənˈviːniəns stɔːrz/",
+                pos: "n. phr.",
+                meaning: "các cửa hàng tiện lợi",
+                example: "There are two 24-hour <strong>convenience stores</strong> right on my street."
+              },
+              {
+                word: "near my house",
+                ipa: "/nɪr maɪ haʊs/",
+                pos: "prep. phr.",
+                meaning: "gần nhà tôi",
+                example: "I often jog in the park <strong>near my house</strong> every morning."
+              },
+              {
+                word: "easily buy food",
+                ipa: "/ˈiːzəli baɪ fuːd/",
+                pos: "v. phr.",
+                meaning: "dễ dàng mua đồ ăn",
+                example: "I can <strong>easily buy food</strong> on my way home from work."
+              },
+              {
+                word: "go for a walk",
+                ipa: "/ɡoʊ fɔːr ə wɔːk/",
+                pos: "v. phr.",
+                meaning: "đi dạo, đi bộ",
+                example: "In the evening, local residents like to <strong>go for a walk</strong>."
+              },
+              {
+                word: "without travelling far",
+                ipa: "/wɪˈðaʊt ˈtrævəlɪŋ fɑːr/",
+                pos: "prep. phr.",
+                meaning: "mà không cần đi xa",
+                example: "I can find almost everything I need <strong>without travelling far</strong>."
+              },
+              {
+                word: "a nice place to live",
+                ipa: "/ə naɪs pleɪs tuː lɪv/",
+                pos: "n. phr.",
+                meaning: "một nơi đáng sống / dễ chịu để sống",
+                example: "With quiet streets and green trees, it's <strong>a nice place to live</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + Hàng xóm (safe and convenient + friendly and supportive, which makes me feel comfortable and at ease)",
+                text: "Khu phố khá an toàn và tiện lợi; hàng xóm thân thiện, hay hỗ trợ nên luôn thấy thoải mái và yên tâm."
+              },
+              {
+                label: "Tiện ích (Another thing I like is that + plenty of useful amenities within walking distance)",
+                text: "Một điểm thích nữa là có rất nhiều tiện ích hữu dụng trong tầm đi bộ như cửa hàng tiện lợi, quán ăn, công viên."
+              },
+              {
+                label: "Lợi ích & Chốt (makes my daily life much easier → buy groceries, grab something to eat, go for a walk)",
+                text: "Cuộc sống hằng ngày nhẹ nhàng hơn nhiều vì dễ mua thực phẩm, ăn nhanh hay đi dạo mà không cần đi xa."
+              }
+            ],
+            modelAnswer:
+              "I'd say my neighbourhood is quite safe and convenient. Most of my neighbours are <strong>friendly and supportive</strong>, which makes me feel <strong>comfortable and at ease</strong>. <strong>Another thing I like is that</strong> there are <strong>plenty of useful amenities</strong> <strong>within walking distance</strong>, such as convenience stores, restaurants, and <strong>a public park</strong>. This makes my daily life much easier because I can easily <strong>buy groceries</strong>, <strong>grab something to eat</strong>, or go for a walk without travelling far. I think it's a nice place to live.",
+            vocab: [
+              {
+                word: "friendly and supportive",
+                ipa: "/ˈfrendli ænd səˈpɔːrtɪv/",
+                pos: "adj. phr.",
+                meaning: "thân thiện và hay hỗ trợ",
+                example: "Having <strong>friendly and supportive</strong> neighbours makes a huge difference."
+              },
+              {
+                word: "comfortable and at ease",
+                ipa: "/ˈkʌmftəbl ænd æt iːz/",
+                pos: "adj. phr.",
+                meaning: "thoải mái và an tâm",
+                example: "A safe community helps residents feel <strong>comfortable and at ease</strong>."
+              },
+              {
+                word: "another thing I like is that",
+                ipa: "/əˈnʌðər θɪŋ aɪ laɪk ɪz ðæt/",
+                pos: "phr.",
+                meaning: "một điều nữa tôi thích là...",
+                example: "<strong>Another thing I like is that</strong> the streets are very clean."
+              },
+              {
+                word: "plenty of useful amenities",
+                ipa: "/ˈplenti əv ˈjuːsfl əˈmenətiz/",
+                pos: "n. phr.",
+                meaning: "rất nhiều tiện ích hữu dụng",
+                example: "Modern residential areas offer <strong>plenty of useful amenities</strong>."
+              },
+              {
+                word: "within walking distance",
+                ipa: "/wɪˈðɪn ˈwɔːkɪŋ ˈdɪstəns/",
+                pos: "prep. phr.",
+                meaning: "trong khoảng cách đi bộ được",
+                example: "My favorite coffee shop and a supermarket are <strong>within walking distance</strong>."
+              },
+              {
+                word: "a public park",
+                ipa: "/ə ˈpʌblɪk pɑːrk/",
+                pos: "n. phr.",
+                meaning: "một công viên công cộng",
+                example: "Living near <strong>a public park</strong> makes morning exercise much easier."
+              },
+              {
+                word: "buy groceries",
+                ipa: "/baɪ ˈɡroʊsəriz/",
+                pos: "v. phr.",
+                meaning: "mua đồ tạp hóa / thực phẩm hằng ngày",
+                example: "I usually stop by the mini-mart to <strong>buy groceries</strong> after work."
+              },
+              {
+                word: "grab something to eat",
+                ipa: "/ɡræb ˈsʌmθɪŋ tuː iːt/",
+                pos: "v. phr.",
+                meaning: "mua vội / ghé ăn nhanh món gì đó",
+                example: "When I don't feel like cooking, I just walk downstairs to <strong>grab something to eat</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "neighborhood_q2",
         num: 2,
         prompt: "What do you like most about your neighborhood?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi điểm yêu thích nhất ('What do you like most about your neighborhood?'). Mở thẳng bằng câu chẻ nhấn mạnh 'What I like most about my neighbourhood is that...', tái sử dụng trọn ý tiện ích gần nhà từ Câu 1 rồi gắn với lịch làm việc bận rộn để chốt sự tiện lợi.",
+          tense: "Hiện tại đơn diễn tả đặc điểm và cảm nhận ('like', 'is', 'are', 'makes', 'can easily', 'find').",
+          length: "3 câu mạch lạc (B1 ~52 từ | B2 ~68 từ), nổi bật ở B2 với cụm 'plenty of useful amenities within walking distance' và 'find this aspect really convenient'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'facilities' (/fəˈsɪlətiz/ — nhấn âm 2), 'amenities' (/əˈmenətiz/), 'groceries' (/ˈɡroʊsəriz/), 'aspect' (/ˈæspekt/ — nhấn âm 1) và 'convenient' (/kənˈviːniənt/).",
+          "Ngữ pháp: Câu chẻ mở đầu 'What I like most about my neighbourhood is that...' luôn chia động từ số ít 'is' và theo sau là một mệnh đề hoàn chỉnh ('that there are...').",
+          "Ngữ pháp: Giữ chuỗi động từ nguyên mẫu song song sau 'can easily' ('buy groceries, grab something to eat, work out or go for a walk') và V-ing sau 'without' ('without travelling far')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (What I like most is that + many useful facilities near my house)",
+                text: "Điều thích nhất là có nhiều tiện ích hữu dụng gần nhà như cửa hàng tiện lợi, quán ăn, phòng gym và công viên."
+              },
+              {
+                label: "Lợi ích (can easily buy food, exercise or go for a walk without travelling far)",
+                text: "Có thể dễ dàng mua đồ ăn, tập thể dục hoặc đi bộ mà không cần đi xa."
+              },
+              {
+                label: "Liên hệ bản thân (really convenient because I'm quite busy with work)",
+                text: "Điều này rất tiện lợi vì mình khá bận rộn với công việc."
+              }
+            ],
+            modelAnswer:
+              "<strong>What I like most</strong> about my neighbourhood is that there are many <strong>useful facilities</strong> <strong>near my house</strong>, such as <strong>convenience stores</strong>, restaurants, a gym and a park. I can easily buy food, exercise or <strong>go for a walk</strong> <strong>without travelling far</strong>. This is <strong>really convenient</strong> for me because I'm quite <strong>busy with work</strong>.",
+            vocab: [
+              {
+                word: "what I like most",
+                ipa: "/wʌt aɪ laɪk moʊst/",
+                pos: "phr.",
+                meaning: "điều tôi thích nhất",
+                example: "<strong>What I like most</strong> about my city is its delicious street food."
+              },
+              {
+                word: "useful facilities",
+                ipa: "/ˈjuːsfl fəˈsɪlətiz/",
+                pos: "n. phr.",
+                meaning: "các cơ sở vật chất / tiện ích hữu dụng",
+                example: "Our campus has many <strong>useful facilities</strong> for students."
+              },
+              {
+                word: "near my house",
+                ipa: "/nɪr maɪ haʊs/",
+                pos: "prep. phr.",
+                meaning: "gần nhà tôi",
+                example: "Having a good gym <strong>near my house</strong> motivates me to exercise."
+              },
+              {
+                word: "convenience stores",
+                ipa: "/kənˈviːniəns stɔːrz/",
+                pos: "n. phr.",
+                meaning: "các cửa hàng tiện lợi",
+                example: "<strong>Convenience stores</strong> are super handy when you need snacks late at night."
+              },
+              {
+                word: "go for a walk",
+                ipa: "/ɡoʊ fɔːr ə wɔːk/",
+                pos: "v. phr.",
+                meaning: "đi bộ, đi dạo",
+                example: "It's nice to <strong>go for a walk</strong> right after dinner."
+              },
+              {
+                word: "without travelling far",
+                ipa: "/wɪˈðaʊt ˈtrævəlɪŋ fɑːr/",
+                pos: "prep. phr.",
+                meaning: "mà không cần đi xa",
+                example: "I save a lot of fuel because I can shop <strong>without travelling far</strong>."
+              },
+              {
+                word: "really convenient",
+                ipa: "/ˈriːəli kənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "thật sự rất tiện lợi",
+                example: "Living close to a bus stop is <strong>really convenient</strong>."
+              },
+              {
+                word: "busy with work",
+                ipa: "/ˈbɪzi wɪð wɜːrk/",
+                pos: "adj. phr.",
+                meaning: "bận rộn với công việc",
+                example: "When I'm <strong>busy with work</strong>, nearby restaurants save me a lot of time."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (What I like most is that + plenty of useful amenities within walking distance)",
+                text: "Điều thích nhất là có nhiều tiện ích hữu dụng trong khoảng cách đi bộ như cửa hàng tiện lợi, quán ăn, phòng gym, công viên."
+              },
+              {
+                label: "Lợi ích (makes my daily life much easier → buy groceries, grab something to eat, work out, go for a walk)",
+                text: "Giúp cuộc sống hằng ngày dễ dàng hơn nhiều vì có thể mua thực phẩm, ăn nhanh, tập gym hay đi bộ mà không cần đi xa."
+              },
+              {
+                label: "Cảm nhận (find this aspect really convenient because I'm usually quite busy with work)",
+                text: "Thấy điểm này cực kỳ tiện lợi vì mình thường khá bận rộn với công việc."
+              }
+            ],
+            modelAnswer:
+              "What I like most about my neighbourhood is that there are <strong>plenty of useful amenities</strong> <strong>within walking distance</strong>, such as convenience stores, restaurants, a gym and <strong>a public park</strong>. This <strong>makes my daily life much easier</strong> because I can easily <strong>buy groceries</strong>, <strong>grab something to eat</strong>, <strong>work out</strong> or go for a walk without travelling far. I <strong>find this aspect really convenient</strong> because I'm usually quite busy with work.",
+            vocab: [
+              {
+                word: "plenty of useful amenities",
+                ipa: "/ˈplenti əv ˈjuːsfl əˈmenətiz/",
+                pos: "n. phr.",
+                meaning: "rất nhiều tiện ích hữu dụng",
+                example: "I chose this apartment because there are <strong>plenty of useful amenities</strong> nearby."
+              },
+              {
+                word: "within walking distance",
+                ipa: "/wɪˈðɪn ˈwɔːkɪŋ ˈdɪstəns/",
+                pos: "prep. phr.",
+                meaning: "trong tầm đi bộ được",
+                example: "Everything from cafes to pharmacies is <strong>within walking distance</strong>."
+              },
+              {
+                word: "a public park",
+                ipa: "/ə ˈpʌblɪk pɑːrk/",
+                pos: "n. phr.",
+                meaning: "một công viên công cộng",
+                example: "Having <strong>a public park</strong> nearby gives me a place to unwind."
+              },
+              {
+                word: "makes my daily life much easier",
+                ipa: "/meɪks maɪ ˈdeɪli laɪf mʌtʃ ˈiːziər/",
+                pos: "v. phr.",
+                meaning: "khiến cuộc sống hằng ngày của tôi dễ dàng hơn nhiều",
+                example: "Good local services <strong>makes my daily life much easier</strong> every week."
+              },
+              {
+                word: "buy groceries",
+                ipa: "/baɪ ˈɡroʊsəriz/",
+                pos: "v. phr.",
+                meaning: "mua đồ tạp hóa / thực phẩm",
+                example: "I don't need a motorbike just to <strong>buy groceries</strong> for dinner."
+              },
+              {
+                word: "grab something to eat",
+                ipa: "/ɡræb ˈsʌmθɪŋ tuː iːt/",
+                pos: "v. phr.",
+                meaning: "mua vội / ăn nhanh thứ gì đó",
+                example: "After a late shift, I can quickly <strong>grab something to eat</strong> downstairs."
+              },
+              {
+                word: "work out",
+                ipa: "/wɜːrk aʊt/",
+                pos: "phr. v.",
+                meaning: "tập thể dục, tập gym",
+                example: "I try to <strong>work out</strong> three evenings a week at the local gym."
+              },
+              {
+                word: "find this aspect really convenient",
+                ipa: "/faɪnd ðɪs ˈæspekt ˈriːəli kənˈviːniənt/",
+                pos: "v. phr.",
+                meaning: "thấy khía cạnh này thật sự rất tiện lợi",
+                example: "As a busy office worker, I <strong>find this aspect really convenient</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "neighborhood_q3",
         num: 3,
         prompt: "Has your neighborhood changed much in recent years? How?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi so sánh quá khứ – hiện tại ('Has your neighborhood changed much in recent years? How?'). Khẳng định sự hiện đại hóa rõ rệt, đối chiếu quá khứ (nhiều cây xanh, ít nhà cao tầng, yên tĩnh hơn) với hiện tại (đầy đủ tiện ích, sôi động hơn) rồi chốt nhược điểm nhỏ về giao thông giờ cao điểm.",
+          tense: "Hiện tại hoàn thành cho sự thay đổi kéo dài đến nay ('has become') kết hợp Quá khứ đơn cho quá khứ ('In the past, there were...', 'was') và Hiện tại đơn cho hiện tại ('there are now...').",
+          length: "5 câu mạch lạc (B1 ~53 từ | B2 ~76 từ), nổi bật ở B2 với tương phản 'high-rise buildings', 'livelier' và câu chốt cân bằng 'The only downside is that traffic has become much heavier'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'modern' (/ˈmɑːdərn/), 'high-rise' (/ˈhaɪ raɪz/), 'quieter' (/ˈkwaɪətər/), 'livelier' (/ˈlaɪvliər/) và 'downside' (/ˈdaʊnsaɪd/).",
+          "Ngữ pháp: Phân biệt 'fewer' trước danh từ đếm được số nhiều ('fewer tall/high-rise buildings') với 'more / heavier' cho danh từ không đếm được 'traffic' ('more traffic', 'traffic has become much heavier', tránh 'many traffic').",
+          "Ngữ pháp: Chia Hiện tại hoàn thành với cụm thời gian 'in recent years / over the last few years' ('has become much more modern', 'traffic has become much heavier')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Yes, definitely + become more modern in recent years)",
+                text: "Có, khu phố mình đã trở nên hiện đại hơn trong vài năm gần đây."
+              },
+              {
+                label: "Đối chiếu Quá khứ vs Hiện tại (more trees & fewer tall buildings → many shops, malls, hotels, restaurants)",
+                text: "Trước đây nhiều cây xanh và ít nhà cao tầng hơn; nay có nhiều cửa hàng, TTTM, khách sạn và nhà hàng."
+              },
+              {
+                label: "2 mặt (busier and more convenient, but more traffic during rush hour)",
+                text: "Khu vực trở nên nhộn nhịp và tiện lợi hơn nhưng cũng đông xe hơn, nhất là giờ cao điểm."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. My neighbourhood has become <strong>more modern</strong> <strong>in recent years</strong>. In the past, there were more trees and fewer <strong>tall buildings</strong>. However, there are now many shops, <strong>shopping malls</strong>, hotels and restaurants. The area has become <strong>busier and more convenient</strong>, but there is also <strong>more traffic</strong>, <strong>especially</strong> <strong>during rush hour</strong>.",
+            vocab: [
+              {
+                word: "more modern",
+                ipa: "/mɔːr ˈmɑːdərn/",
+                pos: "adj. phr.",
+                meaning: "hiện đại hơn",
+                example: "New roads and cafes have made our town look much <strong>more modern</strong>."
+              },
+              {
+                word: "in recent years",
+                ipa: "/ɪn ˈriːsnt jɪrz/",
+                pos: "adv. phr.",
+                meaning: "trong những năm gần đây",
+                example: "Public transport has improved a lot <strong>in recent years</strong>."
+              },
+              {
+                word: "tall buildings",
+                ipa: "/tɔːl ˈbɪldɪŋz/",
+                pos: "n. phr.",
+                meaning: "những tòa nhà cao tầng",
+                example: "Many <strong>tall buildings</strong> have been built along the main road."
+              },
+              {
+                word: "shopping malls",
+                ipa: "/ˈʃɑːpɪŋ mɔːlz/",
+                pos: "n. phr.",
+                meaning: "các trung tâm thương mại",
+                example: "Families love visiting air-conditioned <strong>shopping malls</strong> at weekends."
+              },
+              {
+                word: "busier and more convenient",
+                ipa: "/ˈbɪziər ænd mɔːr kənˈviːniənt/",
+                pos: "adj. phr.",
+                meaning: "nhộn nhịp và tiện lợi hơn",
+                example: "With new supermarkets, the street has become <strong>busier and more convenient</strong>."
+              },
+              {
+                word: "more traffic",
+                ipa: "/mɔːr ˈtræfɪk/",
+                pos: "n. phr.",
+                meaning: "nhiều xe cộ / giao thông đông đúc hơn",
+                example: "Because more people moved here, there is <strong>more traffic</strong> now."
+              },
+              {
+                word: "especially",
+                ipa: "/ɪˈspeʃəli/",
+                pos: "adv.",
+                meaning: "đặc biệt là",
+                example: "The main intersection gets crowded, <strong>especially</strong> in the evening."
+              },
+              {
+                word: "during rush hour",
+                ipa: "/ˈdʊrɪŋ rʌʃ ˈaʊər/",
+                pos: "prep. phr.",
+                meaning: "vào giờ cao điểm",
+                example: "It takes twice as long to get home <strong>during rush hour</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + Quá khứ (much more modern over the last few years; more green spaces & fewer high-rise buildings → quieter)",
+                text: "Khu phố hiện đại hơn nhiều trong vài năm qua; trước đây có nhiều mảng xanh, ít nhà cao tầng nên yên tĩnh hơn."
+              },
+              {
+                label: "Hiện tại (However, plenty of useful amenities → As a result, livelier and more convenient)",
+                text: "Tuy nhiên nay có rất nhiều tiện ích hữu dụng nên khu vực trở nên sôi động và tiện lợi hơn."
+              },
+              {
+                label: "Mặt trái cân bằng (The only downside is that traffic has become much heavier, especially during rush hour)",
+                text: "Nhược điểm duy nhất là giao thông đông đúc hơn nhiều, nhất là vào giờ cao điểm."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. My neighbourhood has become much more modern <strong>over the last few years</strong>. In the past, there were more <strong>green spaces</strong> and fewer <strong>high-rise buildings</strong>, so the area was <strong>much quieter</strong>. However, there are now <strong>plenty of useful amenities</strong>, such as convenience stores, shopping malls, hotels and restaurants. As a result, the area has become <strong>livelier</strong> and more convenient. <strong>The only downside is that</strong> <strong>traffic has become much heavier</strong>, especially during rush hour.",
+            vocab: [
+              {
+                word: "over the last few years",
+                ipa: "/ˈoʊvər ðə læst fjuː jɪrz/",
+                pos: "adv. phr.",
+                meaning: "trong suốt vài năm vừa qua",
+                example: "Our district has changed rapidly <strong>over the last few years</strong>."
+              },
+              {
+                word: "green spaces",
+                ipa: "/ɡriːn ˈspeɪsɪz/",
+                pos: "n. phr.",
+                meaning: "các không gian xanh, mảng xanh",
+                example: "Residents hope the city protects its remaining <strong>green spaces</strong>."
+              },
+              {
+                word: "high-rise buildings",
+                ipa: "/ˈhaɪ raɪz ˈbɪldɪŋz/",
+                pos: "n. phr.",
+                meaning: "các tòa nhà cao tầng / chung cư cao tầng",
+                example: "Several new <strong>high-rise buildings</strong> now line the riverfront."
+              },
+              {
+                word: "much quieter",
+                ipa: "/mʌtʃ ˈkwaɪətər/",
+                pos: "adj. phr.",
+                meaning: "yên tĩnh hơn nhiều",
+                example: "Ten years ago, this neighborhood was <strong>much quieter</strong> at night."
+              },
+              {
+                word: "plenty of useful amenities",
+                ipa: "/ˈplenti əv ˈjuːsfl əˈmenətiz/",
+                pos: "n. phr.",
+                meaning: "rất nhiều tiện ích hữu dụng",
+                example: "Young families move here for <strong>plenty of useful amenities</strong>."
+              },
+              {
+                word: "livelier",
+                ipa: "/ˈlaɪvliər/",
+                pos: "adj.",
+                meaning: "sôi động hơn, nhộn nhịp hơn",
+                example: "New cafes and night shops have made the street much <strong>livelier</strong>."
+              },
+              {
+                word: "the only downside is that",
+                ipa: "/ði ˈoʊnli ˈdaʊnsaɪd ɪz ðæt/",
+                pos: "phr.",
+                meaning: "nhược điểm duy nhất là...",
+                example: "<strong>The only downside is that</strong> rent prices have gone up."
+              },
+              {
+                word: "traffic has become much heavier",
+                ipa: "/ˈtræfɪk hæz bɪˈkʌm mʌtʃ ˈheviər/",
+                pos: "phr.",
+                meaning: "giao thông đã trở nên đông đúc hơn nhiều",
+                example: "Since the new mall opened, <strong>traffic has become much heavier</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -12736,31 +13218,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Hàng xóm của bạn",
     description: "Luyện 3 câu hỏi về mức độ quen biết hàng xóm, tần suất trò chuyện/giúp đỡ và tầm quan trọng của tình làng nghĩa xóm.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "neighbors_q1",
         num: 1,
         prompt: "How well do you know your neighbors?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi mức độ quen biết ('How well do you know your neighbors?'). Trả lời chân thực biết vài người nhưng không quá thân, giải thích do lịch làm việc bận rộn nên ít ở nhà, về đến nhà đã mệt chỉ muốn nghỉ ngơi nên hiếm có dịp giao lưu.",
+          tense: "Hiện tại đơn diễn tả thói quen sinh hoạt hằng ngày ('know', 'live', 'am busy', 'spend / don't spend', 'get home', 'feel', 'rarely have').",
+          length: "4 câu mạch lạc (B1 ~54 từ | B2 ~61 từ), dùng mệnh đề thời gian tự nhiên 'By the time I get home' và 'spend most of my time away from home' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'neighbours' (/ˈneɪbərz/ — âm 'gh' câm), 'although' (/ɔːlˈðoʊ/), 'rarely' (/ˈrerli/) và 'interact' (/ˌɪntərˈækt/ — nhấn âm 3).",
+          "Ngữ pháp: Sau 'Although' KHÔNG dùng thêm 'but' ('Although we live quite close to each other, I'm usually busy...'), và không dùng giới từ 'to' trước 'home' ('get home', tránh 'get to home').",
+          "Ngữ pháp: Nhớ giới từ 'with' sau 'interact' ('interact with my neighbours') và dùng Hiện tại đơn sau 'By the time' cho thói quen ('By the time I get home, I often feel tired')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (know a few of my neighbours, but not very well)",
+                text: "Biết vài người hàng xóm nhưng không quá thân thiết."
+              },
+              {
+                label: "R (Although live close → busy with work, don't spend much time at home; get home → tired, want rest)",
+                text: "Dù sống gần nhau nhưng thường bận làm việc nên ít ở nhà; về đến nhà thường mệt và chỉ muốn nghỉ ngơi."
+              },
+              {
+                label: "Hệ quả (That's why I rarely have a chance to interact with my neighbours)",
+                text: "Vì vậy hiếm khi có dịp trò chuyện hay giao lưu với hàng xóm."
+              }
+            ],
+            modelAnswer:
+              "I know a few of my neighbours, but <strong>not very well</strong>. Although we live quite <strong>close to each other</strong>, I'm usually <strong>busy with work</strong> and don't spend <strong>much time at home</strong>. When I get home, I often <strong>feel tired</strong> and just want to <strong>get some rest</strong>. That's why I rarely <strong>have a chance</strong> to <strong>interact with my neighbours</strong>.",
+            vocab: [
+              {
+                word: "not very well",
+                ipa: "/nɑːt ˈveri wel/",
+                pos: "adv. phr.",
+                meaning: "không quá thân / không rõ lắm",
+                example: "I recognize some people in my building, but <strong>not very well</strong>."
+              },
+              {
+                word: "close to each other",
+                ipa: "/kloʊs tuː iːtʃ ˈʌðər/",
+                pos: "adj. phr.",
+                meaning: "gần nhau",
+                example: "Even though our houses are <strong>close to each other</strong>, everyone is busy."
+              },
+              {
+                word: "busy with work",
+                ipa: "/ˈbɪzi wɪð wɜːrk/",
+                pos: "adj. phr.",
+                meaning: "bận rộn với công việc",
+                example: "Most young adults are <strong>busy with work</strong> from morning till night."
+              },
+              {
+                word: "much time at home",
+                ipa: "/mʌtʃ taɪm æt hoʊm/",
+                pos: "n. phr.",
+                meaning: "nhiều thời gian ở nhà",
+                example: "On weekdays, I don't spend <strong>much time at home</strong>."
+              },
+              {
+                word: "feel tired",
+                ipa: "/fiːl ˈtaɪərd/",
+                pos: "v. phr.",
+                meaning: "cảm thấy mệt mỏi",
+                example: "After a long commute, I usually <strong>feel tired</strong> in the evening."
+              },
+              {
+                word: "get some rest",
+                ipa: "/ɡet sʌm rest/",
+                pos: "v. phr.",
+                meaning: "nghỉ ngơi một chút",
+                example: "After finishing dinner, I just want to lie down and <strong>get some rest</strong>."
+              },
+              {
+                word: "have a chance",
+                ipa: "/hæv ə tʃæns/",
+                pos: "v. phr.",
+                meaning: "có cơ hội / dịp",
+                example: "At weekends, I sometimes <strong>have a chance</strong> to chat with people next door."
+              },
+              {
+                word: "interact with my neighbours",
+                ipa: "/ˌɪntərˈækt wɪð maɪ ˈneɪbərz/",
+                pos: "v. phr.",
+                meaning: "giao lưu / tương tác với hàng xóm",
+                example: "I smile and say hello whenever I <strong>interact with my neighbours</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (I'd say I know a few of my neighbours, but not very well)",
+                text: "Mở đầu tự nhiên 'I'd say': biết vài hàng xóm nhưng không thật sự rõ lắm."
+              },
+              {
+                label: "R (Although live close → spend most of my time away from home; By the time I get home → tired & want rest)",
+                text: "Dù ở gần nhưng bận việc nên dành phần lớn thời gian bên ngoài; đến lúc về tới nhà đã mệt và chỉ muốn nghỉ ngơi."
+              },
+              {
+                label: "Hệ quả (That's why I rarely have a chance to interact with my neighbours)",
+                text: "Vì vậy hiếm khi có dịp tương tác với hàng xóm."
+              }
+            ],
+            modelAnswer:
+              "<strong>I'd say</strong> I know a few of my neighbours, but not very well. Although we live quite close to each other, I'm usually busy with work and <strong>spend most of my time</strong> <strong>away from home</strong>. <strong>By the time</strong> I get home, I often feel tired and just want to get some rest. That's why I rarely have a chance to interact with my neighbours.",
+            vocab: [
+              {
+                word: "I'd say",
+                ipa: "/aɪd seɪ/",
+                pos: "phr.",
+                meaning: "tôi cho rằng, theo tôi thì",
+                example: "<strong>I'd say</strong> my neighbourhood is friendly even though people are busy."
+              },
+              {
+                word: "spend most of my time",
+                ipa: "/spend moʊst əv maɪ taɪm/",
+                pos: "v. phr.",
+                meaning: "dành phần lớn thời gian của tôi",
+                example: "During the week, I <strong>spend most of my time</strong> at the office."
+              },
+              {
+                word: "away from home",
+                ipa: "/əˈweɪ frʌm hoʊm/",
+                pos: "adv. phr.",
+                meaning: "ra ngoài / không ở nhà",
+                example: "Long working hours keep many city residents <strong>away from home</strong> all day."
+              },
+              {
+                word: "by the time",
+                ipa: "/baɪ ðə taɪm/",
+                pos: "conj.",
+                meaning: "vào lúc, đến khi mà",
+                example: "<strong>By the time</strong> I finish dinner, it's already nine o'clock."
+              },
+              {
+                word: "spend most of my time away from home",
+                ipa: "/spend moʊst əv maɪ taɪm əˈweɪ frʌm hoʊm/",
+                pos: "v. phr.",
+                meaning: "dành phần lớn thời gian ở bên ngoài nhà",
+                example: "Because I <strong>spend most of my time away from home</strong>, I rarely see my neighbours."
+              },
+              {
+                word: "by the time I get home",
+                ipa: "/baɪ ðə taɪm aɪ ɡet hoʊm/",
+                pos: "phr.",
+                meaning: "đến lúc tôi về tới nhà",
+                example: "<strong>By the time I get home</strong>, most people on my street are already indoors."
+              },
+              {
+                word: "get some rest",
+                ipa: "/ɡet sʌm rest/",
+                pos: "v. phr.",
+                meaning: "nghỉ ngơi lấy lại sức",
+                example: "After a tiring shift, all I need is to <strong>get some rest</strong>."
+              },
+              {
+                word: "interact with my neighbours",
+                ipa: "/ˌɪntərˈækt wɪð maɪ ˈneɪbərz/",
+                pos: "v. phr.",
+                meaning: "tương tác / giao tiếp với hàng xóm",
+                example: "Walking in the local park gives me more chances to <strong>interact with my neighbours</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "neighbors_q2",
         num: 2,
         prompt: "How often do you talk to or help your neighbors?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tần suất gồm 2 vế ('How often do you talk to or help your neighbors?'). Trả lời đủ cả 2 vế: hiếm khi trò chuyện do bận đi làm (nối ý Câu 1), nhưng đã từng giúp hàng xóm vài lần rồi kể ví dụ cực gần gũi ở Việt Nam (thu quần áo giúp khi trời mưa).",
+          tense: "Hiện tại đơn cho thói quen ('rarely talk / have a chance') + Hiện tại hoàn thành cho trải nghiệm ('I've helped them a few times') + Quá khứ đơn cho câu chuyện ví dụ ('was', 'forgot', 'started', 'noticed', 'brought').",
+          length: "4 câu mạch lạc (B1 ~52 từ | B2 ~65 từ), tái sử dụng mượt ý 'spend most of my time away from home' và từ vựng đời sống 'laundry'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'laundry' (/ˈlɔːndri/), 'clothes' (/kloʊðz/ — 1 âm tiết), 'noticed' (/ˈnoʊtɪst/ — đuôi /t/), 'brought' (/brɔːt/) và 'wouldn't' (/ˈwʊdnt/).",
+          "Ngữ pháp: Chú ý quá khứ bất quy tắc của 'bring' là 'brought' (không nói 'bringed') và danh từ không đếm được 'laundry' ('bring their laundry inside', không thêm '-s').",
+          "Ngữ pháp: Dùng 'forgot to + V nguyên mẫu' cho việc quên chưa làm ('forgot to bring their laundry inside') và 'so (that) they wouldn't get wet' khớp thì quá khứ."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (rarely talk to my neighbours because busy with work; However, helped them a few times)",
+                text: "Hiếm khi nói chuyện vì bận làm việc, nhưng đã từng giúp hàng xóm vài lần."
+              },
+              {
+                label: "E (a neighbour forgot to bring their clothes inside before it started raining)",
+                text: "Ví dụ từng có lần một người hàng xóm quên thu quần áo vào trước khi trời đổ mưa."
+              },
+              {
+                label: "Hành động (helped them bring the clothes in so they wouldn't get wet)",
+                text: "Mình đã giúp họ mang quần áo vào trong để không bị ướt."
+              }
+            ],
+            modelAnswer:
+              "I <strong>rarely talk to</strong> my neighbours because I'm quite <strong>busy with work</strong>. However, I've helped them <strong>a few times</strong>. For example, <strong>there was a time when</strong> one of my neighbours <strong>forgot to</strong> <strong>bring their clothes inside</strong> before it <strong>started raining</strong>. I helped them bring the clothes in so they wouldn't <strong>get wet</strong>.",
+            vocab: [
+              {
+                word: "rarely talk to",
+                ipa: "/ˈrerli tɔːk tuː/",
+                pos: "v. phr.",
+                meaning: "hiếm khi nói chuyện với",
+                example: "Because our schedules are different, I <strong>rarely talk to</strong> my neighbours."
+              },
+              {
+                word: "busy with work",
+                ipa: "/ˈbɪzi wɪð wɜːrk/",
+                pos: "adj. phr.",
+                meaning: "bận rộn với công việc",
+                example: "I'm usually <strong>busy with work</strong> from Monday to Saturday."
+              },
+              {
+                word: "a few times",
+                ipa: "/ə fjuː taɪmz/",
+                pos: "adv. phr.",
+                meaning: "vài lần",
+                example: "We have helped each other receive delivery packages <strong>a few times</strong>."
+              },
+              {
+                word: "there was a time when",
+                ipa: "/ðer wəz ə taɪm wen/",
+                pos: "phr.",
+                meaning: "đã từng có một lần khi mà...",
+                example: "<strong>There was a time when</strong> our street lost power and everyone helped out."
+              },
+              {
+                word: "forgot to",
+                ipa: "/fərˈɡɑːt tuː/",
+                pos: "v. phr.",
+                meaning: "đã quên làm gì",
+                example: "My neighbour <strong>forgot to</strong> lock their front gate before leaving."
+              },
+              {
+                word: "bring their clothes inside",
+                ipa: "/brɪŋ ðer kloʊðz ˌɪnˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "mang quần áo của họ vào nhà",
+                example: "When dark clouds appear, people rush to <strong>bring their clothes inside</strong>."
+              },
+              {
+                word: "started raining",
+                ipa: "/ˈstɑːrtɪd ˈreɪnɪŋ/",
+                pos: "v. phr.",
+                meaning: "bắt đầu đổ mưa",
+                example: "Luckily, I got home right before it <strong>started raining</strong>."
+              },
+              {
+                word: "get wet",
+                ipa: "/ɡet wet/",
+                pos: "v. phr.",
+                meaning: "bị ướt",
+                example: "I covered my motorbike seat so it wouldn't <strong>get wet</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (rarely have a chance to talk because busy & spend most of my time away; However, helped a few times)",
+                text: "Hiếm có dịp trò chuyện vì bận làm việc và ít ở nhà; tuy nhiên đã giúp hàng xóm vài lần."
+              },
+              {
+                label: "E (neighbour was away from home and forgot to bring their laundry inside before it started raining)",
+                text: "Ví dụ từng có lần một người hàng xóm vắng nhà và quên mang đồ phơi vào trước lúc trời mưa."
+              },
+              {
+                label: "Hành động (noticed and brought their clothes inside so they wouldn't get wet)",
+                text: "Mình để ý thấy nên đã mang quần áo của họ vào nhà để không bị ướt."
+              }
+            ],
+            modelAnswer:
+              "I rarely <strong>have a chance to talk</strong> to my neighbours because I'm <strong>usually busy with work</strong> and <strong>spend most of my time</strong> <strong>away from home</strong>. However, I've helped them a few times. For example, there was a time when one of my neighbours <strong>was away from home</strong> and forgot to <strong>bring their laundry inside</strong> before it started raining. I <strong>noticed</strong> and <strong>brought their clothes inside</strong> so they wouldn't get wet.",
+            vocab: [
+              {
+                word: "have a chance to talk",
+                ipa: "/hæv ə tʃæns tuː tɔːk/",
+                pos: "v. phr.",
+                meaning: "có dịp trò chuyện",
+                example: "We only <strong>have a chance to talk</strong> when we meet at the gate on Sunday."
+              },
+              {
+                word: "usually busy with work",
+                ipa: "/ˈjuːʒuəli ˈbɪzi wɪð wɜːrk/",
+                pos: "adj. phr.",
+                meaning: "thường bận rộn với công việc",
+                example: "Since I'm <strong>usually busy with work</strong>, I rarely visit my neighbours."
+              },
+              {
+                word: "spend most of my time",
+                ipa: "/spend moʊst əv maɪ taɪm/",
+                pos: "v. phr.",
+                meaning: "dành phần lớn thời gian của tôi",
+                example: "I <strong>spend most of my time</strong> commuting and working at the office."
+              },
+              {
+                word: "away from home",
+                ipa: "/əˈweɪ frʌm hoʊm/",
+                pos: "adv. phr.",
+                meaning: "ở bên ngoài / vắng nhà",
+                example: "When we are <strong>away from home</strong>, trustworthy neighbours give us peace of mind."
+              },
+              {
+                word: "was away from home",
+                ipa: "/wəz əˈweɪ frʌm hoʊm/",
+                pos: "v. phr.",
+                meaning: "đã đi vắng khỏi nhà",
+                example: "She <strong>was away from home</strong> when the delivery driver arrived."
+              },
+              {
+                word: "bring their laundry inside",
+                ipa: "/brɪŋ ðer ˈlɔːndri ˌɪnˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "thu quần áo đang phơi của họ vào nhà",
+                example: "Whenever a storm hits, I quickly <strong>bring their laundry inside</strong> for them."
+              },
+              {
+                word: "noticed",
+                ipa: "/ˈnoʊtɪst/",
+                pos: "v.",
+                meaning: "đã để ý / nhận thấy",
+                example: "I <strong>noticed</strong> the dark sky and ran upstairs to close the windows."
+              },
+              {
+                word: "brought their clothes inside",
+                ipa: "/brɔːt ðer kloʊðz ˌɪnˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "đã mang quần áo của họ vào trong nhà",
+                example: "Before the heavy rain fell, I <strong>brought their clothes inside</strong> safely."
+              }
+            ]
+          }
+        }
       },
       {
         id: "neighbors_q3",
         num: 3,
         prompt: "Do you think it is important to have a good relationship with your neighbors? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm Yes/No kèm lý do ('Do you think it is important to have a good relationship with your neighbors? Why?'). Khẳng định rất quan trọng vì hàng xóm có thể tương trợ khi cần, khéo léo đảo vai câu chuyện thu quần áo ở Câu 2 rồi chốt cảm giác biết ơn nghĩa cử nhỏ.",
+          tense: "Hiện tại đơn cho quan điểm ('is', 'can help') kết hợp Quá khứ đơn cho câu chuyện ví dụ ('was', 'forgot', 'started', 'noticed', 'brought', 'felt').",
+          length: "4 câu mạch lạc (B1 ~61 từ | B2 ~69 từ), ghi điểm B2 với 'maintain good relationships' và cụm giàu cảm xúc 'that small act of kindness'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'maintain' (/meɪnˈteɪn/ — nhấn âm 2), 'laundry' (/ˈlɔːndri/), 'fortunately' (/ˈfɔːrtʃənətli/), 'grateful' (/ˈɡreɪtfl/) và 'kindness' (/ˈkaɪndnəs/).",
+          "Ngữ pháp: Nhớ giới từ 'for' sau 'grateful' khi nói biết ơn điều gì ('grateful for their help / grateful for that small act of kindness') và dùng 'with' sau 'relationships' ('good relationships with our neighbours').",
+          "Ngữ pháp: Phân biệt quá khứ bất quy tắc 'brought' (của 'bring') và giữ 'one of my neighbours' có '-s' ở danh từ số nhiều."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Yes, definitely + good relationships with neighbours → help us when we have a problem)",
+                text: "Có, giữ quan hệ tốt với hàng xóm rất quan trọng vì họ có thể giúp mình khi gặp vấn đề."
+              },
+              {
+                label: "E (away from home & forgot clothes inside → suddenly started raining → neighbour helped bring clothes in)",
+                text: "Ví dụ từng có lần mình vắng nhà quên thu đồ, trời bất ngờ đổ mưa nhưng may mắn có hàng xóm thu giúp."
+              },
+              {
+                label: "Cảm xúc (felt really grateful for their help)",
+                text: "Cảm thấy thật sự rất biết ơn sự giúp đỡ của họ."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think it's important to have <strong>good relationships</strong> with our neighbours because they can help us when we <strong>have a problem</strong>. For example, <strong>there was a time when</strong> I was <strong>away from home</strong> and forgot to <strong>bring my clothes inside</strong>. It <strong>suddenly started raining</strong>, but luckily, one of my neighbours helped me <strong>bring my clothes in</strong> so they wouldn't get wet. I felt really <strong>grateful for their help</strong>.",
+            vocab: [
+              {
+                word: "good relationships",
+                ipa: "/ɡʊd rɪˈleɪʃnʃɪps/",
+                pos: "n. phr.",
+                meaning: "những mối quan hệ tốt đẹp",
+                example: "Building <strong>good relationships</strong> with neighbours makes life safer."
+              },
+              {
+                word: "have a problem",
+                ipa: "/hæv ə ˈprɑːbləm/",
+                pos: "v. phr.",
+                meaning: "gặp phải vấn đề / rắc rối",
+                example: "Kind neighbours are always ready to assist when we <strong>have a problem</strong>."
+              },
+              {
+                word: "there was a time when",
+                ipa: "/ðer wəz ə taɪm wen/",
+                pos: "phr.",
+                meaning: "từng có một lần khi mà...",
+                example: "<strong>There was a time when</strong> I lost my keys and stayed at my neighbour's house."
+              },
+              {
+                word: "away from home",
+                ipa: "/əˈweɪ frʌm hoʊm/",
+                pos: "adv. phr.",
+                meaning: "vắng nhà, ở bên ngoài",
+                example: "I asked my neighbour to watch our house while we were <strong>away from home</strong>."
+              },
+              {
+                word: "bring my clothes inside",
+                ipa: "/brɪŋ maɪ kloʊðz ˌɪnˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "mang quần áo của tôi vào nhà",
+                example: "I was stuck in traffic and couldn't get back to <strong>bring my clothes inside</strong>."
+              },
+              {
+                word: "suddenly started raining",
+                ipa: "/ˈsʌdnli ˈstɑːrtɪd ˈreɪnɪŋ/",
+                pos: "v. phr.",
+                meaning: "bất ngờ đổ mưa",
+                example: "We were hanging out in the yard when it <strong>suddenly started raining</strong>."
+              },
+              {
+                word: "bring my clothes in",
+                ipa: "/brɪŋ maɪ kloʊðz ɪn/",
+                pos: "v. phr.",
+                meaning: "thu quần áo của tôi vào",
+                example: "She kindly ran over to <strong>bring my clothes in</strong> before the storm."
+              },
+              {
+                word: "grateful for their help",
+                ipa: "/ˈɡreɪtfl fɔːr ðer help/",
+                pos: "adj. phr.",
+                meaning: "biết ơn sự giúp đỡ của họ",
+                example: "I bought them some fruit to show how <strong>grateful for their help</strong> I was."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (Yes, definitely + maintain good relationships → help us whenever we have a problem)",
+                text: "Rất quan trọng khi duy trì mối quan hệ tốt với hàng xóm vì họ có thể giúp mình bất cứ khi nào gặp sự cố."
+              },
+              {
+                label: "E (away from home, forgot laundry → suddenly started raining → Fortunately, neighbour noticed & brought inside)",
+                text: "Ví dụ từng có lần vắng nhà quên thu đồ phơi, trời đổ mưa bất chợt nhưng may mắn có hàng xóm để ý và mang vào giúp."
+              },
+              {
+                label: "Cảm xúc (felt really grateful for that small act of kindness)",
+                text: "Cảm thấy vô cùng biết ơn hành động tử tế nhỏ bé đó."
+              }
+            ],
+            modelAnswer:
+              "Yes, definitely. I think it's really important to <strong>maintain good relationships</strong> with our neighbours because they can help us <strong>whenever we have a problem</strong>. For example, there was a time when I was away from home and forgot to <strong>bring my laundry inside</strong>. It suddenly started raining, but <strong>fortunately</strong>, one of my neighbours <strong>noticed my laundry</strong> and <strong>brought my clothes inside</strong> so they wouldn't get wet. I felt really grateful for that <strong>small act of kindness</strong>.",
+            vocab: [
+              {
+                word: "maintain good relationships",
+                ipa: "/meɪnˈteɪn ɡʊd rɪˈleɪʃnʃɪps/",
+                pos: "v. phr.",
+                meaning: "duy trì những mối quan hệ tốt đẹp",
+                example: "It's worth making an effort to <strong>maintain good relationships</strong> with people next door."
+              },
+              {
+                word: "whenever we have a problem",
+                ipa: "/wenˈevər wiː hæv ə ˈprɑːbləm/",
+                pos: "phr.",
+                meaning: "bất cứ khi nào chúng ta gặp vấn đề",
+                example: "Good neighbours are the closest people to help <strong>whenever we have a problem</strong>."
+              },
+              {
+                word: "bring my laundry inside",
+                ipa: "/brɪŋ maɪ ˈlɔːndri ˌɪnˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "mang đồ phơi của tôi vào nhà",
+                example: "I rushed out of the house and forgot to <strong>bring my laundry inside</strong>."
+              },
+              {
+                word: "fortunately",
+                ipa: "/ˈfɔːrtʃənətli/",
+                pos: "adv.",
+                meaning: "may mắn thay",
+                example: "<strong>Fortunately</strong>, my neighbour was home and saw the rain starting."
+              },
+              {
+                word: "noticed my laundry",
+                ipa: "/ˈnoʊtɪst maɪ ˈlɔːndri/",
+                pos: "v. phr.",
+                meaning: "đã để ý thấy đồ phơi của tôi",
+                example: "She <strong>noticed my laundry</strong> hanging on the balcony as the wind grew strong."
+              },
+              {
+                word: "brought my clothes inside",
+                ipa: "/brɔːt maɪ kloʊðz ˌɪnˈsaɪd/",
+                pos: "v. phr.",
+                meaning: "đã mang quần áo của tôi vào trong nhà",
+                example: "My neighbour kindly <strong>brought my clothes inside</strong> before they got soaked."
+              },
+              {
+                word: "small act of kindness",
+                ipa: "/smɔːl ækt əv ˈkaɪndnəs/",
+                pos: "n. phr.",
+                meaning: "hành động tử tế nhỏ bé",
+                example: "A <strong>small act of kindness</strong> can build lasting trust between neighbours."
+              },
+              {
+                word: "act of kindness",
+                ipa: "/ækt əv ˈkaɪndnəs/",
+                pos: "n. phr.",
+                meaning: "nghĩa cử / hành động tử tế",
+                example: "I will always remember her thoughtful <strong>act of kindness</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -12772,31 +13736,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Làm việc nhóm",
     description: "Luyện 3 câu hỏi về làm việc độc lập hay theo nhóm, khó khăn khi làm nhóm và tố chất của một thành viên tốt.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "teamwork_q1",
         num: 1,
         prompt: "Do you prefer working alone or working in a team? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi lựa chọn 2 phương án ('Do you prefer working alone or working in a team? Why?'). Mở đầu linh hoạt 'It depends on what I'm doing', nghiêng về làm việc một mình cho đa phần công việc (tự do nhịp độ, không bị làm phiền), nhưng đối chiếu sang dự án lớn thì làm nhóm hiệu quả hơn nhờ chia nhỏ đầu việc.",
+          tense: "Hiện tại đơn cho thói quen & quan điểm ('depends', 'prefer', 'can do / divide / break down') kết hợp 'would be' cho tình huống giả định ở B2 ('would be more effective').",
+          length: "5 câu mạch lạc (B1 ~69 từ | B2 ~92 từ), tái sử dụng mượt cụm từ 'at my own pace', 'break the project down into smaller, more manageable tasks' và 'For the most part'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'disturbed' (/dɪˈstɜːrbd/ — đuôi /d/), 'effective' (/ɪˈfektɪv/ — nhấn âm 2), 'manageable' (/ˈmænɪdʒəbl/), 'assign' (/əˈsaɪn/ — âm 'g' câm) và 'efficiently' (/ɪˈfɪʃntli/).",
+          "Ngữ pháp: Dùng V-ing sau 'prefer' và 'without' ('prefer working alone', 'without being disturbed by anyone', tránh 'without disturb') và chia động từ số ít 'depends on'.",
+          "Ngữ pháp: Dùng trạng từ 'more quickly / more efficiently' bổ nghĩa cho động từ 'finish / complete' và giữ cụm động từ 'assign each task to a different team member'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + Làm một mình (depends on what I'm doing → prefer working alone: my own way & my own pace)",
+                text: "Còn tùy việc đang làm; thường thích làm một mình để làm theo cách riêng và nhịp độ riêng."
+              },
+              {
+                label: "Tương phản · Dự án lớn (However, big project → working in a team is better)",
+                text: "Tuy nhiên với dự án lớn thì làm nhóm tốt hơn vì có thể chia thành nhiều việc nhỏ cho từng người phụ trách."
+              },
+              {
+                label: "Lợi ích (By doing so, we can finish the project more quickly)",
+                text: "Làm vậy giúp cả nhóm hoàn thành dự án nhanh hơn."
+              }
+            ],
+            modelAnswer:
+              "I think it <strong>depends on</strong> what I'm doing. I usually prefer <strong>working alone</strong> because I can <strong>do things my own way</strong> and work <strong>at my own pace</strong>. However, if I have a big project, I think <strong>working in a team</strong> is better. We can <strong>divide the project</strong> into smaller tasks, and each team member can be <strong>responsible for</strong> one task. <strong>By doing so</strong>, we can finish the project more quickly.",
+            vocab: [
+              {
+                word: "depends on",
+                ipa: "/dɪˈpendz ɑːn/",
+                pos: "phr. v.",
+                meaning: "phụ thuộc vào, còn tùy vào",
+                example: "Whether I study alone or with friends <strong>depends on</strong> the subject."
+              },
+              {
+                word: "working alone",
+                ipa: "/ˈwɜːrkɪŋ əˈloʊn/",
+                pos: "v. phr.",
+                meaning: "làm việc một mình / độc lập",
+                example: "For writing reports, I usually concentrate better when <strong>working alone</strong>."
+              },
+              {
+                word: "do things my own way",
+                ipa: "/duː θɪŋz maɪ oʊn weɪ/",
+                pos: "v. phr.",
+                meaning: "làm mọi việc theo cách của riêng tôi",
+                example: "Working independently allows me to <strong>do things my own way</strong>."
+              },
+              {
+                word: "at my own pace",
+                ipa: "/æt maɪ oʊn peɪs/",
+                pos: "prep. phr.",
+                meaning: "theo nhịp độ / tốc độ của riêng tôi",
+                example: "Studying online lets me learn <strong>at my own pace</strong>."
+              },
+              {
+                word: "working in a team",
+                ipa: "/ˈwɜːrkɪŋ ɪn ə tiːm/",
+                pos: "v. phr.",
+                meaning: "làm việc theo nhóm",
+                example: "<strong>Working in a team</strong> brings together many creative ideas."
+              },
+              {
+                word: "divide the project",
+                ipa: "/dɪˈvaɪd ðə ˈprɑːdʒekt/",
+                pos: "v. phr.",
+                meaning: "chia nhỏ dự án",
+                example: "First, our leader helps us <strong>divide the project</strong> fairly."
+              },
+              {
+                word: "responsible for",
+                ipa: "/rɪˈspɑːnsəbl fɔːr/",
+                pos: "adj. phr.",
+                meaning: "chịu trách nhiệm về",
+                example: "In our presentation, I am <strong>responsible for</strong> designing the slides."
+              },
+              {
+                word: "by doing so",
+                ipa: "/baɪ ˈduːɪŋ soʊ/",
+                pos: "adv. phr.",
+                meaning: "bằng cách làm như vậy",
+                example: "We set clear deadlines; <strong>by doing so</strong>, nobody falls behind."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + Làm một mình (For the most part, prefer working alone → my own pace without being disturbed)",
+                text: "Đa phần thích làm một mình để làm theo cách riêng, đúng nhịp độ riêng mà không bị ai làm phiền."
+              },
+              {
+                label: "Tương phản · Dự án lớn (However, big project → team would be more effective → break down & assign tasks)",
+                text: "Tuy nhiên với dự án lớn thì làm nhóm hiệu quả hơn nhờ chia nhỏ thành đầu việc vừa sức và phân công từng thành viên."
+              },
+              {
+                label: "Lợi ích (By doing so, reduce the workload and complete the project more efficiently)",
+                text: "Nhờ vậy giảm khối lượng công việc cho mỗi người và hoàn thành dự án hiệu quả hơn."
+              }
+            ],
+            modelAnswer:
+              "I'd say it depends on what I'm doing. <strong>For the most part</strong>, I prefer working alone because I can do things my own way and work at my own pace <strong>without being disturbed</strong> by anyone. However, if I'm working on a big project, I think working in a team would be <strong>more effective</strong>. This is because we can <strong>break the project down into</strong> smaller, more <strong>manageable tasks</strong> and <strong>assign each task to</strong> a different team member. By doing so, we can <strong>reduce the workload</strong> for each person and complete the project <strong>more efficiently</strong>.",
+            vocab: [
+              {
+                word: "for the most part",
+                ipa: "/fɔːr ðə moʊst pɑːrt/",
+                pos: "adv. phr.",
+                meaning: "đa phần, trong phần lớn trường hợp",
+                example: "<strong>For the most part</strong>, I finish small assignments faster by myself."
+              },
+              {
+                word: "without being disturbed",
+                ipa: "/wɪˈðaʊt ˈbiːɪŋ dɪˈstɜːrbd/",
+                pos: "prep. phr.",
+                meaning: "mà không bị làm phiền / quấy rầy",
+                example: "I go to a quiet corner in the library to study <strong>without being disturbed</strong>."
+              },
+              {
+                word: "more effective",
+                ipa: "/mɔːr ɪˈfektɪv/",
+                pos: "adj. phr.",
+                meaning: "hiệu quả hơn",
+                example: "Brainstorming in a small group is often <strong>more effective</strong> than working solo."
+              },
+              {
+                word: "break the project down into",
+                ipa: "/breɪk ðə ˈprɑːdʒekt daʊn ˈɪntuː/",
+                pos: "phr. v.",
+                meaning: "chia nhỏ dự án thành",
+                example: "Good leaders always <strong>break the project down into</strong> clear weekly goals."
+              },
+              {
+                word: "manageable tasks",
+                ipa: "/ˈmænɪdʒəbl tæsks/",
+                pos: "n. phr.",
+                meaning: "những đầu việc vừa sức / dễ quản lý",
+                example: "Splitting research into <strong>manageable tasks</strong> helps everyone stay calm."
+              },
+              {
+                word: "assign each task to",
+                ipa: "/əˈsaɪn iːtʃ tæsk tuː/",
+                pos: "v. phr.",
+                meaning: "phân công mỗi nhiệm vụ cho",
+                example: "We <strong>assign each task to</strong> the member with the strongest skills for it."
+              },
+              {
+                word: "reduce the workload",
+                ipa: "/rɪˈduːs ðə ˈwɜːrkloʊd/",
+                pos: "v. phr.",
+                meaning: "giảm khối lượng công việc",
+                example: "Sharing data collection helps <strong>reduce the workload</strong> for every student."
+              },
+              {
+                word: "more efficiently",
+                ipa: "/mɔːr ɪˈfɪʃntli/",
+                pos: "adv. phr.",
+                meaning: "một cách năng suất / hiệu quả hơn",
+                example: "Clear communication lets our team solve problems <strong>more efficiently</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "teamwork_q2",
         num: 2,
         prompt: "What problems do people often face when working in a group?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi liệt kê vấn đề ('What problems do people often face when working in a group?'). Nêu rõ 2 vấn đề cực sát thực tế sinh viên/dân văn phòng (bất đồng quan điểm khó đi tới thống nhất + thành viên thiếu trách nhiệm khiến người khác phải gánh việc) rồi chốt hệ quả lên tinh thần và hiệu suất chung.",
+          tense: "Hiện tại đơn diễn tả thực trạng chung ('is', 'have', 'don't take', 'end up having to', 'can make', 'affect').",
+          length: "4–5 câu mạch lạc (B1 ~68 từ | B2 ~76 từ), nổi bật ở B2 với collocation 'reach an agreement', 'end up having to do their share of the work' và 'overall efficiency'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'responsibilities' (/rɪˌspɑːnsəˈbɪlətiz/), 'agreement' (/əˈɡriːmənt/), 'frustrated' (/ˈfrʌstreɪtɪd/), 'productivity' (/ˌproʊdʌkˈtɪvəti/) và 'efficiency' (/ɪˈfɪʃnsi/).",
+          "Ngữ pháp: Dùng V-ing sau 'end up' ('others end up having to do their share of the work', tránh 'end up to have') và phân biệt động từ 'affect' với danh từ 'effect'.",
+          "Ngữ pháp: Dùng tính từ đuôi '-ed' cho cảm xúc người ('make those who work hard feel frustrated', tránh 'frustrating') và dùng trạng từ 'seriously' trong 'take their responsibilities seriously'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "Vấn đề 1 (different opinions & different ways of doing things → difficult to agree)",
+                text: "Vấn đề phổ biến nhất là mỗi người một ý kiến và cách làm khác nhau nên khó đồng thuận."
+              },
+              {
+                label: "Vấn đề 2 (some members don't take responsibilities seriously → others have to do their work)",
+                text: "Vấn đề nữa là vài thành viên thiếu trách nhiệm khiến người khác phải làm thay phần việc của họ."
+              },
+              {
+                label: "Hệ quả (make other members feel frustrated and reduce the team's productivity)",
+                text: "Điều này khiến các thành viên khác bực bội và làm giảm năng suất cả nhóm."
+              }
+            ],
+            modelAnswer:
+              "I think <strong>the most common problem</strong> is that people have <strong>different opinions</strong> and <strong>different ways of doing things</strong>. As a result, it's difficult for them to <strong>agree with each other</strong>. Another problem is that some team members don't <strong>take their responsibilities seriously</strong>, so others have to <strong>do their work for them</strong>. This can make other members <strong>feel frustrated</strong> and <strong>reduce the team's productivity</strong>.",
+            vocab: [
+              {
+                word: "the most common problem",
+                ipa: "/ðə moʊst ˈkɑːmən ˈprɑːbləm/",
+                pos: "n. phr.",
+                meaning: "vấn đề phổ biến nhất",
+                example: "Poor communication is often <strong>the most common problem</strong> in group work."
+              },
+              {
+                word: "different opinions",
+                ipa: "/ˈdɪfrənt əˈpɪnjənz/",
+                pos: "n. phr.",
+                meaning: "những ý kiến / quan điểm khác nhau",
+                example: "Listening calmly to <strong>different opinions</strong> prevents big arguments."
+              },
+              {
+                word: "different ways of doing things",
+                ipa: "/ˈdɪfrənt weɪz əv ˈduːɪŋ θɪŋz/",
+                pos: "n. phr.",
+                meaning: "những cách làm việc khác nhau",
+                example: "Everyone in the class has <strong>different ways of doing things</strong>."
+              },
+              {
+                word: "agree with each other",
+                ipa: "/əˈɡriː wɪð iːtʃ ˈʌðər/",
+                pos: "v. phr.",
+                meaning: "đồng ý / nhất trí với nhau",
+                example: "Sometimes it takes hours for team members to <strong>agree with each other</strong>."
+              },
+              {
+                word: "take their responsibilities seriously",
+                ipa: "/teɪk ðer rɪˌspɑːnsəˈbɪlətiz ˈsɪriəsli/",
+                pos: "v. phr.",
+                meaning: "nghiêm túc với trách nhiệm của họ",
+                example: "Projects run smoothly when all members <strong>take their responsibilities seriously</strong>."
+              },
+              {
+                word: "do their work for them",
+                ipa: "/duː ðer wɜːrk fɔːr ðem/",
+                pos: "v. phr.",
+                meaning: "làm thay phần việc của họ",
+                example: "It feels unfair when teammates expect you to <strong>do their work for them</strong>."
+              },
+              {
+                word: "feel frustrated",
+                ipa: "/fiːl ˈfrʌstreɪtɪd/",
+                pos: "v. phr.",
+                meaning: "cảm thấy bực bội / nản lòng",
+                example: "Missed deadlines often make hardworking students <strong>feel frustrated</strong>."
+              },
+              {
+                word: "reduce the team's productivity",
+                ipa: "/rɪˈduːs ðə tiːmz ˌproʊdʌkˈtɪvəti/",
+                pos: "v. phr.",
+                meaning: "làm giảm năng suất của nhóm",
+                example: "Constant disagreements can seriously <strong>reduce the team's productivity</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "Vấn đề 1 (different opinions & ways of doing things → As a result, quite difficult to reach an agreement)",
+                text: "Vấn đề phổ biến nhất là khác biệt quan điểm và cách làm, dẫn đến rất khó đạt được sự thống nhất."
+              },
+              {
+                label: "Vấn đề 2 (some don't take responsibilities seriously → others end up having to do their share of the work)",
+                text: "Một vấn đề khác là vài thành viên không nghiêm túc với trách nhiệm nên người khác rốt cuộc phải gánh thay phần việc của họ."
+              },
+              {
+                label: "Hệ quả (make those who work hard feel frustrated & negatively affect the overall efficiency)",
+                text: "Điều này khiến người làm chăm thấy ức chế và ảnh hưởng tiêu cực đến hiệu suất chung của cả nhóm."
+              }
+            ],
+            modelAnswer:
+              "I think the most common problem is that people <strong>often have different opinions</strong> and different ways of doing things. As a result, it's <strong>quite difficult</strong> for them to <strong>reach an agreement</strong>. Another problem is that some team members don't take their responsibilities seriously, so others <strong>end up having to</strong> do <strong>their share of the work</strong> for them. This can make <strong>those who work hard</strong> feel frustrated and <strong>negatively affect</strong> <strong>the overall efficiency</strong> of the team.",
+            vocab: [
+              {
+                word: "often have different opinions",
+                ipa: "/ˈɔːfn hæv ˈdɪfrənt əˈpɪnjənz/",
+                pos: "v. phr.",
+                meaning: "thường có những ý kiến khác nhau",
+                example: "People from diverse backgrounds <strong>often have different opinions</strong>."
+              },
+              {
+                word: "quite difficult",
+                ipa: "/kwaɪt ˈdɪfɪkəlt/",
+                pos: "adj. phr.",
+                meaning: "khá khó khăn",
+                example: "Without a clear leader, it can be <strong>quite difficult</strong> to stay on schedule."
+              },
+              {
+                word: "reach an agreement",
+                ipa: "/riːtʃ ən əˈɡriːmənt/",
+                pos: "v. phr.",
+                meaning: "đạt được sự thống nhất / đồng thuận",
+                example: "After a calm discussion, our group managed to <strong>reach an agreement</strong>."
+              },
+              {
+                word: "end up having to",
+                ipa: "/end ʌp ˈhævɪŋ tuː/",
+                pos: "v. phr.",
+                meaning: "rốt cuộc phải / cuối cùng phải",
+                example: "If nobody plans ahead, we <strong>end up having to</strong> stay up all night."
+              },
+              {
+                word: "their share of the work",
+                ipa: "/ðer ʃer əv ðə wɜːrk/",
+                pos: "n. phr.",
+                meaning: "phần việc của họ",
+                example: "Every member should finish <strong>their share of the work</strong> before the meeting."
+              },
+              {
+                word: "those who work hard",
+                ipa: "/ðoʊz huː wɜːrk hɑːrd/",
+                pos: "n. phr.",
+                meaning: "những người làm việc chăm chỉ",
+                example: "Lazy teammates easily discourage <strong>those who work hard</strong>."
+              },
+              {
+                word: "negatively affect",
+                ipa: "/ˈneɡətɪvli əˈfekt/",
+                pos: "v. phr.",
+                meaning: "ảnh hưởng tiêu cực đến",
+                example: "Poor teamwork can <strong>negatively affect</strong> our final project grade."
+              },
+              {
+                word: "the overall efficiency",
+                ipa: "/ði ˌoʊvərˈɔːl ɪˈfɪʃnsi/",
+                pos: "n. phr.",
+                meaning: "hiệu suất tổng thể / chung",
+                example: "Clear role division greatly improves <strong>the overall efficiency</strong> of a team."
+              }
+            ]
+          }
+        }
       },
       {
         id: "teamwork_q3",
         num: 3,
         prompt: "In your opinion, what makes a good team member?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu quan điểm về phẩm chất ('In your opinion, what makes a good team member?'). Chốt ngay 2 phẩm chất cốt lõi (có trách nhiệm & sẵn sàng lắng nghe), sau đó giải thích cụ thể từng phẩm chất bằng đúng cụm từ đã học ở Câu 1–2 để học 1 được 3.",
+          tense: "Hiện tại đơn kết hợp động từ khuyết thiếu 'should' ('should be', 'should take / complete', 'should respect').",
+          length: "3 câu mạch lạc (B1 ~52 từ | B2 ~65 từ), tái sử dụng mượt cụm từ 'take their responsibilities seriously', 'end up having to', 'do things their own way'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'opinion' (/əˈpɪnjən/ — nhấn âm 2), 'responsible' (/rɪˈspɑːnsəbl/), 'assigned' (/əˈsaɪnd/ — âm 'g' câm, đuôi /d/) và 'respect' (/rɪˈspekt/ — nhấn âm 2).",
+          "Ngữ pháp: Dùng 'willing to + V nguyên mẫu' ('willing to listen to other people's opinions', nhớ giới từ 'to' sau 'listen') và dùng V-ing sau 'instead of' ('instead of always wanting to...').",
+          "Ngữ pháp: Dùng 'so that + mệnh đề' chỉ mục đích ('complete their assigned tasks on time so that other team members don't end up having to do their work for them')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (a good team member should be responsible and willing to listen to others)",
+                text: "Một thành viên nhóm tốt nên có trách nhiệm và sẵn lòng lắng nghe người khác."
+              },
+              {
+                label: "Phẩm chất 1 (complete their tasks on time so that others don't have to do their work)",
+                text: "Hoàn thành nhiệm vụ đúng hạn để các thành viên khác không phải làm thay."
+              },
+              {
+                label: "Phẩm chất 2 (Besides, listen to and respect other people's opinions → work well together)",
+                text: "Ngoài ra cần lắng nghe và tôn trọng ý kiến người khác để cả nhóm phối hợp ăn ý."
+              }
+            ],
+            modelAnswer:
+              "I think <strong>a good team member</strong> should be <strong>responsible</strong> and <strong>willing to listen</strong> to others. They should <strong>complete their tasks</strong> <strong>on time</strong> <strong>so that</strong> other members don't have to do their work for them. Besides, they should listen to and <strong>respect other people's opinions</strong> because this helps team members <strong>work well together</strong>.",
+            vocab: [
+              {
+                word: "a good team member",
+                ipa: "/ə ɡʊd tiːm ˈmembər/",
+                pos: "n. phr.",
+                meaning: "một thành viên nhóm tốt",
+                example: "Being punctual and supportive makes you <strong>a good team member</strong>."
+              },
+              {
+                word: "responsible",
+                ipa: "/rɪˈspɑːnsəbl/",
+                pos: "adj.",
+                meaning: "có trách nhiệm",
+                example: "Employers always value staff who are reliable and <strong>responsible</strong>."
+              },
+              {
+                word: "willing to listen",
+                ipa: "/ˈwɪlɪŋ tuː ˈlɪsn/",
+                pos: "adj. phr.",
+                meaning: "sẵn lòng lắng nghe",
+                example: "A strong leader is always <strong>willing to listen</strong> to new ideas."
+              },
+              {
+                word: "complete their tasks",
+                ipa: "/kəmˈpliːt ðer tæsks/",
+                pos: "v. phr.",
+                meaning: "hoàn thành các nhiệm vụ của họ",
+                example: "We check in every Friday to make sure all members <strong>complete their tasks</strong>."
+              },
+              {
+                word: "on time",
+                ipa: "/ɑːn taɪm/",
+                pos: "adv. phr.",
+                meaning: "đúng giờ, đúng hạn",
+                example: "Submitting your slides <strong>on time</strong> gives the team time to rehearse."
+              },
+              {
+                word: "so that",
+                ipa: "/soʊ ðæt/",
+                pos: "conj.",
+                meaning: "để mà (chỉ mục đích)",
+                example: "Let's share our notes early <strong>so that</strong> everyone can review them."
+              },
+              {
+                word: "respect other people's opinions",
+                ipa: "/rɪˈspekt ˈʌðər ˈpiːplz əˈpɪnjənz/",
+                pos: "v. phr.",
+                meaning: "tôn trọng ý kiến của người khác",
+                example: "Even when we disagree, we should <strong>respect other people's opinions</strong>."
+              },
+              {
+                word: "work well together",
+                ipa: "/wɜːrk wel təˈɡeðər/",
+                pos: "v. phr.",
+                meaning: "phối hợp / làm việc ăn ý cùng nhau",
+                example: "Clear goals and mutual respect help classmates <strong>work well together</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (In my opinion, responsible and willing to listen to other people's opinions)",
+                text: "Theo mình, thành viên nhóm tốt cần có trách nhiệm và sẵn sàng lắng nghe ý kiến của mọi người."
+              },
+              {
+                label: "Phẩm chất 1 (Firstly, take responsibilities seriously & complete assigned tasks on time → others don't end up doing their work)",
+                text: "Thứ nhất, nghiêm túc với trách nhiệm và hoàn thành đúng hạn việc được giao để người khác không phải gánh thay."
+              },
+              {
+                label: "Phẩm chất 2 (Besides, respect different ways of doing things instead of always wanting to do things their own way)",
+                text: "Bên cạnh đó cần tôn trọng cách làm khác nhau thay vì lúc nào cũng muốn làm theo ý mình."
+              }
+            ],
+            modelAnswer:
+              "<strong>In my opinion</strong>, a good team member should be responsible and willing to listen to other people's opinions. <strong>Firstly</strong>, they should <strong>take their responsibilities seriously</strong> and complete their <strong>assigned tasks</strong> on time so that other team members don't <strong>end up having to</strong> do their work for them. Besides, they should <strong>respect different ways</strong> of doing things <strong>instead of</strong> always wanting to <strong>do things their own way</strong>.",
+            vocab: [
+              {
+                word: "in my opinion",
+                ipa: "/ɪn maɪ əˈpɪnjən/",
+                pos: "phr.",
+                meaning: "theo ý kiến của tôi",
+                example: "<strong>In my opinion</strong>, honesty is just as important as skill in a team."
+              },
+              {
+                word: "firstly",
+                ipa: "/ˈfɜːrstli/",
+                pos: "adv.",
+                meaning: "thứ nhất, đầu tiên là",
+                example: "<strong>Firstly</strong>, every member should clearly understand the project goal."
+              },
+              {
+                word: "take their responsibilities seriously",
+                ipa: "/teɪk ðer rɪˌspɑːnsəˈbɪlətiz ˈsɪriəsli/",
+                pos: "v. phr.",
+                meaning: "coi trọng / nghiêm túc với trách nhiệm của mình",
+                example: "Projects succeed when teammates <strong>take their responsibilities seriously</strong>."
+              },
+              {
+                word: "assigned tasks",
+                ipa: "/əˈsaɪnd tæsks/",
+                pos: "n. phr.",
+                meaning: "những nhiệm vụ được phân công",
+                example: "Always ask questions early if you're unsure about your <strong>assigned tasks</strong>."
+              },
+              {
+                word: "end up having to",
+                ipa: "/end ʌp ˈhævɪŋ tuː/",
+                pos: "v. phr.",
+                meaning: "rốt cuộc phải / cuối cùng đành phải",
+                example: "Finish early so nobody will <strong>end up having to</strong> fix things at midnight."
+              },
+              {
+                word: "respect different ways",
+                ipa: "/rɪˈspekt ˈdɪfrənt weɪz/",
+                pos: "v. phr.",
+                meaning: "tôn trọng những cách làm khác nhau",
+                example: "Open-minded teammates <strong>respect different ways</strong> of solving a problem."
+              },
+              {
+                word: "instead of",
+                ipa: "/ɪnˈsted ʌv/",
+                pos: "prep.",
+                meaning: "thay vì",
+                example: "Try compromising <strong>instead of</strong> arguing over minor details."
+              },
+              {
+                word: "do things their own way",
+                ipa: "/duː θɪŋz ðer oʊn weɪ/",
+                pos: "v. phr.",
+                meaning: "làm mọi thứ theo cách riêng của họ",
+                example: "Teamwork breaks down when people insist on trying to <strong>do things their own way</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -12907,8 +14353,8 @@ window.SPEAKING_TOPICS = [
                 text: "Chưa thật sự cân bằng ở thời điểm hiện tại vì khá bận với việc học."
               },
               {
-                label: "R2 (Most of the time + skip breakfast & eat out + Besides, fruit and vegetables)",
-                text: "Phần lớn thời gian hay bỏ bữa sáng và ăn ngoài cho tiện; ngoài ra cũng không ăn đủ trái cây và rau củ."
+                label: "R2 (For the most part + skip breakfast & eat out + Besides, fruit and vegetables)",
+                text: "Đa phần hay bỏ bữa sáng và ăn ngoài cho tiện; ngoài ra cũng không ăn đủ trái cây và rau củ."
               },
               {
                 label: "Hướng cải thiện (not a healthy eating habit → change my diet for the better)",
@@ -12916,7 +14362,7 @@ window.SPEAKING_TOPICS = [
               }
             ],
             modelAnswer:
-              "<strong>Not really</strong>. I don't think I have a very <strong>balanced diet</strong> <strong>at the moment</strong> because I'm quite busy with my studies. <strong>Most of the time</strong>, I skip breakfast and eat out because it's more convenient. <strong>Besides</strong>, I don't eat <strong>enough fruit and vegetables</strong>. I know this is not a <strong>healthy eating habit</strong>, so I'm trying to <strong>change my diet for the better</strong>.",
+              "<strong>Not really</strong>. I don't think I have a very <strong>balanced diet</strong> <strong>at the moment</strong> because I'm quite busy with my studies. <strong>For the most part</strong>, I skip breakfast and eat out because it's more convenient. <strong>Besides</strong>, I don't eat <strong>enough fruit and vegetables</strong>. I know this is not a <strong>healthy eating habit</strong>, so I'm trying to <strong>change my diet for the better</strong>.",
             vocab: [
               {
                 word: "not really",
@@ -12940,11 +14386,11 @@ window.SPEAKING_TOPICS = [
                 example: "I have a very packed schedule <strong>at the moment</strong>."
               },
               {
-                word: "most of the time",
-                ipa: "/moʊst əv ðə taɪm/",
+                word: "for the most part",
+                ipa: "/fɔːr ðə moʊst pɑːrt/",
                 pos: "adv. phr.",
-                meaning: "phần lớn thời gian, hầu hết các ngày",
-                example: "<strong>Most of the time</strong>, I buy lunch from a shop near school."
+                meaning: "đa phần, trong phần lớn trường hợp",
+                example: "<strong>For the most part</strong>, I buy lunch from a shop near school."
               },
               {
                 word: "besides",
@@ -13326,31 +14772,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Các bữa tiệc",
     description: "Luyện 3 câu hỏi về sở thích đi tiệc, bữa tiệc gần nhất bạn tham dự và tiệc lớn hay buổi tụ tập nhỏ.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "parties_q1",
         num: 1,
         prompt: "Do you like going to parties? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi sở thích Yes/No kèm lý do ('Do you like going to parties? Why or why not?'). Trả lời chân thực 'Not really' vì không thích nơi đông đúc (dễ mệt mỏi tinh thần), rồi mở ngoại lệ tích cực nếu là buổi tụ tập nhỏ cùng nhóm bạn thân thì vẫn rất thích.",
+          tense: "Hiện tại đơn diễn tả sở thích và cảm nhận ('don't enjoy', 'makes / tends to make', 'actually enjoy', 'feel').",
+          length: "3–4 câu mạch lạc (B1 ~50 từ | B2 ~69 từ), ghi điểm B2 với cụm mở đầu 'For the most part', 'not a big fan of', 'mentally exhausted' và 'comfortable and at ease'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'crowded' (/ˈkraʊdɪd/ — đuôi /ɪd/), 'surrounded' (/səˈraʊndɪd/), 'mentally' (/ˈmentəli/), 'exhausted' (/ɪɡˈzɔːstɪd/ — âm 'h' câm) và 'gathering' (/ˈɡæðərɪŋ/).",
+          "Ngữ pháp: Dùng bị động V-ing làm chủ ngữ số ít ('Being surrounded by too many people makes / tends to make me feel...', tránh 'Surrounding by') và dùng V-ing sau 'enjoy'.",
+          "Ngữ pháp: Dùng câu điều kiện loại 1/0 với Hiện tại đơn ('if it's a small gathering ... I actually enjoy spending time with them') và nhớ giới từ 'at' trong 'at ease'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (Not really + don't like crowded places; surrounded by too many people → tired & uncomfortable)",
+                text: "Không hẳn thích đi tiệc vì không hợp nơi đông đúc; ở giữa quá nhiều người khiến mình thấy mệt và không thoải mái."
+              },
+              {
+                label: "Ngoại lệ tích cực (However, if there aren't too many people & most are my friends → actually enjoy)",
+                text: "Tuy nhiên nếu không quá đông và đa phần là bạn bè thì mình vẫn rất thích dành thời gian bên họ."
+              },
+              {
+                label: "Cảm nhận tự nhiên (spending time with them)",
+                text: "Chốt sự khác biệt giữa tiệc đông người lạ và tụ tập cùng bạn quen."
+              }
+            ],
+            modelAnswer:
+              "<strong>Not really</strong>. I don't usually enjoy <strong>going to parties</strong> because I don't like <strong>crowded places</strong>. <strong>Being surrounded by</strong> <strong>too many people</strong> makes me feel <strong>tired and uncomfortable</strong>. However, if there aren't too many people and most of them are my friends, I <strong>actually</strong> enjoy <strong>spending time with them</strong>.",
+            vocab: [
+              {
+                word: "not really",
+                ipa: "/nɑːt ˈriːəli/",
+                pos: "adv. phr.",
+                meaning: "không hẳn vậy, không thích lắm",
+                example: "<strong>Not really</strong>, I usually prefer a quiet evening at home."
+              },
+              {
+                word: "going to parties",
+                ipa: "/ˈɡoʊɪŋ tuː ˈpɑːrtiz/",
+                pos: "v. phr.",
+                meaning: "đi dự tiệc",
+                example: "Some outgoing students love <strong>going to parties</strong> every weekend."
+              },
+              {
+                word: "crowded places",
+                ipa: "/ˈkraʊdɪd ˈpleɪsɪz/",
+                pos: "n. phr.",
+                meaning: "những nơi đông đúc",
+                example: "I try to avoid <strong>crowded places</strong> during public holidays."
+              },
+              {
+                word: "being surrounded by",
+                ipa: "/ˈbiːɪŋ səˈraʊndɪd baɪ/",
+                pos: "v. phr.",
+                meaning: "việc bị vây quanh bởi",
+                example: "<strong>Being surrounded by</strong> loud noise quickly drains my energy."
+              },
+              {
+                word: "too many people",
+                ipa: "/tuː ˈmeni ˈpiːpl/",
+                pos: "n. phr.",
+                meaning: "quá nhiều người",
+                example: "When there are <strong>too many people</strong> in one room, it's hard to talk."
+              },
+              {
+                word: "tired and uncomfortable",
+                ipa: "/ˈtaɪərd ænd ʌnˈkʌmftəbl/",
+                pos: "adj. phr.",
+                meaning: "mệt mỏi và không thoải mái",
+                example: "Noisy events often make introverts feel <strong>tired and uncomfortable</strong>."
+              },
+              {
+                word: "actually",
+                ipa: "/ˈæktʃuəli/",
+                pos: "adv.",
+                meaning: "thật ra, thực sự là",
+                example: "With close friends, I <strong>actually</strong> have a lot of fun chatting."
+              },
+              {
+                word: "spending time with them",
+                ipa: "/ˈspendɪŋ taɪm wɪð ðem/",
+                pos: "v. phr.",
+                meaning: "dành thời gian ở bên họ",
+                example: "I love <strong>spending time with them</strong> at cozy cafes."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (Not really. For the most part, not a big fan of crowded places → mentally exhausted)",
+                text: "Đa phần không thích đi tiệc vì không mê chỗ đông người; ở giữa quá nhiều người thường khiến mình kiệt sức về tinh thần."
+              },
+              {
+                label: "Ngoại lệ (However, small gathering + mostly my friends → actually enjoy spending time with them)",
+                text: "Tuy nhiên nếu là buổi tụ tập nhỏ với đa số là bạn mình thì thật ra rất thích ở bên họ."
+              },
+              {
+                label: "Cảm nhận (feel much more comfortable and at ease around people I know well)",
+                text: "Cảm thấy thoải mái và nhẹ nhõm hơn nhiều khi ở cạnh những người mình quen thân."
+              }
+            ],
+            modelAnswer:
+              "Not really. <strong>For the most part</strong>, I don't enjoy going to parties because I'm <strong>not a big fan of</strong> crowded places. <strong>Honestly</strong>, being surrounded by too many people <strong>tends to</strong> make me feel <strong>mentally exhausted</strong>. However, if it's <strong>a small gathering</strong> and most of the people there are my friends, I actually enjoy spending time with them. I feel much more <strong>comfortable and at ease</strong> around <strong>people I know well</strong>.",
+            vocab: [
+              {
+                word: "for the most part",
+                ipa: "/fɔːr ðə moʊst pɑːrt/",
+                pos: "adv. phr.",
+                meaning: "đa phần, trong phần lớn trường hợp",
+                example: "<strong>For the most part</strong>, I prefer quiet dinners over big celebrations."
+              },
+              {
+                word: "not a big fan of",
+                ipa: "/nɑːt ə bɪɡ fæn əv/",
+                pos: "phr.",
+                meaning: "không phải fan bự / không thích lắm",
+                example: "I'm <strong>not a big fan of</strong> loud music and crowded clubs."
+              },
+              {
+                word: "honestly",
+                ipa: "/ˈɑːnɪstli/",
+                pos: "adv.",
+                meaning: "thành thật mà nói",
+                example: "<strong>Honestly</strong>, I need quiet time to recharge after big social events."
+              },
+              {
+                word: "tends to",
+                ipa: "/tendz tuː/",
+                pos: "v. phr.",
+                meaning: "có xu hướng, thường hay",
+                example: "Staying in noisy places too long <strong>tends to</strong> give me a headache."
+              },
+              {
+                word: "mentally exhausted",
+                ipa: "/ˈmentəli ɪɡˈzɔːstɪd/",
+                pos: "adj. phr.",
+                meaning: "kiệt sức về mặt tinh thần",
+                example: "Making small talk with strangers leaves me feeling <strong>mentally exhausted</strong>."
+              },
+              {
+                word: "a small gathering",
+                ipa: "/ə smɔːl ˈɡæðərɪŋ/",
+                pos: "n. phr.",
+                meaning: "một buổi tụ tập nhỏ, ấm cúng",
+                example: "For my birthday, I just hosted <strong>a small gathering</strong> at home."
+              },
+              {
+                word: "comfortable and at ease",
+                ipa: "/ˈkʌmftəbl ænd æt iːz/",
+                pos: "adj. phr.",
+                meaning: "thoải mái và tự nhiên, nhẹ nhõm",
+                example: "I feel completely <strong>comfortable and at ease</strong> with my childhood friends."
+              },
+              {
+                word: "people I know well",
+                ipa: "/ˈpiːpl aɪ noʊ wel/",
+                pos: "n. phr.",
+                meaning: "những người tôi quen thân",
+                example: "It's much easier to be myself around <strong>people I know well</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "parties_q2",
         num: 2,
         prompt: "What was the last party you went to like?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi kể lại trải nghiệm quá khứ ('What was the last party you went to like?'). Chọn ngay bữa tiệc sinh nhật ấm cúng của bạn thân tuần trước tại nhà (khớp hoàn toàn tính cách Câu 1), mô tả không khí vui vẻ và chuỗi 4 hoạt động tự nhiên rồi chốt cảm nhận.",
+          tense: "Quá khứ đơn xuyên suốt ('was', 'was held', 'celebrated', 'sang', 'enjoyed', 'talked / chatted', 'played', 'had').",
+          length: "4–5 câu mạch lạc (B1 ~48 từ | B2 ~65 từ), nổi bật ở B2 với bị động 'It was held at his house', thành ngữ nói tự nhiên 'The party was a blast' và 'a small circle of close friends'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'celebrated' (/ˈselɪbreɪtɪd/ — đuôi /ɪd/), 'sang' (/sæŋ/), 'delicious' (/dɪˈlɪʃəs/), 'chatted' (/ˈtʃætɪd/) và 'blast' (/blæst/).",
+          "Ngữ pháp: Chú ý Quá khứ đơn bất quy tắc 'sang' (của 'sing') và bị động 'was held at his house' (quá khứ phân từ của 'hold' là 'held', không nói 'holded').",
+          "Ngữ pháp: Không dùng 'like' trong câu trả lời miêu tả ('The party was a blast', không nói 'The party was like a blast') và giữ giới từ 'with' trong 'chatted with each other'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + Bối cảnh (close friend's birthday party last week at his house with a few close friends)",
+                text: "Bữa tiệc gần nhất là sinh nhật bạn thân tuần trước, tổ chức tại nhà bạn ấy cùng vài người bạn thân."
+              },
+              {
+                label: "Hoạt động (sang Happy Birthday, enjoyed delicious food, talked & played some games)",
+                text: "Cả nhóm hát chúc mừng sinh nhật, thưởng thức đồ ăn ngon, trò chuyện và chơi vài trò chơi cùng nhau."
+              },
+              {
+                label: "Cảm nhận (We had a really great time)",
+                text: "Chúng mình đã có khoảng thời gian thật sự tuyệt vời."
+              }
+            ],
+            modelAnswer:
+              "The last party I went to was my close friend's <strong>birthday party</strong> last week. He <strong>celebrated his birthday</strong> at his house with <strong>a few close friends</strong>. We <strong>sang the Happy Birthday song</strong>, enjoyed some <strong>delicious food</strong>, <strong>talked to each other</strong> and <strong>played some games</strong> together. We <strong>had a really great time</strong>.",
+            vocab: [
+              {
+                word: "birthday party",
+                ipa: "/ˈbɜːrθdeɪ ˈpɑːrti/",
+                pos: "n. phr.",
+                meaning: "bữa tiệc sinh nhật",
+                example: "She invited ten classmates to her <strong>birthday party</strong>."
+              },
+              {
+                word: "celebrated his birthday",
+                ipa: "/ˈselɪbreɪtɪd hɪz ˈbɜːrθdeɪ/",
+                pos: "v. phr.",
+                meaning: "đã tổ chức sinh nhật của anh ấy",
+                example: "He <strong>celebrated his birthday</strong> with a cozy dinner at home."
+              },
+              {
+                word: "a few close friends",
+                ipa: "/ə fjuː kloʊs frendz/",
+                pos: "n. phr.",
+                meaning: "một vài người bạn thân",
+                example: "I prefer celebrating special occasions with just <strong>a few close friends</strong>."
+              },
+              {
+                word: "sang the Happy Birthday song",
+                ipa: "/sæŋ ðə ˈhæpi ˈbɜːrθdeɪ sɔːŋ/",
+                pos: "v. phr.",
+                meaning: "đã hát bài Chúc mừng sinh nhật",
+                example: "We lit the candles and <strong>sang the Happy Birthday song</strong> loudly."
+              },
+              {
+                word: "delicious food",
+                ipa: "/dɪˈlɪʃəs fuːd/",
+                pos: "n. phr.",
+                meaning: "đồ ăn ngon",
+                example: "His mom cooked plenty of <strong>delicious food</strong> for all of us."
+              },
+              {
+                word: "talked to each other",
+                ipa: "/tɔːkt tuː iːtʃ ˈʌðər/",
+                pos: "v. phr.",
+                meaning: "đã trò chuyện với nhau",
+                example: "We sat around the table and <strong>talked to each other</strong> for hours."
+              },
+              {
+                word: "played some games",
+                ipa: "/pleɪd sʌm ɡeɪmz/",
+                pos: "v. phr.",
+                meaning: "đã chơi vài trò chơi",
+                example: "After eating cake, we <strong>played some games</strong> in the living room."
+              },
+              {
+                word: "had a really great time",
+                ipa: "/hæd ə ˈriːəli ɡreɪt taɪm/",
+                pos: "v. phr.",
+                meaning: "đã có khoảng thời gian thật sự tuyệt vời",
+                example: "Everyone laughed nonstop and <strong>had a really great time</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + Bối cảnh (close friend's birthday party; was held at his house with a small circle of close friends)",
+                text: "Là tiệc sinh nhật bạn thân tuần trước, được tổ chức tại nhà cùng nhóm bạn thân nhỏ."
+              },
+              {
+                label: "Đánh giá & Hoạt động (The party was a blast → sang, enjoyed delicious food, chatted, played a few games)",
+                text: "Bữa tiệc cực kỳ vui: hát sinh nhật, thưởng thức đồ ăn ngon, trò chuyện rôm rả và chơi vài trò chơi."
+              },
+              {
+                label: "Chốt cảm nhận (It was a wonderful experience)",
+                text: "Đó thật sự là một trải nghiệm tuyệt vời."
+              }
+            ],
+            modelAnswer:
+              "The last party I went to was <strong>a close friend's</strong> birthday party last week. It <strong>was held at</strong> his house, and he celebrated his birthday with just <strong>a small circle of close friends</strong>. The party <strong>was a blast</strong>. We sang the Happy Birthday song, <strong>enjoyed some delicious food</strong>, <strong>chatted with each other</strong> and <strong>played a few games</strong> together. It was <strong>a wonderful experience</strong>.",
+            vocab: [
+              {
+                word: "a close friend's",
+                ipa: "/ə kloʊs frendz/",
+                pos: "n. phr.",
+                meaning: "của một người bạn thân",
+                example: "Last weekend I attended <strong>a close friend's</strong> wedding in my hometown."
+              },
+              {
+                word: "was held at",
+                ipa: "/wəz held æt/",
+                pos: "v. phr.",
+                meaning: "đã được tổ chức tại",
+                example: "The farewell party <strong>was held at</strong> a cozy riverside restaurant."
+              },
+              {
+                word: "a small circle of close friends",
+                ipa: "/ə smɔːl ˈsɜːrkl əv kloʊs frendz/",
+                pos: "n. phr.",
+                meaning: "một nhóm nhỏ những người bạn thân",
+                example: "She likes celebrating milestones with <strong>a small circle of close friends</strong>."
+              },
+              {
+                word: "was a blast",
+                ipa: "/wəz ə blæst/",
+                pos: "idiom",
+                meaning: "đã cực kỳ vui / bùng nổ",
+                example: "Everyone agreed that our year-end reunion <strong>was a blast</strong>."
+              },
+              {
+                word: "enjoyed some delicious food",
+                ipa: "/ɪnˈdʒɔɪd sʌm dɪˈlɪʃəs fuːd/",
+                pos: "v. phr.",
+                meaning: "đã thưởng thức ít đồ ăn ngon",
+                example: "We ordered barbecue and <strong>enjoyed some delicious food</strong> together."
+              },
+              {
+                word: "chatted with each other",
+                ipa: "/ˈtʃætɪd wɪð iːtʃ ˈʌðər/",
+                pos: "v. phr.",
+                meaning: "đã tán gẫu / trò chuyện với nhau",
+                example: "We caught up and <strong>chatted with each other</strong> until late at night."
+              },
+              {
+                word: "played a few games",
+                ipa: "/pleɪd ə fjuː ɡeɪmz/",
+                pos: "v. phr.",
+                meaning: "đã chơi vài trò chơi",
+                example: "To keep the mood lively, we <strong>played a few games</strong> after dinner."
+              },
+              {
+                word: "a wonderful experience",
+                ipa: "/ə ˈwʌndərfl ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "một trải nghiệm tuyệt vời",
+                example: "Spending such a warm evening together was <strong>a wonderful experience</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "parties_q3",
         num: 3,
         prompt: "Do you prefer big parties or small gatherings? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi lựa chọn 2 phương án ('Do you prefer big parties or small gatherings? Why?'). Chọn dứt khoát các buổi tụ tập nhỏ, tái sử dụng ngay lập luận Câu 1 (ngại chỗ đông dễ mệt tinh thần ↔ thoải mái, nhẹ nhõm bên vòng bạn thân quen thuộc).",
+          tense: "Hiện tại đơn diễn tả sở thích và lý do ('prefer', 'makes / tends to make', 'enjoy', 'feel').",
+          length: "3 câu mạch lạc (B1 ~42 từ | B2 ~55 từ), đối chiếu 2 vế rõ ràng bằng 'On the other hand' và tái sử dụng mượt 'circle of friends', 'mentally exhausted', 'at ease'."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'gatherings' (/ˈɡæðərɪŋz/), 'crowded' (/ˈkraʊdɪd/), 'mentally' (/ˈmentəli/), 'exhausted' (/ɪɡˈzɔːstɪd/) và 'circle' (/ˈsɜːrkl/).",
+          "Ngữ pháp: Dùng bị động V-ing làm chủ ngữ số ít ('Being surrounded by too many people makes / tends to make me feel...') và không thêm 'to' sau 'prefer' trước danh từ ('prefer small gatherings').",
+          "Ngữ pháp: Đặt dấu phẩy ngay sau cụm chuyển ý đối lập 'On the other hand,' và giữ giới từ 'at' trong 'feel much more comfortable and at ease'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R1 (prefer small gatherings because I don't like crowded places)",
+                text: "Thích các buổi tụ tập nhỏ vì không thích nơi đông đúc."
+              },
+              {
+                label: "R2 (Being surrounded by too many people makes me feel tired and uncomfortable)",
+                text: "Ở giữa quá nhiều người khiến mình cảm thấy mệt mỏi và không thoải mái."
+              },
+              {
+                label: "Mặt tích cực (However, small gatherings with close friends → much more comfortable around people I know well)",
+                text: "Trái lại rất thích tụ tập nhỏ với bạn thân vì thấy thoải mái hơn nhiều bên những người mình quen rõ."
+              }
+            ],
+            modelAnswer:
+              "I prefer <strong>small gatherings</strong> because I don't like <strong>crowded places</strong>. <strong>Being surrounded by</strong> <strong>too many people</strong> makes me feel <strong>tired and uncomfortable</strong>. However, I really enjoy small gatherings with my <strong>close friends</strong> because I feel <strong>much more comfortable</strong> around <strong>people I know well</strong>.",
+            vocab: [
+              {
+                word: "small gatherings",
+                ipa: "/smɔːl ˈɡæðərɪŋz/",
+                pos: "n. phr.",
+                meaning: "những buổi tụ tập nhỏ",
+                example: "<strong>Small gatherings</strong> make it easier to have deep conversations."
+              },
+              {
+                word: "crowded places",
+                ipa: "/ˈkraʊdɪd ˈpleɪsɪz/",
+                pos: "n. phr.",
+                meaning: "những nơi đông đúc",
+                example: "I get tired very fast when I stay in <strong>crowded places</strong>."
+              },
+              {
+                word: "being surrounded by",
+                ipa: "/ˈbiːɪŋ səˈraʊndɪd baɪ/",
+                pos: "v. phr.",
+                meaning: "việc bị vây quanh bởi",
+                example: "<strong>Being surrounded by</strong> strangers often makes me feel shy."
+              },
+              {
+                word: "too many people",
+                ipa: "/tuː ˈmeni ˈpiːpl/",
+                pos: "n. phr.",
+                meaning: "quá nhiều người",
+                example: "Big events have <strong>too many people</strong> to talk to everyone properly."
+              },
+              {
+                word: "tired and uncomfortable",
+                ipa: "/ˈtaɪərd ænd ʌnˈkʌmftəbl/",
+                pos: "adj. phr.",
+                meaning: "mệt mỏi và không thoải mái",
+                example: "Standing in a noisy hall makes me feel <strong>tired and uncomfortable</strong>."
+              },
+              {
+                word: "close friends",
+                ipa: "/kloʊs frendz/",
+                pos: "n. phr.",
+                meaning: "những người bạn thân",
+                example: "Hanging out with <strong>close friends</strong> always cheers me up."
+              },
+              {
+                word: "much more comfortable",
+                ipa: "/mʌtʃ mɔːr ˈkʌmftəbl/",
+                pos: "adj. phr.",
+                meaning: "thoải mái hơn nhiều",
+                example: "I feel <strong>much more comfortable</strong> chatting in a quiet living room."
+              },
+              {
+                word: "people I know well",
+                ipa: "/ˈpiːpl aɪ noʊ wel/",
+                pos: "n. phr.",
+                meaning: "những người tôi quen thân",
+                example: "I love spending weekends with <strong>people I know well</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (definitely prefer small gatherings → not a big fan of crowded places)",
+                text: "Chắc chắn thích các buổi tụ tập nhỏ hơn vì không thích nơi đông đúc."
+              },
+              {
+                label: "R2 (Being surrounded by too many people tends to make me feel mentally exhausted)",
+                text: "Ở giữa quá nhiều người thường khiến mình cảm thấy kiệt sức tinh thần."
+              },
+              {
+                label: "Đối chiếu (On the other hand, small gatherings with my circle of friends → comfortable and at ease)",
+                text: "Mặt khác rất thích tụ tập nhỏ cùng vòng bạn thân vì thấy thoải mái và nhẹ nhõm hơn nhiều bên những người hiểu rõ mình."
+              }
+            ],
+            modelAnswer:
+              "I <strong>definitely prefer</strong> small gatherings because I'm <strong>not a big fan of</strong> crowded places. Being surrounded by too many people <strong>tends to</strong> make me feel <strong>mentally exhausted</strong>. <strong>On the other hand</strong>, I really enjoy small gatherings with <strong>my circle of friends</strong> because I feel much more <strong>comfortable and at ease</strong> around people I know well.",
+            vocab: [
+              {
+                word: "definitely prefer",
+                ipa: "/ˈdefɪnətli prɪˈfɜːr/",
+                pos: "v. phr.",
+                meaning: "chắc chắn thích hơn",
+                example: "I <strong>definitely prefer</strong> cozy dinners over huge loud parties."
+              },
+              {
+                word: "not a big fan of",
+                ipa: "/nɑːt ə bɪɡ fæn əv/",
+                pos: "phr.",
+                meaning: "không thích lắm",
+                example: "To be honest, I'm <strong>not a big fan of</strong> big formal events."
+              },
+              {
+                word: "tends to",
+                ipa: "/tendz tuː/",
+                pos: "v. phr.",
+                meaning: "có xu hướng, thường hay",
+                example: "Too much noise <strong>tends to</strong> wear me out after an hour."
+              },
+              {
+                word: "mentally exhausted",
+                ipa: "/ˈmentəli ɪɡˈzɔːstɪd/",
+                pos: "adj. phr.",
+                meaning: "kiệt sức về mặt tinh thần",
+                example: "Big social gatherings often leave me feeling <strong>mentally exhausted</strong>."
+              },
+              {
+                word: "on the other hand",
+                ipa: "/ɑːn ði ˈʌðər hænd/",
+                pos: "adv. phr.",
+                meaning: "mặt khác",
+                example: "<strong>On the other hand</strong>, catching up with two friends feels refreshing."
+              },
+              {
+                word: "my circle of friends",
+                ipa: "/maɪ ˈsɜːrkl əv frendz/",
+                pos: "n. phr.",
+                meaning: "vòng bạn bè / nhóm bạn thân của tôi",
+                example: "I love hosting weekend hotpot nights for <strong>my circle of friends</strong>."
+              },
+              {
+                word: "comfortable and at ease",
+                ipa: "/ˈkʌmftəbl ænd æt iːz/",
+                pos: "adj. phr.",
+                meaning: "thoải mái và nhẹ nhõm, tự nhiên",
+                example: "Warm, intimate settings help everyone feel <strong>comfortable and at ease</strong>."
+              },
+              {
+                word: "at ease",
+                ipa: "/æt iːz/",
+                pos: "prep. phr.",
+                meaning: "thoải mái, không gò bó",
+                example: "Good friends always make you feel completely <strong>at ease</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -13398,31 +15326,513 @@ window.SPEAKING_TOPICS = [
     titleVi: "Bạn bè của bạn",
     description: "Luyện 3 câu hỏi về những người bạn thân, hoạt động thường làm cùng nhau và phẩm chất của một người bạn tốt.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "friends_q1",
         num: 1,
         prompt: "Do you have many close friends? Why or why not?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi Yes/No kèm lý do ('Do you have many close friends? Why or why not?'). Trả lời chân thực 'No, not really' vì coi trọng chất lượng hơn số lượng, mất thời gian để tin tưởng mở lòng và bận đi làm nên ưu tiên duy trì tình bạn hiện có.",
+          tense: "Hiện tại đơn diễn tả tính cách và thói quen ('have', 'tend to value', 'takes', 'am busy', 'focus on').",
+          length: "3–4 câu mạch lạc (B1 ~56 từ | B2 ~72 từ), nổi bật với cặp đối chiếu tự nhiên 'quality over quantity' và 'maintaining my existing friendships rather than expanding my social circle' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'quantity' (/ˈkwɑːntəti/), 'socialise' (/ˈsoʊʃəlaɪz/), 'existing' (/ɪɡˈzɪstɪŋ/ — nhấn âm 2), 'expanding' (/ɪkˈspændɪŋ/) và 'circle' (/ˈsɜːrkl/).",
+          "Ngữ pháp: Dùng V-ing sau 'feel comfortable', 'focus on' và 'rather than' ('feel comfortable opening up', 'focus on maintaining ... rather than expanding my social circle').",
+          "Ngữ pháp: Giữ đúng cấu trúc 'It takes + O + thời gian + to V' ('It usually takes me quite a long time to build trust') và dùng 'much' trước danh từ không đếm được 'time'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R1 (No, not really + a few close friends → value quality over quantity)",
+                text: "Không nhiều, chỉ có vài bạn thân vì coi trọng chất lượng hơn số lượng trong tình bạn."
+              },
+              {
+                label: "R2 (takes quite a long time to trust someone & feel comfortable sharing thoughts and feelings)",
+                text: "Mất khá lâu để tin tưởng ai đó và thấy thoải mái chia sẻ suy nghĩ, cảm xúc."
+              },
+              {
+                label: "R3 (Besides, busy with work → don't have much time to meet new people)",
+                text: "Ngoài ra cũng khá bận việc nên không có nhiều thời gian quen thêm người mới."
+              }
+            ],
+            modelAnswer:
+              "No, not really. I only have a few <strong>close friends</strong> because I <strong>tend to</strong> <strong>value quality over quantity</strong> <strong>when it comes to</strong> friendship. It takes me <strong>quite a long time</strong> to trust someone and <strong>feel comfortable sharing</strong> my thoughts and feelings with them. Besides, I'm quite <strong>busy with work</strong>, so I don't have much time to <strong>meet new people</strong>.",
+            vocab: [
+              {
+                word: "close friends",
+                ipa: "/kloʊs frendz/",
+                pos: "n. phr.",
+                meaning: "những người bạn thân thiết",
+                example: "Even a small group of <strong>close friends</strong> is enough to make me happy."
+              },
+              {
+                word: "tend to",
+                ipa: "/tend tuː/",
+                pos: "v. phr.",
+                meaning: "có xu hướng, thường hay",
+                example: "Introverts <strong>tend to</strong> feel more relaxed in small groups."
+              },
+              {
+                word: "value quality over quantity",
+                ipa: "/ˈvæljuː ˈkwɑːləti ˈoʊvər ˈkwɑːntəti/",
+                pos: "v. phr.",
+                meaning: "coi trọng chất lượng hơn số lượng",
+                example: "In friendship, I always <strong>value quality over quantity</strong>."
+              },
+              {
+                word: "when it comes to",
+                ipa: "/wen ɪt kʌmz tuː/",
+                pos: "phr.",
+                meaning: "khi nói đến, xét về mặt",
+                example: "<strong>When it comes to</strong> trust, actions speak louder than words."
+              },
+              {
+                word: "quite a long time",
+                ipa: "/kwaɪt ə lɔːŋ taɪm/",
+                pos: "n. phr.",
+                meaning: "một khoảng thời gian khá lâu",
+                example: "It took <strong>quite a long time</strong> for us to become best friends."
+              },
+              {
+                word: "feel comfortable sharing",
+                ipa: "/fiːl ˈkʌmftəbl ˈʃerɪŋ/",
+                pos: "v. phr.",
+                meaning: "cảm thấy thoải mái khi chia sẻ",
+                example: "I only <strong>feel comfortable sharing</strong> personal stories with people I trust."
+              },
+              {
+                word: "busy with work",
+                ipa: "/ˈbɪzi wɪð wɜːrk/",
+                pos: "adj. phr.",
+                meaning: "bận rộn với công việc",
+                example: "Since I'm <strong>busy with work</strong>, I mostly catch up with friends at weekends."
+              },
+              {
+                word: "meet new people",
+                ipa: "/miːt nuː ˈpiːpl/",
+                pos: "v. phr.",
+                meaning: "gặp gỡ và làm quen người mới",
+                example: "Joining a sports club is an easy way to <strong>meet new people</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (small circle of close friends + value quality over quantity; takes time to build trust & open up)",
+                text: "Chỉ có một vòng bạn thân nhỏ vì đề cao chất lượng hơn số lượng và cần khá lâu để xây dựng niềm tin, mở lòng."
+              },
+              {
+                label: "R2 (Besides, busy with work → don't have much time to socialise)",
+                text: "Bên cạnh đó bận rộn công việc nên không có nhiều thời gian giao lưu xã giao."
+              },
+              {
+                label: "Chốt (focus on maintaining my existing friendships rather than expanding my social circle)",
+                text: "Vì vậy ưu tiên vun đắp những tình bạn sẵn có thay vì mở rộng vòng quan hệ xã hội."
+              }
+            ],
+            modelAnswer:
+              "No, not really. I only have <strong>a small circle of close friends</strong> because I tend to value quality over quantity when it comes to friendship. It usually takes me quite a long time to <strong>build trust</strong> and feel comfortable <strong>opening up to someone</strong>. Besides, I'm usually busy with work, so I don't have much time to <strong>socialise</strong>. That's why I tend to <strong>focus on</strong> <strong>maintaining my existing friendships</strong> <strong>rather than</strong> <strong>expanding my social circle</strong>.",
+            vocab: [
+              {
+                word: "a small circle of close friends",
+                ipa: "/ə smɔːl ˈsɜːrkl əv kloʊs frendz/",
+                pos: "n. phr.",
+                meaning: "một nhóm / vòng bạn thân nhỏ",
+                example: "I prefer having <strong>a small circle of close friends</strong> who truly understand me."
+              },
+              {
+                word: "build trust",
+                ipa: "/bɪld trʌst/",
+                pos: "v. phr.",
+                meaning: "xây dựng niềm tin",
+                example: "Honesty and time are essential to <strong>build trust</strong> in any relationship."
+              },
+              {
+                word: "opening up to someone",
+                ipa: "/ˈoʊpnɪŋ ʌp tuː ˈsʌmwʌn/",
+                pos: "phr. v.",
+                meaning: "mở lòng / tâm sự với ai đó",
+                example: "I'm a private person, so <strong>opening up to someone</strong> takes time."
+              },
+              {
+                word: "socialise",
+                ipa: "/ˈsoʊʃəlaɪz/",
+                pos: "v.",
+                meaning: "giao lưu, kết giao xã hội",
+                example: "After a stressful workweek, I rarely have the energy to <strong>socialise</strong>."
+              },
+              {
+                word: "focus on",
+                ipa: "/ˈfoʊkəs ɑːn/",
+                pos: "phr. v.",
+                meaning: "tập trung vào",
+                example: "As we get older, we <strong>focus on</strong> the relationships that matter most."
+              },
+              {
+                word: "maintaining my existing friendships",
+                ipa: "/meɪnˈteɪnɪŋ maɪ ɪɡˈzɪstɪŋ ˈfrendʃɪps/",
+                pos: "v. phr.",
+                meaning: "duy trì những tình bạn hiện có của tôi",
+                example: "I put more effort into <strong>maintaining my existing friendships</strong>."
+              },
+              {
+                word: "rather than",
+                ipa: "/ˈræðər ðæn/",
+                pos: "conj.",
+                meaning: "thay vì, hơn là",
+                example: "I'd rather chat with two close friends <strong>rather than</strong> attend a huge party."
+              },
+              {
+                word: "expanding my social circle",
+                ipa: "/ɪkˈspændɪŋ maɪ ˈsoʊʃl ˈsɜːrkl/",
+                pos: "v. phr.",
+                meaning: "mở rộng vòng quan hệ xã hội của tôi",
+                example: "I'm not really interested in <strong>expanding my social circle</strong> right now."
+              }
+            ]
+          }
+        }
       },
       {
         id: "friends_q2",
         num: 2,
         prompt: "What do you usually do with your friends?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi thói quen sinh hoạt ('What do you usually do with your friends?'). Nêu hoạt động chung (đi chơi / đi du lịch cùng nhau mỗi năm một lần), tái sử dụng mượt kho ý tưởng du lịch Nhóm 01 (Đà Lạt, Nha Trang, Vũng Tàu + chụp ảnh, ăn đặc sản, ngắm điểm nổi tiếng) rồi chốt ý nghĩa.",
+          tense: "Hiện tại đơn cho thói quen ('usually hang out', 'go on a trip', 'enjoy') kết hợp Hiện tại hoàn thành cho các điểm đã đi ('So far, we've been to...').",
+          length: "5 câu mạch lạc (B1 ~57 từ | B2 ~76 từ), tái sử dụng trực tiếp cụm từ 'popular tourist destinations', 'famous tourist attractions', 'spend quality time together', 'create wonderful memories' từ Nhóm 01."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'destinations' (/ˌdestɪˈneɪʃnz/ — nhấn âm 3), 'several' (/ˈsevrəl/), 'attractions' (/əˈtrækʃnz/ — nhấn âm 2) và 'quality' (/ˈkwɑːləti/).",
+          "Ngữ pháp: Dùng Hiện tại hoàn thành với 'So far' ('So far, we've been to several popular tourist destinations') và nhớ 'have been to' (đã từng đi và đã về, tránh 'have gone to').",
+          "Ngữ pháp: Dùng V-ing song song sau 'enjoy' và 'such as' ('enjoy doing..., such as taking photos, trying local food and visiting famous tourist attractions')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + Tần suất (hang out with my friends + go on a trip together once a year)",
+                text: "Thường đi chơi cùng bạn bè và cả nhóm hay đi du lịch chung mỗi năm một lần."
+              },
+              {
+                label: "E (Da Lat, Nha Trang, Vung Tau + take photos, try local food, visit famous places)",
+                text: "Đã đi vài thành phố du lịch nổi tiếng như Đà Lạt, Nha Trang, Vũng Tàu; hay chụp ảnh, thử món địa phương và thăm điểm nổi tiếng."
+              },
+              {
+                label: "Ý nghĩa (a great way to spend quality time together)",
+                text: "Đó là cách tuyệt vời để dành khoảng thời gian chất lượng bên nhau."
+              }
+            ],
+            modelAnswer:
+              "I usually <strong>hang out with</strong> my friends. We usually <strong>go on a trip</strong> together <strong>once a year</strong>. We've been to some <strong>popular tourist cities</strong>, such as Da Lat, Nha Trang and Vung Tau. When we travel together, we often <strong>take photos</strong>, <strong>try local food</strong> and <strong>visit famous places</strong>. I think it's a great way to <strong>spend quality time together</strong>.",
+            vocab: [
+              {
+                word: "hang out with",
+                ipa: "/hæŋ aʊt wɪð/",
+                pos: "phr. v.",
+                meaning: "đi chơi, tụ tập cùng",
+                example: "At weekends, I love to <strong>hang out with</strong> my university friends."
+              },
+              {
+                word: "go on a trip",
+                ipa: "/ɡoʊ ɑːn ə trɪp/",
+                pos: "v. phr.",
+                meaning: "đi một chuyến du lịch",
+                example: "Our group tries to <strong>go on a trip</strong> together every summer."
+              },
+              {
+                word: "once a year",
+                ipa: "/wʌns ə jɪr/",
+                pos: "adv. phr.",
+                meaning: "mỗi năm một lần",
+                example: "Even though we're busy, we still travel together <strong>once a year</strong>."
+              },
+              {
+                word: "popular tourist cities",
+                ipa: "/ˈpɑːpjələr ˈtʊrɪst ˈsɪtiz/",
+                pos: "n. phr.",
+                meaning: "những thành phố du lịch nổi tiếng",
+                example: "Da Nang and Nha Trang are <strong>popular tourist cities</strong> in Vietnam."
+              },
+              {
+                word: "take photos",
+                ipa: "/teɪk ˈfoʊtoʊz/",
+                pos: "v. phr.",
+                meaning: "chụp ảnh",
+                example: "We always <strong>take photos</strong> at every scenic spot we visit."
+              },
+              {
+                word: "try local food",
+                ipa: "/traɪ ˈloʊkl fuːd/",
+                pos: "v. phr.",
+                meaning: "thử các món ăn địa phương",
+                example: "My favorite part of travelling is getting to <strong>try local food</strong>."
+              },
+              {
+                word: "visit famous places",
+                ipa: "/ˈvɪzɪt ˈfeɪməs ˈpleɪsɪz/",
+                pos: "v. phr.",
+                meaning: "tham quan những địa điểm nổi tiếng",
+                example: "We made a list to <strong>visit famous places</strong> around the city."
+              },
+              {
+                word: "spend quality time together",
+                ipa: "/spend ˈkwɑːləti taɪm təˈɡeðər/",
+                pos: "v. phr.",
+                meaning: "dành thời gian chất lượng bên nhau",
+                example: "Short weekend trips help close friends <strong>spend quality time together</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + E (hang out + go on a trip once a year → So far, several popular tourist destinations)",
+                text: "Thường đi chơi với bạn và cả nhóm du lịch chung mỗi năm một lần; đến nay đã đi Đà Lạt, Nha Trang, Vũng Tàu."
+              },
+              {
+                label: "Hoạt động (Whenever we travel together → enjoy taking photos, trying local food & visiting famous tourist attractions)",
+                text: "Mỗi khi đi cùng nhau đều thích làm nhiều hoạt động như chụp ảnh, thưởng thức món địa phương và ghé các điểm tham quan nổi tiếng."
+              },
+              {
+                label: "Ý nghĩa (spend quality time together and create wonderful memories)",
+                text: "Là cách tuyệt vời để dành thời gian chất lượng bên nhau và tạo nên những kỷ niệm đẹp."
+              }
+            ],
+            modelAnswer:
+              "I usually hang out with my friends. For example, my friends and I usually go on a trip together once a year. <strong>So far</strong>, we've been to <strong>several</strong> <strong>popular tourist destinations</strong>, such as Da Lat, Nha Trang and Vung Tau. <strong>Whenever we travel together</strong>, we enjoy doing <strong>different kinds of activities</strong>, such as taking photos, <strong>trying local food</strong> and visiting <strong>famous tourist attractions</strong>. I think it's a great way to spend quality time together and <strong>create wonderful memories</strong>.",
+            vocab: [
+              {
+                word: "so far",
+                ipa: "/soʊ fɑːr/",
+                pos: "adv. phr.",
+                meaning: "tính đến thời điểm hiện tại",
+                example: "<strong>So far</strong>, my friends and I have explored five coastal cities."
+              },
+              {
+                word: "several",
+                ipa: "/ˈsevrəl/",
+                pos: "det.",
+                meaning: "một vài, nhiều",
+                example: "We took <strong>several</strong> short weekend trips together last year."
+              },
+              {
+                word: "popular tourist destinations",
+                ipa: "/ˈpɑːpjələr ˈtʊrɪst ˌdestɪˈneɪʃnz/",
+                pos: "n. phr.",
+                meaning: "các điểm đến du lịch nổi tiếng",
+                example: "Da Lat and Phu Quoc are <strong>popular tourist destinations</strong> for young people."
+              },
+              {
+                word: "whenever we travel together",
+                ipa: "/wenˈevər wiː ˈtrævl təˈɡeðər/",
+                pos: "phr.",
+                meaning: "bất cứ khi nào chúng tôi đi du lịch cùng nhau",
+                example: "<strong>Whenever we travel together</strong>, we split the hotel costs evenly."
+              },
+              {
+                word: "different kinds of activities",
+                ipa: "/ˈdɪfrənt kaɪndz əv ækˈtɪvətiz/",
+                pos: "n. phr.",
+                meaning: "nhiều loại hoạt động khác nhau",
+                example: "The resort offers <strong>different kinds of activities</strong> for groups."
+              },
+              {
+                word: "trying local food",
+                ipa: "/ˈtraɪɪŋ ˈloʊkl fuːd/",
+                pos: "v. phr.",
+                meaning: "thử các món đặc sản địa phương",
+                example: "We spent the evening at the night market <strong>trying local food</strong>."
+              },
+              {
+                word: "famous tourist attractions",
+                ipa: "/ˈfeɪməs ˈtʊrɪst əˈtrækʃnz/",
+                pos: "n. phr.",
+                meaning: "các điểm tham quan du lịch nổi tiếng",
+                example: "We visited several <strong>famous tourist attractions</strong> early to avoid crowds."
+              },
+              {
+                word: "create wonderful memories",
+                ipa: "/kriˈeɪt ˈwʌndərfl ˈmeməriz/",
+                pos: "v. phr.",
+                meaning: "tạo nên những kỷ niệm tuyệt đẹp",
+                example: "Travelling with close friends helps us <strong>create wonderful memories</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "friends_q3",
         num: 3,
         prompt: "What qualities do you think a good friend should have?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nêu phẩm chất lý tưởng ('What qualities do you think a good friend should have?'). Nêu ngay 2 phẩm chất cốt lõi (biết lắng nghe & đáng tin cậy), rồi tái sử dụng trọn câu chuyện người bạn thân lớn tuổi hơn đã khuyên giải lúc suýt chia tay người yêu từ chủ đề 24 (Difficulties in life).",
+          tense: "Hiện tại đơn cho quan điểm và đặc điểm người bạn ('should be', 'have', 'has', 'is') kết hợp Quá khứ đơn kể ví dụ ('was', 'broke up', 'turned to', 'told', 'listened', 'gave', 'managed').",
+          length: "6 câu mạch lạc (B1 ~89 từ | B2 ~106 từ), kết nối hoàn hảo với Câu 3 chủ đề 24 giúp học viên tái sử dụng trọn một câu chuyện cho 2 đề."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'reliable' (/rɪˈlaɪəbl/ — nhấn âm 2), 'listener' (/ˈlɪsnər/ — âm 't' câm), 'advice' (/ədˈvaɪs/ — âm cuối /s/), 'resort' (/rɪˈzɔːrt/) và 'scenario' (/səˈnerioʊ/).",
+          "Ngữ pháp: Đặt tính từ SAU đại từ bất định 'someone' ('someone reliable who you can turn to', tránh 'reliable someone') và nhớ 'advice' không đếm được ('some useful/valuable advice').",
+          "Ngữ pháp: Dùng 'turn to + người + for advice', 'tell + O + to V' ('told me to calm down') và 'manage to + V nguyên mẫu' ('managed to avoid the worst-case scenario')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (a good listener and someone we can trust)",
+                text: "Một người bạn tốt nên là người biết lắng nghe và đáng để tin tưởng."
+              },
+              {
+                label: "E (older close friend with life experience → almost broke up with girlfriend → asked for advice)",
+                text: "Ví dụ có người bạn thân lớn tuổi hơn, nhiều kinh nghiệm sống; lúc suýt chia tay bạn gái đã hỏi lời khuyên anh ấy."
+              },
+              {
+                label: "Kết quả (calm down + useful advice → Thanks to his support, didn't break up)",
+                text: "Anh ấy khuyên bình tĩnh, lắng nghe và cho lời khuyên hữu ích nên hai đứa đã không chia tay."
+              }
+            ],
+            modelAnswer:
+              "I think a good friend should be <strong>a good listener</strong> and <strong>someone we can trust</strong>. For example, I have a close friend who's older than me and has more <strong>life experience</strong>. <strong>There was a time when</strong> I almost <strong>broke up with</strong> my girlfriend and didn't know what to do, so I <strong>asked him for advice</strong>. He told me to <strong>calm down</strong>, listened to my problems and gave me some <strong>useful advice</strong>. Thanks to his support, we didn't break up. That's why I think he's a really good friend.",
+            vocab: [
+              {
+                word: "a good listener",
+                ipa: "/ə ɡʊd ˈlɪsnər/",
+                pos: "n. phr.",
+                meaning: "một người biết lắng nghe",
+                example: "Everyone appreciates a friend who is <strong>a good listener</strong>."
+              },
+              {
+                word: "someone we can trust",
+                ipa: "/ˈsʌmwʌn wiː kæn trʌst/",
+                pos: "n. phr.",
+                meaning: "một người mà chúng ta có thể tin tưởng",
+                example: "A true friend is <strong>someone we can trust</strong> with our secrets."
+              },
+              {
+                word: "life experience",
+                ipa: "/laɪf ɪkˈspɪriəns/",
+                pos: "n. phr.",
+                meaning: "kinh nghiệm sống",
+                example: "His <strong>life experience</strong> helps him stay calm in stressful moments."
+              },
+              {
+                word: "there was a time when",
+                ipa: "/ðer wəz ə taɪm wen/",
+                pos: "phr.",
+                meaning: "đã từng có lúc khi mà...",
+                example: "<strong>There was a time when</strong> I felt lost and needed honest advice."
+              },
+              {
+                word: "broke up with",
+                ipa: "/broʊk ʌp wɪð/",
+                pos: "phr. v.",
+                meaning: "đã chia tay với",
+                example: "We almost <strong>broke up with</strong> each other over a small argument."
+              },
+              {
+                word: "asked him for advice",
+                ipa: "/æskt hɪm fɔːr ədˈvaɪs/",
+                pos: "v. phr.",
+                meaning: "đã hỏi anh ấy lời khuyên",
+                example: "Whenever I'm confused, I call and <strong>asked him for advice</strong>."
+              },
+              {
+                word: "calm down",
+                ipa: "/kɑːm daʊn/",
+                pos: "phr. v.",
+                meaning: "bình tĩnh lại",
+                example: "His gentle voice immediately helped me <strong>calm down</strong>."
+              },
+              {
+                word: "useful advice",
+                ipa: "/ˈjuːsfl ədˈvaɪs/",
+                pos: "n. phr.",
+                meaning: "lời khuyên hữu ích",
+                example: "He always gives me practical and <strong>useful advice</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (a good listener and someone reliable who you can turn to whenever you have a problem)",
+                text: "Bạn tốt cần biết lắng nghe và là người đáng tin cậy để ta có thể tìm đến mỗi khi gặp chuyện."
+              },
+              {
+                label: "E (close friend a few years older → almost broke up with girlfriend → turned to him as a last resort)",
+                text: "Ví dụ có bạn thân lớn hơn vài tuổi giàu kinh nghiệm sống; từng tìm đến anh như cứu cánh cuối cùng khi suýt chia tay bạn gái."
+              },
+              {
+                label: "Kết quả (calm down + valuable advice → Thanks to his support, managed to avoid the worst-case scenario)",
+                text: "Anh khuyên bình tĩnh, lắng nghe và cho lời khuyên quý giá; nhờ đó mình tránh được kịch bản tệ nhất."
+              }
+            ],
+            modelAnswer:
+              "I think a good friend should be a good listener and <strong>someone reliable</strong> who you can <strong>turn to</strong> whenever you have a problem. For example, I have a close friend who's <strong>a few years older</strong> than me. He has a lot of life experience and is also a really good listener. There was a time when I almost broke up with my girlfriend and didn't know what to do, so I <strong>turned to him for advice</strong> <strong>as a last resort</strong>. He told me to calm down, listened to my problems and gave me some <strong>valuable advice</strong>. Thanks to his support, I <strong>managed to</strong> <strong>avoid the worst-case scenario</strong>.",
+            vocab: [
+              {
+                word: "someone reliable",
+                ipa: "/ˈsʌmwʌn rɪˈlaɪəbl/",
+                pos: "n. phr.",
+                meaning: "một người đáng tin cậy",
+                example: "In difficult moments, you really need <strong>someone reliable</strong> by your side."
+              },
+              {
+                word: "turn to",
+                ipa: "/tɜːrn tuː/",
+                pos: "phr. v.",
+                meaning: "tìm đến (để nhờ cậy / xin lời khuyên)",
+                example: "It's comforting to know I have a friend I can always <strong>turn to</strong>."
+              },
+              {
+                word: "a few years older",
+                ipa: "/ə fjuː jɪrz ˈoʊldər/",
+                pos: "adj. phr.",
+                meaning: "lớn hơn vài tuổi",
+                example: "Having a mentor who is <strong>a few years older</strong> gives me a fresh perspective."
+              },
+              {
+                word: "turned to him for advice",
+                ipa: "/tɜːrnd tuː hɪm fɔːr ədˈvaɪs/",
+                pos: "v. phr.",
+                meaning: "đã tìm đến anh ấy để xin lời khuyên",
+                example: "When I didn't know which job offer to pick, I <strong>turned to him for advice</strong>."
+              },
+              {
+                word: "as a last resort",
+                ipa: "/æz ə læst rɪˈzɔːrt/",
+                pos: "prep. phr.",
+                meaning: "như một giải pháp / cứu cánh cuối cùng",
+                example: "We only asked for outside help <strong>as a last resort</strong>."
+              },
+              {
+                word: "valuable advice",
+                ipa: "/ˈvæljuəbl ədˈvaɪs/",
+                pos: "n. phr.",
+                meaning: "những lời khuyên quý giá",
+                example: "Listening to his <strong>valuable advice</strong> saved me from a huge mistake."
+              },
+              {
+                word: "managed to",
+                ipa: "/ˈmænɪdʒd tuː/",
+                pos: "v. phr.",
+                meaning: "đã xoay xở / thành công làm được",
+                example: "With a clear head, I <strong>managed to</strong> solve the misunderstanding."
+              },
+              {
+                word: "avoid the worst-case scenario",
+                ipa: "/əˈvɔɪd ðə wɜːrst keɪs səˈnerioʊ/",
+                pos: "v. phr.",
+                meaning: "tránh được kịch bản / tình huống tệ nhất",
+                example: "Talking things through calmly helped us <strong>avoid the worst-case scenario</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -14087,8 +16497,8 @@ window.SPEAKING_TOPICS = [
                 text: "Có nấu nhưng không thường xuyên lắm."
               },
               {
-                label: "R (Most of the time + eat out / takeaway food + busy with studies + home-cooked meals)",
-                text: "Phần lớn thời gian hay ăn ngoài cùng bạn hoặc mua đồ mang về vì thường khá bận học và không có nhiều thời gian nấu cơm nhà."
+                label: "R (For the most part + eat out / takeaway food + busy with studies + home-cooked meals)",
+                text: "Đa phần hay ăn ngoài cùng bạn hoặc mua đồ mang về vì thường khá bận học và không có nhiều thời gian nấu cơm nhà."
               },
               {
                 label: "Ngoại lệ (However, whenever I have free time → try to cook at home)",
@@ -14096,14 +16506,14 @@ window.SPEAKING_TOPICS = [
               }
             ],
             modelAnswer:
-              "Yes, but not very often. <strong>Most of the time</strong>, I eat out with my friends or <strong>buy some takeaway food</strong> because I'm usually <strong>quite busy with my studies</strong> and don't have <strong>much time to prepare</strong> <strong>home-cooked meals</strong>. However, <strong>whenever I have free time</strong>, I <strong>try to cook at home</strong>.",
+              "Yes, but not very often. <strong>For the most part</strong>, I eat out with my friends or <strong>buy some takeaway food</strong> because I'm usually <strong>quite busy with my studies</strong> and don't have <strong>much time to prepare</strong> <strong>home-cooked meals</strong>. However, <strong>whenever I have free time</strong>, I <strong>try to cook at home</strong>.",
             vocab: [
               {
-                word: "most of the time",
-                ipa: "/moʊst əv ðə taɪm/",
+                word: "for the most part",
+                ipa: "/fɔːr ðə moʊst pɑːrt/",
                 pos: "adv. phr.",
-                meaning: "phần lớn thời gian, hầu hết các ngày",
-                example: "<strong>Most of the time</strong>, I grab a quick meal between classes."
+                meaning: "đa phần, trong phần lớn trường hợp",
+                example: "<strong>For the most part</strong>, I grab a quick meal between classes."
               },
               {
                 word: "buy some takeaway food",
@@ -15250,7 +17660,7 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "trả lời", text: "Có, khá thường xuyên." },
       { tag: "tình huống 1 · đi chợ", text: "Khi tôi đi chợ địa phương, các tiểu thương thường bỏ những thứ tôi mua vào túi ni-lông." },
       { tag: "tình huống 2 · siêu thị", text: "Khi tôi đi siêu thị hoặc trung tâm thương mại, thu ngân hay hỏi liệu tôi có muốn đóng gói đồ đã mua vào túi ni-lông hay thùng các-tông không." },
-      { tag: "lý do chọn", text: "Phần lớn thời gian tôi chọn túi ni-lông vì chúng tiện lợi hơn và dễ mang đi xung quanh hơn." }
+      { tag: "lý do chọn", text: "Đa phần tôi chọn túi ni-lông vì chúng tiện lợi hơn và dễ mang đi xung quanh hơn." }
     ]
   },
   bags_q3: {
@@ -15362,7 +17772,7 @@ window.PART1_VIETNAMESE_STORIES = {
     ],
     b2: [
       { tag: "trả lời & lý do", text: "Không hẳn vậy. Hiện tại tôi không nghĩ mình đang có một chế độ ăn thật sự cân bằng vì tôi khá bận rộn với việc học." },
-      { tag: "thói quen 1", text: "Phần lớn thời gian tôi hay bỏ bữa sáng và ăn ngoài vì tiện lợi hơn." },
+      { tag: "thói quen 1", text: "Đa phần tôi hay bỏ bữa sáng và ăn ngoài vì tiện lợi hơn." },
       { tag: "thói quen 2", text: "Bên cạnh đó, tôi cũng không ăn đủ trái cây và rau củ." },
       { tag: "hướng cải thiện", text: "Tôi biết đây không phải một thói quen ăn uống lành mạnh, nên tôi đang cố gắng thay đổi chế độ ăn của mình theo hướng tốt hơn." }
     ]
@@ -15405,7 +17815,7 @@ window.PART1_VIETNAMESE_STORIES = {
     ],
     b2: [
       { tag: "trả lời", text: "Có, nhưng không thường xuyên lắm." },
-      { tag: "lý do & thói quen", text: "Phần lớn thời gian tôi ăn ngoài với bạn bè hoặc mua ít đồ ăn mang về vì tôi thường khá bận học và không có nhiều thời gian chuẩn bị cơm nhà." },
+      { tag: "lý do & thói quen", text: "Đa phần tôi ăn ngoài với bạn bè hoặc mua ít đồ ăn mang về vì tôi thường khá bận học và không có nhiều thời gian chuẩn bị cơm nhà." },
       { tag: "ngoại lệ", text: "Tuy nhiên, bất cứ khi nào có thời gian rảnh, tôi đều cố gắng nấu ăn ở nhà." }
     ]
   },
@@ -15725,6 +18135,192 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "lợi ích 1", text: "Khi có kế hoạch chi tiết, ta biết chính xác mình cần phải làm những gì." },
       { tag: "lợi ích 2", text: "Bên cạnh đó, chúng ta có thể chia nhỏ mục tiêu thành các bước nhỏ vừa sức hơn và cố gắng hoàn thành từng bước một." },
       { tag: "kết quả", text: "Điều này giúp ta duy trì sự tập trung và động lực mà không cảm thấy quá tải hay kiệt sức." }
+    ]
+  },
+
+  // 28. YOUR FRIENDS
+  friends_q1: {
+    b1: [
+      { tag: "trả lời & lý do 1", text: "Không hẳn vậy. Tôi chỉ có một vài người bạn thân vì tôi thường coi trọng chất lượng hơn số lượng khi nói đến tình bạn." },
+      { tag: "lý do 2", text: "Tôi mất khá nhiều thời gian để tin tưởng ai đó và cảm thấy thoải mái chia sẻ suy nghĩ, cảm xúc với họ." },
+      { tag: "lý do 3", text: "Bên cạnh đó, tôi khá bận rộn với công việc nên không có nhiều thời gian gặp gỡ người mới." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do 1", text: "Không hẳn vậy. Tôi chỉ có một vòng bạn thân nhỏ vì tôi có xu hướng coi trọng chất lượng hơn số lượng trong tình bạn." },
+      { tag: "lý do 2", text: "Tôi thường mất khá lâu để xây dựng niềm tin và cảm thấy thoải mái khi mở lòng với ai đó." },
+      { tag: "lý do 3 & chốt", text: "Bên cạnh đó, tôi thường bận việc nên không có nhiều thời gian giao lưu. Vì thế tôi hay tập trung duy trì những tình bạn hiện có hơn là mở rộng vòng quan hệ xã hội." }
+    ]
+  },
+  friends_q2: {
+    b1: [
+      { tag: "trả lời & tần suất", text: "Tôi thường đi chơi cùng bạn bè. Chúng tôi hay đi du lịch chung mỗi năm một lần." },
+      { tag: "địa điểm", text: "Chúng tôi đã đến vài thành phố du lịch nổi tiếng như Đà Lạt, Nha Trang và Vũng Tàu." },
+      { tag: "hoạt động & ý nghĩa", text: "Khi đi du lịch cùng nhau, chúng tôi thường chụp ảnh, thử món ăn địa phương và thăm các địa điểm nổi tiếng. Tôi nghĩ đó là cách tuyệt vời để dành thời gian chất lượng bên nhau." }
+    ],
+    b2: [
+      { tag: "trả lời & tần suất", text: "Tôi thường đi chơi cùng bạn bè. Chẳng hạn, tôi và nhóm bạn hay đi du lịch cùng nhau mỗi năm một lần." },
+      { tag: "địa điểm", text: "Tính đến nay, chúng tôi đã ghé qua vài điểm đến du lịch nổi tiếng như Đà Lạt, Nha Trang và Vũng Tàu." },
+      { tag: "hoạt động & ý nghĩa", text: "Bất cứ khi nào đi du lịch chung, chúng tôi đều thích làm nhiều hoạt động như chụp ảnh, thưởng thức món địa phương và tham quan các điểm nổi tiếng. Đó là cách tuyệt vời để dành thời gian chất lượng bên nhau và tạo nên những kỷ niệm đẹp." }
+    ]
+  },
+  friends_q3: {
+    b1: [
+      { tag: "trả lời", text: "Tôi nghĩ một người bạn tốt nên là người biết lắng nghe và là người chúng ta có thể tin tưởng." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có một người bạn thân lớn tuổi hơn và nhiều kinh nghiệm sống hơn. Từng có lần tôi suýt chia tay bạn gái và không biết làm sao, nên tôi đã hỏi lời khuyên của anh ấy." },
+      { tag: "kết quả", text: "Anh bảo tôi bình tĩnh, lắng nghe câu chuyện và cho tôi vài lời khuyên hữu ích. Nhờ sự hỗ trợ của anh ấy, chúng tôi đã không chia tay. Vì thế tôi nghĩ anh ấy là một người bạn thật sự tốt." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi nghĩ một người bạn tốt nên biết lắng nghe và là người đáng tin cậy để bạn có thể tìm đến bất cứ khi nào gặp vấn đề." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có một người bạn thân lớn hơn vài tuổi, giàu kinh nghiệm sống và rất biết lắng nghe. Từng có lúc tôi suýt chia tay bạn gái và không biết phải làm gì, nên tôi đã tìm đến anh nhờ tư vấn như cứu cánh cuối cùng." },
+      { tag: "kết quả", text: "Anh khuyên tôi bình tĩnh lại, lắng nghe câu chuyện và cho tôi vài lời khuyên quý giá. Nhờ sự hỗ trợ của anh ấy, tôi đã xoay xở tránh được kịch bản tệ nhất." }
+    ]
+  },
+
+  // 29. YOUR NEIGHBORS
+  neighbors_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi biết một vài người hàng xóm, nhưng không thân lắm." },
+      { tag: "lý do 1", text: "Mặc dù sống khá gần nhau, tôi thường bận rộn với công việc và không dành nhiều thời gian ở nhà." },
+      { tag: "lý do 2 & hệ quả", text: "Khi về đến nhà, tôi thường thấy mệt và chỉ muốn nghỉ ngơi một chút. Vì vậy tôi hiếm khi có dịp giao lưu với hàng xóm." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi cho rằng mình biết vài người hàng xóm, nhưng không thật sự rõ lắm." },
+      { tag: "lý do 1", text: "Mặc dù nhà ở khá sát nhau, tôi thường bận làm việc và dành phần lớn thời gian ở bên ngoài." },
+      { tag: "lý do 2 & hệ quả", text: "Đến lúc tôi về tới nhà thì đã thấy mệt và chỉ muốn nghỉ ngơi. Đó là lý do tôi hiếm khi có dịp tương tác với hàng xóm." }
+    ]
+  },
+  neighbors_q2: {
+    b1: [
+      { tag: "trả lời", text: "Tôi hiếm khi nói chuyện với hàng xóm vì tôi khá bận rộn với công việc. Tuy nhiên, tôi đã giúp họ vài lần." },
+      { tag: "ví dụ", text: "Chẳng hạn, từng có lần một người hàng xóm quên mang quần áo vào nhà trước khi trời đổ mưa." },
+      { tag: "hành động", text: "Tôi đã giúp họ thu quần áo vào để đồ không bị ướt." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi hiếm có dịp nói chuyện với hàng xóm vì thường bận làm việc và dành phần lớn thời gian ở ngoài. Tuy nhiên, tôi cũng đã giúp họ vài lần." },
+      { tag: "ví dụ", text: "Chẳng hạn, từng có lần một người hàng xóm vắng nhà và quên mang đồ phơi vào trước lúc trời mưa." },
+      { tag: "hành động", text: "Tôi để ý thấy nên đã mang quần áo của họ vào trong nhà để chúng không bị ướt." }
+    ]
+  },
+  neighbors_q3: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ có mối quan hệ tốt với hàng xóm rất quan trọng vì họ có thể giúp đỡ khi ta gặp vấn đề." },
+      { tag: "ví dụ", text: "Chẳng hạn, từng có lần tôi đi vắng và quên mang quần áo vào nhà. Trời bất ngờ đổ mưa, nhưng may mắn là một người hàng xóm đã giúp tôi thu quần áo vào để không bị ướt." },
+      { tag: "cảm xúc", text: "Tôi cảm thấy thật sự biết ơn sự giúp đỡ của họ." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Có chứ, chắc chắn rồi. Tôi nghĩ duy trì mối quan hệ tốt với hàng xóm thật sự rất quan trọng vì họ có thể giúp chúng ta bất cứ khi nào gặp sự cố." },
+      { tag: "ví dụ", text: "Chẳng hạn, từng có lần tôi vắng nhà và quên mang đồ phơi vào. Trời bất chợt đổ mưa, nhưng may mắn thay, một người hàng xóm đã để ý thấy và mang quần áo của tôi vào trong để khỏi bị ướt." },
+      { tag: "cảm xúc", text: "Tôi cảm thấy vô cùng biết ơn nghĩa cử tử tế nhỏ bé đó." }
+    ]
+  },
+
+  // 30. YOUR NEIGHBORHOOD
+  neighborhood_q1: {
+    b1: [
+      { tag: "tổng quan & hàng xóm", text: "Khu phố tôi khá an toàn và tiện lợi. Hầu hết hàng xóm đều thân thiện và hay giúp đỡ." },
+      { tag: "tiện ích", text: "Gần nhà tôi cũng có nhiều cửa hàng tiện lợi, nhà hàng, phòng gym và công viên." },
+      { tag: "lợi ích & chốt", text: "Vì vậy, tôi có thể dễ dàng mua đồ ăn, tập thể dục hay đi bộ mà không cần đi xa. Tôi nghĩ đây là một nơi rất tốt để sống." }
+    ],
+    b2: [
+      { tag: "tổng quan & hàng xóm", text: "Theo tôi thì khu phố mình khá an toàn và tiện lợi. Phần lớn hàng xóm thân thiện và hay hỗ trợ, điều đó khiến tôi cảm thấy thoải mái và yên tâm." },
+      { tag: "tiện ích", text: "Một điều nữa tôi thích là có rất nhiều tiện ích hữu dụng trong tầm đi bộ như cửa hàng tiện lợi, quán ăn và công viên công cộng." },
+      { tag: "lợi ích & chốt", text: "Điều này giúp cuộc sống hằng ngày của tôi dễ dàng hơn nhiều vì có thể mua thực phẩm, ghé ăn nhanh hay đi dạo mà không phải đi xa. Tôi thấy đây là một nơi đáng sống." }
+    ]
+  },
+  neighborhood_q2: {
+    b1: [
+      { tag: "điểm thích nhất", text: "Điều tôi thích nhất ở khu phố mình là có nhiều tiện ích hữu dụng gần nhà như cửa hàng tiện lợi, nhà hàng, phòng gym và công viên." },
+      { tag: "lợi ích", text: "Tôi có thể dễ dàng mua đồ ăn, tập thể dục hay đi bộ mà không cần đi xa." },
+      { tag: "liên hệ bản thân", text: "Điều này thật sự rất tiện cho tôi vì tôi khá bận rộn với công việc." }
+    ],
+    b2: [
+      { tag: "điểm thích nhất", text: "Điều tôi thích nhất về khu phố mình là có rất nhiều tiện ích hữu dụng trong khoảng cách đi bộ như cửa hàng tiện lợi, nhà hàng, phòng gym và công viên công cộng." },
+      { tag: "lợi ích", text: "Điều này giúp sinh hoạt hằng ngày của tôi nhẹ nhàng hơn nhiều vì có thể dễ dàng mua thực phẩm, ăn nhanh, tập gym hay đi dạo mà không cần đi xa." },
+      { tag: "liên hệ bản thân", text: "Tôi thấy khía cạnh này cực kỳ tiện lợi vì tôi thường khá bận rộn với công việc." }
+    ]
+  },
+  neighborhood_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Khu phố tôi đã trở nên hiện đại hơn trong những năm gần đây." },
+      { tag: "quá khứ vs hiện tại", text: "Trước đây có nhiều cây xanh và ít tòa nhà cao tầng hơn. Tuy nhiên, nay đã có nhiều cửa hàng, trung tâm thương mại, khách sạn và nhà hàng." },
+      { tag: "2 mặt", text: "Khu vực trở nên nhộn nhịp và tiện lợi hơn, nhưng cũng có nhiều xe cộ hơn, đặc biệt là vào giờ cao điểm." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Khu phố tôi đã trở nên hiện đại hơn nhiều trong suốt vài năm qua." },
+      { tag: "quá khứ", text: "Trước đây có nhiều mảng xanh và ít tòa nhà cao tầng hơn, nên khu vực yên tĩnh hơn nhiều." },
+      { tag: "hiện tại & nhược điểm", text: "Tuy nhiên, nay có rất nhiều tiện ích như cửa hàng tiện lợi, trung tâm thương mại, khách sạn và nhà hàng, khiến nơi đây sôi động và tiện lợi hơn. Nhược điểm duy nhất là giao thông đông đúc hơn hẳn, nhất là vào giờ cao điểm." }
+    ]
+  },
+
+  // 31. PARTIES
+  parties_q1: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Không hẳn vậy. Tôi thường không thích đi tiệc vì tôi không thích những nơi đông đúc. Bị vây quanh bởi quá nhiều người khiến tôi thấy mệt mỏi và không thoải mái." },
+      { tag: "ngoại lệ", text: "Tuy nhiên, nếu không có quá nhiều người và phần lớn là bạn bè tôi, tôi lại thật sự thích dành thời gian bên họ." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Không hẳn vậy. Đa phần tôi không thích đi tiệc vì tôi không phải người mê những nơi đông đúc. Thật lòng mà nói, ở giữa quá nhiều người thường khiến tôi cảm thấy kiệt sức về tinh thần." },
+      { tag: "ngoại lệ & cảm nhận", text: "Tuy nhiên, nếu đó là một buổi tụ tập nhỏ và hầu hết mọi người đều là bạn mình thì tôi thật sự thích dành thời gian cùng họ. Tôi thấy thoải mái và tự nhiên hơn nhiều khi ở cạnh những người mình quen thân." }
+    ]
+  },
+  parties_q2: {
+    b1: [
+      { tag: "bối cảnh", text: "Bữa tiệc gần nhất tôi đi là tiệc sinh nhật bạn thân vào tuần trước. Cậu ấy tổ chức tại nhà cùng vài người bạn thân." },
+      { tag: "hoạt động", text: "Chúng tôi hát bài Chúc mừng sinh nhật, thưởng thức vài món ăn ngon, trò chuyện và chơi vài trò chơi cùng nhau." },
+      { tag: "cảm nhận", text: "Chúng tôi đã có một khoảng thời gian thật sự tuyệt vời." }
+    ],
+    b2: [
+      { tag: "bối cảnh", text: "Bữa tiệc gần nhất tôi tham dự là tiệc sinh nhật của một người bạn thân tuần trước. Buổi tiệc được tổ chức tại nhà cậu ấy cùng một nhóm bạn thân nhỏ." },
+      { tag: "không khí & hoạt động", text: "Bữa tiệc cực kỳ vui. Chúng tôi hát chúc mừng sinh nhật, thưởng thức đồ ăn ngon, tán gẫu và chơi vài trò chơi cùng nhau." },
+      { tag: "cảm nhận", text: "Đó thật sự là một trải nghiệm tuyệt vời." }
+    ]
+  },
+  parties_q3: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Tôi thích các buổi tụ tập nhỏ hơn vì tôi không thích những nơi đông đúc. Bị vây quanh bởi quá nhiều người khiến tôi mệt mỏi và không thoải mái." },
+      { tag: "mặt tích cực", text: "Tuy nhiên, tôi rất thích tụ tập nhỏ với bạn thân vì tôi cảm thấy thoải mái hơn nhiều bên những người mình quen rõ." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Tôi chắc chắn thích các buổi tụ tập nhỏ hơn vì tôi không thích chỗ đông đúc. Ở giữa quá nhiều người thường khiến tôi thấy kiệt sức tinh thần." },
+      { tag: "đối chiếu", text: "Mặt khác, tôi rất thích tụ tập nhỏ cùng vòng bạn bè của mình vì tôi cảm thấy thoải mái và nhẹ nhõm hơn nhiều khi ở bên những người mình quen thân." }
+    ]
+  },
+
+  // 32. TEAMWORK
+  teamwork_q1: {
+    b1: [
+      { tag: "trả lời & làm một mình", text: "Tôi nghĩ còn tùy vào việc tôi đang làm. Tôi thường thích làm một mình vì có thể làm theo cách riêng và theo nhịp độ của mình." },
+      { tag: "làm nhóm", text: "Tuy nhiên, nếu có một dự án lớn thì tôi nghĩ làm việc nhóm sẽ tốt hơn. Chúng tôi có thể chia dự án thành các việc nhỏ và mỗi thành viên phụ trách một việc." },
+      { tag: "lợi ích", text: "Làm như vậy chúng tôi có thể hoàn thành dự án nhanh hơn." }
+    ],
+    b2: [
+      { tag: "trả lời & làm một mình", text: "Theo tôi thì còn tùy vào việc tôi đang làm. Đa phần tôi thích làm một mình vì có thể làm theo cách riêng và đúng nhịp độ của mình mà không bị ai quấy rầy." },
+      { tag: "làm nhóm", text: "Tuy nhiên, nếu đang làm một dự án lớn thì làm việc nhóm sẽ hiệu quả hơn, vì chúng tôi có thể chia nhỏ dự án thành các đầu việc vừa sức hơn và phân công cho từng thành viên." },
+      { tag: "lợi ích", text: "Bằng cách đó, chúng tôi giảm bớt khối lượng công việc cho mỗi người và hoàn thành dự án hiệu quả hơn." }
+    ]
+  },
+  teamwork_q2: {
+    b1: [
+      { tag: "vấn đề 1", text: "Tôi nghĩ vấn đề phổ biến nhất là mọi người có những ý kiến và cách làm khác nhau. Kết quả là họ khó đồng ý với nhau." },
+      { tag: "vấn đề 2", text: "Một vấn đề nữa là vài thành viên không nghiêm túc với trách nhiệm của mình, nên người khác phải làm thay phần việc cho họ." },
+      { tag: "hệ quả", text: "Điều này có thể khiến các thành viên khác bực bội và làm giảm năng suất của nhóm." }
+    ],
+    b2: [
+      { tag: "vấn đề 1", text: "Tôi nghĩ vấn đề phổ biến nhất là mọi người thường có quan điểm và cách làm khác nhau, dẫn đến rất khó đạt được sự thống nhất." },
+      { tag: "vấn đề 2", text: "Một vấn đề khác là vài thành viên không nghiêm túc với trách nhiệm của họ, nên người khác rốt cuộc phải làm thay phần việc của họ." },
+      { tag: "hệ quả", text: "Điều này có thể khiến những người làm việc chăm chỉ cảm thấy ức chế và ảnh hưởng tiêu cực đến hiệu suất chung của cả nhóm." }
+    ]
+  },
+  teamwork_q3: {
+    b1: [
+      { tag: "trả lời", text: "Tôi nghĩ một thành viên nhóm tốt nên có trách nhiệm và sẵn sàng lắng nghe người khác." },
+      { tag: "phẩm chất 1", text: "Họ nên hoàn thành nhiệm vụ đúng hạn để các thành viên khác không phải làm thay phần việc của họ." },
+      { tag: "phẩm chất 2", text: "Bên cạnh đó, họ nên lắng nghe và tôn trọng ý kiến của người khác vì điều này giúp cả nhóm phối hợp ăn ý cùng nhau." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Theo ý kiến của tôi, một thành viên nhóm tốt nên có trách nhiệm và sẵn lòng lắng nghe ý kiến của người khác." },
+      { tag: "phẩm chất 1", text: "Thứ nhất, họ nên nghiêm túc với trách nhiệm của mình và hoàn thành đúng hạn các việc được giao để đồng đội không phải gánh thay." },
+      { tag: "phẩm chất 2", text: "Bên cạnh đó, họ nên tôn trọng những cách làm khác nhau thay vì lúc nào cũng muốn làm theo ý riêng của mình." }
     ]
   }
 };
@@ -16477,7 +19073,7 @@ window.PART1_LEVEL_PITFALLS = {
     b2: [
       "Phát âm: Dễ đọc sai 'often' (/ˈɔːfn/), 'takeaway' (/ˈteɪkəweɪ/), 'prepare' (/prɪˈper/), 'home-cooked' (/ˌhoʊm kʊkt/ — đuôi /t/) và 'whenever' (/wenˈevər/).",
       "Ngữ pháp: Dùng 'some' trước danh từ không đếm được 'takeaway food' ('buy some takeaway food') và 'much' trước 'time' ('don't have much time to prepare home-cooked meals').",
-      "Ngữ pháp: Giữ Hiện tại đơn sau 'whenever' ('whenever I have free time, I try to cook at home') và dùng 'Most of the time,' làm trạng ngữ mở đầu tự nhiên."
+      "Ngữ pháp: Giữ Hiện tại đơn sau 'whenever' ('whenever I have free time, I try to cook at home') và dùng 'For the most part,' làm trạng ngữ mở đầu tự nhiên."
     ]
   },
   cooking_q2: {
@@ -16768,6 +19364,196 @@ window.PART1_LEVEL_PITFALLS = {
       "Phát âm: Dễ đọc sai 'ahead' (/əˈhed/), 'ourselves' (/ˌaʊərˈselvz/), 'exactly' (/ɪɡˈzæktli/), 'manageable' (/ˈmænɪdʒəbl/) và 'overwhelmed' (/ˌoʊvərˈwelmd/).",
       "Ngữ pháp: Dùng đại từ phản thân số nhiều 'ourselves' khớp chủ ngữ 'we' ('the goals we've set for ourselves') và giữ trật tự trần thuật trong 'know exactly what we need to do'.",
       "Ngữ pháp: Dùng cụm động từ 'break our goal down into smaller, more manageable steps' và V-ing sau 'without' ('without feeling overwhelmed or burned out')."
+    ]
+  },
+
+  // 28. YOUR FRIENDS
+  friends_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'quality' (/ˈkwɑːləti/), 'quantity' (/ˈkwɑːntəti/), 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết) và 'thoughts' (/θɔːts/ — âm /θ/).",
+      "Ngữ pháp: Dùng cấu trúc 'It takes + O + thời gian + to V' ('It takes me quite a long time to trust someone') và V-ing sau 'feel comfortable' ('feel comfortable sharing').",
+      "Ngữ pháp: Dùng 'much' trước danh từ không đếm được 'time' ('don't have much time to meet new people') và giữ giới từ 'to' trong 'when it comes to friendship'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'circle' (/ˈsɜːrkl/), 'socialise' (/ˈsoʊʃəlaɪz/), 'existing' (/ɪɡˈzɪstɪŋ/ — nhấn âm 2) và 'expanding' (/ɪkˈspændɪŋ/).",
+      "Ngữ pháp: Dùng V-ing sau 'feel comfortable', 'focus on' và 'rather than' ('feel comfortable opening up', 'focus on maintaining my existing friendships rather than expanding my social circle').",
+      "Ngữ pháp: Dùng 'tend to + V nguyên mẫu' ('tend to value', 'tend to focus on') và không thêm '-s' vào 'much time'."
+    ]
+  },
+  friends_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'tourist' (/ˈtʊrɪst/), 'photos' (/ˈfoʊtoʊz/), 'famous' (/ˈfeɪməs/) và 'quality' (/ˈkwɑːləti/).",
+      "Ngữ pháp: Dùng Hiện tại hoàn thành 'We've been to' để nói đã từng ghé thăm những nơi nào (tránh dùng 'We've gone to') và giữ 'once a year' có mạo từ 'a'.",
+      "Ngữ pháp: Dùng 'a great way to + V nguyên mẫu' ('a great way to spend quality time together') và giữ 3 động từ song song ('take photos, try local food and visit famous places')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'several' (/ˈsevrəl/), 'destinations' (/ˌdestɪˈneɪʃnz/ — nhấn âm 3), 'attractions' (/əˈtrækʃnz/ — nhấn âm 2) và 'memories' (/ˈmeməriz/).",
+      "Ngữ pháp: Dùng Hiện tại hoàn thành với 'So far,' ('So far, we've been to several popular tourist destinations') và Hiện tại đơn sau 'Whenever'.",
+      "Ngữ pháp: Dùng V-ing song song sau 'enjoy' và 'such as' ('enjoy doing..., such as taking photos, trying local food and visiting famous tourist attractions')."
+    ]
+  },
+  friends_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'listener' (/ˈlɪsnər/ — âm 't' câm), 'experience' (/ɪkˈspɪriəns/), 'advice' (/ədˈvaɪs/ — âm cuối /s/) và 'calm' (/kɑːm/ — âm 'l' câm).",
+      "Ngữ pháp: 'advice' là danh từ không đếm được nên dùng 'some useful advice' (không nói 'an advice' hay 'advices'); dùng 'tell + O + to V' ('told me to calm down').",
+      "Ngữ pháp: Giữ Quá khứ đơn đồng nhất xuyên suốt câu chuyện ví dụ ('was', 'broke up', 'didn't know', 'asked', 'told', 'listened', 'gave', 'didn't break up')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'reliable' (/rɪˈlaɪəbl/ — nhấn âm 2), 'listener' (/ˈlɪsnər/), 'resort' (/rɪˈzɔːrt/), 'valuable' (/ˈvæljuəbl/) và 'scenario' (/səˈnerioʊ/).",
+      "Ngữ pháp: Đặt tính từ SAU đại từ bất định 'someone' ('someone reliable who you can turn to', tránh 'reliable someone') và dùng 'turn to + người + for advice'.",
+      "Ngữ pháp: Dùng 'manage to + V nguyên mẫu' ('managed to avoid the worst-case scenario') và giữ 'some valuable advice' không đếm được."
+    ]
+  },
+
+  // 29. YOUR NEIGHBORS
+  neighbors_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'neighbours' (/ˈneɪbərz/ — âm 'gh' câm), 'although' (/ɔːlˈðoʊ/), 'rarely' (/ˈrerli/) và 'interact' (/ˌɪntərˈækt/ — nhấn âm 3).",
+      "Ngữ pháp: Sau 'Although' KHÔNG thêm 'but' trong cùng câu ('Although we live quite close to each other, I'm usually busy...').",
+      "Ngữ pháp: Không dùng giới từ 'to' trước 'home' ('When I get home', tránh 'get to home') và nhớ giới từ 'with' sau 'interact' ('interact with my neighbours')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'neighbours' (/ˈneɪbərz/), 'although' (/ɔːlˈðoʊ/), 'rarely' (/ˈrerli/) và 'interact' (/ˌɪntərˈækt/).",
+      "Ngữ pháp: Dùng Hiện tại đơn sau 'By the time' cho thói quen hằng ngày ('By the time I get home, I often feel tired') và giữ cụm 'away from home'.",
+      "Ngữ pháp: Không thêm 'but' sau 'Although', giữ 'spend most of my time' không có 'to' và nhớ giới từ 'with' trong 'interact with my neighbours'."
+    ]
+  },
+  neighbors_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'rarely' (/ˈrerli/), 'neighbours' (/ˈneɪbərz/), 'clothes' (/kloʊðz/ — 1 âm tiết) và 'wouldn't' (/ˈwʊdnt/).",
+      "Ngữ pháp: Dùng 'forgot to + V nguyên mẫu' cho việc quên chưa làm ('forgot to bring their clothes inside') và Hiện tại hoàn thành cho số lần ('I've helped them a few times').",
+      "Ngữ pháp: Dùng 'wouldn't' khớp thì quá khứ sau 'so' ('so they wouldn't get wet', tránh 'won't get wet')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'laundry' (/ˈlɔːndri/), 'noticed' (/ˈnoʊtɪst/ — đuôi /t/), 'brought' (/brɔːt/) và 'clothes' (/kloʊðz/).",
+      "Ngữ pháp: 'laundry' là danh từ không đếm được ('bring their laundry inside', không thêm '-s') và quá khứ của 'bring' là 'brought' (không nói 'bringed').",
+      "Ngữ pháp: Giữ Quá khứ đơn đồng nhất trong câu chuyện ('was', 'forgot', 'started', 'noticed', 'brought', 'wouldn't get wet')."
+    ]
+  },
+  neighbors_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'relationships' (/rɪˈleɪʃnʃɪps/), 'suddenly' (/ˈsʌdnli/), 'clothes' (/kloʊðz/) và 'grateful' (/ˈɡreɪtfl/).",
+      "Ngữ pháp: Dùng giới từ 'with' sau 'relationships' ('good relationships with our neighbours') và giới từ 'for' sau 'grateful' ('grateful for their help').",
+      "Ngữ pháp: Dùng V nguyên mẫu sau 'helped me' ('helped me bring my clothes in') và 'wouldn't' khớp thì quá khứ ('so they wouldn't get wet')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'maintain' (/meɪnˈteɪn/ — nhấn âm 2), 'laundry' (/ˈlɔːndri/), 'fortunately' (/ˈfɔːrtʃənətli/), 'grateful' (/ˈɡreɪtfl/) và 'kindness' (/ˈkaɪndnəs/).",
+      "Ngữ pháp: Chia quá khứ bất quy tắc 'brought' (của 'bring'), giữ số nhiều sau 'one of my' ('one of my neighbours') và không đếm được cho 'laundry'.",
+      "Ngữ pháp: Nhớ giới từ 'for' sau 'grateful' ('grateful for that small act of kindness') và Hiện tại đơn sau 'whenever'."
+    ]
+  },
+
+  // 30. YOUR NEIGHBORHOOD
+  neighborhood_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'neighbourhood' (/ˈneɪbərhʊd/), 'convenient' (/kənˈviːniənt/ — nhấn âm 2), 'restaurants' (/ˈrestrɑːnts/ — 2–3 âm tiết) và 'exercise' (/ˈeksərsaɪz/).",
+      "Ngữ pháp: Dùng V-ing sau giới từ 'without' ('without travelling far', tránh 'without travel') và chia 'there are' trước danh từ số nhiều ('There are also many convenience stores...').",
+      "Ngữ pháp: Giữ 3 động từ nguyên mẫu song song sau 'can easily' ('buy food, exercise or go for a walk')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'supportive' (/səˈpɔːrtɪv/ — nhấn âm 2), 'amenities' (/əˈmenətiz/ — nhấn âm 2), 'groceries' (/ˈɡroʊsəriz/) và 'ease' (/iːz/ — âm /z/).",
+      "Ngữ pháp: Dùng mệnh đề quan hệ không xác định ', which makes me feel comfortable and at ease' (chia 'makes' số ít) và nhớ giới từ 'within' trong 'within walking distance'.",
+      "Ngữ pháp: Dùng 'Another thing I like is that + mệnh đề' và V-ing sau 'without' ('without travelling far')."
+    ]
+  },
+  neighborhood_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'facilities' (/fəˈsɪlətiz/ — nhấn âm 2), 'convenience' (/kənˈviːniəns/), 'restaurants' (/ˈrestrɑːnts/) và 'convenient' (/kənˈviːniənt/).",
+      "Ngữ pháp: Câu chẻ 'What I like most about my neighbourhood is that...' luôn chia động từ số ít 'is' và theo sau là mệnh đề đầy đủ ('that there are...').",
+      "Ngữ pháp: Dùng V-ing sau 'without' ('without travelling far') và nhớ giới từ 'for' trong 'really convenient for me'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'amenities' (/əˈmenətiz/), 'groceries' (/ˈɡroʊsəriz/), 'aspect' (/ˈæspekt/ — nhấn âm 1) và 'convenient' (/kənˈviːniənt/).",
+      "Ngữ pháp: Giữ câu chẻ số ít 'What I like most about my neighbourhood is that...' và dùng cụm động từ 'work out' (tập gym) song song sau 'can easily'.",
+      "Ngữ pháp: Dùng cấu trúc 'find + O + adj' ('I find this aspect really convenient') và 'within walking distance'."
+    ]
+  },
+  neighborhood_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'modern' (/ˈmɑːdərn/), 'busier' (/ˈbɪziər/), 'convenient' (/kənˈviːniənt/), 'traffic' (/ˈtræfɪk/) và 'hour' (/ˈaʊər/ — âm 'h' câm).",
+      "Ngữ pháp: Dùng Hiện tại hoàn thành với 'in recent years' ('has become more modern') và phân biệt 'fewer' (cho 'tall buildings' đếm được) với 'more' (cho 'traffic' không đếm được).",
+      "Ngữ pháp: Dùng 'there is' cho danh từ không đếm được 'traffic' ('there is also more traffic', tránh 'there are more traffic')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'high-rise' (/ˈhaɪ raɪz/), 'quieter' (/ˈkwaɪətər/), 'amenities' (/əˈmenətiz/), 'livelier' (/ˈlaɪvliər/) và 'downside' (/ˈdaʊnsaɪd/).",
+      "Ngữ pháp: Dùng Hiện tại hoàn thành với 'over the last few years' ('has become much more modern', 'traffic has become much heavier') và 'fewer' trước 'high-rise buildings'.",
+      "Ngữ pháp: Dùng cấu trúc 'The only downside is that + mệnh đề' và so sánh hơn đúng của tính từ hai âm tiết kết thúc bằng '-y' ('livelier', 'heavier')."
+    ]
+  },
+
+  // 31. PARTIES
+  parties_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'crowded' (/ˈkraʊdɪd/ — đuôi /ɪd/), 'surrounded' (/səˈraʊndɪd/), 'uncomfortable' (/ʌnˈkʌmftəbl/) và 'actually' (/ˈæktʃuəli/).",
+      "Ngữ pháp: Dùng bị động V-ing làm chủ ngữ số ít ('Being surrounded by too many people makes me feel...', tránh 'Surrounding by') và dùng V-ing sau 'enjoy'.",
+      "Ngữ pháp: Dùng 'there aren't too many people' (số nhiều) và 'makes me feel + tính từ' ('tired and uncomfortable')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'crowded' (/ˈkraʊdɪd/), 'honestly' (/ˈɑːnɪstli/ — âm 'h' câm), 'mentally' (/ˈmentəli/), 'exhausted' (/ɪɡˈzɔːstɪd/) và 'gathering' (/ˈɡæðərɪŋ/).",
+      "Ngữ pháp: Dùng 'For the most part,' để nói 'đa phần' thay cho 'Most of the time,' và chia động từ số ít sau chủ ngữ V-ing ('Being surrounded ... tends to make me feel...').",
+      "Ngữ pháp: Dùng 'not a big fan of + N/V-ing', giới từ 'at' trong 'at ease' và mệnh đề quan hệ rút gọn 'people I know well'."
+    ]
+  },
+  parties_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'celebrated' (/ˈselɪbreɪtɪd/ — đuôi /ɪd/), 'sang' (/sæŋ/), 'delicious' (/dɪˈlɪʃəs/) và 'talked' (/tɔːkt/ — đuôi /t/).",
+      "Ngữ pháp: Chú ý Quá khứ đơn bất quy tắc 'sang' (của 'sing') và 'went' (của 'go'); giữ toàn bộ chuỗi động từ ở Quá khứ đơn ('celebrated', 'sang', 'enjoyed', 'talked', 'played', 'had').",
+      "Ngữ pháp: Không dùng từ 'like' khi miêu tả ('was my close friend's birthday party') và nhớ sở hữu cách 'friend's'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'held' (/held/), 'circle' (/ˈsɜːrkl/), 'blast' (/blæst/), 'chatted' (/ˈtʃætɪd/ — đuôi /ɪd/) và 'experience' (/ɪkˈspɪriəns/).",
+      "Ngữ pháp: Dùng bị động quá khứ 'It was held at his house' (phân từ 2 của 'hold' là 'held') và thành ngữ tự nhiên 'The party was a blast'.",
+      "Ngữ pháp: Nhớ giới từ 'with' trong 'chatted with each other' và giữ Quá khứ đơn nhất quán suốt câu chuyện."
+    ]
+  },
+  parties_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'gatherings' (/ˈɡæðərɪŋz/), 'crowded' (/ˈkraʊdɪd/), 'surrounded' (/səˈraʊndɪd/) và 'comfortable' (/ˈkʌmftəbl/ — 3 âm tiết).",
+      "Ngữ pháp: Không thêm 'to' sau 'prefer' khi đi trực tiếp với danh từ ('I prefer small gatherings') và chia 'makes' số ít cho chủ ngữ V-ing ('Being surrounded... makes me feel...').",
+      "Ngữ pháp: Dùng 'much more + tính từ dài' để nhấn mạnh so sánh hơn ('much more comfortable around people I know well')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'gatherings' (/ˈɡæðərɪŋz/), 'mentally' (/ˈmentəli/), 'exhausted' (/ɪɡˈzɔːstɪd/) và 'circle' (/ˈsɜːrkl/).",
+      "Ngữ pháp: Chia động từ số ít 'tends' cho chủ ngữ V-ing ('Being surrounded by too many people tends to make me feel mentally exhausted').",
+      "Ngữ pháp: Đặt dấu phẩy sau 'On the other hand,' và giữ đúng cụm 'comfortable and at ease around people I know well'."
+    ]
+  },
+
+  // 32. TEAMWORK
+  teamwork_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'depends' (/dɪˈpendz/), 'pace' (/peɪs/ — âm cuối /s/), 'divide' (/dɪˈvaɪd/) và 'responsible' (/rɪˈspɑːnsəbl/).",
+      "Ngữ pháp: Chia động từ số ít 'It depends on what I'm doing' (không quên '-s' và giới từ 'on') và dùng V-ing sau 'prefer' ('prefer working alone').",
+      "Ngữ pháp: Dùng giới từ 'for' sau 'responsible' ('responsible for one task') và trạng từ 'more quickly' bổ nghĩa cho động từ 'finish'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'disturbed' (/dɪˈstɜːrbd/ — đuôi /d/), 'effective' (/ɪˈfektɪv/), 'manageable' (/ˈmænɪdʒəbl/), 'assign' (/əˈsaɪn/ — âm 'g' câm) và 'efficiently' (/ɪˈfɪʃntli/).",
+      "Ngữ pháp: Dùng bị động V-ing sau giới từ 'without' ('without being disturbed by anyone') và tách tân ngữ trong 'break the project down into smaller, more manageable tasks'.",
+      "Ngữ pháp: Nhớ giới từ 'to' sau 'assign' ('assign each task to a different team member') và dùng trạng từ 'more efficiently' sau 'complete'."
+    ]
+  },
+  teamwork_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'opinions' (/əˈpɪnjənz/), 'responsibilities' (/rɪˌspɑːnsəˈbɪlətiz/), 'seriously' (/ˈsɪriəsli/), 'frustrated' (/ˈfrʌstreɪtɪd/) và 'productivity' (/ˌproʊdʌkˈtɪvəti/).",
+      "Ngữ pháp: Dùng tính từ đuôi '-ed' cho cảm xúc người ('make other members feel frustrated', tránh 'frustrating') và dùng trạng từ 'seriously' trong 'take their responsibilities seriously'.",
+      "Ngữ pháp: Dùng 'it's difficult for + O + to V' ('it's difficult for them to agree with each other') và nhớ giới từ 'with' sau 'agree'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'agreement' (/əˈɡriːmənt/), 'responsibilities' (/rɪˌspɑːnsəˈbɪlətiz/), 'frustrated' (/ˈfrʌstreɪtɪd/) và 'efficiency' (/ɪˈfɪʃnsi/).",
+      "Ngữ pháp: Dùng V-ing sau 'end up' ('others end up having to do their share of the work for them', tránh 'end up to have').",
+      "Ngữ pháp: Phân biệt động từ 'affect' ('negatively affect the overall efficiency', không dùng 'effect') và dùng 'those who + V số nhiều' ('those who work hard')."
+    ]
+  },
+  teamwork_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'responsible' (/rɪˈspɑːnsəbl/), 'willing' (/ˈwɪlɪŋ/), 'complete' (/kəmˈpliːt/ — nhấn âm 2) và 'opinions' (/əˈpɪnjənz/).",
+      "Ngữ pháp: Dùng 'willing to + V nguyên mẫu' và nhớ giới từ 'to' sau 'listen' ('willing to listen to others', 'listen to and respect other people's opinions').",
+      "Ngữ pháp: Dùng 'so that + mệnh đề' chỉ mục đích ('so that other members don't have to do their work for them') và V nguyên mẫu sau 'helps + O'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'opinion' (/əˈpɪnjən/), 'responsibilities' (/rɪˌspɑːnsəˈbɪlətiz/), 'assigned' (/əˈsaɪnd/ — âm 'g' câm) và 'respect' (/rɪˈspekt/).",
+      "Ngữ pháp: Dùng V-ing sau 'end up' ('don't end up having to do their work for them') và sau 'instead of' ('instead of always wanting to do things their own way').",
+      "Ngữ pháp: Dùng phân từ 2 làm tính từ trước danh từ ('assigned tasks' — nhiệm vụ được giao) và giữ sở hữu cách 'other people's opinions'."
     ]
   }
 };

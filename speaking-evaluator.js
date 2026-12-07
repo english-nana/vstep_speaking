@@ -80,6 +80,11 @@
     "positively", "negative", "negatively", "thoughts", "exhausted", "ease",
     "childhood", "sentimental", "value", "remind", "reminds", "shaping", "ahead", "cancel",
     "disappointed", "disappointing", "shower", "accomplish", "divide", "complete",
+    "circle", "quantity", "friendship", "friendships", "socialise", "socialize", "existing", "expanding",
+    "reliable", "interact", "laundry", "noticed", "brought", "kindness", "supportive", "amenities",
+    "aspect", "modern", "high-rise", "quieter", "livelier", "rush", "gathering", "gatherings",
+    "mentally", "birthday", "held", "blast", "chatted", "disturbed", "assign", "assigned",
+    "efficiently", "agreement", "share", "frustrated", "overall", "efficiency", "willing", "firstly",
     "tiktok", "youtube", "facebook", "creative", "funny", "catchy", "interrupt", "electronic", "purchase", "headphones", "features", "regret",
     "achievement", "achievements", "achieve", "achieved", "goal", "goals", "success", "successful",
     "pass", "passed", "passing", "exam", "exams", "university", "college", "school",
@@ -149,8 +154,8 @@
     "all in all", "to sum up", "ultimately", "generally speaking",
     "apart from that", "to some extent", "not only that", "another reason is that",
     "that way", "another thing i like is that", "one reason is that", "besides",
-    "most of the time", "more importantly", "besides that", "eventually", "as for",
-    "fortunately", "in fact"
+    "most of the time", "for the most part", "more importantly", "besides that", "eventually", "as for",
+    "fortunately", "in fact", "firstly"
   ];
   const GENERAL_HIGHER_LEXIS = [
     "in the long run", "from my perspective", "as far as i'm concerned",
@@ -193,7 +198,9 @@
     "english", "language", "education", "schools", "stressed", "luckily", "learned", "already", "millions", "compete",
     "earlier", "mentioned", "lessons", "practice", "smaller", "thinking", "haven't", "besides", "however", "definitely",
     "especially", "receive", "achieve", "achieved", "negative", "thoughts", "pressure", "national", "entrance", "challenges",
-    "organise", "contests", "talents"
+    "organise", "contests", "talents",
+    "restaurants", "helpful", "exercise", "neighbours", "neighbourhood", "therefore", "started", "raining",
+    "wouldn't", "suddenly", "members", "people's", "opinions", "complete", "respect"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -290,6 +297,17 @@
     "break each major goal down into", "break our goal down into", "without feeling overwhelmed",
     "a sudden shower", "get caught in the rain", "get completely soaked", "found it quite disappointing",
     "looking forward to",
+    "for the most part", "a small circle of close friends", "build trust", "opening up to someone", "socialise",
+    "maintaining my existing friendships", "expanding my social circle", "popular tourist destinations",
+    "famous tourist attractions", "someone reliable", "spend most of my time away from home", "by the time",
+    "bring their laundry inside", "bring my laundry inside", "maintain good relationships", "small act of kindness",
+    "friendly and supportive", "comfortable and at ease", "plenty of useful amenities", "within walking distance",
+    "grab something to eat", "find this aspect really convenient", "high-rise buildings",
+    "the only downside is that", "traffic has become much heavier", "not a big fan of", "mentally exhausted",
+    "a small gathering", "was held at", "was a blast", "circle of friends", "without being disturbed",
+    "break the project down into", "manageable tasks", "assign each task to", "reduce the workload",
+    "more efficiently", "reach an agreement", "end up having to", "their share of the work",
+    "the overall efficiency", "assigned tasks",
     "proudest achievement", "over the moon", "deeply relieved", "relieved",
     "owe it to", "step by step", "encouragement", "tight deadlines",
     "good academic results", "hard work and effort", "finally paid off", "bachelor's degree",
@@ -1386,6 +1404,7 @@
     const allB2Lexis = Array.from(new Set([...b2SampleHits, ...b2LexisHits]));
 
     const usedDiscourse = B2_DISCOURSE_MARKERS.filter(m => {
+      if (m === "well") return /(?:^|[.!?]\s+)well\b/i.test(lower);
       const targetText = m === "i usually go for" ? lowerForGoForIdiom : lower;
       return hasWholeWordOrPhrase(targetText, m);
     });
@@ -1422,8 +1441,8 @@
     const hasAdvancedGrammar =
       /\b(would|could|might)\s+(?:be|have|help|allow|enable|make|prefer|choose|rather|say|love|enjoy)\b/i.test(lower) ||
       /\b(?:have|has|had|i've|we've|they've|he's|she's|haven't|hasn't|hadn't|i'd)\s+(?:(?:finally|always|already|never|really|gradually|ever|now)\s+)?(?:been|done|made|seen|tried|learned|learnt|worked|helped|changed|improved|visited|experienced|achieved|grown|become|gained|built|completed|graduated|paid|supported|faced|set|accomplished|had)\b/i.test(lower) ||
-      /\b(?:is|are|was|were)\s+(?:related|used|designed|connected|based|linked|interested|impressed|endangered)\s*(?:to|for|in|on|with|by)?\b/i.test(lower) ||
-      /\bsuch\s+an?\s+[a-z]+\s+[a-z]+\b|\bhave\s+a\s+habit\s+of\s+[a-z]+ing\b|\bby\s+[a-z]+ing\b|\bavoid\s+[a-z]+ing\b|\bit\s+(?:wasn't|was\s+not)\s+until\b|\baware\s+of\b|\bhave\s+my\s+[a-z]+\s+[a-z]+ed\b/i.test(lower) ||
+      /\b(?:is|are|was|were)\s+(?:related|used|designed|connected|based|linked|interested|impressed|endangered|held)\s*(?:to|for|in|on|with|by|at)?\b/i.test(lower) ||
+      /\bsuch\s+an?\s+[a-z]+\s+[a-z]+\b|\bhave\s+a\s+habit\s+of\s+[a-z]+ing\b|\bby\s+[a-z]+ing\b|\bavoid\s+[a-z]+ing\b|\bit\s+(?:wasn't|was\s+not)\s+until\b|\baware\s+of\b|\bhave\s+my\s+[a-z]+\s+[a-z]+ed\b|\bwhat\s+i\s+(?:really\s+)?like(?:\s+most)?\s+about\b/i.test(lower) ||
       /\bnot\s+only\b|\bwhereas\b|\beven\s+though\b|\bdespite\b|\balthough\b|\brather\s+than\b/i.test(lower);
 
     const pronErrorCount = errors.filter(e =>
@@ -1806,7 +1825,8 @@
       usedRelative.length > 0 ||
       usedDiscourse.length > 0 ||
       (usedComplex.length >= 2 && hasAdvancedGrammar && sophCount >= 6) ||
-      (usedComplex.length >= 1 && hasAdvancedGrammar && richLexis1.length >= 3 && (sophCount >= 7 || richLexis1.length >= 5));
+      (usedComplex.length >= 1 && hasAdvancedGrammar && richLexis1.length >= 3 && (sophCount >= 7 || richLexis1.length >= 5)) ||
+      (hasAdvancedGrammar && richLexis1.length >= 6 && wordCount >= 45);
     const c1LexisHits1 = C1_SIGNAL_PHRASES.filter(
       p => !promptTokens.has(p) && hasWholeWordOrPhrase(lower, p)
     );
