@@ -123,7 +123,12 @@
     "positions", "openly", "motivated", "guidance", "promotion", "lunch", "advice",
     "recycle", "recycling", "recycled", "environment", "rubbish", "waste", "plastic", "bottles",
     "cans", "planet", "rivers", "parks", "paper", "trees", "forests", "pollution", "landfills",
-    "greener", "factories", "raw", "preserve", "generations", "industry", "sorting", "economy", "economic"
+    "greener", "factories", "raw", "preserve", "generations", "industry", "sorting", "economy", "economic",
+    "color", "colors", "colour", "colours", "dark", "grey", "gray", "bright", "pink", "lipstick",
+    "skin", "tone", "unnatural", "chubby", "slimmer", "appearance", "blue", "youth", "hope", "optimistic",
+    "associate", "decorate", "decoration", "decorations", "paintings", "spacious", "cosy", "cozy",
+    "atmosphere", "occasion", "occasions", "tet", "wedding", "weddings", "luck", "prosperity",
+    "cartoon", "cartoons", "conan", "doraemon", "japanese", "entertaining", "childhood", "tastes", "pressure"
   ];
   const TOPIC_DOMAIN_WORD_SET = new Set(TOPIC_DOMAIN_WORDS);
 
@@ -146,7 +151,7 @@
     "apart from that", "to some extent", "not only that", "another reason is that",
     "that way", "another thing i like is that", "one reason is that", "besides",
     "most of the time", "for the most part", "more importantly", "besides that", "eventually", "as for",
-    "fortunately", "in fact", "firstly"
+    "fortunately", "in fact", "firstly", "i'm a big fan of", "for some reason"
   ];
   const GENERAL_HIGHER_LEXIS = [
     "in the long run", "from my perspective", "as far as i'm concerned",
@@ -191,7 +196,8 @@
     "especially", "receive", "achieve", "achieved", "negative", "thoughts", "pressure", "national", "entrance", "challenges",
     "organise", "contests", "talents",
     "restaurants", "helpful", "exercise", "neighbours", "neighbourhood", "therefore", "started", "raining",
-    "wouldn't", "suddenly", "members", "people's", "opinions", "complete", "respect"
+    "wouldn't", "suddenly", "members", "people's", "opinions", "complete", "respect",
+    "vietnam", "colours", "special", "believe", "weddings"
   ]);
   const B2_LEXIS_PHRASES = [
     "memorable", "unforgettable", "affordable", "convenient", "flexible", "destination",
@@ -347,7 +353,12 @@
     "more openly", "boost productivity", "reduces daily stress", "warm atmosphere",
     "more motivated", "useful guidance", "earn a promotion", "professional life",
     "plastic waste", "land pollution", "landfills", "cleaner and greener",
-    "raw materials", "preserve nature", "stable jobs", "lower production costs"
+    "raw materials", "preserve nature", "stable jobs", "lower production costs",
+    "a big fan of", "confident about my appearance", "a bit too bright", "tend to associate",
+    "positive and optimistic", "brighter and more spacious", "cosy and relaxing",
+    "peaceful and relaxing atmosphere", "comfortable and at ease", "depends on the occasion",
+    "happiness and prosperity", "the pressure of studying", "the pressure of work",
+    "now that i'm older", "as often as i used to", "for some reason", "happy childhood memories"
   ];
 
   window.EvaluatorModules = window.EvaluatorModules || {};

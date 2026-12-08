@@ -5232,31 +5232,507 @@ window.SPEAKING_TOPICS = [
     titleVi: "Màu sắc",
     description: "Luyện 3 câu hỏi về màu sắc yêu thích, màu không thích và tác động của màu sắc đến tâm trạng.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "colors_q1",
         num: 1,
         prompt: "What is your favorite color? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi sở thích & lý do ('What is your favorite color? Why?'). Nêu rõ nhóm màu yêu thích (màu tối như đen và xám), dẫn ví dụ từ tủ đồ hằng ngày rồi giải thích 2 lý do: tạo vẻ gọn gàng đơn giản và giúp trông thon gọn, tự tin hơn.",
+          tense: "Hiện tại đơn diễn tả sở thích, thói quen và ngoại hình ('like', 'am a big fan of', 'have', 'give', 'makes me look / feel').",
+          length: "4 câu mạch lạc (B1 ~52 từ | B2 ~65 từ), tái sử dụng mượt cụm từ 'neat and simple look' và 'dark-coloured clothes' từ chủ đề Clothes."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'colours' (/ˈkʌlərz/), 'chubby' (/ˈtʃʌbi/), 'slimmer' (/ˈslɪmər/), 'confident' (/ˈkɑːnfɪdənt/) và 'appearance' (/əˈpɪrəns/ — nhấn âm 2).",
+          "Ngữ pháp: Dùng V-ing làm chủ ngữ kèm động từ số ít ('wearing dark-coloured clothes makes me look slimmer and feel much more confident', tránh 'make') và dùng V nguyên mẫu sau 'makes me'.",
+          "Ngữ pháp: Dùng 'What I like most about + N + is that...' ở B2 (không lặp thêm 'it') và giữ giới từ 'about' sau 'confident' ('confident about my appearance')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + E (really like dark colours, especially black and grey → shirts & polo shirts)",
+                text: "Rất thích màu tối, nhất là đen và xám; lấy ví dụ đa số áo sơ mi và áo polo đều có hai màu này."
+              },
+              {
+                label: "R1 (give me a neat and simple look)",
+                text: "Lý do 1: màu tối tạo vẻ ngoài gọn gàng và đơn giản."
+              },
+              {
+                label: "R2 (quite chubby → wearing dark clothes makes me look slimmer & feel more confident)",
+                text: "Lý do 2: vì hơi mũm mĩm nên mặc đồ tối màu giúp trông thon gọn và tự tin hơn."
+              }
+            ],
+            modelAnswer: "I really like <strong>dark colours</strong>, especially black and grey. For example, I have a lot of black and grey shirts and <strong>polo shirts</strong>. I like these colours because they <strong>give me a neat and simple look</strong>. Besides, I'm <strong>quite chubby</strong>, so <strong>wearing dark clothes</strong> makes me <strong>look slimmer</strong> and <strong>feel more confident</strong>.",
+            vocab: [
+              {
+                word: "dark colours",
+                ipa: "/dɑːrk ˈkʌlərz/",
+                pos: "n. phr.",
+                meaning: "các gam màu tối",
+                example: "I usually wear <strong>dark colours</strong> when I go to school or work."
+              },
+              {
+                word: "polo shirts",
+                ipa: "/ˈpoʊloʊ ʃɜːrts/",
+                pos: "n. phr.",
+                meaning: "áo thun có cổ (áo polo)",
+                example: "Most of my everyday outfits are simple <strong>polo shirts</strong> and jeans."
+              },
+              {
+                word: "neat and simple look",
+                ipa: "/niːt ænd ˈsɪmpl lʊk/",
+                pos: "n. phr.",
+                meaning: "vẻ ngoài gọn gàng và đơn giản",
+                example: "A black shirt always gives me a <strong>neat and simple look</strong>."
+              },
+              {
+                word: "quite chubby",
+                ipa: "/kwaɪt ˈtʃʌbi/",
+                pos: "adj. phr.",
+                meaning: "hơi mũm mĩm / tròn trịa",
+                example: "Since I'm <strong>quite chubby</strong>, I avoid wearing tight clothes."
+              },
+              {
+                word: "wearing dark clothes",
+                ipa: "/ˈwerɪŋ dɑːrk kloʊðz/",
+                pos: "v. phr.",
+                meaning: "việc mặc quần áo tối màu",
+                example: "<strong>Wearing dark clothes</strong> is my favourite way to dress for meetings."
+              },
+              {
+                word: "look slimmer",
+                ipa: "/lʊk ˈslɪmər/",
+                pos: "v. phr.",
+                meaning: "trông thon gọn hơn",
+                example: "Black outfits often help people <strong>look slimmer</strong> in photos."
+              },
+              {
+                word: "feel more confident",
+                ipa: "/fiːl mɔːr ˈkɑːnfɪdənt/",
+                pos: "v. phr.",
+                meaning: "cảm thấy tự tin hơn",
+                example: "Choosing clothes that fit well helps me <strong>feel more confident</strong>."
+              },
+              {
+                word: "especially",
+                ipa: "/ɪˈspeʃəli/",
+                pos: "adv.",
+                meaning: "đặc biệt là, nhất là",
+                example: "I enjoy basic tones, <strong>especially</strong> black, white and grey."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + E (I'd say I'm a big fan of dark colours → most shirts & polo shirts)",
+                text: "Mở đầu tự nhiên 'I'd say I'm a big fan of dark colours' và dẫn chứng đa số áo sơ mi, áo polo đều là màu này."
+              },
+              {
+                label: "R1 (What I like most about dark colours is that they give me a neat and simple look)",
+                text: "Dùng mệnh đề nhấn mạnh 'What I like most about...' nêu ưu điểm tạo vẻ gọn gàng, tối giản."
+              },
+              {
+                label: "R2 (Besides, since I'm quite chubby → look slimmer & feel much more confident about my appearance)",
+                text: "Thêm lý do thực tế bằng 'since': giúp trông thon gọn hơn và tự tin hơn nhiều về ngoại hình."
+              }
+            ],
+            modelAnswer: "I'd say I'm <strong>a big fan of</strong> dark colours, like black and grey. For example, most of my shirts and polo shirts are in these colours. <strong>What I like most about</strong> dark colours is that they give me a <strong>neat and simple look</strong>. Besides, since I'm quite chubby, wearing <strong>dark-coloured clothes</strong> makes me <strong>look slimmer</strong> and feel much more <strong>confident about my appearance</strong>.",
+            vocab: [
+              {
+                word: "a big fan of",
+                ipa: "/ə bɪɡ fæn ʌv/",
+                pos: "n. phr.",
+                meaning: "rất thích, là người hâm mộ của",
+                example: "I'm <strong>a big fan of</strong> neutral tones because they never go out of style."
+              },
+              {
+                word: "what I like most about",
+                ipa: "/wʌt aɪ laɪk moʊst əˈbaʊt/",
+                pos: "clause phr.",
+                meaning: "điều tôi thích nhất ở...",
+                example: "<strong>What I like most about</strong> grey clothes is how easy they are to match."
+              },
+              {
+                word: "neat and simple look",
+                ipa: "/niːt ænd ˈsɪmpl lʊk/",
+                pos: "n. phr.",
+                meaning: "vẻ ngoài gọn gàng, đơn giản",
+                example: "Dark tones give me a <strong>neat and simple look</strong> without much effort."
+              },
+              {
+                word: "dark-coloured clothes",
+                ipa: "/ˌdɑːrk ˈkʌlərd kloʊðz/",
+                pos: "n. phr.",
+                meaning: "quần áo tối màu",
+                example: "Many office workers prefer <strong>dark-coloured clothes</strong> for a smart style."
+              },
+              {
+                word: "chubby",
+                ipa: "/ˈtʃʌbi/",
+                pos: "adj.",
+                meaning: "mũm mĩm, tròn trịa",
+                example: "He used to be a bit <strong>chubby</strong> before he started jogging every morning."
+              },
+              {
+                word: "look slimmer",
+                ipa: "/lʊk ˈslɪmər/",
+                pos: "v. phr.",
+                meaning: "trông thon gọn hơn",
+                example: "A well-fitted dark jacket can make you <strong>look slimmer</strong> instantly."
+              },
+              {
+                word: "confident about my appearance",
+                ipa: "/ˈkɑːnfɪdənt əˈbaʊt maɪ əˈpɪrəns/",
+                pos: "adj. phr.",
+                meaning: "tự tin về ngoại hình của bản thân",
+                example: "Wearing neat outfits helps me feel more <strong>confident about my appearance</strong>."
+              },
+              {
+                word: "since",
+                ipa: "/sɪns/",
+                pos: "conj.",
+                meaning: "bởi vì, do",
+                example: "<strong>Since</strong> I dislike flashy styles, I usually stick to black and grey."
+              }
+            ]
+          }
+        }
       },
       {
         id: "colors_q2",
         num: 2,
         prompt: "Are there any colors you don't like? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi Yes/No + lý do ('Are there any colors you don't like? Why?'). Xác nhận dứt khoát 'Yes, definitely', nêu nhóm màu quá chói (đặc biệt là hồng cánh sen / hồng chói) và dẫn ví dụ thực tế về son môi màu hồng chói không hợp tông da.",
+          tense: "Hiện tại đơn diễn tả quan điểm và nhận xét chung ('don't like', 'am not a big fan of', 'doesn't suit', 'makes them look').",
+          length: "2–3 câu gọn gàng (B1 ~34 từ | B2 ~46 từ), sử dụng mệnh đề quan hệ 'colours that are too bright' và cụm từ tự nhiên 'skin tone' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'bright' (/braɪt/ — âm 'gh' câm), 'lipstick' (/ˈlɪpstɪk/), 'suit' (/suːt/ — không đọc /swiːt/), 'skin tone' (/skɪn toʊn/) và 'unnatural' (/ʌnˈnætʃrəl/).",
+          "Ngữ pháp: Chia động từ số ít với 'it' ('it doesn't suit some people's skin tone and makes them look unnatural', tránh 'make') và giữ nguyên mẫu 'look' sau 'makes them'.",
+          "Ngữ pháp: Dùng mệnh đề quan hệ 'colours that are too bright' và trật tự câu tường thuật 'I don't really understand why some people wear...' (không đảo trợ động từ 'why do some people wear')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Yes, definitely → don't really like bright colours, especially bright pink)",
+                text: "Khẳng định có; không thích các màu quá sáng/chói, đặc biệt là màu hồng chói."
+              },
+              {
+                label: "E (bright pink lipstick)",
+                text: "Đưa ví dụ cụ thể: không thích màu son hồng chói."
+              },
+              {
+                label: "R (doesn't suit some people's skin tone & makes them look unnatural)",
+                text: "Giải thích vì màu đó không hợp tông da của một số người và khiến họ trông thiếu tự nhiên."
+              }
+            ],
+            modelAnswer: "Yes, definitely. I don't really like <strong>bright colours</strong>, especially <strong>bright pink</strong>. For example, I don't like <strong>bright pink lipstick</strong> because I think it <strong>doesn't suit</strong> some people's <strong>skin tone</strong> and makes them <strong>look unnatural</strong>.",
+            vocab: [
+              {
+                word: "bright colours",
+                ipa: "/braɪt ˈkʌlərz/",
+                pos: "n. phr.",
+                meaning: "các gam màu sáng / chói",
+                example: "I rarely wear <strong>bright colours</strong> because they stand out too much."
+              },
+              {
+                word: "bright pink",
+                ipa: "/braɪt pɪŋk/",
+                pos: "n. phr.",
+                meaning: "màu hồng chói / hồng cánh sen",
+                example: "<strong>Bright pink</strong> is a bit too flashy for my personal taste."
+              },
+              {
+                word: "lipstick",
+                ipa: "/ˈlɪpstɪk/",
+                pos: "n.",
+                meaning: "son môi",
+                example: "She usually chooses soft red <strong>lipstick</strong> for everyday makeup."
+              },
+              {
+                word: "suit",
+                ipa: "/suːt/",
+                pos: "v.",
+                meaning: "phù hợp với, tôn dáng / tôn da",
+                example: "Warm shades like brown and beige really <strong>suit</strong> my friend."
+              },
+              {
+                word: "skin tone",
+                ipa: "/skɪn toʊn/",
+                pos: "n. phr.",
+                meaning: "tông da, sắc da",
+                example: "Choosing clothes that match your <strong>skin tone</strong> makes a big difference."
+              },
+              {
+                word: "look unnatural",
+                ipa: "/lʊk ʌnˈnætʃrəl/",
+                pos: "v. phr.",
+                meaning: "trông thiếu tự nhiên / giả tạo",
+                example: "Heavy makeup can sometimes make people <strong>look unnatural</strong>."
+              },
+              {
+                word: "don't really like",
+                ipa: "/doʊnt ˈrɪəli laɪk/",
+                pos: "v. phr.",
+                meaning: "không thích lắm (cách nói lịch sự)",
+                example: "I <strong>don't really like</strong> neon yellow because it hurts my eyes."
+              },
+              {
+                word: "for example",
+                ipa: "/fɔːr ɪɡˈzæmpl/",
+                pos: "adv. phr.",
+                meaning: "chẳng hạn, ví dụ",
+                example: "<strong>For example</strong>, I never buy bright orange shoes."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (Yes, definitely → not a big fan of colours that are too bright, especially bright pink)",
+                text: "Khẳng định và dùng cụm tự nhiên 'not a big fan of colours that are too bright', nhấn mạnh màu hồng chói."
+              },
+              {
+                label: "E (don't really understand why some people wear bright pink lipstick)",
+                text: "Đưa ví dụ thực tế: không hiểu vì sao một số người lại dùng son hồng chói."
+              },
+              {
+                label: "R (a bit too bright for their skin tone & makes them look quite unnatural)",
+                text: "Giải thích nhẹ nhàng với 'a bit too bright' vì màu đó hơi quá chói so với tông da và làm họ trông thiếu tự nhiên."
+              }
+            ],
+            modelAnswer: "Yes, definitely. I'm <strong>not a big fan of</strong> colours <strong>that are too bright</strong>, especially <strong>bright pink</strong>. For example, I don't really understand why some people wear <strong>bright pink lipstick</strong>. I think it's <strong>a bit too bright for</strong> their <strong>skin tone</strong> and makes them look <strong>quite unnatural</strong>.",
+            vocab: [
+              {
+                word: "not a big fan of",
+                ipa: "/nɑːt ə bɪɡ fæn ʌv/",
+                pos: "adj. phr.",
+                meaning: "không thích lắm, không chuộng",
+                example: "I'm <strong>not a big fan of</strong> flashy colours like neon green."
+              },
+              {
+                word: "colours that are too bright",
+                ipa: "/ˈkʌlərz ðæt ɑːr tuː braɪt/",
+                pos: "n. phr.",
+                meaning: "những màu sắc quá chói",
+                example: "<strong>Colours that are too bright</strong> can be hard to match with everyday clothes."
+              },
+              {
+                word: "wear bright pink lipstick",
+                ipa: "/wer braɪt pɪŋk ˈlɪpstɪk/",
+                pos: "v. phr.",
+                meaning: "dùng / đánh son môi màu hồng chói",
+                example: "Some people <strong>wear bright pink lipstick</strong> at parties, though it's not my style."
+              },
+              {
+                word: "a bit too bright for",
+                ipa: "/ə bɪt tuː braɪt fɔːr/",
+                pos: "adj. phr.",
+                meaning: "hơi quá chói so với",
+                example: "That orange shirt is <strong>a bit too bright for</strong> a formal interview."
+              },
+              {
+                word: "skin tone",
+                ipa: "/skɪn toʊn/",
+                pos: "n. phr.",
+                meaning: "tông da",
+                example: "Soft coral shades usually flatter a warm <strong>skin tone</strong>."
+              },
+              {
+                word: "quite unnatural",
+                ipa: "/kwaɪt ʌnˈnætʃrəl/",
+                pos: "adj. phr.",
+                meaning: "khá thiếu tự nhiên",
+                example: "Using too many photo filters makes faces look <strong>quite unnatural</strong>."
+              },
+              {
+                word: "don't really understand why",
+                ipa: "/doʊnt ˈrɪəli ˌʌndərˈstænd waɪ/",
+                pos: "clause phr.",
+                meaning: "không thật sự hiểu tại sao",
+                example: "I <strong>don't really understand why</strong> neon colours became trendy."
+              },
+              {
+                word: "makes them look quite unnatural",
+                ipa: "/meɪks ðem lʊk kwaɪt ʌnˈnætʃrəl/",
+                pos: "v. phr.",
+                meaning: "khiến họ trông khá thiếu tự nhiên",
+                example: "Overly bright makeup often <strong>makes them look quite unnatural</strong>."
+              }
+            ]
+          }
+        }
       },
       {
         id: "colors_q3",
         num: 3,
         prompt: "Do colors affect your mood? How?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tác động ('Do colors affect your mood? How?'). Xác nhận màu sắc ảnh hưởng tâm trạng và đưa 2 ví dụ bổ sung nhau: màu tối (đen/xám) giúp tự tin hơn về ngoại hình, còn xanh dương nhạt gắn liền với tuổi trẻ, năng lượng và hy vọng nên mang lại cảm giác tích cực, lạc quan.",
+          tense: "Hiện tại đơn diễn tả quy luật cảm xúc lặp lại ('can affect', 'like', 'make', 'reminds', 'tend to associate', 'Whenever I see..., I feel...').",
+          length: "4–5 câu cân đối (B1 ~53 từ | B2 ~77 từ), nổi bật với cấu trúc 'when it comes to', 'tend to associate A with B' và 'positive and optimistic' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'affect' (/əˈfekt/ — động từ), 'youth' (/juːθ/ — âm /θ/ cuối), 'associate' (/əˈsoʊsieɪt/), 'positive' (/ˈpɑːzətɪv/) và 'optimistic' (/ˌɑːptɪˈmɪstɪk/ — nhấn âm 3).",
+          "Ngữ pháp: Phân biệt động từ 'affect' ('colours can affect my mood', không dùng 'effect'); nhớ giới từ 'of' sau 'remind' ('reminds me of youth') và 'with' sau 'associate' ('associate this colour with youth').",
+          "Ngữ pháp: Không dùng 'that doesn't mean' kèm phủ định thừa; giữ cấu trúc 'Whenever I see this colour, I feel...' ở Hiện tại đơn."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (Yes, definitely → colours can affect my mood)",
+                text: "Khẳng định chắc chắn màu sắc có thể ảnh hưởng đến tâm trạng."
+              },
+              {
+                label: "E1 · Màu tối (wearing dark clothes → look slimmer & feel more confident)",
+                text: "Ví dụ 1: mặc đồ tối màu giúp trông thon gọn hơn và thấy tự tin hơn."
+              },
+              {
+                label: "E2 · Xanh dương nhạt (light blue → reminds me of youth, energy & hope → happier & more positive)",
+                text: "Ví dụ 2: màu xanh dương nhạt gợi nhắc tuổi trẻ, năng lượng và hy vọng nên mỗi khi nhìn thấy lại vui và tích cực hơn."
+              }
+            ],
+            modelAnswer: "Yes, definitely. I think colours can <strong>affect my mood</strong>. For example, I like wearing dark clothes because they make me look slimmer and feel more confident. I also like <strong>light blue</strong> because it <strong>reminds me of</strong> <strong>youth</strong>, <strong>energy</strong> and <strong>hope</strong>. <strong>Whenever</strong> I see this colour, I feel happier and <strong>more positive</strong>.",
+            vocab: [
+              {
+                word: "affect my mood",
+                ipa: "/əˈfekt maɪ muːd/",
+                pos: "v. phr.",
+                meaning: "ảnh hưởng đến tâm trạng của tôi",
+                example: "Weather and colours can easily <strong>affect my mood</strong> during the day."
+              },
+              {
+                word: "light blue",
+                ipa: "/laɪt bluː/",
+                pos: "n. phr.",
+                meaning: "màu xanh dương nhạt",
+                example: "My notebook has a <strong>light blue</strong> cover that looks very fresh."
+              },
+              {
+                word: "reminds me of",
+                ipa: "/rɪˈmaɪndz miː ʌv/",
+                pos: "v. phr.",
+                meaning: "gợi cho tôi nhớ đến",
+                example: "Sky blue always <strong>reminds me of</strong> clear summer mornings."
+              },
+              {
+                word: "youth",
+                ipa: "/juːθ/",
+                pos: "n.",
+                meaning: "tuổi trẻ, thanh xuân",
+                example: "Bright green and blue are often linked to <strong>youth</strong> and freshness."
+              },
+              {
+                word: "energy",
+                ipa: "/ˈenərdʒi/",
+                pos: "n.",
+                meaning: "năng lượng, sức sống",
+                example: "Fresh colours give me more <strong>energy</strong> to start my morning."
+              },
+              {
+                word: "hope",
+                ipa: "/hoʊp/",
+                pos: "n.",
+                meaning: "niềm hy vọng",
+                example: "A clear blue sky always brings a feeling of <strong>hope</strong>."
+              },
+              {
+                word: "whenever",
+                ipa: "/wenˈevər/",
+                pos: "conj.",
+                meaning: "bất cứ khi nào, mỗi khi",
+                example: "<strong>Whenever</strong> I feel stressed, I look at green trees outside."
+              },
+              {
+                word: "more positive",
+                ipa: "/mɔːr ˈpɑːzətɪv/",
+                pos: "adj. phr.",
+                meaning: "tích cực hơn",
+                example: "Soft colours help me stay calm and feel <strong>more positive</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + E1 (when it comes to clothes → dark colours → slimmer & confident about my appearance)",
+                text: "Khẳng định màu sắc ảnh hưởng tâm trạng; với trang phục, màu tối giúp trông thon gọn và tự tin về ngoại hình."
+              },
+              {
+                label: "Chuyển ý (However, that doesn't mean I dislike all bright colours → light blue)",
+                text: "Chuyển ý tinh tế: điều đó không có nghĩa là ghét mọi màu sáng; vẫn thích xanh dương nhạt."
+              },
+              {
+                label: "R + Cảm xúc (tend to associate this colour with youth, energy and hope → more positive and optimistic)",
+                text: "Giải thích thường gắn màu xanh dương nhạt với tuổi trẻ, năng lượng và hy vọng nên luôn thấy tích cực, lạc quan hơn."
+              }
+            ],
+            modelAnswer: "Yes, definitely. I think colours can affect my mood. For example, <strong>when it comes to</strong> clothes, I'm a big fan of dark colours like black and grey because they make me look slimmer and feel more confident about my appearance. However, <strong>that doesn't mean</strong> I <strong>dislike</strong> all bright colours. I also like light blue because I <strong>tend to associate</strong> this colour <strong>with</strong> <strong>youth, energy and hope</strong>. Whenever I see this colour, I feel <strong>more positive and optimistic</strong>.",
+            vocab: [
+              {
+                word: "when it comes to",
+                ipa: "/wen ɪt kʌmz tuː/",
+                pos: "prep. phr.",
+                meaning: "khi nói đến, xét về mặt",
+                example: "<strong>When it comes to</strong> outfits, I feel best in dark colours."
+              },
+              {
+                word: "that doesn't mean",
+                ipa: "/ðæt ˈdʌznt miːn/",
+                pos: "clause phr.",
+                meaning: "điều đó không có nghĩa là",
+                example: "I like quiet spaces, but <strong>that doesn't mean</strong> I never go out."
+              },
+              {
+                word: "dislike",
+                ipa: "/dɪsˈlaɪk/",
+                pos: "v.",
+                meaning: "không thích",
+                example: "I don't <strong>dislike</strong> bright shades as long as they aren't too loud."
+              },
+              {
+                word: "tend to associate ... with",
+                ipa: "/tend tuː əˈsoʊsieɪt wɪð/",
+                pos: "v. phr.",
+                meaning: "thường gắn liền / liên tưởng ... với",
+                example: "People <strong>tend to associate</strong> green <strong>with</strong> nature and peace."
+              },
+              {
+                word: "youth, energy and hope",
+                ipa: "/juːθ ˈenərdʒi ænd hoʊp/",
+                pos: "n. phr.",
+                meaning: "tuổi trẻ, năng lượng và hy vọng",
+                example: "Light blue symbolizes <strong>youth, energy and hope</strong> to me."
+              },
+              {
+                word: "positive and optimistic",
+                ipa: "/ˈpɑːzətɪv ænd ˌɑːptɪˈmɪstɪk/",
+                pos: "adj. phr.",
+                meaning: "tích cực và lạc quan",
+                example: "A bright workspace keeps me feeling <strong>positive and optimistic</strong>."
+              },
+              {
+                word: "affect my mood",
+                ipa: "/əˈfekt maɪ muːd/",
+                pos: "v. phr.",
+                meaning: "tác động đến tâm trạng của tôi",
+                example: "The colours around me can noticeably <strong>affect my mood</strong>."
+              },
+              {
+                word: "appearance",
+                ipa: "/əˈpɪrəns/",
+                pos: "n.",
+                meaning: "ngoại hình, diện mạo",
+                example: "Simple dark shirts help me feel better about my <strong>appearance</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -8448,31 +8924,507 @@ window.SPEAKING_TOPICS = [
     titleVi: "Trang trí nhà cửa & Phòng ở",
     description: "Luyện 3 câu hỏi về cách trang trí phòng, màu sắc yêu thích khi trang trí nhà và màu phổ biến ở nước bạn.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "home_decoration_q1",
         num: 1,
         prompt: "How do you like to decorate your room?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi cách thức & sở thích ('How do you like to decorate your room?'). Nêu phong cách trang trí đơn giản, chọn tông màu sáng (trắng và xanh dương nhạt) để phòng sáng và rộng hơn, treo vài bức tranh trên tường và chốt cảm giác ấm cúng, thư giãn.",
+          tense: "Hiện tại đơn diễn tả gu thẩm mỹ và thói quen trang trí ('like to decorate', 'prefer', 'make my room look / feel', 'like to hang').",
+          length: "4 câu mạch lạc (B1 ~47 từ | B2 ~69 từ), nổi bật với 'simple style', 'brighter and more spacious' và 'cosy and relaxing' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'decorate' (/ˈdekəreɪt/ — nhấn âm 1), 'decorations' (/ˌdekəˈreɪʃnz/ — nhấn âm 3), 'spacious' (/ˈspeɪʃəs/), 'paintings' (/ˈpeɪntɪŋz/) và 'cosy/cozy' (/ˈkoʊzi/).",
+          "Ngữ pháp: Dùng giới từ 'in' trước phong cách ('in a simple style') và 'on' trước tường ('hang a few paintings on the walls', không dùng 'in the walls').",
+          "Ngữ pháp: Dùng tính từ (không dùng trạng từ) sau 'make + O + look / feel' ('make my room feel brighter and more spacious', 'feel cosy and relaxing')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A (decorate my room in a simple style)",
+                text: "Thích trang trí phòng theo phong cách đơn giản."
+              },
+              {
+                label: "Màu sắc + Tranh treo tường (white & light blue → brighter & bigger; hang a few paintings)",
+                text: "Chọn màu sáng như trắng và xanh dương nhạt để phòng sáng và rộng hơn; treo thêm vài bức tranh lên tường."
+              },
+              {
+                label: "Cảm giác (makes my room feel cozy and comfortable)",
+                text: "Cách trang trí này giúp căn phòng ấm cúng và thoải mái."
+              }
+            ],
+            modelAnswer: "I like to <strong>decorate my room</strong> in a <strong>simple style</strong>. I prefer <strong>light colours</strong> like white and light blue because they make my room <strong>look brighter and bigger</strong>. I also like to <strong>hang a few paintings</strong> <strong>on the walls</strong>. This makes my room feel <strong>cozy and comfortable</strong>.",
+            vocab: [
+              {
+                word: "decorate my room",
+                ipa: "/ˈdekəreɪt maɪ ruːm/",
+                pos: "v. phr.",
+                meaning: "trang trí phòng của tôi",
+                example: "Every Tet, I clean and <strong>decorate my room</strong> with fresh flowers."
+              },
+              {
+                word: "simple style",
+                ipa: "/ˈsɪmpl staɪl/",
+                pos: "n. phr.",
+                meaning: "phong cách đơn giản, tối giản",
+                example: "I keep my desk tidy because I love a <strong>simple style</strong>."
+              },
+              {
+                word: "light colours",
+                ipa: "/laɪt ˈkʌlərz/",
+                pos: "n. phr.",
+                meaning: "các gam màu sáng",
+                example: "<strong>Light colours</strong> are great for small bedrooms in the city."
+              },
+              {
+                word: "look brighter and bigger",
+                ipa: "/lʊk ˈbraɪtər ænd ˈbɪɡər/",
+                pos: "v. phr.",
+                meaning: "trông sáng sủa và rộng rãi hơn",
+                example: "A large mirror can make a small room <strong>look brighter and bigger</strong>."
+              },
+              {
+                word: "hang a few paintings",
+                ipa: "/hæŋ ə fjuː ˈpeɪntɪŋz/",
+                pos: "v. phr.",
+                meaning: "treo vài bức tranh",
+                example: "I want to <strong>hang a few paintings</strong> above my study desk."
+              },
+              {
+                word: "on the walls",
+                ipa: "/ɑːn ðə wɔːlz/",
+                pos: "prep. phr.",
+                meaning: "trên tường",
+                example: "She puts small photos and postcards <strong>on the walls</strong>."
+              },
+              {
+                word: "cozy and comfortable",
+                ipa: "/ˈkoʊzi ænd ˈkʌmftəbl/",
+                pos: "adj. phr.",
+                meaning: "ấm cúng và thoải mái",
+                example: "Warm yellow lights make my bedroom feel <strong>cozy and comfortable</strong>."
+              },
+              {
+                word: "prefer",
+                ipa: "/prɪˈfɜːr/",
+                pos: "v.",
+                meaning: "thích hơn, ưu tiên hơn",
+                example: "I <strong>prefer</strong> white curtains because they let in more sunlight."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A (prefer to decorate in a simple style → don't put too many decorations on the walls)",
+                text: "Thích trang trí phòng theo phong cách đơn giản nên không bày biện quá nhiều đồ trên tường."
+              },
+              {
+                label: "Màu sắc + Tranh (white & light blue → brighter & more spacious; hang a few paintings → more attractive)",
+                text: "Chuộng màu sáng (trắng, xanh dương nhạt) giúp phòng sáng và rộng rãi hơn; treo vài bức tranh để phòng bắt mắt hơn."
+              },
+              {
+                label: "Cảm nhận (makes my room feel cosy and relaxing)",
+                text: "Chốt lại phong cách tối giản này giúp phòng vừa ấm cúng vừa thư giãn."
+              }
+            ],
+            modelAnswer: "I prefer to decorate my room in a <strong>simple style</strong>, so I don't put too many <strong>decorations on the walls</strong>. I'm a big fan of light colours like white and light blue because they make my room feel <strong>brighter and more spacious</strong>. I also like to hang a few paintings on the walls to make the room <strong>look more attractive</strong>. I think this simple style makes my room feel <strong>cosy and relaxing</strong>.",
+            vocab: [
+              {
+                word: "decorations on the walls",
+                ipa: "/ˌdekəˈreɪʃnz ɑːn ðə wɔːlz/",
+                pos: "n. phr.",
+                meaning: "đồ trang trí treo tường",
+                example: "Too many <strong>decorations on the walls</strong> can make a room feel messy."
+              },
+              {
+                word: "brighter and more spacious",
+                ipa: "/ˈbraɪtər ænd mɔːr ˈspeɪʃəs/",
+                pos: "adj. phr.",
+                meaning: "sáng sủa và rộng rãi hơn",
+                example: "White paint makes small apartments feel <strong>brighter and more spacious</strong>."
+              },
+              {
+                word: "look more attractive",
+                ipa: "/lʊk mɔːr əˈtræktɪv/",
+                pos: "v. phr.",
+                meaning: "trông thu hút / đẹp mắt hơn",
+                example: "Adding a small plant helps the living room <strong>look more attractive</strong>."
+              },
+              {
+                word: "cosy and relaxing",
+                ipa: "/ˈkoʊzi ænd rɪˈlæksɪŋ/",
+                pos: "adj. phr.",
+                meaning: "ấm cúng và thư giãn",
+                example: "Soft colours and warm lighting create a <strong>cosy and relaxing</strong> bedroom."
+              },
+              {
+                word: "spacious",
+                ipa: "/ˈspeɪʃəs/",
+                pos: "adj.",
+                meaning: "rộng rãi, thoáng đãng",
+                example: "Removing extra furniture made our living room much more <strong>spacious</strong>."
+              },
+              {
+                word: "simple style",
+                ipa: "/ˈsɪmpl staɪl/",
+                pos: "n. phr.",
+                meaning: "phong cách đơn giản",
+                example: "A <strong>simple style</strong> is easier to clean and never feels crowded."
+              },
+              {
+                word: "hang a few paintings",
+                ipa: "/hæŋ ə fjuː ˈpeɪntɪŋz/",
+                pos: "v. phr.",
+                meaning: "treo vài bức tranh",
+                example: "We decided to <strong>hang a few paintings</strong> to add some character."
+              },
+              {
+                word: "a big fan of",
+                ipa: "/ə bɪɡ fæn ʌv/",
+                pos: "n. phr.",
+                meaning: "rất yêu thích",
+                example: "I'm <strong>a big fan of</strong> minimalist room designs."
+              }
+            ]
+          }
+        }
       },
       {
         id: "home_decoration_q2",
         num: 2,
         prompt: "What is your favorite color for home decoration? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi nối tiếp chủ đề ('What is your favorite color for home decoration? Why?'). Liên kết tự nhiên với câu 1 bằng 'As I said before / As I mentioned earlier', nhắc lại cặp màu trắng – xanh dương nhạt và mở rộng lợi ích về bầu không khí yên bình, dễ chịu khi ở nhà.",
+          tense: "Hiện tại đơn ('prefer', 'make', 'create', 'helps me feel') kết hợp Quá khứ đơn ở cụm liên kết ('As I said before / As I mentioned earlier').",
+          length: "2–3 câu súc tích (B1 ~34 từ | B2 ~52 từ), dùng mệnh đề quan hệ ', which helps me feel comfortable and at ease' rất mượt ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'mentioned' (/ˈmenʃnd/ — đuôi /d/), 'decoration' (/ˌdekəˈreɪʃn/ — nhấn âm 3), 'atmosphere' (/ˈætməsfɪr/), 'peaceful' (/ˈpiːsfl/) và 'at ease' (/æt iːz/).",
+          "Ngữ pháp: Nhớ giới từ 'at' trong 'at home' và 'at ease' ('feel comfortable and at ease whenever I'm at home', không dùng 'in home').",
+          "Ngữ pháp: Dùng mệnh đề quan hệ nối cả câu trước với dấu phẩy ', which helps...' (không dùng ', that helps...') và chia số ít 'helps'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "Liên kết + A (As I said before, prefer light colours like white and light blue)",
+                text: "Nối lại ý từ câu 1 ('As I said before'): thích màu sáng như trắng và xanh dương nhạt cho việc trang trí nhà."
+              },
+              {
+                label: "R1 (make my home look brighter and bigger)",
+                text: "Lý do 1: giúp ngôi nhà trông sáng sủa và rộng hơn."
+              },
+              {
+                label: "R2 (make my home feel cosy and comfortable)",
+                text: "Lý do 2: những gam màu này cũng mang lại cảm giác ấm cúng và thoải mái."
+              }
+            ],
+            modelAnswer: "<strong>As I said before</strong>, I prefer <strong>light colours</strong> like white and light blue for <strong>home decoration</strong> because they <strong>make my home look</strong> <strong>brighter and bigger</strong>. These colours also make my home feel <strong>cosy and comfortable</strong>.",
+            vocab: [
+              {
+                word: "as I said before",
+                ipa: "/æz aɪ sed bɪˈfɔːr/",
+                pos: "clause phr.",
+                meaning: "như tôi đã nói trước đó",
+                example: "<strong>As I said before</strong>, I prefer simple designs for my bedroom."
+              },
+              {
+                word: "home decoration",
+                ipa: "/hoʊm ˌdekəˈreɪʃn/",
+                pos: "n. phr.",
+                meaning: "việc trang trí nhà cửa",
+                example: "Choosing soft colours is a great tip for <strong>home decoration</strong>."
+              },
+              {
+                word: "light colours",
+                ipa: "/laɪt ˈkʌlərz/",
+                pos: "n. phr.",
+                meaning: "màu sắc sáng / nhạt",
+                example: "Many families choose <strong>light colours</strong> to paint their living room."
+              },
+              {
+                word: "make my home look",
+                ipa: "/meɪk maɪ hoʊm lʊk/",
+                pos: "v. phr.",
+                meaning: "làm cho ngôi nhà của tôi trông...",
+                example: "Green plants <strong>make my home look</strong> fresh and lively."
+              },
+              {
+                word: "brighter and bigger",
+                ipa: "/ˈbraɪtər ænd ˈbɪɡər/",
+                pos: "adj. phr.",
+                meaning: "sáng hơn và rộng hơn",
+                example: "Opening the curtains makes the room look <strong>brighter and bigger</strong>."
+              },
+              {
+                word: "cosy and comfortable",
+                ipa: "/ˈkoʊzi ænd ˈkʌmftəbl/",
+                pos: "adj. phr.",
+                meaning: "ấm cúng và thoải mái",
+                example: "A soft rug makes the floor feel <strong>cosy and comfortable</strong>."
+              },
+              {
+                word: "feel cosy",
+                ipa: "/fiːl ˈkoʊzi/",
+                pos: "v. phr.",
+                meaning: "mang lại cảm giác ấm cúng",
+                example: "Wooden furniture helps the house <strong>feel cosy</strong>."
+              },
+              {
+                word: "prefer ... for",
+                ipa: "/prɪˈfɜːr fɔːr/",
+                pos: "v. phr.",
+                meaning: "thích ... hơn cho việc gì",
+                example: "I <strong>prefer</strong> pastel tones <strong>for</strong> my study corner."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "Liên kết + A (As I mentioned earlier, prefer light colours when it comes to home decoration)",
+                text: "Nối mạch tự nhiên với 'As I mentioned earlier' và 'when it comes to home decoration': chuộng trắng và xanh dương nhạt."
+              },
+              {
+                label: "R1 (This is because they make my home feel brighter and more spacious)",
+                text: "Lý do 1: giúp ngôi nhà trông sáng sủa và rộng rãi hơn."
+              },
+              {
+                label: "R2 (create a peaceful and relaxing atmosphere, which helps me feel comfortable and at ease)",
+                text: "Lý do 2: tạo bầu không khí yên bình, thư giãn giúp luôn thấy thoải mái và nhẹ nhõm mỗi khi ở nhà."
+              }
+            ],
+            modelAnswer: "<strong>As I mentioned earlier</strong>, I prefer light colours like white and light blue <strong>when it comes to</strong> home decoration. This is because they make my home feel <strong>brighter and more spacious</strong>. Besides, these colours <strong>create a peaceful and relaxing atmosphere</strong>, which helps me <strong>feel comfortable and at ease</strong> whenever I'm at home.",
+            vocab: [
+              {
+                word: "as I mentioned earlier",
+                ipa: "/æz aɪ ˈmenʃnd ˈɜːrliər/",
+                pos: "clause phr.",
+                meaning: "như tôi đã đề cập lúc trước",
+                example: "<strong>As I mentioned earlier</strong>, I enjoy a clean and minimal style."
+              },
+              {
+                word: "when it comes to",
+                ipa: "/wen ɪt kʌmz tuː/",
+                pos: "prep. phr.",
+                meaning: "khi nói đến, xét về",
+                example: "<strong>When it comes to</strong> home decoration, light shades are my top choice."
+              },
+              {
+                word: "brighter and more spacious",
+                ipa: "/ˈbraɪtər ænd mɔːr ˈspeɪʃəs/",
+                pos: "adj. phr.",
+                meaning: "sáng sủa và rộng rãi hơn",
+                example: "Light blue walls make my bedroom feel <strong>brighter and more spacious</strong>."
+              },
+              {
+                word: "peaceful and relaxing atmosphere",
+                ipa: "/ˈpiːsfl ænd rɪˈlæksɪŋ ˈætməsfɪr/",
+                pos: "n. phr.",
+                meaning: "bầu không khí yên bình và thư giãn",
+                example: "Soft colours create a <strong>peaceful and relaxing atmosphere</strong> after work."
+              },
+              {
+                word: "feel comfortable and at ease",
+                ipa: "/fiːl ˈkʌmftəbl ænd æt iːz/",
+                pos: "v. phr.",
+                meaning: "cảm thấy thoải mái và thư thái / nhẹ nhõm",
+                example: "A neat, bright room helps me <strong>feel comfortable and at ease</strong>."
+              },
+              {
+                word: "create an atmosphere",
+                ipa: "/kriˈeɪt ən ˈætməsfɪr/",
+                pos: "v. phr.",
+                meaning: "tạo ra một bầu không khí",
+                example: "Warm lamps help <strong>create an atmosphere</strong> that feels welcoming."
+              },
+              {
+                word: "at ease",
+                ipa: "/æt iːz/",
+                pos: "prep. phr.",
+                meaning: "thư thái, dễ chịu, yên tâm",
+                example: "Being in my own quiet room always puts me <strong>at ease</strong>."
+              },
+              {
+                word: "whenever",
+                ipa: "/wenˈevər/",
+                pos: "conj.",
+                meaning: "mỗi khi, bất cứ lúc nào",
+                example: "I love coming back to a tidy space <strong>whenever</strong> I'm tired."
+              }
+            ]
+          }
+        }
       },
       {
         id: "home_decoration_q3",
         num: 3,
         prompt: "What colors are popular among people in your country? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi văn hóa & xã hội ('What colors are popular among people in your country? Why?'). Chia 2 bối cảnh rất tự nhiên: đời thường chuộng đen – trắng vì dễ phối và gọn gàng, còn dịp đặc biệt như Tết hoặc đám cưới chuộng màu đỏ vì tượng trưng cho may mắn, hạnh phúc và thịnh vượng.",
+          tense: "Hiện tại đơn diễn tả thói quen và quan niệm văn hóa chung ('depends on', 'are popular', 'prefer', 'believe', 'brings', 'associate').",
+          length: "2–3 câu rõ ý (B1 ~48 từ | B2 ~65 từ), tái sử dụng xuất sắc cấu trúc 'depends on the occasion' và 'associate this colour with good luck, happiness and prosperity' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'occasion' (/əˈkeɪʒn/ — âm /ʒ/), 'basic' (/ˈbeɪsɪk/), 'weddings' (/ˈwedɪŋz/), 'associate' (/əˈsoʊsieɪt/) và 'prosperity' (/prɑːˈsperəti/ — nhấn âm 2).",
+          "Ngữ pháp: Dùng giới từ 'on' trước dịp lễ ('on special occasions like Tet or weddings', không dùng 'in special occasions') và chia số ít 'this colour brings good luck'.",
+          "Ngữ pháp: Nhớ 'other + danh từ số nhiều' ('match with other colours', không nói 'another colours') và 'associate A with B' ('associate this colour with good luck')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A · Đời thường (black and white are quite popular → easy to match & simple, neat look)",
+                text: "Đen và trắng rất phổ biến ở Việt Nam vì dễ phối với các màu khác và tạo vẻ đơn giản, gọn gàng."
+              },
+              {
+                label: "Tương phản · Dịp đặc biệt (However, on special occasions like Tet or weddings → prefer red)",
+                text: "Tuy nhiên vào các dịp đặc biệt như Tết hay đám cưới, nhiều người thích màu đỏ."
+              },
+              {
+                label: "R (believe this colour brings good luck and happiness)",
+                text: "Giải thích vì mọi người tin màu đỏ mang lại may mắn và hạnh phúc."
+              }
+            ],
+            modelAnswer: "I think black and white are <strong>quite popular</strong> in Vietnam because they're <strong>easy to match</strong> with <strong>other colours</strong> and give people a <strong>simple and neat look</strong>. However, <strong>on special occasions</strong> like Tet or <strong>weddings</strong>, many people prefer red because they believe this colour brings <strong>good luck</strong> and <strong>happiness</strong>.",
+            vocab: [
+              {
+                word: "quite popular",
+                ipa: "/kwaɪt ˈpɑːpjələr/",
+                pos: "adj. phr.",
+                meaning: "khá phổ biến",
+                example: "Simple white shirts are <strong>quite popular</strong> among students."
+              },
+              {
+                word: "easy to match",
+                ipa: "/ˈiːzi tuː mætʃ/",
+                pos: "adj. phr.",
+                meaning: "dễ phối màu / dễ kết hợp",
+                example: "Black shoes are <strong>easy to match</strong> with almost any outfit."
+              },
+              {
+                word: "other colours",
+                ipa: "/ˈʌðər ˈkʌlərz/",
+                pos: "n. phr.",
+                meaning: "các màu sắc khác",
+                example: "White goes well with many <strong>other colours</strong>."
+              },
+              {
+                word: "simple and neat look",
+                ipa: "/ˈsɪmpl ænd niːt lʊk/",
+                pos: "n. phr.",
+                meaning: "vẻ ngoài đơn giản và gọn gàng",
+                example: "Wearing black and white creates a <strong>simple and neat look</strong>."
+              },
+              {
+                word: "on special occasions",
+                ipa: "/ɑːn ˈspeʃl əˈkeɪʒnz/",
+                pos: "prep. phr.",
+                meaning: "vào các dịp đặc biệt",
+                example: "People often dress up in bright colours <strong>on special occasions</strong>."
+              },
+              {
+                word: "weddings",
+                ipa: "/ˈwedɪŋz/",
+                pos: "n.",
+                meaning: "đám cưới",
+                example: "Red envelopes and flowers are common at Vietnamese <strong>weddings</strong>."
+              },
+              {
+                word: "good luck",
+                ipa: "/ɡʊd lʌk/",
+                pos: "n. phr.",
+                meaning: "sự may mắn",
+                example: "Many families hang red decorations at Tet for <strong>good luck</strong>."
+              },
+              {
+                word: "happiness",
+                ipa: "/ˈhæpinəs/",
+                pos: "n.",
+                meaning: "niềm hạnh phúc",
+                example: "Warm colours often symbolize joy and <strong>happiness</strong>."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "Mở đầu (I'd say it depends on the occasion)",
+                text: "Mở đầu linh hoạt: còn tùy vào từng dịp cụ thể."
+              },
+              {
+                label: "Đời thường (When it comes to everyday clothes → basic colours like black and white)",
+                text: "Với trang phục hằng ngày, nhiều người Việt chuộng màu cơ bản (đen, trắng) vì dễ phối và gọn gàng."
+              },
+              {
+                label: "Dịp lễ (However, on special occasions like Tet or weddings → red → good luck, happiness and prosperity)",
+                text: "Ngược lại vào dịp Tết hay đám cưới, màu đỏ rất được ưa chuộng vì gắn với may mắn, hạnh phúc và thịnh vượng."
+              }
+            ],
+            modelAnswer: "I'd say it <strong>depends on the occasion</strong>. <strong>When it comes to</strong> <strong>everyday clothes</strong>, many Vietnamese people prefer <strong>basic colours</strong> like black and white because they're easy to match with other colours and give people a <strong>neat and simple look</strong>. However, <strong>on special occasions</strong> like Tet or weddings, red is quite popular because Vietnamese people often <strong>associate this colour with</strong> <strong>good luck, happiness and prosperity</strong>.",
+            vocab: [
+              {
+                word: "depends on the occasion",
+                ipa: "/dɪˈpendz ɑːn ði əˈkeɪʒn/",
+                pos: "v. phr.",
+                meaning: "tùy thuộc vào từng dịp",
+                example: "The colour people choose to wear often <strong>depends on the occasion</strong>."
+              },
+              {
+                word: "everyday clothes",
+                ipa: "/ˈevrideɪ kloʊðz/",
+                pos: "n. phr.",
+                meaning: "trang phục hằng ngày",
+                example: "Most people prefer comfortable fabrics for their <strong>everyday clothes</strong>."
+              },
+              {
+                word: "basic colours",
+                ipa: "/ˈbeɪsɪk ˈkʌlərz/",
+                pos: "n. phr.",
+                meaning: "các gam màu cơ bản",
+                example: "<strong>Basic colours</strong> like black, white and grey are easy to mix and match."
+              },
+              {
+                word: "on special occasions",
+                ipa: "/ɑːn ˈspeʃl əˈkeɪʒnz/",
+                pos: "prep. phr.",
+                meaning: "vào những dịp đặc biệt",
+                example: "Red and gold are widely used <strong>on special occasions</strong> in Vietnam."
+              },
+              {
+                word: "associate this colour with",
+                ipa: "/əˈsoʊsieɪt ðɪs ˈkʌlər wɪð/",
+                pos: "v. phr.",
+                meaning: "gắn liền / liên tưởng màu này với",
+                example: "Vietnamese people <strong>associate this colour with</strong> joy and fortune."
+              },
+              {
+                word: "prosperity",
+                ipa: "/prɑːˈsperəti/",
+                pos: "n.",
+                meaning: "sự thịnh vượng, phát đạt",
+                example: "During Tet, red and yellow represent luck and <strong>prosperity</strong>."
+              },
+              {
+                word: "good luck, happiness and prosperity",
+                ipa: "/ɡʊd lʌk ˈhæpinəs ænd prɑːˈsperəti/",
+                pos: "n. phr.",
+                meaning: "may mắn, hạnh phúc và thịnh vượng",
+                example: "People wish each other <strong>good luck, happiness and prosperity</strong> at New Year."
+              },
+              {
+                word: "neat and simple look",
+                ipa: "/niːt ænd ˈsɪmpl lʊk/",
+                pos: "n. phr.",
+                meaning: "vẻ ngoài gọn gàng và đơn giản",
+                example: "Neutral colours always give office workers a <strong>neat and simple look</strong>."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -13182,31 +14134,507 @@ window.SPEAKING_TOPICS = [
     titleVi: "Phim hoạt hình",
     description: "Luyện 3 câu hỏi về thói quen xem hoạt hình, thể loại yêu thích và cảm giác khi xem hoạt hình.",
     questionsCount: 3,
-    contentPending: true,
     questions: [
       {
         id: "cartoons_q1",
         num: 1,
         prompt: "Do you often watch cartoons?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi tần suất kết hợp so sánh quá khứ – hiện tại ('Do you often watch cartoons?'). Kể hồi nhỏ từng xem rất nhiều để giải trí sau giờ học, hiện tại lớn rồi nên xem ít hơn nhưng vẫn thích xem Conan hoặc Doraemon trong lúc ăn trưa.",
+          tense: "Kết hợp cấu trúc 'used to + V' (thói quen quá khứ: 'used to watch', 'helped') và Hiện tại đơn (hiện tại: 'don't watch', 'still enjoy watching', 'feel like', 'tastes').",
+          length: "3–4 câu rất đời thường (B1 ~48 từ | B2 ~69 từ), nổi bật với liên từ 'now that I'm older' và cụm 'For some reason' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'cartoons' (/kɑːrˈtuːnz/ — nhấn âm 2), 'pressure' (/ˈpreʃər/), 'entertaining' (/ˌentərˈteɪnɪŋ/), 'while' (/waɪl/) và 'tastes' (/teɪsts/ — có âm /s/ cuối).",
+          "Ngữ pháp: Dùng 'used to + V nguyên mẫu' cho thói quen quá khứ ('used to watch') và 'as often as I used to' (không thêm 'before' sau 'used to'); sau 'enjoy' và 'while' dùng V-ing ('enjoy watching', 'while having lunch').",
+          "Ngữ pháp: Chia động từ số ít 'my food tastes better' (vì 'food' là danh từ không đếm được) và dùng 'now that + S + V' ('now that I'm older')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "Quá khứ (used to watch a lot of cartoons when I was a child → relax after school)",
+                text: "Hồi nhỏ từng xem rất nhiều phim hoạt hình để thư giãn sau giờ học."
+              },
+              {
+                label: "Hiện tại (However, don't watch as often as before)",
+                text: "Tuy nhiên hiện tại không còn xem thường xuyên như trước."
+              },
+              {
+                label: "Ngoại lệ (still enjoy watching Conan or Doraemon while having lunch → entertaining & relax)",
+                text: "Vẫn thích xem Conan hoặc Doraemon khi ăn trưa vì chúng vui nhộn và giúp thư giãn."
+              }
+            ],
+            modelAnswer: "I <strong>used to watch</strong> a lot of <strong>cartoons</strong> when I was a child because they helped me <strong>relax after school</strong>. However, I don't watch cartoons <strong>as often as before</strong>. I <strong>still enjoy watching</strong> Conan or Doraemon <strong>while having lunch</strong> because they're <strong>entertaining</strong> and <strong>help me relax</strong>.",
+            vocab: [
+              {
+                word: "used to watch",
+                ipa: "/juːst tuː wɑːtʃ/",
+                pos: "v. phr.",
+                meaning: "đã từng hay xem (thói quen quá khứ)",
+                example: "I <strong>used to watch</strong> cartoons every morning on weekends."
+              },
+              {
+                word: "cartoons",
+                ipa: "/kɑːrˈtuːnz/",
+                pos: "n.",
+                meaning: "phim hoạt hình",
+                example: "Many children love watching funny <strong>cartoons</strong> on TV."
+              },
+              {
+                word: "relax after school",
+                ipa: "/rɪˈlæks ˈæftər skuːl/",
+                pos: "v. phr.",
+                meaning: "thư giãn sau giờ học",
+                example: "Watching a short episode helped me <strong>relax after school</strong>."
+              },
+              {
+                word: "as often as before",
+                ipa: "/æz ˈɔːfn æz bɪˈfɔːr/",
+                pos: "adv. phr.",
+                meaning: "thường xuyên như trước đây",
+                example: "I'm busy now, so I don't read comics <strong>as often as before</strong>."
+              },
+              {
+                word: "still enjoy watching",
+                ipa: "/stɪl ɪnˈdʒɔɪ ˈwɑːtʃɪŋ/",
+                pos: "v. phr.",
+                meaning: "vẫn thích xem",
+                example: "Even as an adult, I <strong>still enjoy watching</strong> animated films."
+              },
+              {
+                word: "while having lunch",
+                ipa: "/waɪl ˈhævɪŋ lʌntʃ/",
+                pos: "adv. phr.",
+                meaning: "trong lúc ăn trưa",
+                example: "I often watch a short video <strong>while having lunch</strong> at home."
+              },
+              {
+                word: "entertaining",
+                ipa: "/ˌentərˈteɪnɪŋ/",
+                pos: "adj.",
+                meaning: "giải trí, thú vị, vui nhộn",
+                example: "Doraemon episodes are simple but really <strong>entertaining</strong>."
+              },
+              {
+                word: "help me relax",
+                ipa: "/help miː rɪˈlæks/",
+                pos: "v. phr.",
+                meaning: "giúp tôi thư giãn",
+                example: "Funny shows always <strong>help me relax</strong> after a tiring day."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "Quá khứ (When I was a child, used to watch → take a break from the pressure of studying)",
+                text: "Hồi nhỏ hay xem rất nhiều hoạt hình để thư giãn và tạm quên áp lực học tập."
+              },
+              {
+                label: "Hiện tại (However, now that I'm older, don't watch as often as I used to)",
+                text: "Tuy nhiên giờ lớn hơn rồi nên không còn xem nhiều như trước nữa."
+              },
+              {
+                label: "Thói quen thú vị (still enjoy Conan or Doraemon while having lunch → For some reason, food tastes better)",
+                text: "Vẫn thích xem Conan hoặc Doraemon lúc ăn trưa; chẳng hiểu sao cứ xem là thấy cơm ngon miệng hơn."
+              }
+            ],
+            modelAnswer: "When I was a child, I used to watch a lot of cartoons because they helped me relax and <strong>take a break from</strong> <strong>the pressure of studying</strong>. However, <strong>now that I'm older</strong>, I don't watch cartoons <strong>as often as I used to</strong>. I still enjoy watching cartoons like Conan or Doraemon <strong>while having lunch</strong>. <strong>For some reason</strong>, I feel like my <strong>food tastes better</strong> when I watch these cartoons.",
+            vocab: [
+              {
+                word: "take a break from",
+                ipa: "/teɪk ə breɪk frʌm/",
+                pos: "v. phr.",
+                meaning: "tạm nghỉ ngơi khỏi",
+                example: "Watching a cartoon lets me <strong>take a break from</strong> my busy schedule."
+              },
+              {
+                word: "the pressure of studying",
+                ipa: "/ðə ˈpreʃər ʌv ˈstʌdiɪŋ/",
+                pos: "n. phr.",
+                meaning: "áp lực học tập",
+                example: "Children need time to unwind from <strong>the pressure of studying</strong>."
+              },
+              {
+                word: "now that I'm older",
+                ipa: "/naʊ ðæt aɪm ˈoʊldər/",
+                pos: "clause phr.",
+                meaning: "giờ đây khi tôi đã lớn hơn",
+                example: "<strong>Now that I'm older</strong>, I have less free time to watch TV."
+              },
+              {
+                word: "as often as I used to",
+                ipa: "/æz ˈɔːfn æz aɪ juːst tuː/",
+                pos: "adv. phr.",
+                meaning: "thường xuyên như tôi đã từng",
+                example: "I don't play video games <strong>as often as I used to</strong>."
+              },
+              {
+                word: "while having lunch",
+                ipa: "/waɪl ˈhævɪŋ lʌntʃ/",
+                pos: "adv. phr.",
+                meaning: "trong lúc ăn trưa",
+                example: "I like to watch a short episode of Conan <strong>while having lunch</strong>."
+              },
+              {
+                word: "for some reason",
+                ipa: "/fɔːr sʌm ˈriːzn/",
+                pos: "adv. phr.",
+                meaning: "chẳng hiểu sao, vì lý do nào đó",
+                example: "<strong>For some reason</strong>, old cartoons always make me smile."
+              },
+              {
+                word: "food tastes better",
+                ipa: "/fuːd teɪsts ˈbetər/",
+                pos: "clause phr.",
+                meaning: "đồ ăn thấy ngon miệng hơn",
+                example: "When I eat with a good show on, my <strong>food tastes better</strong>."
+              },
+              {
+                word: "feel like",
+                ipa: "/fiːl laɪk/",
+                pos: "v. phr.",
+                meaning: "cảm thấy như là",
+                example: "I <strong>feel like</strong> a kid again whenever I watch Doraemon."
+              }
+            ]
+          }
+        }
       },
       {
         id: "cartoons_q2",
         num: 2,
         prompt: "What kinds of cartoons do you like to watch?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi thể loại yêu thích ('What kinds of cartoons do you like to watch?'). Nêu rõ hoạt hình Nhật Bản — đặc biệt là Conan và Doraemon — vì hài hước, giải trí và thư giãn; gắn với thói quen xem lúc ăn trưa rất gần gũi.",
+          tense: "Hiện tại đơn diễn tả sở thích và thói quen hằng ngày ('enjoy watching', 'am a big fan of', 'find them', 'usually watch', 'feel like', 'tastes').",
+          length: "2 câu tự nhiên, gọn gàng (B1 ~37 từ | B2 ~44 từ), dùng cấu trúc 'find + O + adj' ('find them really entertaining and relaxing') và 'for some reason' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'Japanese' (/ˌdʒæpəˈniːz/ — nhấn âm 3), 'especially' (/ɪˈspeʃəli/), 'entertaining' (/ˌentərˈteɪnɪŋ/) và 'tastes' (/teɪsts/).",
+          "Ngữ pháp: Dùng tính từ đuôi '-ing' cho đặc tính của phim ('find them really entertaining and relaxing', tránh 'relaxed' khi nói về bộ phim).",
+          "Ngữ pháp: Nhớ dùng 'while + V-ing' ('while having lunch') và chia số ít 'my food tastes better'."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R (really enjoy watching Japanese cartoons, especially Conan and Doraemon → funny & entertaining)",
+                text: "Rất thích hoạt hình Nhật Bản, nhất là Conan và Doraemon vì vui nhộn và mang tính giải trí."
+              },
+              {
+                label: "Thói quen (usually watch them while having lunch)",
+                text: "Thường mở xem trong lúc ăn trưa."
+              },
+              {
+                label: "Cảm giác thú vị (feel like my food tastes better when I watch these cartoons)",
+                text: "Cảm thấy bữa ăn ngon miệng hơn khi vừa ăn vừa xem."
+              }
+            ],
+            modelAnswer: "I really enjoy watching <strong>Japanese cartoons</strong>, especially Conan and Doraemon, because they're <strong>funny and entertaining</strong>. I usually watch them <strong>while having lunch</strong> because I <strong>feel like</strong> my <strong>food tastes better</strong> when I watch these cartoons.",
+            vocab: [
+              {
+                word: "Japanese cartoons",
+                ipa: "/ˌdʒæpəˈniːz kɑːrˈtuːnz/",
+                pos: "n. phr.",
+                meaning: "phim hoạt hình Nhật Bản",
+                example: "<strong>Japanese cartoons</strong> are very popular with Vietnamese students."
+              },
+              {
+                word: "funny and entertaining",
+                ipa: "/ˈfʌni ænd ˌentərˈteɪnɪŋ/",
+                pos: "adj. phr.",
+                meaning: "hài hước và mang tính giải trí",
+                example: "Doraemon stories are always <strong>funny and entertaining</strong>."
+              },
+              {
+                word: "while having lunch",
+                ipa: "/waɪl ˈhævɪŋ lʌntʃ/",
+                pos: "adv. phr.",
+                meaning: "trong lúc ăn trưa",
+                example: "I watch one short episode <strong>while having lunch</strong> every day."
+              },
+              {
+                word: "feel like",
+                ipa: "/fiːl laɪk/",
+                pos: "v. phr.",
+                meaning: "cảm thấy như là",
+                example: "I <strong>feel like</strong> lunch is more enjoyable with a cartoon on."
+              },
+              {
+                word: "food tastes better",
+                ipa: "/fuːd teɪsts ˈbetər/",
+                pos: "clause phr.",
+                meaning: "đồ ăn ngon hơn",
+                example: "When I'm relaxed, my <strong>food tastes better</strong>."
+              },
+              {
+                word: "really enjoy watching",
+                ipa: "/ˈrɪəli ɪnˈdʒɔɪ ˈwɑːtʃɪŋ/",
+                pos: "v. phr.",
+                meaning: "thật sự thích xem",
+                example: "I <strong>really enjoy watching</strong> detective stories like Conan."
+              },
+              {
+                word: "usually watch",
+                ipa: "/ˈjuːʒuəli wɑːtʃ/",
+                pos: "v. phr.",
+                meaning: "thường hay xem",
+                example: "We <strong>usually watch</strong> TV together during dinner."
+              },
+              {
+                word: "especially",
+                ipa: "/ɪˈspeʃəli/",
+                pos: "adv.",
+                meaning: "đặc biệt là",
+                example: "I like classic shows, <strong>especially</strong> Doraemon."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R (I'm a big fan of Japanese cartoons → find them really entertaining and relaxing)",
+                text: "Rất mê hoạt hình Nhật Bản, nhất là Conan và Doraemon vì thấy chúng thật sự giải trí và thư giãn."
+              },
+              {
+                label: "Thói quen (usually watch them while having lunch)",
+                text: "Thường xem trong lúc ăn trưa."
+              },
+              {
+                label: "Chi tiết đời thường (and for some reason, feel like my food tastes better)",
+                text: "Thêm sắc thái tự nhiên 'for some reason': chẳng hiểu sao cứ xem là thấy ăn ngon miệng hơn."
+              }
+            ],
+            modelAnswer: "I'm <strong>a big fan of</strong> <strong>Japanese cartoons</strong>, especially Conan and Doraemon, because I <strong>find them really entertaining and relaxing</strong>. I usually watch them <strong>while having lunch</strong>, and <strong>for some reason</strong>, I feel like my <strong>food tastes better</strong> when I watch these cartoons.",
+            vocab: [
+              {
+                word: "a big fan of",
+                ipa: "/ə bɪɡ fæn ʌv/",
+                pos: "n. phr.",
+                meaning: "rất yêu thích, là fan cứng của",
+                example: "I'm <strong>a big fan of</strong> classic animated series from Japan."
+              },
+              {
+                word: "Japanese cartoons",
+                ipa: "/ˌdʒæpəˈniːz kɑːrˈtuːnz/",
+                pos: "n. phr.",
+                meaning: "phim hoạt hình Nhật Bản",
+                example: "<strong>Japanese cartoons</strong> often have warm and creative storylines."
+              },
+              {
+                word: "find them really entertaining and relaxing",
+                ipa: "/faɪnd ðem ˈrɪəli ˌentərˈteɪnɪŋ ænd rɪˈlæksɪŋ/",
+                pos: "v. phr.",
+                meaning: "thấy chúng thật sự giải trí và thư giãn",
+                example: "I watch short comedies because I <strong>find them really entertaining and relaxing</strong>."
+              },
+              {
+                word: "for some reason",
+                ipa: "/fɔːr sʌm ˈriːzn/",
+                pos: "adv. phr.",
+                meaning: "chẳng hiểu sao, vì một lý do nào đó",
+                example: "<strong>For some reason</strong>, I never get tired of rewatching Doraemon."
+              },
+              {
+                word: "food tastes better",
+                ipa: "/fuːd teɪsts ˈbetər/",
+                pos: "clause phr.",
+                meaning: "đồ ăn thấy ngon hơn",
+                example: "I always feel like my <strong>food tastes better</strong> when I watch Doraemon."
+              },
+              {
+                word: "entertaining and relaxing",
+                ipa: "/ˌentərˈteɪnɪŋ ænd rɪˈlæksɪŋ/",
+                pos: "adj. phr.",
+                meaning: "vừa giải trí vừa thư giãn",
+                example: "Conan is both <strong>entertaining and relaxing</strong> after a busy morning."
+              },
+              {
+                word: "while having lunch",
+                ipa: "/waɪl ˈhævɪŋ lʌntʃ/",
+                pos: "adv. phr.",
+                meaning: "trong lúc ăn trưa",
+                example: "It's my daily habit to put on a cartoon <strong>while having lunch</strong>."
+              },
+              {
+                word: "feel like",
+                ipa: "/fiːl laɪk/",
+                pos: "v. phr.",
+                meaning: "có cảm giác như là",
+                example: "I <strong>feel like</strong> 20 minutes of cartoons refreshes my mind."
+              }
+            ]
+          }
+        }
       },
       {
         id: "cartoons_q3",
         num: 3,
         prompt: "How do you feel when you watch cartoons? Why?",
-        analysis: { questionType: "", tense: "", length: "" },
-        pitfalls: [],
-        levels: { b1: { strategy: [], modelAnswer: "", vocab: [] }, b2: { strategy: [], modelAnswer: "", vocab: [] } }
+        analysis: {
+          questionType: "Câu hỏi cảm xúc & lý do ('How do you feel when you watch cartoons? Why?'). Nêu rõ cảm giác vui vẻ, thư giãn vì phim giúp tạm quên áp lực công việc/vấn đề thường ngày, đồng thời khơi lại nhiều kỷ niệm tuổi thơ đẹp với Conan và Doraemon.",
+          tense: "Hiện tại đơn cho cảm xúc hiện tại ('feel', 'help', 'remind', 'bring back') kết hợp 'used to watch' (B1) cho ký ức tuổi thơ.",
+          length: "2–3 câu giàu cảm xúc (B1 ~47 từ | B2 ~59 từ), nổi bật với cụm 'take a break from the pressure of work' và 'bring back a lot of happy childhood memories' ở B2."
+        },
+        pitfalls: [
+          "Phát âm: Dễ đọc sai 'relaxed' (/rɪˈlækst/ — đuôi /t/), 'entertaining' (/ˌentərˈteɪnɪŋ/), 'pressure' (/ˈpreʃər/), 'childhood' (/ˈtʃaɪldhʊd/) và 'memories' (/ˈmeməriz/).",
+          "Ngữ pháp: Phân biệt tính từ đuôi '-ed' cho cảm xúc người ('I usually feel happy and relaxed') với đuôi '-ing' cho phim ('they're entertaining'); nhớ giới từ 'of' sau 'remind' ('remind me of my childhood').",
+          "Ngữ pháp: Dùng cụm động từ 'bring back + memories' ('bring back a lot of happy childhood memories') và 'forget about + N' ('forget about my problems for a while')."
+        ],
+        levels: {
+          b1: {
+            strategy: [
+              {
+                label: "A + R1 (feel happy and relaxed → entertaining & forget about my problems for a while)",
+                text: "Thường cảm thấy vui và thư giãn vì phim thú vị và giúp tạm quên những rắc rối một lúc."
+              },
+              {
+                label: "R2 (Besides, Conan and Doraemon remind me of my childhood)",
+                text: "Thêm lý do: các phim như Conan và Doraemon gợi nhắc lại tuổi thơ."
+              },
+              {
+                label: "Giải thích quá khứ (used to watch them a lot when I was a child)",
+                text: "Giải thích vì hồi nhỏ từng xem những bộ phim đó rất nhiều."
+              }
+            ],
+            modelAnswer: "I usually <strong>feel happy and relaxed</strong> when I watch cartoons because they're <strong>entertaining</strong> and help me <strong>forget about my problems</strong> <strong>for a while</strong>. Besides, cartoons like Conan and Doraemon <strong>remind me of my childhood</strong> because I <strong>used to watch</strong> them a lot when I was a child.",
+            vocab: [
+              {
+                word: "feel happy and relaxed",
+                ipa: "/fiːl ˈhæpi ænd rɪˈlækst/",
+                pos: "v. phr.",
+                meaning: "cảm thấy vui vẻ và thư giãn",
+                example: "Watching funny episodes makes me <strong>feel happy and relaxed</strong>."
+              },
+              {
+                word: "entertaining",
+                ipa: "/ˌentərˈteɪnɪŋ/",
+                pos: "adj.",
+                meaning: "thú vị, mang tính giải trí",
+                example: "Good cartoons are <strong>entertaining</strong> for both kids and adults."
+              },
+              {
+                word: "forget about my problems",
+                ipa: "/fərˈɡet əˈbaʊt maɪ ˈprɑːbləmz/",
+                pos: "v. phr.",
+                meaning: "quên đi những rắc rối của mình",
+                example: "A light comedy helps me <strong>forget about my problems</strong> after class."
+              },
+              {
+                word: "for a while",
+                ipa: "/fɔːr ə waɪl/",
+                pos: "adv. phr.",
+                meaning: "trong một lúc / một khoảng thời gian",
+                example: "I like to watch TV and rest <strong>for a while</strong> at noon."
+              },
+              {
+                word: "remind me of my childhood",
+                ipa: "/rɪˈmaɪnd miː ʌv maɪ ˈtʃaɪldhʊd/",
+                pos: "v. phr.",
+                meaning: "gợi cho tôi nhớ về tuổi thơ",
+                example: "Old songs and cartoons always <strong>remind me of my childhood</strong>."
+              },
+              {
+                word: "childhood",
+                ipa: "/ˈtʃaɪldhʊd/",
+                pos: "n.",
+                meaning: "tuổi thơ, thời thơ ấu",
+                example: "I have many warm memories from my <strong>childhood</strong>."
+              },
+              {
+                word: "used to watch",
+                ipa: "/juːst tuː wɑːtʃ/",
+                pos: "v. phr.",
+                meaning: "đã từng xem",
+                example: "My brother and I <strong>used to watch</strong> Doraemon after dinner."
+              },
+              {
+                word: "besides",
+                ipa: "/bɪˈsaɪdz/",
+                pos: "adv.",
+                meaning: "bên cạnh đó, ngoài ra",
+                example: "<strong>Besides</strong>, animated films are easy to follow and relaxing."
+              }
+            ]
+          },
+          b2: {
+            strategy: [
+              {
+                label: "A + R1 (feel happy and relaxed → entertaining & take a break from the pressure of work)",
+                text: "Thường thấy vui và thư giãn vì phim rất giải trí và giúp tạm gác áp lực công việc."
+              },
+              {
+                label: "R2 (Besides, big fan of Conan and Doraemon → remind me of my childhood)",
+                text: "Bên cạnh đó, rất thích hoạt hình Nhật như Conan và Doraemon vì chúng gợi nhớ tuổi thơ."
+              },
+              {
+                label: "Cảm xúc (Whenever I watch these cartoons, bring back a lot of happy childhood memories)",
+                text: "Mỗi khi xem lại, chúng mang về rất nhiều kỷ niệm tuổi thơ hạnh phúc."
+              }
+            ],
+            modelAnswer: "I usually feel happy and relaxed when I watch cartoons because they're really entertaining and help me <strong>take a break from</strong> <strong>the pressure of work</strong>. Besides, I'm <strong>a big fan of</strong> Japanese cartoons like Conan and Doraemon because they <strong>remind me of my childhood</strong>. Whenever I watch these cartoons, they <strong>bring back</strong> a lot of <strong>happy childhood memories</strong>.",
+            vocab: [
+              {
+                word: "take a break from",
+                ipa: "/teɪk ə breɪk frʌm/",
+                pos: "v. phr.",
+                meaning: "tạm nghỉ khỏi, tách khỏi",
+                example: "Cartoons help me <strong>take a break from</strong> a stressful afternoon."
+              },
+              {
+                word: "the pressure of work",
+                ipa: "/ðə ˈpreʃər ʌv wɜːrk/",
+                pos: "n. phr.",
+                meaning: "áp lực công việc",
+                example: "Light entertainment is a great way to ease <strong>the pressure of work</strong>."
+              },
+              {
+                word: "a big fan of",
+                ipa: "/ə bɪɡ fæn ʌv/",
+                pos: "n. phr.",
+                meaning: "rất yêu thích",
+                example: "I've been <strong>a big fan of</strong> Doraemon since primary school."
+              },
+              {
+                word: "remind me of my childhood",
+                ipa: "/rɪˈmaɪnd miː ʌv maɪ ˈtʃaɪldhʊd/",
+                pos: "v. phr.",
+                meaning: "gợi cho tôi nhớ về tuổi thơ",
+                example: "Those familiar theme songs immediately <strong>remind me of my childhood</strong>."
+              },
+              {
+                word: "bring back",
+                ipa: "/brɪŋ bæk/",
+                pos: "phr. v.",
+                meaning: "gợi lại, mang trở về (ký ức)",
+                example: "Rewatching old episodes can <strong>bring back</strong> warm feelings."
+              },
+              {
+                word: "happy childhood memories",
+                ipa: "/ˈhæpi ˈtʃaɪldhʊd ˈmeməriz/",
+                pos: "n. phr.",
+                meaning: "những kỷ niệm tuổi thơ hạnh phúc",
+                example: "Family photos always remind me of <strong>happy childhood memories</strong>."
+              },
+              {
+                word: "whenever",
+                ipa: "/wenˈevər/",
+                pos: "conj.",
+                meaning: "mỗi khi, bất cứ lúc nào",
+                example: "<strong>Whenever</strong> I feel stressed, I watch a funny episode to cheer up."
+              },
+              {
+                word: "really entertaining",
+                ipa: "/ˈrɪəli ˌentərˈteɪnɪŋ/",
+                pos: "adj. phr.",
+                meaning: "thật sự rất giải trí / cuốn hút",
+                example: "Conan mysteries are <strong>really entertaining</strong> even after many years."
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -18359,6 +19787,118 @@ window.PART1_VIETNAMESE_STORIES = {
       { tag: "phẩm chất 1", text: "Trước hết, họ phải nghiêm túc với trách nhiệm của mình và hoàn thành công việc được giao đúng hạn để các bạn khác không phải gánh thay." },
       { tag: "phẩm chất 2", text: "Bên cạnh đó, họ cũng cần tôn trọng những cách làm việc khác nhau thay vì lúc nào cũng chỉ muốn làm theo ý mình." }
     ]
+  },
+
+  // 33. COLORS
+  colors_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi rất thích các gam màu tối, đặc biệt là đen và xám." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi có rất nhiều áo sơ mi và áo polo màu đen với xám." },
+      { tag: "lý do 1", text: "Tôi thích những màu này vì chúng mang lại vẻ ngoài gọn gàng và đơn giản." },
+      { tag: "lý do 2", text: "Bên cạnh đó, dáng tôi hơi mũm mĩm nên mặc đồ tối màu giúp tôi trông thon gọn và tự tin hơn." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Với tôi thì tôi rất thích các gam màu tối như đen và xám." },
+      { tag: "ví dụ", text: "Chẳng hạn, phần lớn áo sơ mi và áo polo của tôi đều có những màu này." },
+      { tag: "lý do 1", text: "Điểm tôi thích nhất ở màu tối là chúng mang lại cho tôi vẻ ngoài gọn gàng và đơn giản." },
+      { tag: "lý do 2", text: "Ngoài ra, vì dáng tôi hơi mũm mĩm nên mặc quần áo tối màu giúp tôi trông thon gọn hơn và tự tin hơn hẳn về ngoại hình." }
+    ]
+  },
+  colors_q2: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi không thích các màu quá sáng lắm, đặc biệt là màu hồng chói." },
+      { tag: "ví dụ & lý do", text: "Chẳng hạn, tôi không thích son môi màu hồng chói vì thấy màu đó không hợp tông da của một số người và làm họ trông thiếu tự nhiên." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi không chuộng những gam màu quá chói, nhất là màu hồng chói." },
+      { tag: "ví dụ", text: "Chẳng hạn, tôi thật sự không hiểu vì sao một số người lại dùng son môi màu hồng chói." },
+      { tag: "lý do", text: "Tôi thấy màu đó hơi quá chói so với tông da của họ và khiến họ trông khá thiếu tự nhiên." }
+    ]
+  },
+  colors_q3: {
+    b1: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ màu sắc có thể ảnh hưởng đến tâm trạng của mình." },
+      { tag: "ví dụ 1 · màu tối", text: "Chẳng hạn, tôi thích mặc đồ tối màu vì giúp tôi trông thon gọn và tự tin hơn." },
+      { tag: "ví dụ 2 · xanh dương nhạt", text: "Tôi cũng thích màu xanh dương nhạt vì nó gợi cho tôi nhớ đến tuổi trẻ, năng lượng và hy vọng. Mỗi khi nhìn thấy màu này, tôi thấy vui và tích cực hơn." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Có chứ, chắc chắn rồi. Tôi nghĩ màu sắc có thể tác động đến tâm trạng của mình." },
+      { tag: "ví dụ 1 · trang phục", text: "Chẳng hạn, về quần áo thì tôi rất thích các màu tối như đen và xám vì giúp tôi trông thon gọn và tự tin hơn về ngoại hình." },
+      { tag: "chuyển ý & ví dụ 2", text: "Tuy nhiên, điều đó không có nghĩa là tôi ghét hết các màu sáng. Tôi cũng thích màu xanh dương nhạt vì hay gắn màu này với tuổi trẻ, năng lượng và hy vọng." },
+      { tag: "cảm xúc", text: "Mỗi khi nhìn thấy màu xanh dương nhạt, tôi lại thấy tích cực và lạc quan hơn." }
+    ]
+  },
+
+  // 34. HOME DECORATION
+  home_decoration_q1: {
+    b1: [
+      { tag: "trả lời", text: "Tôi thích trang trí phòng theo phong cách đơn giản." },
+      { tag: "màu sắc", text: "Tôi thích các màu sáng như trắng và xanh dương nhạt hơn vì chúng giúp căn phòng trông sáng và rộng hơn." },
+      { tag: "điểm nhấn & cảm nhận", text: "Tôi cũng thích treo vài bức tranh trên tường, nhờ vậy căn phòng có cảm giác ấm cúng và thoải mái." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Tôi thích trang trí phòng theo phong cách đơn giản nên không bày quá nhiều đồ lên tường." },
+      { tag: "màu sắc", text: "Tôi rất chuộng các màu sáng như trắng và xanh dương nhạt vì chúng làm căn phòng có cảm giác sáng sủa và rộng rãi hơn." },
+      { tag: "điểm nhấn", text: "Tôi cũng thích treo vài bức tranh trên tường để căn phòng trông thu hút hơn." },
+      { tag: "cảm nhận", text: "Tôi thấy phong cách đơn giản này giúp phòng mình vừa ấm cúng vừa thư giãn." }
+    ]
+  },
+  home_decoration_q2: {
+    b1: [
+      { tag: "trả lời & lý do 1", text: "Như tôi đã nói trước đó, khi trang trí nhà tôi thích các màu sáng như trắng và xanh dương nhạt vì giúp nhà trông sáng và rộng hơn." },
+      { tag: "lý do 2", text: "Những màu này cũng mang lại cho ngôi nhà cảm giác ấm cúng và thoải mái." }
+    ],
+    b2: [
+      { tag: "trả lời", text: "Như tôi đã nhắc lúc trước, về trang trí nhà cửa thì tôi thích các gam màu sáng như trắng và xanh dương nhạt." },
+      { tag: "lý do 1", text: "Đó là vì những màu này giúp ngôi nhà trông sáng sủa và rộng rãi hơn." },
+      { tag: "lý do 2", text: "Ngoài ra, chúng còn tạo ra bầu không khí yên bình và thư giãn, giúp tôi luôn thấy thoải mái và nhẹ nhõm mỗi khi ở nhà." }
+    ]
+  },
+  home_decoration_q3: {
+    b1: [
+      { tag: "đời thường", text: "Tôi nghĩ màu đen và trắng khá phổ biến ở Việt Nam vì dễ phối với các màu khác và mang lại vẻ ngoài đơn giản, gọn gàng." },
+      { tag: "dịp đặc biệt", text: "Tuy nhiên, vào các dịp đặc biệt như Tết hay đám cưới, nhiều người lại chuộng màu đỏ vì tin rằng màu này mang đến may mắn và hạnh phúc." }
+    ],
+    b2: [
+      { tag: "mở đầu", text: "Còn tùy vào từng dịp nữa." },
+      { tag: "đời thường", text: "Với trang phục hằng ngày, nhiều người Việt thích các màu cơ bản như đen và trắng vì dễ phối đồ và tạo vẻ gọn gàng, đơn giản." },
+      { tag: "dịp đặc biệt", text: "Còn vào những dịp đặc biệt như Tết hay đám cưới, màu đỏ lại rất được ưa chuộng vì người Việt thường gắn màu này với sự may mắn, hạnh phúc và thịnh vượng." }
+    ]
+  },
+
+  // 35. CARTOONS
+  cartoons_q1: {
+    b1: [
+      { tag: "quá khứ", text: "Hồi nhỏ tôi từng xem rất nhiều phim hoạt hình vì giúp tôi thư giãn sau giờ học." },
+      { tag: "hiện tại", text: "Tuy nhiên, giờ tôi không còn xem thường xuyên như trước nữa." },
+      { tag: "thói quen hiện tại", text: "Tôi vẫn thích xem Conan hoặc Doraemon trong lúc ăn trưa vì phim vui nhộn và giúp tôi thư giãn." }
+    ],
+    b2: [
+      { tag: "quá khứ", text: "Hồi nhỏ tôi hay xem rất nhiều phim hoạt hình vì giúp tôi thư giãn và tạm quên đi áp lực học tập." },
+      { tag: "hiện tại", text: "Nhưng giờ lớn hơn rồi nên tôi không còn xem thường xuyên như trước nữa." },
+      { tag: "thói quen & cảm nhận", text: "Tôi vẫn thích xem những bộ phim như Conan hay Doraemon lúc ăn trưa. Chẳng hiểu sao tôi cứ có cảm giác ăn ngon miệng hơn mỗi khi xem các phim này." }
+    ]
+  },
+  cartoons_q2: {
+    b1: [
+      { tag: "trả lời & lý do", text: "Tôi rất thích xem phim hoạt hình Nhật Bản, đặc biệt là Conan và Doraemon, vì chúng hài hước và rất giải trí." },
+      { tag: "thói quen", text: "Tôi thường xem trong lúc ăn trưa vì cảm giác đồ ăn ngon hơn khi vừa ăn vừa xem." }
+    ],
+    b2: [
+      { tag: "trả lời & lý do", text: "Tôi rất mê phim hoạt hình Nhật Bản, nhất là Conan và Doraemon, vì thấy chúng thật sự giải trí và thư giãn." },
+      { tag: "thói quen", text: "Tôi thường mở xem trong lúc ăn trưa, và chẳng hiểu sao tôi cứ cảm thấy bữa ăn ngon miệng hơn khi xem những bộ phim này." }
+    ]
+  },
+  cartoons_q3: {
+    b1: [
+      { tag: "cảm xúc & lý do 1", text: "Tôi thường cảm thấy vui vẻ và thư giãn khi xem hoạt hình vì phim rất giải trí và giúp tôi tạm quên những rắc rối một lúc." },
+      { tag: "lý do 2 · tuổi thơ", text: "Ngoài ra, những bộ phim như Conan và Doraemon còn gợi nhắc tuổi thơ vì hồi nhỏ tôi từng xem chúng rất nhiều." }
+    ],
+    b2: [
+      { tag: "cảm xúc & lý do 1", text: "Tôi thường cảm thấy vui và thư giãn khi xem phim hoạt hình vì chúng thật sự giải trí và giúp tôi tạm gác lại áp lực công việc." },
+      { tag: "lý do 2 · tuổi thơ", text: "Bên cạnh đó, tôi rất thích hoạt hình Nhật như Conan và Doraemon vì chúng gợi cho tôi nhớ về tuổi thơ." },
+      { tag: "kỷ niệm", text: "Mỗi khi xem lại, những bộ phim này đều mang về rất nhiều kỷ niệm tuổi thơ hạnh phúc." }
+    ]
   }
 };
 
@@ -19591,6 +21131,114 @@ window.PART1_LEVEL_PITFALLS = {
       "Phát âm: Dễ đọc sai 'opinion' (/əˈpɪnjən/), 'responsibilities' (/rɪˌspɑːnsəˈbɪlətiz/), 'assigned' (/əˈsaɪnd/ — âm 'g' câm) và 'respect' (/rɪˈspekt/).",
       "Ngữ pháp: Dùng V-ing sau 'end up' ('don't end up having to do their work for them') và sau 'instead of' ('instead of always wanting to do things their own way').",
       "Ngữ pháp: Dùng phân từ 2 làm tính từ trước danh từ ('assigned tasks' — nhiệm vụ được giao) và giữ sở hữu cách 'other people's opinions'."
+    ]
+  },
+  colors_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'colours' (/ˈkʌlərz/), 'especially' (/ɪˈspeʃəli/), 'chubby' (/ˈtʃʌbi/) và 'slimmer' (/ˈslɪmər/).",
+      "Ngữ pháp: Dùng V-ing làm chủ ngữ kèm động từ số ít ('wearing dark clothes makes me look slimmer', tránh 'make') và giữ V nguyên mẫu sau 'makes me'.",
+      "Ngữ pháp: Nhớ chia số nhiều cho danh từ sau 'a lot of' ('a lot of black and grey shirts and polo shirts')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'chubby' (/ˈtʃʌbi/), 'slimmer' (/ˈslɪmər/), 'confident' (/ˈkɑːnfɪdənt/) và 'appearance' (/əˈpɪrəns/ — nhấn âm 2).",
+      "Ngữ pháp: Giữ cấu trúc câu chẻ nhấn mạnh 'What I like most about dark colours is that they give me...' (không thêm thừa 'it').",
+      "Ngữ pháp: Dùng 'confident about + N' ('feel much more confident about my appearance') và dùng 'since' thay vì lặp lại 'because' nhiều lần."
+    ]
+  },
+  colors_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'bright' (/braɪt/), 'lipstick' (/ˈlɪpstɪk/), 'suit' (/suːt/) và 'unnatural' (/ʌnˈnætʃrəl/).",
+      "Ngữ pháp: Chia trợ động từ số ít 'it doesn't suit' và động từ số ít 'makes them look unnatural' (vì 'lipstick' là danh từ không đếm được).",
+      "Ngữ pháp: Dùng sở hữu cách số nhiều đúng vị trí ('some people's skin tone', không nói 'skin tone of some people's')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'definitely' (/ˈdefɪnətli/), 'lipstick' (/ˈlɪpstɪk/), 'skin tone' (/skɪn toʊn/) và 'unnatural' (/ʌnˈnætʃrəl/).",
+      "Ngữ pháp: Trong câu gián tiếp 'I don't really understand why some people wear...' KHÔNG đảo trợ động từ 'do' lên trước chủ ngữ.",
+      "Ngữ pháp: Dùng mệnh đề quan hệ 'colours that are too bright' và giữ giới từ 'for' trong 'a bit too bright for their skin tone'."
+    ]
+  },
+  colors_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'affect' (/əˈfekt/), 'youth' (/juːθ/ — âm /θ/ cuối), 'energy' (/ˈenərdʒi/) và 'positive' (/ˈpɑːzətɪv/).",
+      "Ngữ pháp: Phân biệt động từ 'affect' ('colours can affect my mood', không dùng 'effect') và nhớ giới từ 'of' sau 'remind' ('reminds me of youth').",
+      "Ngữ pháp: Giữ thì Hiện tại đơn ở cả 2 vế câu với 'Whenever' ('Whenever I see this colour, I feel happier and more positive')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'appearance' (/əˈpɪrəns/), 'associate' (/əˈsoʊsieɪt/), 'youth' (/juːθ/) và 'optimistic' (/ˌɑːptɪˈmɪstɪk/ — nhấn âm 3).",
+      "Ngữ pháp: Dùng đúng giới từ 'with' sau 'associate' ('tend to associate this colour with youth, energy and hope') và 'to' trong 'when it comes to clothes'.",
+      "Ngữ pháp: Tránh dịch cứng 'that doesn't mean I don't like' bằng cách dùng động từ 'dislike' ('that doesn't mean I dislike all bright colours')."
+    ]
+  },
+  home_decoration_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'decorate' (/ˈdekəreɪt/ — nhấn âm 1), 'paintings' (/ˈpeɪntɪŋz/), 'cozy' (/ˈkoʊzi/) và 'comfortable' (/ˈkʌmftəbl/ — chỉ 3 âm tiết).",
+      "Ngữ pháp: Dùng giới từ 'in' trước phong cách ('in a simple style') và 'on' trước tường ('hang a few paintings on the walls').",
+      "Ngữ pháp: Dùng tính từ sau 'make + O + look / feel' ('make my room look brighter and bigger', 'feel cozy and comfortable')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'decorations' (/ˌdekəˈreɪʃnz/), 'spacious' (/ˈspeɪʃəs/), 'attractive' (/əˈtræktɪv/) và 'cosy' (/ˈkoʊzi/).",
+      "Ngữ pháp: Dùng 'too many' (không dùng 'too much') trước danh từ đếm được số nhiều 'decorations' ('too many decorations on the walls').",
+      "Ngữ pháp: Dùng 'to + V nguyên mẫu' chỉ mục đích ('hang a few paintings on the walls to make the room look more attractive') và tính từ đuôi '-ing' cho không gian ('cosy and relaxing')."
+    ]
+  },
+  home_decoration_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'decoration' (/ˌdekəˈreɪʃn/), 'brighter' (/ˈbraɪtər/), 'cosy' (/ˈkoʊzi/) và 'comfortable' (/ˈkʌmftəbl/).",
+      "Ngữ pháp: Dùng Quá khứ đơn cho cụm liên kết 'As I said before' và Hiện tại đơn cho ý chính 'I prefer light colours...'.",
+      "Ngữ pháp: Chia động từ số nhiều với 'these colours' ('These colours also make my home feel cosy and comfortable', không thêm '-s' vào 'make')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'mentioned' (/ˈmenʃnd/), 'spacious' (/ˈspeɪʃəs/), 'atmosphere' (/ˈætməsfɪr/) và 'at ease' (/æt iːz/).",
+      "Ngữ pháp: Dùng ', which helps...' (không dùng ', that helps...') để mở rộng kết quả của cả mệnh đề trước và chia số ít 'helps'.",
+      "Ngữ pháp: Giữ đúng cụm cố định 'at ease' và 'at home' ('feel comfortable and at ease whenever I'm at home')."
+    ]
+  },
+  home_decoration_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'popular' (/ˈpɑːpjələr/), 'occasions' (/əˈkeɪʒnz/), 'weddings' (/ˈwedɪŋz/) và 'believe' (/bɪˈliːv/).",
+      "Ngữ pháp: Dùng giới từ 'on' trước dịp lễ ('on special occasions like Tet or weddings') và 'other + N số nhiều' ('other colours').",
+      "Ngữ pháp: Chia động từ số ít 'brings' theo chủ ngữ 'this colour' ('this colour brings good luck and happiness')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'occasion' (/əˈkeɪʒn/), 'basic' (/ˈbeɪsɪk/), 'associate' (/əˈsoʊsieɪt/) và 'prosperity' (/prɑːˈsperəti/ — nhấn âm 2).",
+      "Ngữ pháp: Nhớ chia số ít 'depends on' ('it depends on the occasion') và dùng đúng giới từ 'with' sau 'associate' ('associate this colour with good luck...').",
+      "Ngữ pháp: Dùng 'Vietnamese people' ở số nhiều đi với động từ nguyên mẫu ('prefer', 'associate') và giữ tính từ 'everyday' viết liền trước 'clothes'."
+    ]
+  },
+  cartoons_q1: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'cartoons' (/kɑːrˈtuːnz/ — nhấn âm 2), 'entertaining' (/ˌentərˈteɪnɪŋ/) và 'while' (/waɪl/).",
+      "Ngữ pháp: Dùng 'used to + V nguyên mẫu' cho thói quen trong quá khứ ('used to watch') và V-ing sau 'enjoy' / 'while' ('still enjoy watching', 'while having lunch').",
+      "Ngữ pháp: Dùng đúng cấu trúc so sánh bằng phủ định 'don't watch cartoons as often as before' (không dùng 'so often like')."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'pressure' (/ˈpreʃər/), 'cartoons' (/kɑːrˈtuːnz/), 'reason' (/ˈriːzn/) và 'tastes' (/teɪsts/ — phát âm rõ đuôi /s/).",
+      "Ngữ pháp: Dùng liên từ 'now that + mệnh đề' ('now that I'm older') và tránh lặp 'watch' bằng cụm rút gọn 'as often as I used to'.",
+      "Ngữ pháp: Chia động từ số ít 'my food tastes better' (vì 'food' không đếm được) và giữ V-ing sau 'of' ('the pressure of studying')."
+    ]
+  },
+  cartoons_q2: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'Japanese' (/ˌdʒæpəˈniːz/ — nhấn âm 3), 'especially' (/ɪˈspeʃəli/), 'entertaining' (/ˌentərˈteɪnɪŋ/) và 'tastes' (/teɪsts/).",
+      "Ngữ pháp: Dùng V-ing sau 'enjoy' và 'while' ('enjoy watching Japanese cartoons', 'while having lunch').",
+      "Ngữ pháp: Chia số ít cho 'my food tastes better' và dùng tính từ 'entertaining' (không dùng 'entertained') khi mô tả phim hoạt hình."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'Japanese' (/ˌdʒæpəˈniːz/), 'entertaining' (/ˌentərˈteɪnɪŋ/), 'relaxing' (/rɪˈlæksɪŋ/) và 'tastes' (/teɪsts/).",
+      "Ngữ pháp: Dùng đúng cấu trúc 'find + O + adj' với tính từ đuôi '-ing' ('find them really entertaining and relaxing', tránh 'relaxed').",
+      "Ngữ pháp: Giữ cụm chuyển tự nhiên 'for some reason' và nhớ chia số ít 'my food tastes better'."
+    ]
+  },
+  cartoons_q3: {
+    b1: [
+      "Phát âm: Dễ đọc sai 'relaxed' (/rɪˈlækst/ — đuôi /t/), 'entertaining' (/ˌentərˈteɪnɪŋ/), 'problems' (/ˈprɑːbləmz/) và 'childhood' (/ˈtʃaɪldhʊd/).",
+      "Ngữ pháp: Phân biệt tính từ đuôi '-ed' cho cảm xúc bản thân ('feel happy and relaxed') với đuôi '-ing' cho phim ('they're entertaining').",
+      "Ngữ pháp: Giữ đủ giới từ trong 'forget about my problems for a while' và 'remind me of my childhood'."
+    ],
+    b2: [
+      "Phát âm: Dễ đọc sai 'relaxed' (/rɪˈlækst/), 'pressure' (/ˈpreʃər/), 'childhood' (/ˈtʃaɪldhʊd/) và 'memories' (/ˈmeməriz/).",
+      "Ngữ pháp: Dùng đúng giới từ 'from' và 'of' trong 'take a break from the pressure of work' và 'remind me of my childhood'.",
+      "Ngữ pháp: Dùng cụm động từ 'bring back' với danh từ số nhiều 'happy childhood memories' ('bring back a lot of happy childhood memories')."
     ]
   }
 };

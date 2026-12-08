@@ -16,20 +16,20 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
   <!-- Modular Stylesheets (strict cascade order) -->
-  <link rel="stylesheet" href="./styles/base.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/practice-left.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/practice-right.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/auth-and-modals.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/teacher-base.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/studio-shell.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/notifications-and-history.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/ai-review.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/teacher-portal.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/home-hub.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/theme-shell.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/theme-dashboard.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/theme-practice.css?v=20261208f" />
-  <link rel="stylesheet" href="./styles/part3-and-groups.css?v=20261208f" />
+  <link rel="stylesheet" href="./styles/base.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/practice-left.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/practice-right.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/auth-and-modals.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/teacher-base.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/studio-shell.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/notifications-and-history.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/ai-review.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/teacher-portal.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/home-hub.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/theme-shell.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/theme-dashboard.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/theme-practice.css?v=20261208h" />
+  <link rel="stylesheet" href="./styles/part3-and-groups.css?v=20261208h" />
 
   <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
@@ -37,67 +37,67 @@
   <div id="app"></div>
 
   <!-- Config & Shared Utilities -->
-  <script defer src="./config/supabase-config.js?v=20261208f"></script>
-  <script defer src="./utils/formatters.js?v=20261208f"></script>
-  <script defer src="./utils/score-utils.js?v=20261208f"></script>
-  <script defer src="./utils/speech-tts.js?v=20261208f"></script>
-  <script defer src="./utils/audio-utils.js?v=20261208f"></script>
+  <script defer src="./config/supabase-config.js?v=20261208h"></script>
+  <script defer src="./utils/formatters.js?v=20261208h"></script>
+  <script defer src="./utils/score-utils.js?v=20261208h"></script>
+  <script defer src="./utils/speech-tts.js?v=20261208h"></script>
+  <script defer src="./utils/audio-utils.js?v=20261208h"></script>
 
   <!-- Cloud Services & Shared Review Components -->
-  <script defer src="./services/supabase-auth.js?v=20261208f"></script>
-  <script defer src="./services/recording-storage.js?v=20261208f"></script>
-  <script defer src="./services/ai-grading-service.js?v=20261208f"></script>
-  <script defer src="./components/review-highlighter.js?v=20261208f"></script>
-  <script defer src="./components/review-panel.js?v=20261208f"></script>
-  <script defer src="./services/speaking-cloud.js?v=20261208f"></script>
+  <script defer src="./services/supabase-auth.js?v=20261208h"></script>
+  <script defer src="./services/recording-storage.js?v=20261208h"></script>
+  <script defer src="./services/ai-grading-service.js?v=20261208h"></script>
+  <script defer src="./components/review-highlighter.js?v=20261208h"></script>
+  <script defer src="./components/review-panel.js?v=20261208h"></script>
+  <script defer src="./services/speaking-cloud.js?v=20261208h"></script>
 
   <!-- Speaking Datasets -->
-  <script defer src="./data/part1-topics.js?v=20261208f"></script>
-  <script defer src="./data/part2-topics.js?v=20261208f"></script>
-  <script defer src="./data/part3-topics.js?v=20261208f"></script>
+  <script defer src="./data/part1-topics.js?v=20261208h"></script>
+  <script defer src="./data/part2-topics.js?v=20261208h"></script>
+  <script defer src="./data/part3-topics.js?v=20261208h"></script>
 
   <!-- VSTEP Speaking Reference Evaluator -->
-  <script defer src="./features/evaluator/domain-lexicon.js?v=20261208f"></script>
-  <script defer src="./features/evaluator/text-helpers.js?v=20261208f"></script>
-  <script defer src="./features/evaluator/error-rules-grammar.js?v=20261208f"></script>
-  <script defer src="./features/evaluator/error-rules-syntax.js?v=20261208f"></script>
-  <script defer src="./features/evaluator/error-detector.js?v=20261208f"></script>
-  <script defer src="./features/evaluator/scoring-part1.js?v=20261208f"></script>
-  <script defer src="./features/evaluator/scoring-part2.js?v=20261208f"></script>
-  <script defer src="./features/evaluator/scoring-part3.js?v=20261208f"></script>
-  <script defer src="./features/evaluator/evaluator.js?v=20261208f"></script>
-  <script defer src="./features/evaluator/feedback-card.js?v=20261208f"></script>
+  <script defer src="./features/evaluator/domain-lexicon.js?v=20261208h"></script>
+  <script defer src="./features/evaluator/text-helpers.js?v=20261208h"></script>
+  <script defer src="./features/evaluator/error-rules-grammar.js?v=20261208h"></script>
+  <script defer src="./features/evaluator/error-rules-syntax.js?v=20261208h"></script>
+  <script defer src="./features/evaluator/error-detector.js?v=20261208h"></script>
+  <script defer src="./features/evaluator/scoring-part1.js?v=20261208h"></script>
+  <script defer src="./features/evaluator/scoring-part2.js?v=20261208h"></script>
+  <script defer src="./features/evaluator/scoring-part3.js?v=20261208h"></script>
+  <script defer src="./features/evaluator/evaluator.js?v=20261208h"></script>
+  <script defer src="./features/evaluator/feedback-card.js?v=20261208h"></script>
 
   <!-- Student App Feature Modules -->
-  <script defer src="./features/student/state.js?v=20261208f"></script>
-  <script defer src="./features/student/cloud-loader.js?v=20261208f"></script>
-  <script defer src="./features/student/review-sync.js?v=20261208f"></script>
-  <script defer src="./features/student/cloud-actions.js?v=20261208f"></script>
-  <script defer src="./features/student/speech-recognition.js?v=20261208f"></script>
-  <script defer src="./features/student/recorder.js?v=20261208f"></script>
+  <script defer src="./features/student/state.js?v=20261208h"></script>
+  <script defer src="./features/student/cloud-loader.js?v=20261208h"></script>
+  <script defer src="./features/student/review-sync.js?v=20261208h"></script>
+  <script defer src="./features/student/cloud-actions.js?v=20261208h"></script>
+  <script defer src="./features/student/speech-recognition.js?v=20261208h"></script>
+  <script defer src="./features/student/recorder.js?v=20261208h"></script>
 
   <!-- Student UI Components -->
-  <script defer src="./components/notification-bell.js?v=20261208f"></script>
-  <script defer src="./components/sidebar.js?v=20261208f"></script>
-  <script defer src="./components/topbar.js?v=20261208f"></script>
-  <script defer src="./components/part-outlines.js?v=20261208f"></script>
-  <script defer src="./components/submitted-take-feedback.js?v=20261208f"></script>
-  <script defer src="./components/vocab-modal.js?v=20261208f"></script>
+  <script defer src="./components/notification-bell.js?v=20261208h"></script>
+  <script defer src="./components/sidebar.js?v=20261208h"></script>
+  <script defer src="./components/topbar.js?v=20261208h"></script>
+  <script defer src="./components/part-outlines.js?v=20261208h"></script>
+  <script defer src="./components/submitted-take-feedback.js?v=20261208h"></script>
+  <script defer src="./components/vocab-modal.js?v=20261208h"></script>
 
   <!-- Student Pages -->
-  <script defer src="./pages/student-auth-page.js?v=20261208f"></script>
-  <script defer src="./pages/student-home-page.js?v=20261208f"></script>
-  <script defer src="./pages/student-topics-page.js?v=20261208f"></script>
-  <script defer src="./pages/student-submissions-page.js?v=20261208f"></script>
-  <script defer src="./pages/student-practice-left.js?v=20261208f"></script>
-  <script defer src="./pages/student-practice-right.js?v=20261208f"></script>
-  <script defer src="./pages/student-practice-page.js?v=20261208f"></script>
+  <script defer src="./pages/student-auth-page.js?v=20261208h"></script>
+  <script defer src="./pages/student-home-page.js?v=20261208h"></script>
+  <script defer src="./pages/student-topics-page.js?v=20261208h"></script>
+  <script defer src="./pages/student-submissions-page.js?v=20261208h"></script>
+  <script defer src="./pages/student-practice-left.js?v=20261208h"></script>
+  <script defer src="./pages/student-practice-right.js?v=20261208h"></script>
+  <script defer src="./pages/student-practice-page.js?v=20261208h"></script>
 
   <!-- Student Navigation, Events & Bootstrap -->
-  <script defer src="./features/student/navigation.js?v=20261208f"></script>
-  <script defer src="./features/student/events-auth.js?v=20261208f"></script>
-  <script defer src="./features/student/events-navigation.js?v=20261208f"></script>
-  <script defer src="./features/student/events-practice.js?v=20261208f"></script>
-  <script defer src="./features/student/bootstrap.js?v=20261208f"></script>
+  <script defer src="./features/student/navigation.js?v=20261208h"></script>
+  <script defer src="./features/student/events-auth.js?v=20261208h"></script>
+  <script defer src="./features/student/events-navigation.js?v=20261208h"></script>
+  <script defer src="./features/student/events-practice.js?v=20261208h"></script>
+  <script defer src="./features/student/bootstrap.js?v=20261208h"></script>
 </body>
 </html>
