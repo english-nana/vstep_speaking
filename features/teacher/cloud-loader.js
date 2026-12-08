@@ -10,6 +10,7 @@
     tState,
     runtime,
     isHiddenAdminAccount,
+    getPartShortLabel,
     buildQuestionMetaMap
   } = TP;
 

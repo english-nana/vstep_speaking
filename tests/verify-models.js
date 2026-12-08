@@ -121,4 +121,78 @@ assert(broken.errors.length >= 4, `Expected >=4 errors on broken transcript, got
 assert(Boolean(broken.correctedSentence), "Expected non-empty correctedSentence rewrite");
 console.log(`   OK: Detected ${broken.errors.length} errors and generated rewrite.`);
 
-console.log("\nALL CHECKS PASSED!");
+console.log("6) Smoke-testing Teacher Portal data loader & UI renderers with mock Supabase...");
+(async () => {
+  const teacherScripts = teacherAssets.filter(a => a.endsWith(".js"));
+  const domMock = {
+    getElementById: () => ({ innerHTML: "" }),
+    querySelectorAll: () => [],
+    addEventListener: () => {}
+  };
+  const winMock = {
+    location: { origin: "https://example.com", pathname: "/teacher.html", replace: () => {} },
+    addEventListener: () => {},
+    supabase: {
+      createClient: () => ({
+        rpc: async () => ({ data: true, error: null }),
+        from: table => {
+          const chain = {
+            select: () => chain,
+            or: () => chain,
+            eq: () => chain,
+            order: () => chain,
+            range: async () => {
+              if (table === "profiles") {
+                return {
+                  data: [
+                    { id: "stu-1", email: "student1@example.com", full_name: "[ONB204] Nguyen Van A", created_at: "2026-12-01T00:00:00Z", last_active_at: "2026-12-08T10:00:00Z" }
+                  ],
+                  error: null
+                };
+              }
+              if (table === "speaking_attempts") {
+                return {
+                  data: [
+                    { id: "att-1", user_id: "stu-1", question_id: "travelling_q1", target_level: "B1", is_submitted: true, submitted_at: "2026-12-08T09:00:00Z", duration_sec: 30, take_number: 1, audio_path: "stu-1/travelling_q1/t1.webm", transcript: "I prefer travelling with friends because it is fun." }
+                  ],
+                  error: null
+                };
+              }
+              if (table === "student_vocab") {
+                return { data: [{ word: "affordable", meaning: "giá phải chăng", topic: "Travelling" }], error: null };
+              }
+              return { data: [], error: null };
+            }
+          };
+          return chain;
+        },
+        storage: { from: () => ({ createSignedUrls: async () => ({ data: [], error: null }) }) },
+        auth: { getSession: async () => ({ data: { session: null } }), onAuthStateChange: () => {} }
+      })
+    }
+  };
+  const tCtx = { window: winMock, document: domMock, console, URL, Set, Map, Date, Promise, setTimeout, clearTimeout };
+  tCtx.globalThis = tCtx;
+  for (const rel of teacherScripts) {
+    vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), "utf8"), tCtx, { filename: rel });
+  }
+  const TP = tCtx.window.TeacherPortal;
+  assert(TP && typeof TP.verifyAndLoadCloudTeacher === "function", "TeacherPortal failed to initialize");
+  await TP.verifyAndLoadCloudTeacher({ id: "admin-1", email: "mtung0208@gmail.com" });
+  assert(TP.tState.authenticated === true, "Teacher auth should succeed in mock test");
+  assert(TP.tState.students.length === 1, `Expected 1 loaded student, got ${TP.tState.students.length}`);
+  assert(TP.tState.submissions.length === 1, `Expected 1 loaded submission, got ${TP.tState.submissions.length}`);
+  const dashHtml = TP.ui.renderTeacherDashboard();
+  assert(dashHtml.includes("Nguyen Van A"), "Teacher dashboard should render student name");
+  await TP.openStudentInfoModal("stu-1");
+  const modalHtml = TP.ui.renderStudentInfoModal();
+  assert(modalHtml.includes("student1@example.com"), "Student info modal should render student email");
+  TP.tState.selectedStudentId = "stu-1";
+  const detailHtml = TP.ui.renderStudentSubmissionsSection(TP.tState.students[0]);
+  assert(detailHtml.includes("Travelling"), "Student detail view should render submitted topic");
+  console.log("   OK: Teacher Portal loaded students, submissions, dashboard, detail view & info modal cleanly.");
+  console.log("\nALL CHECKS PASSED!");
+})().catch(err => {
+  console.error("FAIL (Teacher Portal smoke test):", err);
+  process.exit(1);
+});
