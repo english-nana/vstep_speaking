@@ -1,0 +1,229 @@
+/* ==========================================================================
+   4. TEACHER PORTAL (teacher.html)
+   ========================================================================== */
+
+.teacher-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.teacher-stat-card {
+  background: #FFFFFF;
+  border: 2px solid #18181B;
+  box-shadow: 3px 3px 0px #18181B;
+  padding: 14px 16px;
+}
+
+.teacher-stat-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #52525B;
+  letter-spacing: 0.04em;
+}
+
+.teacher-stat-value {
+  font-size: 26px;
+  font-weight: 900;
+  color: #18181B;
+  margin-top: 4px;
+  font-family: var(--font-mono);
+}
+
+.teacher-tabs-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.teacher-tab-btn {
+  padding: 9px 16px;
+  border: 2px solid #18181B;
+  background: #FFFFFF;
+  font-weight: 800;
+  font-size: 13.5px;
+  cursor: pointer;
+  color: #18181B;
+  transition: transform 0.1s ease, background 0.1s ease;
+}
+
+.teacher-tab-btn.active {
+  background: var(--accent-yellow);
+  box-shadow: 3px 3px 0px #18181B;
+}
+
+.teacher-filter-bar {
+  border: 2px solid #18181B;
+  background: #FFFFFF;
+  padding: 14px 18px;
+  box-shadow: 3px 3px 0px #18181B;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.teacher-students-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #FFFFFF;
+  border: 2px solid #18181B;
+  box-shadow: 3px 3px 0px #18181B;
+  font-size: 13.5px;
+}
+
+.teacher-students-table th {
+  background: #F4F4F5;
+  text-align: left;
+  padding: 11px 14px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 2px solid #18181B;
+}
+
+.teacher-students-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #E4E4E7;
+  vertical-align: middle;
+}
+
+.provider-pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid #D4D4D8;
+  background: #FAFAFA;
+  color: #3F3F46;
+}
+
+.provider-pill.google {
+  background: #EFF6FF;
+  border-color: #BFDBFE;
+  color: #1D4ED8;
+}
+
+.grade-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.save-grade-btn {
+  height: 36px;
+  padding: 0 14px;
+  border: 2px solid #18181B;
+  background: #18181B;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.save-grade-btn:hover {
+  background: #27272A;
+}
+
+.cloud-mode-pill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border: 1.5px solid #18181B;
+  background: #DCFCE7;
+  color: #166534;
+}
+
+.class-select-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.class-option-btn {
+  min-height: 40px;
+  padding: 6px 8px;
+  border: 2px solid #18181B;
+  border-radius: 5px;
+  background: #FFFFFF;
+  color: #3F3F46;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.class-option-btn:hover {
+  background: #FFFBEB;
+}
+
+.class-option-btn.active {
+  background: var(--accent-yellow);
+  color: #18181B;
+  font-weight: 800;
+  box-shadow: 2px 2px 0px #18181B;
+}
+
+.class-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid #18181B;
+  background: var(--accent-yellow);
+  color: #18181B;
+}
+
+.class-badge-pill.unassigned {
+  background: #F4F4F5;
+  border-color: #D4D4D8;
+  color: #71717A;
+}
+
+.teacher-row-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.btn-danger-outline {
+  height: 34px;
+  padding: 0 11px;
+  border-radius: 6px;
+  border: 1.5px solid #DC2626;
+  background: #FFFFFF;
+  color: #DC2626;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.btn-danger-outline:hover:not(:disabled) {
+  background: #FEF2F2;
+  color: #B91C1C;
+}
+
+.btn-danger-outline:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+

@@ -1,0 +1,343 @@
+/* ==========================================================================
+   SPEAKING PART 1 — CLEAN, STREAMLINED STYLESHEET
+   - Student Account Auth & Personal Vocabulary Bank ("Kho từ vựng của tôi")
+   - 4 Standalone Topic Cards Overview
+   - 50/50 Split-Screen Practice Room with Idea Notes, Multi-Take Recording & Submission
+   - Click-to-Pronounce Vocabulary with IPA
+   - Teacher Permanent Submission Review Portal ("Xem bài làm học viên")
+   ========================================================================== */
+
+:root {
+  --bg-canvas: #FAF9F6;
+  --bg-workspace: #FAFAFA;
+  --fg-ink: #18181B;
+  --card-bg: #FFFFFF;
+  --accent-yellow: #FFE566;
+  --accent-amber: #FACC15;
+  --primary-coral: #F87171;
+  --border-ink: #18181B;
+  --border-zinc: #E4E4E7;
+  --font-sans: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  background-color: var(--bg-workspace);
+  color: var(--fg-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4D4D8;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #71717A;
+}
+
+/* ==========================================================================
+   TOP BAR & NAVIGATION UTILITIES
+   ========================================================================== */
+
+.home-shell {
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  display: flex;
+  flex-direction: column;
+}
+
+.home-topbar {
+  min-height: 60px;
+  padding: 10px 28px;
+  background: #FFFFFF;
+  border-bottom: 2px solid var(--border-ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.home-brand-title {
+  font-size: 15.5px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #18181B;
+  cursor: pointer;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.top-pill-btn {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1.5px solid #18181B;
+  background: #FFFFFF;
+  color: #18181B;
+  font-size: 12.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.top-pill-btn:hover {
+  background: #F4F4F5;
+}
+
+.top-pill-btn.yellow {
+  background: var(--accent-yellow);
+}
+
+.top-pill-btn.yellow:hover {
+  background: #FDE047;
+}
+
+.top-pill-btn.dark {
+  background: #18181B;
+  color: #FFFFFF;
+}
+
+.top-pill-btn.dark:hover {
+  background: #27272A;
+}
+
+.top-pill-btn.teacher-nav-pill {
+  background: #DCFCE7;
+  color: #166534;
+  text-decoration: none;
+}
+
+.top-pill-btn.teacher-nav-pill:hover {
+  background: #BBF7D0;
+}
+
+.user-account-pill {
+  height: 34px;
+  padding: 0 11px;
+  border-radius: 6px;
+  border: 1px solid #D4D4D8;
+  background: #FAFAFA;
+  color: #27272A;
+  font-size: 12.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+}
+
+.user-account-pill:hover {
+  background: #F4F4F5;
+  border-color: #18181B;
+}
+
+.user-initials {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #18181B;
+  color: #FFFFFF;
+  font-size: 10.5px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   1. GIAO DIỆN CHUNG: DANH SÁCH 4 THẺ CHỦ ĐỀ (HOME TOPIC CARDS)
+   ========================================================================== */
+
+.home-container {
+  max-width: 1080px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 34px 24px 64px;
+}
+
+.home-header-block {
+  margin-bottom: 26px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.home-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #DC2626;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.home-h1 {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #18181B;
+  margin-bottom: 8px;
+}
+
+.home-desc {
+  font-size: 14.5px;
+  color: #52525B;
+  line-height: 1.6;
+  max-width: 680px;
+}
+
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.topic-card {
+  border: 2.5px solid #18181B;
+  background: #FFFFFF;
+  padding: 22px 24px;
+  box-shadow: 4px 4px 0px #18181B;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.topic-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #18181B;
+}
+
+.topic-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.topic-num-badge {
+  width: 38px;
+  height: 38px;
+  background: var(--accent-yellow);
+  border: 2px solid #18181B;
+  font-family: var(--font-mono);
+  font-size: 14.5px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.topic-progress-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border: 1.5px solid #D4D4D8;
+  background: #FAFAFA;
+  color: #52525B;
+}
+
+.topic-progress-tag.done {
+  border-color: #18181B;
+  background: #DCFCE7;
+  color: #166534;
+}
+
+.topic-card-title {
+  font-size: 19px;
+  font-weight: 800;
+  color: #18181B;
+  margin-bottom: 5px;
+}
+
+.topic-card-vi {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #3F3F46;
+  margin-bottom: 10px;
+}
+
+.topic-card-desc {
+  font-size: 13.5px;
+  color: #52525B;
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+
+.topic-questions-preview {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 11px 13px;
+  background: #FAF9F6;
+  border: 1px solid #E4E4E7;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.topic-questions-preview li {
+  font-size: 13px;
+  color: #27272A;
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  line-height: 1.45;
+}
+
+.preview-q-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: #71717A;
+  flex-shrink: 0;
+}
+
+.topic-card-footer {
+  padding-top: 12px;
+  border-top: 1.5px dashed #E4E4E7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 800;
+  color: #18181B;
+}
+

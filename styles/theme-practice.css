@@ -1,0 +1,408 @@
+/* --------------------------------------------------------------------------
+   12D. PART B — CLEAN EXAM-AUTHENTIC 50/50 PRACTICE STUDIO
+   -------------------------------------------------------------------------- */
+
+.app-layout.focus-lesson-mode .practice-workspace {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  background: var(--tej-workspace);
+}
+
+.app-layout.focus-lesson-mode .left-pane {
+  background: #FAFAFA;
+  border-right: 1px solid #E4E4E7;
+  padding: 18px 22px 36px;
+}
+
+.app-layout.focus-lesson-mode .right-pane {
+  background: #FFFFFF;
+  border-left: none;
+  padding: 18px 24px 44px;
+}
+
+.app-layout.focus-lesson-mode .left-pane-inner,
+.app-layout.focus-lesson-mode .right-pane-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.app-layout.focus-lesson-mode .question-step-tag {
+  display: inline-block;
+  background: var(--tej-ink);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 11px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+.app-layout.focus-lesson-mode .question-topic-heading {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--tej-ink);
+  margin-bottom: 4px;
+}
+
+.app-layout.focus-lesson-mode .examiner-instruction {
+  font-size: 13.5px;
+  color: #71717A;
+  margin-bottom: 14px;
+}
+
+.app-layout.focus-lesson-mode .question-prompt-card,
+.app-layout.focus-lesson-mode .idea-notes-card,
+.app-layout.focus-lesson-mode .recorder-box-card {
+  background: #FFFFFF;
+  border: 1px solid #E4E4E7;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.app-layout.focus-lesson-mode .question-prompt-card {
+  padding: 16px 18px;
+}
+
+.app-layout.focus-lesson-mode .question-prompt-text {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--tej-ink);
+  line-height: 1.5;
+}
+
+.app-layout.focus-lesson-mode .question-prompt-text.part2-prompt {
+  font-family: var(--font-body);
+  font-size: 14.8px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.app-layout.focus-lesson-mode .idea-notes-textarea {
+  border: 1px solid #D4D4D8;
+  border-radius: 8px;
+  background: #FAFAFA;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.app-layout.focus-lesson-mode .idea-notes-textarea:focus {
+  border-color: var(--tej-ink);
+  background: #FFFFFF;
+  outline: 1px dashed #A1A1AA;
+  outline-offset: 3px;
+}
+
+.app-layout.focus-lesson-mode .record-btn {
+  background: var(--tej-ink);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  box-shadow: none;
+  font-weight: 700;
+  padding: 10px 18px;
+}
+
+.app-layout.focus-lesson-mode .record-btn:hover:not(:disabled) {
+  background: #27272A;
+  transform: none;
+  box-shadow: none;
+}
+
+.app-layout.focus-lesson-mode .record-btn.recording {
+  background: #DC2626;
+  color: #FFFFFF;
+}
+
+.app-layout.focus-lesson-mode .take-item-card {
+  border: 1px solid #E4E4E7;
+  border-radius: 8px;
+  background: #FAFAFA;
+  box-shadow: none;
+}
+
+.app-layout.focus-lesson-mode .take-item-card.selected-take {
+  border-color: var(--tej-ink);
+  background: #FFFFFF;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Warm Light-Yellow Submitted Take State */
+.app-layout.focus-lesson-mode .take-item-card.submitted-take {
+  border-color: var(--tej-yellow-border);
+  background: #FFFBEB;
+}
+
+.app-layout.focus-lesson-mode .submitted-badge {
+  background: var(--tej-yellow-soft);
+  border: 1px solid var(--tej-yellow-check-border);
+  color: var(--tej-yellow-ink);
+  border-radius: 6px;
+}
+
+.app-layout.focus-lesson-mode .submit-take-btn {
+  background: var(--tej-ink);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.app-layout.focus-lesson-mode .submit-take-btn:hover:not(:disabled) {
+  background: #27272A;
+  transform: none;
+  box-shadow: none;
+}
+
+.app-layout.focus-lesson-mode .submit-take-btn.is-submitted {
+  background: var(--tej-yellow-soft);
+  color: var(--tej-yellow-ink);
+  border: 1px solid var(--tej-yellow-check-border);
+}
+
+/* Right Guide Pane */
+.app-layout.focus-lesson-mode .guide-top-bar {
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #E4E4E7;
+}
+
+.app-layout.focus-lesson-mode .guide-title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--tej-ink);
+}
+
+.app-layout.focus-lesson-mode .level-switch-group {
+  background: #F4F4F5;
+  border: 1px solid #E4E4E7;
+  border-radius: 8px;
+  padding: 3px;
+}
+
+.app-layout.focus-lesson-mode .level-switch-btn {
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.app-layout.focus-lesson-mode .level-switch-btn.active {
+  background: var(--tej-ink);
+  color: #FFFFFF;
+}
+
+.app-layout.focus-lesson-mode .guide-section {
+  background: #FFFFFF;
+  border: 1px solid #E4E4E7;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.app-layout.focus-lesson-mode .guide-section.is-amber-tips {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+}
+
+.app-layout.focus-lesson-mode .guide-section.is-amber-tips .guide-section-title {
+  color: #92400E;
+}
+
+.app-layout.focus-lesson-mode .guide-section-title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--tej-ink);
+}
+
+.app-layout.focus-lesson-mode .sample-answer-blockquote {
+  background: var(--tej-canvas);
+  border: 1px solid #E4E4E7;
+  border-radius: 8px;
+  color: var(--tej-ink);
+}
+
+.app-layout.focus-lesson-mode .listen-sample-btn {
+  background: #F4F4F5;
+  border: 1px solid #E4E4E7;
+  border-radius: 8px;
+  color: var(--tej-ink);
+  box-shadow: none;
+  font-weight: 600;
+}
+
+.app-layout.focus-lesson-mode .listen-sample-btn:hover {
+  background: var(--tej-info);
+  border-color: var(--tej-ink);
+}
+
+.app-layout.focus-lesson-mode .vocab-table-wrap {
+  border: 1px solid #E4E4E7;
+  border-radius: 8px;
+  overflow-x: auto;
+  box-shadow: none;
+}
+
+.app-layout.focus-lesson-mode .vocab-table th {
+  background: #F4F4F5;
+  color: var(--tej-ink);
+  border-bottom: 1px solid #E4E4E7;
+}
+
+.app-layout.focus-lesson-mode .vocab-save-mini-btn.saved {
+  background: var(--tej-yellow-soft);
+  border-color: var(--tej-yellow-check-border);
+  color: var(--tej-yellow-ink);
+}
+
+/* Slim 48px Bottom Question Navigator */
+.app-layout.focus-lesson-mode .practice-bottom-nav {
+  height: 48px;
+  min-height: 48px;
+  padding: 0 16px;
+  background: #FFFFFF;
+  border-top: 1px solid #E4E4E7;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bottom-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.app-layout.focus-lesson-mode .q-pill-btn {
+  min-width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid #D4D4D8;
+  background: #FFFFFF;
+  color: var(--tej-muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.app-layout.focus-lesson-mode .q-pill-btn.active {
+  border-color: var(--tej-ink);
+  box-shadow: 0 0 0 1.5px var(--tej-ink);
+  background: #FFFFFF;
+  color: var(--tej-ink);
+  font-weight: 800;
+}
+
+.app-layout.focus-lesson-mode .q-pill-btn.done {
+  background: var(--tej-yellow-soft);
+  border-color: var(--tej-yellow-check-border);
+  color: var(--tej-yellow-ink);
+}
+
+.app-layout.focus-lesson-mode .q-pill-btn.active.done {
+  border-color: var(--tej-ink);
+  box-shadow: 0 0 0 1.5px var(--tej-ink);
+}
+
+.nav-step-btn {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #E4E4E7;
+  background: #F4F4F5;
+  color: var(--tej-ink);
+  font-size: 12.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+
+.nav-step-btn:hover:not(:disabled) {
+  background: #E4E4E7;
+}
+
+.nav-step-btn.primary {
+  background: var(--tej-ink);
+  border-color: var(--tej-ink);
+  color: #FFFFFF;
+}
+
+.nav-step-btn.primary:hover:not(:disabled) {
+  background: #27272A;
+}
+
+.nav-step-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Neo-Brutalist Vocab Modal */
+.modal-panel {
+  border: 3px solid var(--tej-ink);
+  border-radius: 0;
+  box-shadow: 6px 6px 0 var(--tej-ink);
+}
+
+.modal-header {
+  background: var(--tej-info) !important;
+  border-bottom: 2px solid var(--tej-ink);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1120px) {
+  .tej-cards-grid,
+  .parts-hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .app-layout.focus-lesson-mode .practice-workspace {
+    display: block;
+    overflow-y: auto;
+  }
+  .app-layout.focus-lesson-mode .left-pane,
+  .app-layout.focus-lesson-mode .right-pane {
+    height: auto;
+    min-height: auto;
+    overflow-y: visible;
+  }
+  .app-layout.focus-lesson-mode .left-pane {
+    border-right: none;
+    border-bottom: 1px solid #E4E4E7;
+  }
+}
+
+@media (max-width: 680px) {
+  .tej-page-container {
+    padding: 20px 16px 60px;
+  }
+  .tej-page-title {
+    font-size: 26px;
+  }
+  .tej-cards-grid,
+  .parts-hub-grid {
+    grid-template-columns: 1fr;
+  }
+  .dt-topbar-divider,
+  .dt-topbar-context {
+    display: none;
+  }
+  .bottom-nav-actions .nav-step-btn span {
+    display: none;
+  }
+}
+

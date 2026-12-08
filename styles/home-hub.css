@@ -1,0 +1,260 @@
+/* ==========================================================================
+   11. 3-PART HOME HUB, PART 2 UNIVERSAL OUTLINE & SUB-LESSON JUMP LIST
+   ========================================================================== */
+
+.parts-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* Part 2 Universal 3-Part Outline — matching .topic-card Neo-Brutalist style */
+.p2-outline-banner {
+  background: #FFFFFF;
+  border: 2.5px solid #18181B;
+  box-shadow: 4px 4px 0px #18181B;
+  padding: 20px 24px;
+  margin-bottom: 24px;
+}
+
+.p2-outline-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.p2-outline-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.p2-outline-list {
+  margin-top: 16px;
+  background: #FAF9F6;
+  border: 1px solid #E4E4E7;
+  border-radius: 6px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.p2-outline-row {
+  padding-bottom: 12px;
+  border-bottom: 1px dashed #E4E4E7;
+}
+
+.p2-outline-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.p2-outline-row-head {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.p2-outline-step-label {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #18181B;
+}
+
+.p2-outline-step-goal {
+  font-size: 13px;
+  font-weight: 600;
+  color: #52525B;
+}
+
+.p2-outline-row-template {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: #18181B;
+}
+
+.p2-outline-row-template strong {
+  font-weight: 800;
+  color: #18181B;
+}
+
+.p2-outline-block {
+  margin-top: 8px;
+}
+
+.p2-outline-block:first-child {
+  margin-top: 2px;
+}
+
+.p2-outline-sublist {
+  margin: 4px 0 6px 20px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.p2-outline-sublist li {
+  line-height: 1.65;
+}
+
+.p2-outline-counter {
+  padding-top: 8px;
+  border-top: 1px dotted #D4D4D8;
+}
+
+.p2-slot {
+  color: #B91C1C;
+  font-weight: 400;
+}
+
+.p2-swap-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 0 6px;
+  margin: 0 1px;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #1D4ED8;
+  background: #EFF6FF;
+  border: 1.5px dashed #1D4ED8;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.12s ease, transform 0.1s ease;
+}
+
+.p2-swap-btn:hover {
+  background: #DBEAFE;
+  border-style: solid;
+}
+
+.p2-swap-btn:active {
+  transform: translateY(1px);
+}
+
+.p2-swap-ico {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.topic-q-jump-item {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 3px 6px !important;
+  transition: background-color 0.12s ease;
+}
+
+.topic-q-jump-item:hover {
+  background: #FEF9C3;
+}
+
+.preview-q-done-tag {
+  font-size: 11px;
+  font-weight: 800;
+  color: #15803D;
+  margin-left: 6px;
+}
+
+.part2-prompt-card {
+  margin-top: 10px;
+}
+
+.question-prompt-text.part2-prompt {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 400;
+  color: #18181B;
+  line-height: 1.8;
+}
+
+.question-prompt-text.part2-prompt strong {
+  font-weight: 600;
+  background: #FEF3C7;
+  padding: 1px 4px;
+  border-radius: 3px;
+  color: #18181B;
+}
+
+.p2-prompt-sentence {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 1px 3px;
+  transition: background-color 0.12s ease;
+}
+
+.p2-prompt-sentence:hover {
+  background: #F4F1EA;
+}
+
+.p2-prompt-sentence.revealed {
+  background: #FAF8F3;
+}
+
+.p2-sent-vi {
+  color: #1D4ED8;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Part 2 Section I: 2-option comparison table + why-not box */
+.p2-option-table td {
+  vertical-align: top;
+}
+
+.p2-opt-name {
+  color: #18181B;
+  line-height: 1.5;
+}
+
+.p2-opt-reasons-list {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #27272A;
+  line-height: 1.55;
+}
+
+.p2-reject-box {
+  margin-top: 12px;
+  background: #FAF9F6;
+  border: 1px solid #E4E4E7;
+  border-radius: 8px;
+  padding: 12px 15px;
+}
+
+.p2-reject-title {
+  font-size: 13px;
+  font-weight: 800;
+  color: #18181B;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 980px) {
+  .parts-hub-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .p2-outline-banner {
+    padding: 16px 16px;
+  }
+
+  .p2-outline-list {
+    padding: 10px 12px;
+  }
+}
+
+

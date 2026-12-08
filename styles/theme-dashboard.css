@@ -1,0 +1,699 @@
+/* --------------------------------------------------------------------------
+   12C. PART A — BOLD NEO-BRUTALIST DASHBOARD & CATALOG (#FAF9F6)
+   -------------------------------------------------------------------------- */
+
+.tej-page-container {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 28px 32px 72px;
+  font-family: var(--font-display);
+}
+
+.tej-hero-header {
+  margin-bottom: 24px;
+}
+
+.tej-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin-bottom: 12px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--tej-muted);
+  cursor: pointer;
+  transition: color 0.14s ease;
+}
+
+.tej-back-link:hover {
+  color: var(--tej-ink);
+}
+
+.tej-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tej-muted);
+  margin-bottom: 6px;
+}
+
+.tej-page-title {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--tej-ink);
+  margin-bottom: 10px;
+}
+
+.tej-page-subtitle {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--tej-muted);
+  max-width: 760px;
+}
+
+/* 3-Part Home Entry Cards */
+.parts-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 8px;
+}
+
+.skill-entry-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  width: 100%;
+  background: #FFFFFF;
+  border: 3px solid var(--tej-ink);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--tej-ink);
+  padding: 20px 22px 18px;
+  cursor: pointer;
+  font-family: var(--font-display);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.skill-entry-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--tej-ink);
+}
+
+.skill-entry-card:hover .skill-card-title {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.skill-entry-card:active {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0 var(--tej-ink);
+}
+
+.skill-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.skill-icon-box {
+  width: 42px;
+  height: 42px;
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  background: var(--tej-info);
+  color: var(--tej-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+.skill-icon-box.is-soon {
+  background: #F4F4F5;
+  color: #71717A;
+}
+
+.skill-status-pill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 9px;
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  background: var(--tej-canvas);
+  color: var(--tej-ink);
+  white-space: nowrap;
+}
+
+.skill-status-pill.has-progress {
+  background: var(--tej-ink);
+  color: #FFFFFF;
+}
+
+.skill-status-pill.is-soon {
+  border-style: dashed;
+  border-color: rgba(24, 24, 27, 0.45);
+  color: var(--tej-muted);
+}
+
+.skill-card-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--tej-muted);
+  margin-bottom: 4px;
+}
+
+.skill-card-title {
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--tej-ink);
+  margin-bottom: 8px;
+}
+
+.skill-card-sub {
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  color: var(--tej-muted);
+  line-height: 1.56;
+  margin-bottom: 14px;
+}
+
+.skill-feature-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 13px 14px;
+  background: var(--tej-canvas);
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.skill-feature-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.48;
+  color: #27272A;
+}
+
+.skill-bullet {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 5px;
+  background: var(--tej-info);
+  color: var(--tej-ink);
+  border: 1.5px solid var(--tej-ink);
+  border-radius: 0;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.skill-card-footer {
+  padding-top: 13px;
+  border-top: 2px dashed rgba(24, 24, 27, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.skill-meta-note {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: #71717A;
+  white-space: nowrap;
+}
+
+.skill-cta-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  padding: 6px 11px;
+  background: var(--tej-ink);
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 #D4D4D8;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.skill-cta-text.is-outline {
+  background: #FFFFFF;
+  color: var(--tej-ink);
+  box-shadow: 3px 3px 0 var(--tej-ink);
+}
+
+/* Filter Row & Vocab Button */
+.tej-filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.tej-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tej-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  background: #FFFFFF;
+  color: var(--tej-ink);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.tej-filter-pill:hover:not(.active) {
+  transform: translate(-1px, -1px);
+  box-shadow: 2px 2px 0 var(--tej-ink);
+}
+
+.tej-filter-pill.active {
+  background: var(--tej-ink);
+  color: #FFFFFF;
+}
+
+.tej-pill-count {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: #71717A;
+}
+
+.tej-filter-pill.active .tej-pill-count {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.tej-vocab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  background: #FFFFFF;
+  color: var(--tej-ink);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 3px 3px 0 var(--tej-ink);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.tej-vocab-btn:hover {
+  background: var(--tej-info);
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--tej-ink);
+}
+
+.tej-vocab-count {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 1px 6px;
+  background: var(--tej-ink);
+  color: #FFFFFF;
+}
+
+/* Section Head */
+.tej-section-head {
+  border-bottom: 2px solid var(--tej-ink);
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+}
+
+.tej-section-head-main {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.tej-section-heading {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  color: var(--tej-ink);
+}
+
+.tej-section-desc {
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--tej-muted);
+  margin-top: 4px;
+  max-width: 760px;
+}
+
+.tej-section-count {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--tej-muted);
+  white-space: nowrap;
+}
+
+/* 3-Column Neo-Brutalist Topic Cards */
+.tej-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tej-lesson-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  background: #FFFFFF;
+  border: 3px solid var(--tej-ink);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--tej-ink);
+  padding: 18px;
+  cursor: pointer;
+  font-family: var(--font-display);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.tej-lesson-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--tej-ink);
+}
+
+.tej-lesson-card:hover .tej-card-title {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tej-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.tej-card-icon-box {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--tej-info);
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  color: var(--tej-ink);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.tej-card-type-pill {
+  display: inline-block;
+  background: var(--tej-info);
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  padding: 3px 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--tej-ink);
+  line-height: 1.25;
+}
+
+.tej-card-type-pill.is-accent {
+  background: var(--tej-accent);
+}
+
+.tej-card-title {
+  margin-top: 14px;
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1.3;
+  color: var(--tej-ink);
+}
+
+.tej-card-desc {
+  margin-top: 5px;
+  margin-bottom: 12px;
+  font-family: var(--font-body);
+  font-size: 13.2px;
+  line-height: 1.5;
+  color: var(--tej-muted);
+}
+
+.tej-sp-q-preview {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.tej-sp-q-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 7px 9px;
+  background: var(--tej-canvas);
+  border: 1px solid #E4E4E7;
+  font-family: var(--font-body);
+  font-size: 12.3px;
+  line-height: 1.44;
+  color: #27272A;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.tej-sp-q-row:hover {
+  background: var(--tej-info);
+  border-color: var(--tej-ink);
+  color: var(--tej-ink);
+}
+
+/* Warm Light-Yellow Completed Question Row (User Preference) */
+.tej-sp-q-row.is-done {
+  background: var(--tej-yellow-soft);
+  border-color: var(--tej-yellow-border);
+}
+
+.tej-sp-q-row.is-done:hover {
+  background: #FEF08A;
+  border-color: var(--tej-ink);
+}
+
+.tej-sp-q-idx {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  color: var(--tej-muted);
+  padding-top: 1px;
+  flex-shrink: 0;
+}
+
+.tej-sp-q-row.is-done .tej-sp-q-idx {
+  color: var(--tej-yellow-ink);
+}
+
+.tej-sp-q-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.tej-sp-q-check {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: var(--tej-yellow-check-bg);
+  border: 1px solid var(--tej-yellow-check-border);
+  color: #78350F;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10.5px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.tej-card-footer {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 2px dashed rgba(24, 24, 27, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.tej-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 900;
+  line-height: 1.3;
+  border-radius: 0;
+}
+
+.tej-status-pill.is-todo {
+  border: 2px dashed rgba(24, 24, 27, 0.42);
+  background: transparent;
+  color: var(--tej-muted);
+  font-weight: 700;
+}
+
+.tej-status-pill.is-draft {
+  border: 2px solid var(--tej-ink);
+  background: var(--tej-primary);
+  color: var(--tej-ink);
+  text-transform: uppercase;
+}
+
+.tej-status-pill.is-done {
+  border: 2px solid var(--tej-ink);
+  background: var(--tej-done);
+  color: var(--tej-ink);
+  text-transform: uppercase;
+}
+
+.tej-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--tej-ink);
+  white-space: nowrap;
+}
+
+.tej-empty-state {
+  background: #FFFFFF;
+  border: 3px solid var(--tej-ink);
+  box-shadow: 4px 4px 0 var(--tej-ink);
+  padding: 36px 24px;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  color: var(--tej-muted);
+}
+
+/* Part 2 General Outline Banner (Neo-Brutalist TEJ Style) */
+.p2-outline-banner {
+  background: #FFFFFF;
+  border: 3px solid var(--tej-ink);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--tej-ink);
+  padding: 0;
+  margin-bottom: 28px;
+  overflow: hidden;
+}
+
+.p2-outline-head {
+  background: var(--tej-info);
+  border-bottom: 2px solid var(--tej-ink);
+  padding: 15px 20px;
+  align-items: center;
+}
+
+.p2-outline-head-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.p2-outline-title {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--tej-ink);
+}
+
+.p2-outline-sub {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--tej-muted);
+  margin-top: 2px;
+}
+
+.p2-outline-list {
+  margin-top: 0;
+  background: #FFFFFF;
+  border: none;
+  border-radius: 0;
+  padding: 18px 20px;
+  gap: 14px;
+}
+
+.p2-outline-row {
+  padding: 13px 16px;
+  background: var(--tej-canvas);
+  border: 1.5px solid #E4E4E7;
+  border-bottom: 1.5px solid #E4E4E7;
+}
+
+.p2-outline-row:last-child {
+  padding-bottom: 13px;
+  border-bottom: 1.5px solid #E4E4E7;
+}
+
+.p2-outline-step-label {
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+/* Submissions History Neo-Brutalist Cards */
+.ej-history-card {
+  border: 3px solid var(--tej-ink);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--tej-ink);
+}
+
+.ej-history-empty {
+  border: 3px solid var(--tej-ink);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--tej-ink);
+}
+

@@ -1,0 +1,695 @@
+/* ==========================================================================
+   13. SPEAKING PART 3 — OUTLINE ENHANCEMENTS & INTERACTIVE MIND MAP
+   ========================================================================== */
+.p3-outline-intro-list {
+  margin-top: 6px;
+}
+
+.p3-intro-clickable {
+  display: inline;
+  font-weight: 400;
+  color: #18181B;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 2px 5px;
+  margin-left: -5px;
+  transition: background-color 0.12s ease;
+}
+
+.p3-intro-clickable:hover {
+  background: #F4F1EA;
+}
+
+.p3-intro-clickable.revealed {
+  background: #FEF9C3;
+}
+
+.p3-intro-vi {
+  color: var(--tej-yellow-ink, #92400E);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.p3-body-grid {
+  display: grid;
+  grid-template-columns: minmax(195px, 0.92fr) auto minmax(235px, 1.35fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.p3-body-col-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #52525B;
+  margin-bottom: 8px;
+}
+
+.p3-body-ideas-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.p3-idea-pill {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 11px;
+  background: #FFFFFF;
+  border: 1.5px solid #D4D4D8;
+  border-radius: 6px;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+.p3-idea-idx {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  color: #18181B;
+  background: #FEF3C7;
+  border: 1px solid #F59E0B;
+  padding: 1px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.p3-body-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1.5px solid #18181B;
+  color: #18181B;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.p3-body-expand-col {
+  background: #FFFFFF;
+  border: 1.5px solid #18181B;
+  border-radius: 8px;
+  padding: 11px 14px;
+}
+
+.p3-expand-list {
+  margin: 0 0 0 18px;
+  gap: 4px;
+}
+
+@media (max-width: 680px) {
+  .p3-body-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .p3-body-arrow {
+    margin: 0 auto;
+    transform: rotate(90deg);
+  }
+}
+
+.app-layout.focus-lesson-mode .question-prompt-card.part3-prompt-card {
+  margin-top: 10px;
+  padding: 18px 18px 20px;
+}
+
+.p3-idea-table td.p3-idea-cell {
+  text-align: center;
+  vertical-align: middle;
+  color: #18181B;
+  line-height: 1.45;
+}
+
+.p3-idea-cell-label {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--tej-yellow-ink, #92400E);
+  margin-bottom: 3px;
+}
+
+.p3-idea-cell-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #18181B;
+}
+
+.p3-topic-stmt-wrap {
+  margin-bottom: 18px;
+}
+
+.p3-topic-stmt-btn {
+  display: inline;
+  font-size: 16px;
+  font-weight: 700;
+  color: #18181B;
+  line-height: 1.5;
+  cursor: pointer;
+  border-radius: 5px;
+  padding: 2px 5px;
+  margin-left: -5px;
+  transition: background-color 0.12s ease;
+}
+
+.p3-topic-stmt-btn:hover {
+  background: #F4F1EA;
+}
+
+.p3-topic-stmt-btn.revealed {
+  background: #FEF9C3;
+}
+
+/* Classic VSTEP Part 3 Cross Mind Map (Center topic + 4 spoke nodes) */
+.p3-cross-map {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr) minmax(0, 1fr);
+  grid-template-rows: auto auto auto;
+  grid-template-areas:
+    ". top ."
+    "left center right"
+    ". bottom .";
+  align-items: center;
+  justify-items: center;
+  row-gap: 24px;
+  column-gap: 22px;
+  width: 100%;
+  padding: 4px 0 8px;
+}
+
+.p3-cross-slot {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.p3-cross-slot.is-top {
+  grid-area: top;
+}
+
+.p3-cross-slot.is-left {
+  grid-area: left;
+}
+
+.p3-cross-slot.is-center {
+  grid-area: center;
+  z-index: 2;
+}
+
+.p3-cross-slot.is-right {
+  grid-area: right;
+}
+
+.p3-cross-slot.is-bottom {
+  grid-area: bottom;
+}
+
+/* Straight connector lines joining the 4 spokes into the central topic hub */
+.p3-cross-slot.is-top::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 2px;
+  height: 24px;
+  background: #A1A1AA;
+  transform: translateX(-50%);
+}
+
+.p3-cross-slot.is-bottom::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  width: 2px;
+  height: 24px;
+  background: #A1A1AA;
+  transform: translateX(-50%);
+}
+
+.p3-cross-slot.is-left::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 22px;
+  height: 2px;
+  background: #A1A1AA;
+  transform: translateY(-50%);
+}
+
+.p3-cross-slot.is-right::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  width: 22px;
+  height: 2px;
+  background: #A1A1AA;
+  transform: translateY(-50%);
+}
+
+.p3-cross-center {
+  width: 100%;
+  min-height: 78px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 13px 14px;
+  background: #FEF9C3;
+  border: 2px solid #18181B;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 #18181B;
+  text-align: center;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.p3-cross-center:hover {
+  background: #FEF08A;
+  transform: translateY(-1px);
+}
+
+.p3-mm-center-en {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #18181B;
+  line-height: 1.35;
+}
+
+.p3-cross-node {
+  width: 100%;
+  min-height: 46px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 10px 12px;
+  background: #FFFFFF;
+  border: 1.5px solid #18181B;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.12s ease, background-color 0.12s ease, transform 0.12s ease;
+}
+
+.p3-cross-node:hover {
+  background: #F4F1EA;
+  transform: translateY(-1px);
+}
+
+.p3-cross-node.revealed {
+  border-color: var(--tej-yellow-check-border, #F59E0B);
+  background: #FFFBEB;
+}
+
+.p3-cross-node.is-own {
+  border-style: dashed;
+  border-color: #71717A;
+  background: #FAFAFA;
+}
+
+.p3-mm-node-en {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #18181B;
+  line-height: 1.35;
+}
+
+.p3-cross-node.is-own .p3-mm-node-en {
+  font-weight: 600;
+  color: #52525B;
+}
+
+.p3-mm-vi {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--tej-yellow-ink, #92400E);
+  line-height: 1.35;
+}
+
+/* Follow-up Questions below Mind Map (Left Pane) */
+.p3-followups-box {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #E4E4E7;
+}
+
+.p3-followups-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #18181B;
+  margin-bottom: 10px;
+}
+
+.p3-followups-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.p3-followup-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 6px 8px;
+  margin: 0 -8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+
+.p3-followup-item:hover {
+  background: #F4F1EA;
+}
+
+.p3-followup-item.revealed {
+  background: #FEF9C3;
+}
+
+.p3-fq-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #FEF3C7;
+  border: 1.5px solid #F59E0B;
+  color: #92400E;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.p3-fq-text {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #18181B;
+}
+
+/* Follow-up Answer Guide (Right Pane) */
+.p3-fq-guide-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.p3-fq-guide-card {
+  background: #FAF9F6;
+  border: 1px solid #E4E4E7;
+  border-radius: 8px;
+  padding: 11px 14px;
+}
+
+.p3-fq-guide-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.p3-fq-guide-q {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #18181B;
+  line-height: 1.45;
+}
+
+.p3-fq-listen-btn {
+  padding: 4px 9px;
+  font-size: 11.5px;
+  flex-shrink: 0;
+}
+
+.p3-fq-guide-ans {
+  margin: 0;
+  padding-left: 30px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #27272A;
+}
+
+@media (max-width: 560px) {
+  .p3-cross-map {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "center"
+      "top"
+      "left"
+      "bottom"
+      "right";
+    row-gap: 10px;
+  }
+
+  .p3-cross-slot::before,
+  .p3-cross-slot::after {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   PART 1 THEME GROUPS — GROUPED SECTIONS & SIDEBAR SUB-GROUPS
+   ========================================================================== */
+.p1-theme-groups-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.p1-theme-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.p1-theme-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+  background: #FFFFFF;
+  border: 2px solid var(--tej-ink);
+  box-shadow: 4px 4px 0 var(--tej-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+.p1-theme-header:hover {
+  background: #FFFDF2;
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--tej-ink);
+}
+
+.p1-theme-header-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+}
+
+.p1-theme-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 9px;
+  background: var(--tej-accent);
+  border: 2px solid var(--tej-ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--tej-ink);
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.p1-theme-titles {
+  min-width: 0;
+}
+
+.p1-theme-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--tej-ink);
+  line-height: 1.3;
+}
+
+.p1-theme-desc {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #52525B;
+  line-height: 1.45;
+}
+
+.p1-theme-header-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.p1-theme-meta {
+  padding: 4px 9px;
+  background: var(--tej-info);
+  border: 1.5px solid var(--tej-ink);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--tej-ink);
+  white-space: nowrap;
+}
+
+.p1-theme-chevron {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--tej-ink);
+  background: #FFFFFF;
+  color: var(--tej-ink);
+  font-size: 12px;
+  transition: transform 0.16s ease;
+}
+
+.p1-theme-section.is-collapsed .p1-theme-chevron i {
+  transform: rotate(-90deg);
+}
+
+/* Sidebar Part 1 Theme Sub-groups */
+.vs-sb-theme-group {
+  margin-bottom: 3px;
+}
+
+.vs-sb-theme-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: #3F3F46;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.vs-sb-theme-head:hover {
+  background: #F4F4F5;
+  color: var(--tej-ink);
+}
+
+.vs-sb-theme-group.is-open .vs-sb-theme-head,
+.vs-sb-theme-head.has-active {
+  background: #F4F4F5;
+  color: var(--tej-ink);
+}
+
+.vs-sb-theme-caret {
+  font-size: 9.5px;
+  color: #71717A;
+  width: 11px;
+  text-align: center;
+  flex-shrink: 0;
+  transition: transform 0.14s ease;
+}
+
+.vs-sb-theme-group.is-open .vs-sb-theme-caret {
+  transform: rotate(90deg);
+  color: var(--tej-ink);
+}
+
+.vs-sb-theme-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vs-sb-theme-count {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #71717A;
+  background: #FFFFFF;
+  border: 1px solid #E4E4E7;
+  border-radius: 4px;
+  padding: 1px 5px;
+  flex-shrink: 0;
+}
+
+.vs-sb-theme-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 3px 0 5px 12px;
+  margin-left: 8px;
+  border-left: 1.5px solid #E4E4E7;
+}
+
+@media (max-width: 680px) {
+  .p1-theme-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 14px;
+    gap: 10px;
+  }
+
+  .p1-theme-header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* Vietnamese Story Strategy Paragraph ("II. Cách trả lời") */
+.vi-story-paragraph {
+  margin: 6px 0 0;
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  line-height: 2;
+  color: #18181B;
+}
+
+.vi-story-tag {
+  color: #DC2626;
+  font-size: 0.74em;
+  font-weight: 700;
+  vertical-align: 0.35em;
+  margin-right: 2px;
+  white-space: nowrap;
+}

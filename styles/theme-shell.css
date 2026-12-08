@@ -1,0 +1,481 @@
+/* ==========================================================================
+   12. IELTS LISTENING DESIGN SYSTEM REDESIGN (v2026.12.01)
+       Monochrome Ink #18181B · Warm Studio Paper #FAF9F6 · Cream #F4F1EA
+       Status: Mint Done #6EE7B7 · Coral Draft #F26D6D · Warm Light Yellow Completed
+   ========================================================================== */
+
+:root {
+  --tej-ink: #18181B;
+  --tej-canvas: #FAF9F6;
+  --tej-workspace: #FAFAFA;
+  --tej-card: #FFFFFF;
+  --tej-info: #F4F1EA;
+  --tej-primary: #F26D6D;
+  --tej-accent: #FFE55C;
+  --tej-done: #6EE7B7;
+  --tej-muted: #52525B;
+  --tej-yellow-soft: #FEF9C3;
+  --tej-yellow-border: #FCD34D;
+  --tej-yellow-check-bg: #FEF08A;
+  --tej-yellow-check-border: #F59E0B;
+  --tej-yellow-ink: #92400E;
+  --font-display: 'Lexend', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Be Vietnam Pro', 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--tej-canvas);
+  color: var(--tej-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+[role="button"] {
+  touch-action: manipulation;
+}
+
+/* --------------------------------------------------------------------------
+   12A. AIRY FLAT SIDEBAR (MATCHING IELTS LISTENING .is-listening-sidebar)
+   -------------------------------------------------------------------------- */
+
+.app-layout {
+  background: var(--tej-canvas);
+}
+
+.ej-main-shell {
+  background: var(--tej-canvas);
+}
+
+.ej-sidebar {
+  background: #FFFFFF;
+  border-right: 2px solid var(--tej-ink);
+  font-family: var(--font-display);
+}
+
+.ej-sidebar-header {
+  background: var(--tej-canvas);
+  border-bottom: 2px solid var(--tej-ink);
+  padding: 0 14px;
+}
+
+.ej-sb-logo-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 0;
+  background: var(--tej-ink);
+  color: var(--tej-canvas);
+  border: 2px solid var(--tej-ink);
+  box-shadow: 2px 2px 0 #D4D4D8;
+  font-size: 15px;
+}
+
+.ej-sb-logo-main {
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: -0.015em;
+  color: var(--tej-ink);
+}
+
+.ej-sb-logo-sub {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--tej-muted);
+}
+
+.ej-sidebar-nav {
+  padding: 14px 12px 20px;
+  gap: 12px;
+  background: #FFFFFF;
+}
+
+.ej-sb-group {
+  gap: 5px;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid #E4E4E7;
+}
+
+.ej-sb-group.no-border {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ej-sb-item {
+  padding: 9px 11px;
+  border-radius: 0;
+  border: 2px solid transparent;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #27272A;
+  transition: background-color 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.ej-sb-item:hover {
+  background: var(--tej-canvas);
+  border-color: var(--tej-ink);
+  color: var(--tej-ink);
+}
+
+.ej-sb-item.active {
+  background: var(--tej-ink);
+  color: #FFFFFF;
+  border: 2px solid var(--tej-ink);
+  box-shadow: 3px 3px 0 #D4D4D8;
+}
+
+.ej-sb-item.active .ej-sb-ico {
+  color: #FFFFFF;
+}
+
+.ej-sb-ico {
+  width: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #3F3F46;
+}
+
+.ej-sb-count {
+  border-radius: 0;
+  border: 1.5px solid var(--tej-ink);
+  background: var(--tej-canvas);
+  color: var(--tej-ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 1px 6px;
+}
+
+.ej-sb-item.active .ej-sb-count {
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+  color: var(--tej-ink);
+}
+
+/* Flat Uncluttered Part Sections */
+.vs-sb-card {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.vs-sb-card-head {
+  background: transparent;
+  border-bottom: none;
+  padding: 0;
+  margin-bottom: 6px;
+}
+
+.vs-sb-head-btn {
+  padding: 8px 10px;
+  border-radius: 0;
+  font-size: 13px;
+}
+
+.vs-sb-head-btn.active {
+  box-shadow: 3px 3px 0 #D4D4D8;
+}
+
+.vs-sb-task-pill {
+  border-radius: 0;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--tej-info);
+  border: 2px solid var(--tej-ink);
+  color: var(--tej-ink);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+}
+
+.ej-sb-item.active .vs-sb-task-pill {
+  background: var(--tej-canvas);
+  border-color: var(--tej-canvas);
+  color: var(--tej-ink);
+}
+
+.vs-sb-acc-toggle {
+  width: 30px;
+  height: 30px;
+  border: 1.5px solid transparent;
+  border-radius: 0;
+  color: var(--tej-muted);
+}
+
+.vs-sb-acc-toggle:hover {
+  background: var(--tej-canvas);
+  border-color: var(--tej-ink);
+  color: var(--tej-ink);
+}
+
+.vs-sb-card.collapsed .vs-sb-acc-toggle i,
+.vs-sb-card.collapsed .vs-sb-acc-toggle svg {
+  transform: rotate(-90deg);
+}
+
+.vs-sb-card-list {
+  background: transparent;
+  padding: 2px 0 6px;
+  gap: 3px;
+}
+
+.vs-sb-subdivider {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #71717A;
+  padding: 6px 6px 5px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid #E4E4E7;
+}
+
+.vs-sb-lesson-btn {
+  padding: 7px 9px;
+  border-radius: 6px;
+  border: 1.5px solid transparent;
+  font-family: var(--font-body);
+  font-size: 12.8px;
+  font-weight: 500;
+  color: #27272A;
+  gap: 9px;
+  line-height: 1.35;
+}
+
+.vs-sb-lesson-btn:hover {
+  background: var(--tej-canvas);
+  border-color: #D4D4D8;
+  color: var(--tej-ink);
+  font-weight: 600;
+}
+
+.vs-sb-lesson-btn.active {
+  background: var(--tej-info);
+  border-color: var(--tej-ink);
+  color: var(--tej-ink);
+  font-weight: 700;
+}
+
+.vs-sb-num {
+  min-width: 24px;
+  height: 22px;
+  padding: 0 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  background: #F4F4F5;
+  border: 1px solid #E4E4E7;
+  color: var(--tej-muted);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.vs-sb-lesson-btn:hover .vs-sb-num,
+.vs-sb-lesson-btn.active .vs-sb-num {
+  background: var(--tej-ink);
+  border-color: var(--tej-ink);
+  color: #FFFFFF;
+}
+
+.vs-sb-mini-prog {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #F4F4F5;
+  border: 1px solid #E4E4E7;
+  color: var(--tej-muted);
+  flex-shrink: 0;
+}
+
+.vs-sb-lesson-btn.submitted::after {
+  display: none;
+}
+
+.vs-sb-lesson-btn.submitted .vs-sb-mini-prog {
+  background: var(--tej-ink);
+  border-color: var(--tej-ink);
+  color: #FFFFFF;
+}
+
+/* Clean Neo-Brutalist Sidebar Footer */
+.vs-sb-footer {
+  background: var(--tej-canvas);
+  border-top: 2px solid var(--tej-ink);
+  padding: 12px;
+  gap: 8px;
+}
+
+.vs-sb-progress-card {
+  background: #FFFFFF;
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 var(--tej-ink);
+  padding: 9px 11px;
+}
+
+.vs-sb-progress-track {
+  border-radius: 0;
+  height: 9px;
+  background: var(--tej-info);
+  border: 1.5px solid var(--tej-ink);
+}
+
+.vs-sb-progress-fill {
+  background: var(--tej-ink);
+}
+
+.vs-sb-collapse-footer-btn {
+  border-radius: 0;
+  border: 2px solid var(--tej-ink);
+  background: #FFFFFF;
+  height: 34px;
+  font-weight: 700;
+  box-shadow: 2px 2px 0 var(--tej-ink);
+}
+
+.vs-sb-collapse-footer-btn:hover {
+  background: var(--tej-info);
+}
+
+.app-layout.sidebar-collapsed .ej-sidebar {
+  width: 70px;
+  flex: 0 0 70px;
+}
+
+.app-layout.sidebar-collapsed .vs-sb-collapse-footer-btn i {
+  transform: rotate(180deg);
+}
+
+/* --------------------------------------------------------------------------
+   12B. TOPBAR BRAND BADGE & CLEAN ACCOUNT MENU
+   -------------------------------------------------------------------------- */
+
+.dt-topbar {
+  border-bottom: 2px solid var(--tej-ink);
+}
+
+.dt-topbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.dt-brand-badge {
+  width: 32px;
+  height: 32px;
+  background: var(--tej-info);
+  border: 2px solid var(--tej-ink);
+  border-radius: 0;
+  box-shadow: 2px 2px 0 var(--tej-ink);
+  color: var(--tej-ink);
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dt-brand-meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.dt-brand-tag {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #71717A;
+  text-transform: uppercase;
+}
+
+.dt-brand-title {
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 900;
+  color: var(--tej-ink);
+  white-space: nowrap;
+}
+
+.dt-topbar-divider {
+  width: 1.5px;
+  height: 22px;
+  background: #D4D4D8;
+  margin: 0 2px;
+  flex-shrink: 0;
+}
+
+.dt-topbar-context {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tej-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nb-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 13px;
+  border: 2px solid var(--tej-ink);
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: var(--tej-ink);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 2px 2px 0 var(--tej-ink);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+.nb-back-btn:hover {
+  background: var(--tej-info);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--tej-ink);
+}
+
+.account-menu-wrap .user-account-pill {
+  height: 36px;
+  padding: 0 12px;
+  gap: 7px;
+  border-radius: 8px;
+  border: 1.5px solid #D4D4D8;
+  background: #FAFAFA;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.account-menu-wrap .user-account-pill:hover {
+  background: var(--tej-info);
+  border-color: var(--tej-ink);
+}
+
+.account-dropdown {
+  border: 2px solid var(--tej-ink);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 var(--tej-ink);
+}
+

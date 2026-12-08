@@ -1,0 +1,253 @@
+/* ==========================================================================
+   6. NOTIFICATION BELL & DROPDOWN (6-HOUR REVIEW ALERTS)
+   ========================================================================== */
+
+.notif-menu-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  overflow: visible;
+}
+
+.notif-bell-btn {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 2px solid #18181B;
+  background: #FFFFFF;
+  color: #18181B;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: visible;
+  box-shadow: 2px 2px 0px #18181B;
+  transition: all 0.12s ease;
+}
+
+.notif-bell-btn:hover {
+  background: #F4F1EA;
+}
+
+.notif-bell-btn.has-unread {
+  background: #FFE55C;
+  color: #18181B;
+}
+
+@keyframes notifBadgePulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 7px rgba(239, 68, 68, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+}
+
+.notif-unread-badge {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #EF4444;
+  border: 2px solid #FFFFFF;
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  z-index: 10;
+  animation: notifBadgePulse 1.8s infinite;
+}
+
+.notif-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 350px;
+  max-width: calc(100vw - 24px);
+  background: #FFFFFF;
+  border: 2px solid #18181B;
+  border-radius: 12px;
+  box-shadow: 4px 4px 0px #18181B;
+  z-index: 500;
+  overflow: hidden;
+}
+
+.notif-dropdown-header {
+  padding: 11px 14px;
+  background: #FAFAFA;
+  border-bottom: 1.5px solid #E4E4E7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 800;
+  color: #18181B;
+}
+
+.notif-header-sub {
+  font-size: 11px;
+  font-weight: 600;
+  color: #71717A;
+}
+
+.notif-dropdown-list {
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.notif-empty-state {
+  padding: 20px 16px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 400;
+  color: #71717A;
+  line-height: 1.55;
+}
+
+.notif-item-btn {
+  width: 100%;
+  text-align: left;
+  border: none;
+  border-bottom: 1px solid #F4F4F5;
+  background: #FFFFFF;
+  padding: 12px 14px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: inherit;
+  transition: background-color 0.12s ease;
+}
+
+.notif-item-btn:last-child {
+  border-bottom: none;
+}
+
+.notif-item-btn:hover {
+  background: #FAFAFA;
+}
+
+.notif-item-btn.unread {
+  background: #FEFCE8;
+}
+
+.notif-item-btn.unread:hover {
+  background: #FEF9C3;
+}
+
+.notif-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.notif-item-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: #166534;
+  background: #DCFCE7;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.notif-item-tag.new-dot {
+  background: #FFE55C;
+  color: #18181B;
+  border: 1px solid #18181B;
+}
+
+.notif-item-time {
+  font-size: 11px;
+  color: #71717A;
+  font-weight: 400;
+}
+
+.notif-item-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #18181B;
+  line-height: 1.4;
+}
+
+.notif-item-sub {
+  font-size: 12px;
+  font-weight: 400;
+  color: #52525B;
+}
+
+/* ==========================================================================
+   7. STUDENT SUBMISSIONS HISTORY VIEW ("BÀI NÓI ĐÃ NỘP")
+   ========================================================================== */
+
+.ej-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ej-history-card {
+  background: #FFFFFF;
+  border: 2px solid #18181B;
+  border-radius: 12px;
+  box-shadow: 4px 4px 0px #18181B;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ej-history-left {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 240px;
+  flex: 1;
+}
+
+.ej-history-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ej-history-title {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: #18181B;
+}
+
+.ej-history-prompt {
+  font-size: 13.5px;
+  color: #3F3F46;
+  font-weight: 500;
+}
+
+.ej-history-meta {
+  font-size: 12.5px;
+  color: #71717A;
+}
+
+.ej-history-empty {
+  padding: 40px 24px;
+  text-align: center;
+  background: #FFFFFF;
+  border: 2px dashed #D4D4D8;
+  border-radius: 12px;
+  color: #52525B;
+}
+

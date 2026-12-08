@@ -1,0 +1,237 @@
+/* ==========================================================================
+   3. STUDENT ACCOUNT AUTHENTICATION & TEACHER SUBMISSION PORTAL + MODALS
+   ========================================================================== */
+
+.auth-wrapper {
+  min-height: 100vh;
+  background: var(--bg-canvas);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.auth-card-box {
+  width: 100%;
+  max-width: 450px;
+  background: #FFFFFF;
+  border: 2.5px solid #18181B;
+  box-shadow: 5px 5px 0px #18181B;
+  padding: 26px 24px;
+}
+
+.auth-tabs-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.auth-tab {
+  padding: 9px 12px;
+  border: 2px solid #18181B;
+  background: #F4F4F5;
+  font-size: 13px;
+  font-weight: 800;
+  color: #52525B;
+  cursor: pointer;
+}
+
+.auth-tab.active {
+  background: var(--accent-yellow);
+  color: #18181B;
+}
+
+.form-field {
+  margin-bottom: 12px;
+}
+
+.form-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #18181B;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.form-input {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border: 1.5px solid #18181B;
+  border-radius: 5px;
+  font-size: 14px;
+  background: #FFFFFF;
+}
+
+.form-submit-btn {
+  width: 100%;
+  height: 42px;
+  border: 2px solid #18181B;
+  background: #18181B;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.form-submit-btn:hover {
+  background: #27272A;
+}
+
+/* MODAL OVERLAY (KHO TỪ VỰNG) */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(9, 9, 11, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-panel {
+  width: 100%;
+  max-width: 920px;
+  max-height: 88vh;
+  background: #FFFFFF;
+  border: 2px solid #18181B;
+  border-radius: 10px;
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.modal-header {
+  padding: 14px 20px;
+  background: #FAFAFA;
+  border-bottom: 1.5px solid #E4E4E7;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.modal-body {
+  padding: 20px 22px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.close-modal-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  border: 1px solid #D4D4D8;
+  background: #FFFFFF;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.close-modal-btn:hover {
+  background: #F4F4F5;
+}
+
+/* Teacher Submission Review Cards */
+.submission-review-card {
+  border: 1.5px solid #E4E4E7;
+  border-radius: 8px;
+  padding: 16px 18px;
+  background: #FFFFFF;
+  margin-bottom: 14px;
+}
+
+.submission-review-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #F4F4F5;
+  margin-bottom: 12px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .left-pane,
+  .right-pane {
+    padding: 20px 20px 44px;
+  }
+}
+
+@media (max-width: 768px) {
+  .practice-workspace {
+    display: block;
+    overflow-y: auto;
+  }
+  .left-pane,
+  .right-pane {
+    height: auto;
+    min-height: auto;
+    overflow: visible;
+    padding: 20px 16px 32px;
+  }
+  .right-pane {
+    border-left: none;
+    border-top: 2px solid var(--accent-amber);
+  }
+  .topics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   GOOGLE SIGN-IN BUTTON & GOOGLE ACCOUNT CHOOSER MODAL
+   ========================================================================== */
+
+.google-auth-btn {
+  width: 100%;
+  height: 44px;
+  border: 2px solid #18181B;
+  border-radius: 5px;
+  background: #FFFFFF;
+  color: #18181B;
+  font-size: 14px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 2px 2px 0px #18181B;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+.google-auth-btn:hover {
+  background: #F8FAFC;
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #18181B;
+}
+
+.auth-or-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 16px 0;
+  color: #71717A;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.auth-or-divider::before,
+.auth-or-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #E4E4E7;
+}
+
