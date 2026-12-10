@@ -96,6 +96,23 @@
   outline-offset: 3px;
 }
 
+/* Admin presentation/teaching note box: wider container, taller canvas, larger text than prompt */
+.app-layout.is-admin-account.focus-lesson-mode .left-pane-inner {
+  max-width: 100%;
+}
+
+.app-layout.focus-lesson-mode .idea-notes-card.is-admin-notes {
+  padding: 16px 18px;
+}
+
+.app-layout.focus-lesson-mode .idea-notes-textarea.is-admin-notes {
+  min-height: 280px;
+  padding: 14px 16px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
 .app-layout.focus-lesson-mode .record-btn {
   background: var(--tej-ink);
   color: #FFFFFF;
@@ -403,6 +420,10 @@
   }
   .bottom-nav-actions .nav-step-btn span {
     display: none;
+  }
+  .app-layout.focus-lesson-mode .idea-notes-textarea.is-admin-notes {
+    min-height: 220px;
+    font-size: 18px;
   }
 }
 

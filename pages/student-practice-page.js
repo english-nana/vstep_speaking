@@ -130,12 +130,14 @@
     const totalQuestions = QUESTION_CATALOG.length;
     const submittedTotal = getAllSubmittedItems().length;
     const isPractice = state.view === "practice";
+    const isAdminAccount = Boolean(session.currentAccount.isAdmin || state.isTeacher);
 
     const layoutClasses = [
       "app-layout",
       state.sidebarCollapsed ? "sidebar-collapsed" : "",
       state.mobileSidebarOpen ? "mobile-sidebar-open" : "",
-      isPractice ? "focus-lesson-mode split-tab-active" : ""
+      isPractice ? "focus-lesson-mode split-tab-active" : "",
+      isAdminAccount ? "is-admin-account" : ""
     ]
       .filter(Boolean)
       .join(" ");

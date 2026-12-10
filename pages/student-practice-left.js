@@ -7,6 +7,7 @@
   const {
     escapeHtml,
     formatDuration,
+    session,
     state
   } = SA;
   const { renderSubmittedTakeAiAndTeacherSection } = SA.ui;
@@ -17,6 +18,7 @@
       maxRecSec, maxRecLabel, lvl, qData, attempts,
       selectedTakeId, submittedTakeId, selectedTakeObj, submittedTakeObj
     } = pCtx;
+    const isAdminAccount = Boolean((session.currentAccount && session.currentAccount.isAdmin) || state.isTeacher);
 
     return `
         <!-- LEFT PANE: QUESTION + IDEA NOTES + MULTI-TAKE RECORDER & SUBMIT -->
@@ -160,7 +162,7 @@
               }
             </div>
 
-            <div class="idea-notes-card">
+            <div class="idea-notes-card ${isAdminAccount ? "is-admin-notes" : ""}">
               <div class="idea-notes-header">
                 <label class="idea-notes-title" for="idea-note-input">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
@@ -169,7 +171,7 @@
               </div>
               <textarea
                 id="idea-note-input"
-                class="idea-notes-textarea"
+                class="idea-notes-textarea ${isAdminAccount ? "is-admin-notes" : ""}"
                 placeholder="Ghi nhanh các từ khóa hoặc ý tưởng của bạn trước khi bấm ghi âm..."
               >${escapeHtml(qData.ideaNote || "")}</textarea>
             </div>
